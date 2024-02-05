@@ -15,7 +15,7 @@ export default function Pricing5() {
                     <div className="row">
                         <div className="col-lg-5 m-auto">
                             <div className="pricing-plan-header1 text-center margin-b60">
-                                <span className="font-16 font-ks lineh-16 weight-500 colorhp9 d-inline-block margin-b24 insurance">Pricing
+                                <span className="font-16 font-ks lineh-16 weight-500 colorhp9 d-inline-block margin-b24 insurance">Pricing 
                                     Plan</span>
                                 <h1 className="font-lora font-44 lineh-54 weight-600 colorh9">Insurance Consulting Pricing Plans
                                 </h1>

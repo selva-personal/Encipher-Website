@@ -10,7 +10,7 @@ import Company1 from "@/components/sections/Company1"
 import Contact2 from "@/components/sections/Contact2"
 import Counter1 from "@/components/sections/Counter1"
 import Cta3 from "@/components/sections/Cta3"
-import Pricing1 from "@/components/sections/Pricing1"
+// import Pricing1 from "@/components/sections/Pricing1"
 import Service2 from "@/components/sections/Service2"
 import Testimonial2 from "@/components/sections/Testimonial2"
 import Welcome2 from "@/components/sections/Welcome2"
@@ -26,7 +26,7 @@ export default function Home() {
                 <Counter1 />
                 <Client2 />
                 <Casestudy1 />
-                <Pricing1 />
+                {/* <Pricing1 /> */}
                 <Testimonial2 />
                 <Blog2 />
                 <Contact2 />

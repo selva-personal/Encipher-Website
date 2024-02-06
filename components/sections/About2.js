@@ -77,7 +77,7 @@ export default function About2() {
                   </p>
                 </div>
                 <p className="font-outfit font-16 lineh-26 colorp weight-400">
-                  Experience: Our team brings years of experience across various
+                  Our team brings years of experience across various
                   industries, allowing us to offer insights and strategies that
                   are tailored to your specific business needs. Results-Driven
                   Approach: We are committed to delivering tangible results and

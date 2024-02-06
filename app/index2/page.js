@@ -3,7 +3,7 @@ import Layout from "@/components/layout/Layout"
 import Link from "next/link"
 
 import About2 from "@/components/sections/About2"
-import Blog2 from "@/components/sections/Blog2"
+// import Blog2 from "@/components/sections/Blog2"
 import Casestudy1 from "@/components/sections/Casestudy1"
 import Client2 from "@/components/sections/Client2"
 import Company1 from "@/components/sections/Company1"
@@ -28,7 +28,7 @@ export default function Home() {
                 <Casestudy1 />
                 {/* <Pricing1 /> */}
                 <Testimonial2 />
-                <Blog2 />
+                {/* <Blog2 /> */}
                 <Contact2 />
                 <Cta3 />
             </Layout>

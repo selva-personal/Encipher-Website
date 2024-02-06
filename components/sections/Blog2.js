@@ -46,7 +46,7 @@ export default function Blog2() {
                                 <div className="blog2-ahtuor2">
                                     <div className="blog-date-list margin-b">
                                         <img src="/assets/images/icons/daterane.png" alt="" className="ts" />
-                                        <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">5 May 2023</Link>
+                                        <Link href="#" className="font-16 lineh-16 font-outfit weight-500 color-17 ts">5 May 2023 </Link>
                                     </div>
                                     <Link href="/blogmiddle">
                                         <h1 className="font-20 font-outfit color-17 lineh-20 weight-600 margin-b14 ts">Bussiness

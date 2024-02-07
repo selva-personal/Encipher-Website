@@ -32,7 +32,7 @@ export default function BlogDetails() {
                                                 <div className="alex">
                                                     <img src="/assets/images/sectionimg/alex1.png" alt="" />
                                                     <Link href="#" className="color-29">
-                                                        <p className="font-ks font-16 lineh-24 weight-600 color-29">Alex Robartson</p>
+                                                        <p className="font-ks font-16 lineh-24 weight-600 color-29">Alex Robartson jii</p>
                                                     </Link>
                                                 </div>
                                                 <div className="alex">

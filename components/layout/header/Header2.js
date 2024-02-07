@@ -655,7 +655,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                           className="font-outfit font-18 weight-500 color-1"
                         >
                           {" "}
-                          Our Blog{" "}
+                          Resources{" "}
                           <span>
                             <i className="fa-solid fa-angle-down" />
                           </span>
@@ -663,12 +663,13 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <ul>
                           <li>
                             <Link
-                              href="/blog2"
+                              href="/blog3"
                               className="font-outfit font-16 weight-500 color"
                             >
-                              Our Blog <i className="fa-solid fa-angle-right" />
+                              Our Blog
+                               {/* <i className="fa-solid fa-angle-right" /> */}
                             </Link>
-                            <ul>
+                            {/* <ul>
                               <li>
                                 <Link
                                   href="/blog2"
@@ -685,17 +686,17 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                                   Blog Two
                                 </Link>
                               </li>
-                            </ul>
+                            </ul> */}
                           </li>
                           <li>
                             <Link
-                              href="/blogleft"
+                              href="/blogmiddle"
                               className="font-outfit font-16 weight-500 color"
                             >
-                              Blog Details{" "}
-                              <i className="fa-solid fa-angle-right" />
+                              Case Study{" "}
+                              {/* <i className="fa-solid fa-angle-right" /> */}
                             </Link>
-                            <ul>
+                            {/* <ul>
                               <li>
                                 <Link
                                   href="/blogleft"
@@ -720,7 +721,42 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                                   Single Blog
                                 </Link>
                               </li>
-                            </ul>
+                            </ul> */}
+                          </li>
+                          <li>
+                            <Link
+                              href="/blogleft"
+                              className="font-outfit font-16 weight-500 color"
+                            >
+                              Infographics{" "}
+                              {/* <i className="fa-solid fa-angle-right" /> */}
+                            </Link>
+                            {/* <ul>
+                              <li>
+                                <Link
+                                  href="/blogleft"
+                                  className="font-outfit font-16 weight-500 color"
+                                >
+                                  Blog Details Left
+                                </Link>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/blogright"
+                                  className="font-outfit font-16 weight-500 color"
+                                >
+                                  BLog Details Right
+                                </Link>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/blogmiddle"
+                                  className="font-outfit font-16 weight-500 color"
+                                >
+                                  Single Blog
+                                </Link>
+                              </li>
+                            </ul> */}
                           </li>
                         </ul>
                       </li>

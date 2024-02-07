@@ -21,7 +21,7 @@ export default function Home() {
     };
     return (
         <>
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Contact Us">
+            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Get in touch with us!">
                 <div>
                     <div className="contcatinner2-scetio-area section-padding5">
                         <div className="container">
@@ -55,7 +55,7 @@ export default function Home() {
                                                                     <input type="email" placeholder="Email Address" />
                                                                 </div>
                                                             </div>
-                                                            <div className="col-lg-12">
+                                                            {/* <div className="col-lg-12">
                                                                 <div className="first-input">
                                                                     <div className="first-name-input">
                                                                         <select name="country" id="country" className="country-area nice-select6">
@@ -70,7 +70,7 @@ export default function Home() {
                                                                         </select>
                                                                     </div>
                                                                 </div>
-                                                            </div>
+                                                            </div> */}
                                                             <div className="col-lg-12">
                                                                 <div className="textarea">
                                                                     <textarea cols="30" rows="10" placeholder="Message"></textarea>
@@ -79,7 +79,7 @@ export default function Home() {
                                                             <div className="col-lg-12">
                                                                 <div className="contact5-btn5 text-left">
                                                                     <button className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5" type="submit">
-                                                                        Schedule Consulation{" "}
+                                                                        Submit{" "}
                                                                         <span>
                                                                             <i className="fa-solid fa-arrow-right-long"></i>
                                                                         </span>
@@ -155,7 +155,7 @@ export default function Home() {
                     </div>
                     {/*===== CONTACT  END=======*/}
                     {/*===== FAQ STARTS=======*/}
-                    <div className="faq-section-area section-padding5">
+                    {/* <div className="faq-section-area section-padding5">
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
@@ -281,10 +281,10 @@ export default function Home() {
                             </div>
                         </div>
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
-                    </div>
+                    </div> */}
                     {/*===== FAQ END=======*/}
                     {/*===== CTA STARST=======*/}
-                    <div className="cta5-section-area section-padding4">
+                    {/* <div className="cta5-section-area section-padding4">
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
@@ -314,7 +314,7 @@ export default function Home() {
                             </div>
                         </div>
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    </div> */}
                 </div>
             </Layout>
         </>

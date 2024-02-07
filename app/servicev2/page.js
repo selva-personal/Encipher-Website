@@ -29,6 +29,7 @@ export default function Home() {
                     </p>
                   </div>
                 </div>
+                
               </div>
               <div className="row">
                 <div className="col-lg-6 col-md-6">
@@ -207,7 +208,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="col-lg-6 col-md-6">
+                {/* <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -242,8 +243,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
+                </div> */}
+                {/* <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -278,8 +279,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
+                </div> */}
+                {/* <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -314,8 +315,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
+                </div> */}
+                {/* <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -350,8 +351,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div>
-                <div className="row">
+                </div> */}
+                {/* <div className="row">
                   <div className="col-lg-12 text-center">
                     <nav aria-label="Page navigation example">
                       <ul className="pagination">
@@ -401,13 +402,13 @@ export default function Home() {
                       </ul>
                     </nav>
                   </div>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>
           {/*===== SERVCEV2 END=======*/}
           {/*===== CTA STARST=======*/}
-          <div className="cta5-section-area section-padding4">
+          {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"
               alt=""
@@ -457,7 +458,7 @@ export default function Home() {
               alt=""
               className="elementors73"
             />
-          </div>
+          </div> */}
         </div>
       </Layout>
     </>

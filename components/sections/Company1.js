@@ -12,7 +12,7 @@ export default function Company1() {
                             <div className="company-progress-area">
                                 <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">Company
                                     Progress</span>
-                                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">Company progress world
+                                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">Company progress world 
                                     record in business and strategy consultant.</h1>
                                 <p className="margin-b8">At Taxvice Business Consulting, we specialize in helping businesses achieve
                                     their full potential. Whether you're a startup looking to establish a strong.</p>

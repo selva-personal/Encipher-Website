@@ -12,7 +12,7 @@ export default function Service12() {
                             <div className="service9-benefites-heade text-center margin-b28">
                                 <span className="font-16 font-ks lineh-16 weight-500 colorhp9 d-inline-block margin-b24 insurance">Service
                                     Benefits</span>
-                                <h1 className="font-lora font-44 lineh-54 weight-600 colorh9">Your Insurance Journey Begins Here
+                                <h1 className="font-lora font-44 lineh-54 weight-600 colorh9">Your Insurance Journey 
                                 </h1>
                             </div>
                         </div>

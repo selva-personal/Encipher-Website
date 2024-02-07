@@ -1,4 +1,3 @@
-import { useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
 
@@ -9,7 +8,6 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
     setIsModalOpen(true);
   };
 
-export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
   return (
     <>
       <header className="header about-bg d-none d-lg-block">
@@ -269,49 +267,6 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                                       </span>
                                     </Link>
                                   </div>
-                                </div>
-                                <Link
-                                  href="/index5"
-                                  className="font-outfit font-40 lineh-52 weight-500 colorhp3 colorpera"
-                                >
-                                  Business Consulting O2
-                                </Link>
-                              </div>
-                              <div className="col-lg-3">
-                                <div className="space40" />
-                                <div className="mega-menu-item-box">
-                                  <div className="mega-menu-box-img img100">
-                                    <img
-                                      src="/assets/images/alldemo/demo3.png"
-                                      alt=""
-                                    />
-                                  </div>
-                                  <div className="mega-menu-items-button mega-menu-items-button6">
-                                    <Link
-                                      href="/index4"
-                                      className="theme-btn11 font-f-3 consultingbtn2"
-                                    >
-                                      <span className="font-outfit font-16 lineh-16 weight-600 color">
-                                        Multipage
-                                        <span>
-                                          <i className="fa-solid fa-arrow-right" />
-                                        </span>
-                                      </span>
-                                    </Link>
-                                    <Link
-                                      href="/single-index7"
-                                      className="theme-btn11 font-f-3 consultingbtn2 d-inline-block margin-t"
-                                    >
-                                      <span className="font-outfit font-16 lineh-16 weight-600 color">
-                                        Landing Page{" "}
-                                        <span>
-                                          <i className="fa-solid fa-arrow-right" />
-                                        </span>
-                                      </span>
-                                    </Link>
-                                  </div>
-                                </div>
-                                <Link
                                 </div>
                                 <Link
                                   href="/index5"
@@ -855,15 +810,15 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         >
                           Schedule Event{" "}
                         </div>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>           
+            </div>
           </div>
         </div>
       </header>
-       <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
     </>
   );
 }

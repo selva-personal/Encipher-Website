@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
 
@@ -819,6 +820,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
           </div>
         </div>
       </header>
+      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
     </>
   );
 }

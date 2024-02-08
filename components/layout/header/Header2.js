@@ -1,6 +1,14 @@
+import { useState } from "react";
 import Link from "next/link";
+import ScheduleEvents from "../../../app/scheduleEvents/page";
 
 export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const openEventScdule = () => {
+    setIsModalOpen(true);
+  };
+
   return (
     <>
       <header className="header about-bg d-none d-lg-block">
@@ -830,16 +838,15 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                           123-456-7890
                         </Link>
                       </div>
-                      <div className="theme-btn4">
-                        <Link
-                          href="/contact1"
+                      <div className="theme-btn4 schedule_btn">
+                        <div
+                          onClick={() => {
+                            openEventScdule();
+                          }}
                           className="theme-btn5 font-outfit font-16  weight-700 "
                         >
-                          GET STARTED{" "}
-                          <span>
-                            <i className="fa-solid fa-arrow-right-long" />
-                          </span>
-                        </Link>
+                          Schedule Event{" "}
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -849,6 +856,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
           </div>
         </div>
       </header>
+      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
     </>
   );
 }

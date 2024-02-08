@@ -54,11 +54,14 @@ export default function Welcome2() {
                       className="main-imgs"
                     />
                     <img
-                      src="/assets/images/sectionimg/ecommers-img.png"
+                      src="/assets/images/sectionImage1/accuracyscorechart.png"
                       alt=""
                       className="ecommer aniamtion-key-2"
                       data-aos="fade-left"
                       data-aos-duration={1400}
+                      width={350}
+                      height={200}
+                      style={{borderRadius:"10px"}}
                     />
                   </div>
                   <img

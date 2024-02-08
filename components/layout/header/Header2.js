@@ -9,11 +9,14 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
     setIsModalOpen(true);
   };
 
+  console.log(scroll, "scroll");
+
   return (
     <>
       <header className="header about-bg d-none d-lg-block">
         <div
           className={`header-area header ${scroll ? "sticky" : ""}`}
+          style={{color: "white"}}
           id="header"
         >
           <div className="container">
@@ -28,8 +31,8 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                   <div className="main-menu-ex homepage5 mainmenuex">
                     <ul>
                       <li className="mega-dropdawn">
-                        <Link href="#">
-                          Home <i className="fa-solid fa-angle-down" />
+                        <Link href="#" style={{color: scroll ? "black": "white"}}>
+                          Home  <i className="fa-solid fa-angle-down" />
                         </Link>
                         <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">
@@ -530,21 +533,23 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="/about"
                           className="font-outfit font-18 weight-500 color-1"
+                          style={{color: scroll ? "black": "white"}}
                         >
                           About Us
                         </Link>
                       </li>
                       <li>
                         <Link
-                          href="#"
+                          href="/servicev2"
                           className="font-outfit font-18 weight-500 color-1"
+                          style={{color: scroll ? "black": "white"}}
                         >
-                          Our Services{" "}
-                          <span>
+                           Services{" "}
+                          {/* <span>
                             <i className="fa-solid fa-angle-down" />
-                          </span>
+                          </span> */}
                         </Link>
-                        <ul className="dropdown-padding">
+                        {/* <ul className="dropdown-padding">
                           <li>
                             <Link
                               href="/about"
@@ -610,19 +615,20 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                               </li>
                             </ul>
                           </li>
-                        </ul>
+                        </ul> */}
                       </li>
                       <li>
                         <Link
-                          href="#"
+                          href="/casestudy1"
                           className="font-outfit font-18 weight-500 color-1"
+                          style={{color: scroll ? "black": "white"}}
                         >
-                          Case Studies{" "}
-                          <span>
+                          Solution{" "}
+                          {/* <span>
                             <i className="fa-solid fa-angle-down" />
-                          </span>
+                          </span> */}
                         </Link>
-                        <ul>
+                        {/* <ul>
                           <li>
                             <Link
                               href="/casestudy1"
@@ -655,12 +661,13 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                               Single Case
                             </Link>
                           </li>
-                        </ul>
+                        </ul> */}
                       </li>
                       <li>
                         <Link
                           href="#"
                           className="font-outfit font-18 weight-500 color-1"
+                          style={{color: scroll ? "black" : "white"}}
                         >
                           {" "}
                           Resources{" "}
@@ -770,15 +777,16 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                       </li>
                       <li>
                         <Link
-                          href="#"
+                          href="/contact2"
                           className="font-outfit font-18 weight-500 color-1"
+                          style={{color: scroll ? "black" : "white"}}
                         >
-                          Pages{" "}
+                          Contact{" "}
                           <span>
-                            <i className="fa-solid fa-angle-down" />
+                            {/* <i className="fa-solid fa-angle-down" /> */}
                           </span>
                         </Link>
-                        <ul>
+                        {/* <ul>
                           <li>
                             <Link
                               href="/testimonials"
@@ -819,7 +827,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                               Contact 2
                             </Link>
                           </li>
-                        </ul>
+                        </ul> */}
                       </li>
                     </ul>
                   </div>
@@ -829,11 +837,13 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <img
                           src="/assets/images/icons/phone2.svg"
                           alt=""
-                          className="imgicon"
+                          className="imgic
+                          cdon"
                         />
                         <Link
                           href="/tel:123-456-7890"
                           className="font-outfit font-18 lineh-18 weight-600 color-17"
+                          style={{color: scroll ? "black" : "white"}}
                         >
                           123-456-7890
                         </Link>
@@ -844,6 +854,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                             openEventScdule();
                           }}
                           className="theme-btn5 font-outfit font-16  weight-700 "
+                          style={{color: scroll ? "black" : "white"}}
                         >
                           Schedule Event{" "}
                         </div>

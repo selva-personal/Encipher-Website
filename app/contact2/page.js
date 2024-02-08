@@ -99,8 +99,8 @@ export default function Home() {
                                                         <div className="contact-location">
                                                             <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Contact us</h1>
                                                             <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                                                8708 Technology Forest Pl Suite 125 -G, The
-                                                                <br /> Woodlands, TX 77381
+                                                               Flat No:4, Vallalar Street, Pallikaranai,Chennai,
+                                                                <br /> Tamil Nadu-600100
                                                             </p>
                                                         </div>
                                                     </div>
@@ -114,7 +114,7 @@ export default function Home() {
                                                             <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">Call or text</h1>
                                                             <p className="font-ks font-16 lineh-26 color weight-400 ">
                                                                 <a href="tel:123-456-7890" className="color">
-                                                                    123-456-7890
+                                                                    9043686465
                                                                 </a>
                                                             </p>
                                                         </div>
@@ -129,7 +129,7 @@ export default function Home() {
                                                             <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Email us today</h1>
                                                             <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
                                                                 <a href="mailto:info@taxvice.com" className="color-17">
-                                                                    info@taxvice.com
+                                                                    admin@encipherhealth.com
                                                                 </a>
                                                             </p>
                                                         </div>

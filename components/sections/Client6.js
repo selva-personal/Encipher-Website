@@ -12,8 +12,8 @@ export default function Client6() {
                             <div className="client10-header text-center margin-b60">
                                 <span className="font-16 lineh-16 weight-600 color-h10 about10span d-inline-block margin-b20">How It
                                     Works</span>
-                                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-lora margin-b24s">The Process Of Insurance
-                                    Consulting Services</h1>
+                                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-lora margin-b24s">The Process Of Insurance 
+                                    Consulting Services</h1> 
                             </div>
                         </div>
                     </div>

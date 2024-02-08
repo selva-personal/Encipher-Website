@@ -21,7 +21,7 @@ export default function Contact2() {
                   Contuct Us
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Get in touch with us today
+                  Get in touch with us today 
                 </h1>
               </div>
             </div>

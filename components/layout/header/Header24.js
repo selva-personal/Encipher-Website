@@ -14,7 +14,7 @@ export default function Header24({ scroll, isMobileMenu, handleMobileMenu }) {
                                     </div>
                                     <div className="main-menu-ex homepage5 main-menu-ex7  homepage12">
                                         <ul>
-                                            <li className="mega-dropdawn"><Link href="#">Home  <i className="fa-solid fa-angle-down" /></Link>
+                                            <li className="mega-dropdawn"><Link href="#">Home   <i className="fa-solid fa-angle-down" /></Link>
                                                 <ul className="mega-dropdawn-ul backgroudnone">
                                                     <div className="mega-menu-all">
                                                         <div className="row">

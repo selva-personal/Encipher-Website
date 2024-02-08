@@ -98,7 +98,7 @@ export default function Footer2() {
                               href="#"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Process Improvement
+                              Process Improvement 
                             </Link>
                           </li>
                         </ul>
@@ -150,15 +150,15 @@ export default function Footer2() {
                               href="/blog2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Blog
+                             Resources
                             </Link>
                           </li>
                           <li>
                             <Link
-                              href="/team"
+                              href="/contact2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Team
+                              Contact
                             </Link>
                           </li>
                         </ul>

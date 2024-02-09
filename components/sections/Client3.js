@@ -44,7 +44,7 @@ export default function Client3() {
                   your current financial statusto go any consultants. */}
                 </p>
                 <Link
-                  href="/contact1"
+                  href="/casestudy1"
                   className="font-16 lineh-16 font-nunit weight-700 color unlock-btn margin-t32"
                 >
                   Discover Our Solutions

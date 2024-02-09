@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Blog Left">
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Hierarchical Condition Category Coding Infographics">
         
 
         <div className="case-study-scetion-area section-padding8">
@@ -16,6 +16,7 @@ export default function Home() {
           />
           <div className="container">
             <div className="row">
+              
               <div
                 className="col-lg-12"
                 data-aos="fade-down"
@@ -26,7 +27,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                   <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                    View Our Infographics
+                  A place to get an insight into the information and inspirational trends.
                   </h1>
                 </div>
               </div>
@@ -35,7 +36,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionimg/case-img1.png" alt="" />
+                    <img src="/assets/images/sectionImage1/asian-microbiologists-wrapped-up-discussion.jpg" alt="" style={{height:"390px", borderRadius:"5px"}}/>
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -66,7 +67,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                    <img src="/assets/images/sectionImage1/colleagues-working-together-using-laptop-documents-talking.jpg" alt="" style={{height:"390px", borderRadius:"5px"}} />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -97,7 +98,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                    <img src="/assets/images/sectionImage1/consulting-with-lawyer.jpg" alt=""  style={{height:"390px", borderRadius:"5px"}}/>
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -128,7 +129,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                    <img src="/assets/images/sectionImage1/hands-unrecognizable-female-doctor-writing-form-typing-laptop-keyboard.jpg" alt="" style={{height:"390px", borderRadius:"5px"}} />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -159,7 +160,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                    <img src="/assets/images/sectionImage1/healthcare-worker-sitting-medical-examination-room-talking-phone-with-someone.jpg" alt="" style={{height:"390px", borderRadius:"5px"}} />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -190,7 +191,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                    <img src="/assets/images/sectionImage1/scientist-using-digital-tablet-working-modern-medical-research-laboratory-analyzing-dna-informa.jpg" alt="" style={{height:"390px", borderRadius:"5px"}}/>
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">

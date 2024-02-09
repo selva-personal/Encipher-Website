@@ -2,7 +2,12 @@ import { useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
 
-export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
+export default function Header2({
+  scroll,
+  isMobileMenu,
+  handleMobileMenu,
+  color,
+}) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const openEventScdule = () => {
@@ -16,7 +21,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
       <header className="header about-bg d-none d-lg-block">
         <div
           className={`header-area header ${scroll ? "sticky" : ""}`}
-          style={{color: "white"}}
+          style={{ color: "white" }}
           id="header"
         >
           <div className="container">
@@ -31,8 +36,11 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                   <div className="main-menu-ex homepage5 mainmenuex">
                     <ul>
                       <li className="mega-dropdawn">
-                        <Link href="#" style={{color: scroll ? "black": "white"}}>
-                          Home  <i className="fa-solid fa-angle-down" />
+                        <Link
+                          href="#"
+                          style={{ color: scroll || color ? "black" : "white" }}
+                        >
+                          Home <i className="fa-solid fa-angle-down" />
                         </Link>
                         <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">
@@ -533,7 +541,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="/about"
                           className="font-outfit font-18 weight-500 color-1"
-                          style={{color: scroll ? "black": "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
                           About Us
                         </Link>
@@ -542,9 +550,9 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="/servicev2"
                           className="font-outfit font-18 weight-500 color-1"
-                          style={{color: scroll ? "black": "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
-                           Services{" "}
+                          Services{" "}
                           {/* <span>
                             <i className="fa-solid fa-angle-down" />
                           </span> */}
@@ -621,7 +629,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="/casestudy1"
                           className="font-outfit font-18 weight-500 color-1"
-                          style={{color: scroll ? "black": "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Solution{" "}
                           {/* <span>
@@ -667,7 +675,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="#"
                           className="font-outfit font-18 weight-500 color-1"
-                          style={{color: scroll ? "black" : "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
                           {" "}
                           Resources{" "}
@@ -682,7 +690,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                               className="font-outfit font-16 weight-500 color"
                             >
                               Our Blog
-                               {/* <i className="fa-solid fa-angle-right" /> */}
+                              {/* <i className="fa-solid fa-angle-right" /> */}
                             </Link>
                             {/* <ul>
                               <li>
@@ -779,7 +787,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="/contact2"
                           className="font-outfit font-18 weight-500 color-1"
-                          style={{color: scroll ? "black" : "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Contact{" "}
                           <span>
@@ -843,7 +851,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                         <Link
                           href="/tel:123-456-7890"
                           className="font-outfit font-18 lineh-18 weight-600 color-17"
-                          style={{color: scroll ? "black" : "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
                           123-456-7890
                         </Link>
@@ -854,7 +862,7 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu }) {
                             openEventScdule();
                           }}
                           className="theme-btn5 font-outfit font-16  weight-700 "
-                          style={{color: scroll ? "black" : "white"}}
+                         style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Schedule Event{" "}
                         </div>

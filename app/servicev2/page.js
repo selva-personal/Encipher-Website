@@ -14,7 +14,7 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-7 m-auto">
                   <div className="servicev1-textarea margin-b60 text-center">
-                    <h1 className="font-40 font-lora weight-600 color-29 lineh-56">
+                    <h1 className="font-40 font-lora weight-600 color-29 lineh-56 margin-b20">
                       HCC risk adjustment coding services
                     </h1>
                     <p>

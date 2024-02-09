@@ -55,37 +55,39 @@ export default function Footer2() {
                         <ul>
                           <li>
                             <Link
-                              href="#"
+                              href="/servicev2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400"
                             >
-                              Strategy Consulting
+                              Precision HCC code detection
                             </Link>
                           </li>
                           <li>
                             <Link
-                              href="#"
+                              href="/servicev2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Strategy &amp; Planning
+                              {/* Strategy &amp; Planning */}
+                              Diligence in RAF Score
                             </Link>
                           </li>
                           <li>
                             <Link
-                              href="#"
+                              href="/servicev2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Marketing &amp; Sales
+                              {/* Marketing &amp; Sales */}
+                              Error Scrutiny
                             </Link>
                           </li>
                           <li>
                             <Link
-                              href="#"
+                              href="/servicev2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              IT Consulting
+                              Proactive Health Assessment
                             </Link>
                           </li>
-                          <li>
+                          {/* <li>
                             <Link
                               href="#"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
@@ -98,9 +100,9 @@ export default function Footer2() {
                               href="#"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Process Improvement 
+                              Process Improvement
                             </Link>
-                          </li>
+                          </li> */}
                         </ul>
                       </div>
                     </div>
@@ -150,7 +152,7 @@ export default function Footer2() {
                               href="/blog2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                             Resources
+                              Resources
                             </Link>
                           </li>
                           <li>
@@ -176,7 +178,7 @@ export default function Footer2() {
                           href="/mailto:info@taxvice.com"
                           className="font-16 lineh-24 color-21 weight-400 font-outfit"
                         >
-                          info@taxvice.com
+                          admin@encipherhealth.com
                         </Link>
                       </div>
                       <div className="email4 margin-t">
@@ -185,8 +187,9 @@ export default function Footer2() {
                           href="/mailto:info@taxvice.com"
                           className="font-16 lineh-24 color-21 weight-400 font-outfit"
                         >
-                          8708 Technology Forest Pl Suite 125 -G, The Woodlands,
-                          TX 77381
+                          Flat No:4, Vallalar Street
+                          <br /> Pallikaranai, chennai <br /> Tamil Nadu -
+                          600100
                         </Link>
                       </div>
                       <div className="email4 margin-t">
@@ -195,7 +198,7 @@ export default function Footer2() {
                           href="/tel:123-456-7890"
                           className="font-16 lineh-24 color-21 weight-400 font-outfit"
                         >
-                          123-456-7890
+                          9043686965
                         </Link>
                       </div>
                     </div>
@@ -211,8 +214,9 @@ export default function Footer2() {
             <div className="col-lg-12 text-center">
               <div className="copyright1">
                 <p className="font-outfit font-16 lineh-26 weight-400 ">
-                  © {new Date().getFullYear()} Business Consulting Consalt. All
-                  Rights Reserved Designed By Fleexstudio
+                  {/* © {new Date().getFullYear()} Business Consulting Consalt. All
+                  Rights Reserved Designed By Fleexstudio */}
+                  ©2023encipherhealth. All rights reserved.
                 </p>
               </div>
             </div>

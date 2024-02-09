@@ -20,7 +20,7 @@ export default function Home() {
 
     return (
         <>
-            <Layout headerStyle={2} footerStyle={2}>
+            <Layout headerStyle={2} footerStyle={2} color="black">
                 <Welcome2 />
                 <About2 />
                 <Service2 />

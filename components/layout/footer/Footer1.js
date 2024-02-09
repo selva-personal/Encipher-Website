@@ -111,7 +111,7 @@ export default function Footer1() {
                           href="/mailto:info@taxvice.com"
                           className="font-16 lineh-24 color32 weight-400 font-ks"
                         >
-                         contact@encipherhealth.com
+                         admin@encipherhealth.com
                         </Link>
                       </div>
                       <span className="location-fooetr ">
@@ -124,8 +124,8 @@ export default function Footer1() {
                           href="#"
                           className="font-16 font-ks lineh-26 weight-500 color32 margin-t"
                         >
-                          8708 Technology Forest <br /> Pl Suite 125 -G, The{" "}
-                          <br /> Woodlands, TX 77381
+                          Flat No:4, Vallalar Street<br /> Pallikaranai, chennai{" "}
+                          <br /> Tamil Nadu - 600100
                         </Link>
                       </span>
                       <div className="email4 margin-t">
@@ -134,7 +134,7 @@ export default function Footer1() {
                           href="/tel:123-456-7890"
                           className="font-16 lineh-24 color32 weight-400 font-ks"
                         >
-                          123-456-7890
+                          9043686965
                         </Link>
                       </div>
                     </div>

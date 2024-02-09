@@ -3,6 +3,7 @@ import Link from "next/link";
 export default function Casestudy1() {
   return (
     <>
+   
       <div className="case-study-scetion-area section-padding8">
         <img
           src="/assets/images/elementor/elementor8.png"

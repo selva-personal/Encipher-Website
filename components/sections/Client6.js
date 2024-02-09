@@ -53,7 +53,8 @@ export default function Client6() {
                     />
                     <div className="service10-icon ts">
                       <img
-                        src="/assets/images/icons/group11.svg"
+                      style={{height:"50px"}}
+                        src="/assets/images/icons1/add-friend_8337003.png"
                         alt=""
                         className="ts"
                       />
@@ -91,7 +92,8 @@ export default function Client6() {
                     />
                     <div className="service10-icon ts">
                       <img
-                        src="/assets/images/icons/group10.svg"
+                      style={{height:"45px"}}
+                        src="/assets/images/icons1/search_3281188.png"
                         alt=""
                         className="ts"
                       />
@@ -129,7 +131,8 @@ export default function Client6() {
                     />
                     <div className="service10-icon ts">
                       <img
-                        src="/assets/images/icons/group9.svg"
+                      style={{height:"50px"}}
+                        src="/assets/images/icons1/target_4676092.png"
                         alt=""
                         className="ts"
                       />
@@ -167,7 +170,8 @@ export default function Client6() {
                     />
                     <div className="service10-icon ts">
                       <img
-                        src="/assets/images/icons/group8.svg"
+                      style={{height:"50px"}}
+                        src="/assets/images/icons1/medical_3079219.png"
                         alt=""
                         className="ts"
                       />

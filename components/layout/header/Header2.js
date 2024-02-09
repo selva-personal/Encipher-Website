@@ -30,7 +30,7 @@ export default function Header2({
                 <div className="header-elements">
                   <div className="site-logo">
                     <Link href="/index1">
-                      <img src="/assets/images/logo/logo3.png" alt="" />
+                      <img src="/assets/images/logo/logo3.png " alt="" />
                     </Link>
                   </div>
                   <div className="main-menu-ex homepage5 mainmenuex">
@@ -862,7 +862,7 @@ export default function Header2({
                             openEventScdule();
                           }}
                           className="theme-btn5 font-outfit font-16  weight-700 "
-                         style={{ color: scroll || color ? "black" : "white" }}
+                         style={{ color: "white" }}
                         >
                           Schedule Event{" "}
                         </div>

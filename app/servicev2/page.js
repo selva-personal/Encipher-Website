@@ -1,4 +1,5 @@
 import Layout from "@/components/layout/Layout";
+import Service13 from "@/components/sections/Service13";
 import Link from "next/link";
 export default function Home() {
   return (
@@ -9,7 +10,8 @@ export default function Home() {
         breadcrumbTitle="Services We Offer"
       >
         <div>
-          <div className="servicev1-section-area section-padding5">
+          <Service13/>
+          {/* <div className="servicev1-section-area section-padding5">
             <div className="container">
               <div className="row">
                 <div className="col-lg-7 m-auto">
@@ -53,7 +55,7 @@ export default function Home() {
                             improved patient care and financial outcomes in the
                             healthcare system.
                           </p>
-                          {/* <Link
+                          <Link
                             href="/servicemiddle"
                             className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
                           >
@@ -61,7 +63,7 @@ export default function Home() {
                             <span>
                               <i className="fa-solid fa-arrow-right" />
                             </span>
-                          </Link> */}
+                          </Link>
                         </div>
                       </div>
                       <div className="col-lg-6">
@@ -95,7 +97,7 @@ export default function Home() {
                             meticulous documentation of chronic conditions that
                             align with Hierarchical Condition Categories (HCCs).
                           </p>
-                          {/* <Link
+                          <Link
                             href="/servicemiddle"
                             className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
                           >
@@ -103,7 +105,7 @@ export default function Home() {
                             <span>
                               <i className="fa-solid fa-arrow-right" />
                             </span>
-                          </Link> */}
+                          </Link>
                         </div>
                       </div>
                       <div className="col-lg-6">
@@ -136,7 +138,7 @@ export default function Home() {
                             ongoing education ensure accuracy, enabling improved
                             patient care and compliance with coding standards.
                           </p>
-                          {/* <Link
+                          <Link
                             href="/servicemiddle"
                             className="font-nunito font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
                           >
@@ -144,7 +146,7 @@ export default function Home() {
                             <span>
                               <i className="fa-solid fa-arrow-right" />
                             </span>
-                          </Link> */}
+                          </Link>
                         </div>
                       </div>
                       <div className="col-lg-6">
@@ -186,7 +188,7 @@ export default function Home() {
                             capture and accurate documentation before claims
                             submission.
                           </p>
-                          {/* <Link
+                          <Link
                             href="/servicemiddle"
                             className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
                           >
@@ -194,7 +196,7 @@ export default function Home() {
                             <span>
                               <i className="fa-solid fa-arrow-right" />
                             </span>
-                          </Link> */}
+                          </Link>
                         </div>
                       </div>
                       <div className="col-lg-6">
@@ -208,7 +210,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-                {/* <div className="col-lg-6 col-md-6">
+                <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -243,8 +245,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div> */}
-                {/* <div className="col-lg-6 col-md-6">
+                </div>
+                <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -279,8 +281,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div> */}
-                {/* <div className="col-lg-6 col-md-6">
+                </div>
+                <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -315,8 +317,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div> */}
-                {/* <div className="col-lg-6 col-md-6">
+                </div>
+                <div className="col-lg-6 col-md-6">
                   <div className="service3-boxarea margin-b30 bgservice2">
                     <div className="row">
                       <div className="col-lg-6 ">
@@ -351,8 +353,8 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
-                </div> */}
-                {/* <div className="row">
+                </div>
+                <div className="row">
                   <div className="col-lg-12 text-center">
                     <nav aria-label="Page navigation example">
                       <ul className="pagination">
@@ -402,10 +404,10 @@ export default function Home() {
                       </ul>
                     </nav>
                   </div>
-                </div> */}
+                </div>
               </div>
             </div>
-          </div>
+          </div> */}
           {/*===== SERVCEV2 END=======*/}
           {/*===== CTA STARST=======*/}
 

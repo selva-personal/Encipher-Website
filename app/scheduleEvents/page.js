@@ -1,3 +1,4 @@
+"use client"
 import { useEffect, useState } from "react";
 import { Modal } from "antd";
 import DatePicker from "react-datepicker";

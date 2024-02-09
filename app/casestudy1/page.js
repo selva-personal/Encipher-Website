@@ -1,258 +1,1008 @@
+"use client";
+import { useState } from "react";
+import Layout from "@/components/layout/Layout";
 
-import Layout from "@/components/layout/Layout"
-import Link from "next/link"
 export default function Home() {
+  const [isActive, setIsActive] = useState({
+    status: false,
+    key: "",
+  });
 
-    return (
-        <>
+  const handleClick = (key) => {
+    if (isActive.key === key) {
+      setIsActive({
+        status: false,
+      });
+    } else {
+      setIsActive({
+        status: true,
+        key,
+      });
+    }
+  };
 
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
-            <div className="client2-scetion-area section-padding5">
-        <div className="container">
-          <div className="row align-items-center">
-            <div
-              className="col-lg-6"
-              data-aos="fade-left"
-              data-aos-duration={1000}
-            >
-              <div className="client2-textarea">
-                {/* <span className="finance1 font-16 font-nunito lineh-16 weight-600 color-25 margin-b24">
-                  Practice Areas
-                </span> */}
-                <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
-                  Healthcare Data Integration: Enhancing Information Management{" "}
-                  <span className="success1 font-44 lineh-54 color-25">
-                    Solutions
-                  </span>
-                </h1>
-                <p className="font-nunito font-16 lineh-26 color-26 weight-500 margin-b">
-                  AI-driven coding enhances documentation accuracy, while
-                  predictive analytics support proactive interventions and
-                  personalized care management strategies. These practices not
-                  only facilitate better documentation but also aid in
-                  compliance with regulatory requirements, helping providers
-                  understand their patient population's risk distribution and
-                  areas for improvement.
-                  {/* We believe that informed clients make
-                  better financial decisions. As <br /> part of our service,
-                  we'll provide educational resources and <br /> workshops to
-                  help you enhance your financial knowledge. */}
-                </p>
-                <p className="font-nunito font-16 lineh-26 color-26 weight-500">
-                  By employing algorithms and analytics, healthcare providers
-                  can efficiently identify patients at risk for chronic
-                  conditions or high-risk medical issues. 
-{/*                   
-                  After gaining insights
-                  into your goals, we'll conduct a thorough <br /> analysis of
-                  your current financial statusto go any consultants. */}
-                </p>
-                {/* <Link
-                  href="/casestudy1"
-                  className="font-16 lineh-16 font-nunit weight-700 color unlock-btn margin-t32"
-                >
-                  Discover Our Solutions
-                </Link> */}
-              </div>
-            </div>
-            <div className="col-lg-6">
+  return (
+    <>
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle="Solution Overview"
+      >
+        <div className="client3-section-area section-padding5">
+          <div className="container">
+            <div className="row align-items-center">
               <div
-                className="animation-3ss"
+                className="col-lg-6"
+                data-aos="fade-right"
+                data-aos-duration={800}
+              >
+                <div className="client3-section-textarea">
+                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">How
+                                    it works</span>
+                                <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">Our works
+                                    process.</h1>
+                                <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">Provide professional advice
+                                    and guidance on legal matters, helping clients understand their rights, obligations.</p> */}
+                  <div className="accordian-area">
+                    <div className="accordion accordian4" id="accordionExample">
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={800}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(1)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 1
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne"
+                            aria-expanded="true"
+                            aria-controls="collapseOne"
+                          >
+                            Data Integration & Aggregation
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseOne"
+                          className={
+                            isActive.key == 1
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Integrate data from multiple sources, such as
+                              Electronic Health Records (EHRs), claims data,lab
+                              results and other relevant healthcare systems.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1000}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(2)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 2
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo"
+                            aria-expanded="false"
+                            aria-controls="collapseTwo"
+                          >
+                            Risk Identification & Stratification
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseTwo"
+                          className={
+                            isActive.key == 2
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Utilize algorithms and analytics to identify
+                              patients with potential chronic conditions or
+                              high-risk medical conditions.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1200}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(3)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 3
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree"
+                            aria-expanded="false"
+                            aria-controls="collapseThree"
+                          >
+                            Coding Accuracy
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseThree"
+                          className={
+                            isActive.key == 3
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              AI driven capability to assign appropriate codes
+                              to patients based on their health status and
+                              medical conditions.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1400}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(4)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 4
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Predictive Analytics
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 4
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Support proactive interventions and care
+                              management strategies based on risk predictions.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1600}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(5)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 5
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Documentation Improvements
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 5
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Facilitate better documentation practices to
+                              capture all relevant information for risk
+                              adjustment.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1800}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(6)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 6
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Compliance & Auditing
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 6
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Features that support compliance with regulatory
+                              requirements and guidelines ,such as those set by
+                              CMS.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={2000}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(7)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 7
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Reporting and Analytics
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 7
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Help providers understand their patient
+                              population's risk distribution and potential areas
+                              for improvement.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="col-lg-6"
                 data-aos="fade-left"
                 data-aos-duration={1000}
               >
-                <div className="service3-boxarea1 margin-b30">
-                  <div className="service3-icon">
-                    <img src="/assets/images/icons/document1.png" alt="" />
-                  </div>
-                  <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Data Integration & Aggregation
-                      </h1>
-                    </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
-                      Integrate data from multiple sources, such as Electronic
-                      Health Records (EHRs), claims data,lab results and other
-                      relevant healthcare systems.
-                    </p>
-                  </div>
+                <div className="client4-img1">
+                  <img
+                    src="/assets/images/sectionimg/client2.png"
+                    alt=""
+                    data-aos="zoom-in"
+                    data-aos-duration={1200}
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="client3-section-area section-padding5">
+          <div className="container">
+            <div className="row align-items-center">
+              <div
+                className="col-lg-6"
+                data-aos="fade-left"
+                data-aos-duration={1000}
+              >
+                <div className="client4-img1">
+                  <img
+                    src="/assets/images/sectionimg/client2.png"
+                    alt=""
+                    data-aos="zoom-in"
+                    data-aos-duration={1200}
+                  />
                 </div>
               </div>
               <div
-                className="animation-3ss"
-                data-aos="fade-left"
-                data-aos-duration={1200}
+                className="col-lg-6"
+                data-aos="fade-right"
+                data-aos-duration={800}
               >
-                <div className="service3-boxarea1 margin-b30">
-                  <div className="service3-icon">
-                    <img src="/assets/images/icons/document2.png" alt="" />
-                  </div>
-                  <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Risk Identification & Stratification
-                      </h1>
-                    </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
-                      Utilize algorithms and analytics to identify patients with
-                      potential chronic conditions or high-risk medical
-                      conditions.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div
-                className="animatin-3ss"
-                data-aos="fade-left"
-                data-aos-duration={1400}
-              >
-                <div className="service3-boxarea1">
-                  <div className="service3-icon">
-                    <img src="/assets/images/icons/document3.png" alt="" />
-                  </div>
-                  <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Coding Accuracy
-                      </h1>
-                    </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
-                      AI driven capability to assign appropriate codes to
-                      patients based on their health status and medical
-                      conditions.
-                    </p>
+                <div className="client3-section-textarea">
+                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
+                    How it works
+                  </span> */}
+                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                    Risk Adjustment
+                  </h1>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                    Risk adjustment programs are entrusted with optimizing value
+                    for their organizations while upholding the utmost standards
+                    of coding precision.
+                  </p>
+                  <div className="accordian-area">
+                    <div className="accordion accordian4" id="accordionExample">
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={800}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(1)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 1
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne"
+                            aria-expanded="true"
+                            aria-controls="collapseOne"
+                          >
+                            HCC Indicator
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseOne"
+                          className={
+                            isActive.key == 1
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Encipher's HCC Indicator is a platform designed
+                              for retrospective risk adjustment coding and
+                              quality assurance. It utilizes established
+                              technology to streamline and enhance comprehensive
+                              and accurate operations.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1000}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(2)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 2
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo"
+                            aria-expanded="false"
+                            aria-controls="collapseTwo"
+                          >
+                            HCC Scrutinizer
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseTwo"
+                          className={
+                            isActive.key == 2
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Encipher's HCC scrutinizer is a cloud-based
+                              platform for risk adjustment auditing,
+                              incorporating state-of-the-art AI algorithms to
+                              verify source encounter notes related to submitted
+                              HCCs. This streamlines and simplifies the entire
+                              auditing process.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1200}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(3)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 3
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree"
+                            aria-expanded="false"
+                            aria-controls="collapseThree"
+                          >
+                            HCC Comprehensive
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseThree"
+                          className={
+                            isActive.key == 3
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              HCC Comprehensive is a platform for risk
+                              adjustment coding and auditing that empowers teams
+                              to conduct comprehensive chart reviews
+                              efficiently.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      {/* <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1400}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(4)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 4
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Strategy Development
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 4
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Once the tailored solutions are presented, we will
+                              work to collaboratively with you to develop a
+                              strategic plan .
+                            </p>
+                          </div>
+                        </div>
+                      </div> */}
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-      <div className="client2-scetion-area section-padding5">
-        <div className="container">
-          <div className="row align-items-center">
-            <div
-              className="col-lg-6"
-              data-aos="fade-left"
-              data-aos-duration={1000}
-            >
-              <div className="client2-textarea">
-                {/* <span className="finance1 font-16 font-nunito lineh-16 weight-600 color-25 margin-b24">
-                  Practice Areas
-                </span> */}
-                <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
-                  Healthcare Data Integration: Enhancing Information Management{" "}
-                  <span className="success1 font-44 lineh-54 color-25">
-                    Solutions
-                  </span>
-                </h1>
-                <p className="font-nunito font-16 lineh-26 color-26 weight-500 margin-b">
-                  AI-driven coding enhances documentation accuracy, while
-                  predictive analytics support proactive interventions and
-                  personalized care management strategies. These practices not
-                  only facilitate better documentation but also aid in
-                  compliance with regulatory requirements, helping providers
-                  understand their patient population's risk distribution and
-                  areas for improvement.
-                  {/* We believe that informed clients make
-                  better financial decisions. As <br /> part of our service,
-                  we'll provide educational resources and <br /> workshops to
-                  help you enhance your financial knowledge. */}
-                </p>
-                <p className="font-nunito font-16 lineh-26 color-26 weight-500">
-                  By employing algorithms and analytics, healthcare providers
-                  can efficiently identify patients at risk for chronic
-                  conditions or high-risk medical issues. 
-{/*                   
-                  After gaining insights
-                  into your goals, we'll conduct a thorough <br /> analysis of
-                  your current financial statusto go any consultants. */}
-                </p>
-                {/* <Link
-                  href="/casestudy1"
-                  className="font-16 lineh-16 font-nunit weight-700 color unlock-btn margin-t32"
-                >
-                  Discover Our Solutions
-                </Link> */}
-              </div>
-            </div>
-            <div className="col-lg-6">
+        <div className="client3-section-area section-padding5">
+          <div className="container">
+            <div className="row align-items-center">
               <div
-                className="animation-3ss"
+                className="col-lg-6"
+                data-aos="fade-right"
+                data-aos-duration={800}
+              >
+                <div className="client3-section-textarea">
+                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
+                    How it works
+                  </span> */}
+                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                    Clinical Guidance
+                  </h1>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                    Due to restricted staffing and manual procedures, healthcare
+                    organizations frequently require assistance in efficiently
+                    sifting through unstructured and structured health data.
+                  </p>
+                  <div className="accordian-area">
+                    <div className="accordion accordian4" id="accordionExample">
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={800}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(1)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 1
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne"
+                            aria-expanded="true"
+                            aria-controls="collapseOne"
+                          >
+                            Enciphercare Insights
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseOne"
+                          className={
+                            isActive.key == 1
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Enciphercare Apperception is an analytics solution
+                              designed to assist health plans and providers in
+                              identifying critical patient health insights. Our
+                              technology uncovers actionable data while also
+                              assessing the performance impact of your program.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1000}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(2)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 2
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo"
+                            aria-expanded="false"
+                            aria-controls="collapseTwo"
+                          >
+                            Enciphercare Pre-Visit
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseTwo"
+                          className={
+                            isActive.key == 2
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Enciphercare Pre-arrival is a workflow solution
+                              that provides a comprehensive view of a patient's
+                              medical record and identifies risk-adjustable
+                              health conditions. These actionable insights are
+                              integrated into clinical workflows prior to a
+                              patient encounter.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1200}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(3)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 3
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree"
+                            aria-expanded="false"
+                            aria-controls="collapseThree"
+                          >
+                            Enciphercare Post-Visit
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseThree"
+                          className={
+                            isActive.key == 3
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Enciphercare Post-arrival is an EHR-integrated
+                              solution that enhances the concurrent workflow by
+                              identifying high-confidence diagnoses for
+                              acceptance, ensuring comprehensive diagnosis
+                              capture and accurate documentation before claims
+                              submission.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      {/* <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1400}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(4)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 4
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Strategy Development
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 4
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Once the tailored solutions are presented, we will
+                              work to collaboratively with you to develop a
+                              strategic plan .
+                            </p>
+                          </div>
+                        </div>
+                      </div> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="col-lg-6"
                 data-aos="fade-left"
                 data-aos-duration={1000}
               >
-                <div className="service3-boxarea1 margin-b30">
-                  <div className="service3-icon">
-                    <img src="/assets/images/icons/document1.png" alt="" />
-                  </div>
-                  <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Data Integration & Aggregation
-                      </h1>
-                    </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
-                      Integrate data from multiple sources, such as Electronic
-                      Health Records (EHRs), claims data,lab results and other
-                      relevant healthcare systems.
-                    </p>
-                  </div>
+                <div className="client4-img1">
+                  <img
+                    src="/assets/images/sectionimg/client2.png"
+                    alt=""
+                    data-aos="zoom-in"
+                    data-aos-duration={1200}
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="client3-section-area section-padding5">
+          <div className="container">
+            <div className="row align-items-center">
+              <div
+                className="col-lg-6"
+                data-aos="fade-left"
+                data-aos-duration={1000}
+              >
+                <div className="client4-img1">
+                  <img
+                    src="/assets/images/sectionimg/client2.png"
+                    alt=""
+                    data-aos="zoom-in"
+                    data-aos-duration={1200}
+                  />
                 </div>
               </div>
               <div
-                className="animation-3ss"
-                data-aos="fade-left"
-                data-aos-duration={1200}
+                className="col-lg-6"
+                data-aos="fade-right"
+                data-aos-duration={800}
               >
-                <div className="service3-boxarea1 margin-b30">
-                  <div className="service3-icon">
-                    <img src="/assets/images/icons/document2.png" alt="" />
-                  </div>
-                  <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Risk Identification & Stratification
-                      </h1>
-                    </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
-                      Utilize algorithms and analytics to identify patients with
-                      potential chronic conditions or high-risk medical
-                      conditions.
-                    </p>
-                  </div>
-                </div>
-              </div>
-              <div
-                className="animatin-3ss"
-                data-aos="fade-left"
-                data-aos-duration={1400}
-              >
-                <div className="service3-boxarea1">
-                  <div className="service3-icon">
-                    <img src="/assets/images/icons/document3.png" alt="" />
-                  </div>
-                  <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Coding Accuracy
-                      </h1>
-                    </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
-                      AI driven capability to assign appropriate codes to
-                      patients based on their health status and medical
-                      conditions.
-                    </p>
+                <div className="client3-section-textarea">
+                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
+                    How it works
+                  </span> */}
+                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                  Interoperability
+                  </h1>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                  Obtaining timely access to healthcare data and insights has remained a persistent challenge for both payers and providers.
+                  </p>
+                  <div className="accordian-area">
+                    <div className="accordion accordian4" id="accordionExample">
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={800}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(1)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 1
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne"
+                            aria-expanded="true"
+                            aria-controls="collapseOne"
+                          >
+                            Encipher Data Factory
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseOne"
+                          className={
+                            isActive.key == 1
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            Encipher Data Factory is a healthcare data interoperability platform that effectively and securely acquires both structured and unstructured patient data. Additionally, this platform provides Encipher indicator at the point of care, streamlining provider workflows.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1000}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(2)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 2
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo"
+                            aria-expanded="false"
+                            aria-controls="collapseTwo"
+                          >
+                            Encipher Deep Dive
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseTwo"
+                          className={
+                            isActive.key == 2
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            Encipher Plotting zone is a health data management solution that empowers healthcare organizations to centralize their charts and leverage Encipher's advanced analytics. This facilitates streamlined processes and generates actionable insights within value-based care programs.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      {/* <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1200}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(3)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 3
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree"
+                            aria-expanded="false"
+                            aria-controls="collapseThree"
+                          >
+                            Fighting for Workers
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseThree"
+                          className={
+                            isActive.key == 3
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Once the tailored solutions are presented, we will
+                              work to collaboratively with you to develop a
+                              strategic plan .
+                            </p>
+                          </div>
+                        </div>
+                      </div> */}
+                      {/* <div
+                        className="accordion-item"
+                        data-aos="fade-right"
+                        data-aos-duration={1400}
+                      >
+                        <h2
+                          className="accordion-header"
+                          onClick={() => handleClick(4)}
+                        >
+                          <button
+                            className={
+                              isActive.key == 4
+                                ? "accordion-button"
+                                : "accordion-button collapsed"
+                            }
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour"
+                            aria-expanded="false"
+                            aria-controls="collapseFour"
+                          >
+                            Strategy Development
+                          </button>
+                        </h2>
+                        <div
+                          id="collapseFour"
+                          className={
+                            isActive.key == 4
+                              ? "accordion-collapse collapse show"
+                              : "accordion-collapse collapse"
+                          }
+                          data-bs-parent="#accordionExample"
+                        >
+                          <div className="accordion-body">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                              Once the tailored solutions are presented, we will
+                              work to collaboratively with you to develop a
+                              strategic plan .
+                            </p>
+                          </div>
+                        </div>
+                      </div> */}
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-                <div>
-                    {/* <div className="casestudy-section-area section-padding5">
+
+        <div>
+          {/* <div className="casestudy-section-area section-padding5">
                         <div className="container">
                             <div className="row">
                                 <div className="col-lg-4">
@@ -452,9 +1202,9 @@ export default function Home() {
                             </div>
                         </div>
                     </div> */}
-                    {/*===== CASE STUDY END=======*/}
-                    {/*===== CTA STARST=======*/}
-                    {/* <div className="cta5-section-area section-padding4">
+          {/*===== CASE STUDY END=======*/}
+          {/*===== CTA STARST=======*/}
+          {/* <div className="cta5-section-area section-padding4">
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
@@ -480,9 +1230,8 @@ export default function Home() {
                         </div>
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div> */}
-                </div>
-
-            </Layout>
-        </>
-    )
+        </div>
+      </Layout>
+    </>
+  );
 }

@@ -21,7 +21,7 @@ export default function Contact2() {
                   Contuct Us
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Get in touch with us today
+                  Get in touch with us today 
                 </h1>
               </div>
             </div>
@@ -129,8 +129,10 @@ export default function Contact2() {
                           Contact us
                         </h1>
                         <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                          8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
-                          Woodlands, TX 77381
+                        Flat No:4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu -
+                          600100
+                          {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
+                          Woodlands, TX 77381 */}
                         </p>
                       </div>
                     </div>
@@ -150,7 +152,7 @@ export default function Contact2() {
                         </h1>
                         <p className="font-outfit font-16 lineh-26 color weight-400 ">
                           <Link href="/tel:123-456-7890" className="color">
-                            123-456-7890
+                          9043686965
                           </Link>
                         </p>
                       </div>
@@ -174,7 +176,7 @@ export default function Contact2() {
                             href="/mailto:info@taxvice.com"
                             className="color-17"
                           >
-                            info@taxvice.com
+                            admin@encipherhealth.com
                           </Link>
                         </p>
                       </div>

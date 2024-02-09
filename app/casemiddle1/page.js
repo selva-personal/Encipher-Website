@@ -4,8 +4,8 @@ export default function Home() {
   return (
     <>
       <Layout
-        headerStyle={1}
-        footerStyle={1}
+   headerStyle={2}
+   footerStyle={2}
         breadcrumbTitle="How AI helps in Risk Management"
       >
         <div>
@@ -23,7 +23,7 @@ export default function Home() {
                   </p>{" "}
                   <div className="serviceauthior-area p-0 ">
                     <img
-                      src="/assets/images/sectionimg/caseleftimg1.png"
+                      src="/assets/images/sectionImage1/HowaiHelpsinRiskmanagement1.png"
                       alt=""
                     />
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth

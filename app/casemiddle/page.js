@@ -4,8 +4,8 @@ export default function Home() {
   return (
     <>
       <Layout
-        headerStyle={1}
-        footerStyle={1}
+        headerStyle={2}
+        footerStyle={2}
         breadcrumbTitle="Key Benefits of Risk Adjustment"
       >
         <div>
@@ -25,7 +25,7 @@ export default function Home() {
                   {" "}
                   <div className="serviceauthior-area p-0 ">
                     <img
-                      src="/assets/images/sectionimg/caseleftimg1.png"
+                      src="/assets/images/sectionImage1/KeyBenefitsof.png"
                       alt=""
                     />
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth

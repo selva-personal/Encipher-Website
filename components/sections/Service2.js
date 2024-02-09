@@ -21,14 +21,14 @@ export default function Service2() {
                   Our Services
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
-                  HCC risk adjustment coding services
+                  HCC Risk Adjustment Coding Services 
                 </h1>
               </div>
             </div>
           </div>
           <div className="row">
             <div
-              className="col-lg-4 col-md-6"
+              className="col-lg-6 col-md-8"
               data-aos="fade-down"
               data-aos-duration={1000}
             >
@@ -36,7 +36,7 @@ export default function Service2() {
                 <div className="service2-icon">
                   <img src="/assets/images/icons/icon2.svg" alt="" />
                 </div>
-                <Link href="/servicemiddle">
+                <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                     Precision HCC code detection
                   </h1>
@@ -45,7 +45,7 @@ export default function Service2() {
                   Thoroughly abstracting medical records for all Hierarchical
                   Condition Category (HCC) conditions is a meticulous process
                 </p>
-                <Link
+                {/* <Link
                   href="/servicemiddle"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
@@ -53,11 +53,11 @@ export default function Service2() {
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link>
+                </Link> */}
               </div>
             </div>
             <div
-              className="col-lg-4 col-md-6"
+              className="col-lg-6 col-md-8"
               data-aos="fade-down"
               data-aos-duration={1200}
             >
@@ -65,7 +65,7 @@ export default function Service2() {
                 <div className="service2-icon">
                   <img src="/assets/images/icons/icon1.svg" alt="" />
                 </div>
-                <Link href="/servicemiddle">
+                <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                     Diligence in RAF Score
                   </h1>
@@ -75,7 +75,7 @@ export default function Service2() {
                   each HCC based on the expected cost of caring for a patient
                   with that condition.
                 </p>
-                <Link
+                {/* <Link
                   href="/servicemiddle"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
@@ -83,66 +83,10 @@ export default function Service2() {
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link>
+                </Link> */}
               </div>
             </div>
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="fade-down"
-              data-aos-duration={1400}
-            >
-              <div className="service-after-before">
-                <div className="service2-icon">
-                  <img src="/assets/images/icons/icon3.svg" alt="" />
-                </div>
-                <Link href="/servicemiddle">
-                  <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                  Error Scrutiny
-                  </h1>
-                </Link>
-                <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                Vigilant scrutiny of medical records is paramount to identify missing diagnoses or potential errors.
-                </p>
-                <Link
-                  href="/servicemiddle"
-                  className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
-                >
-                  LEARN MORE{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span>
-                </Link>
-              </div>
-            </div>
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="fade-up"
-              data-aos-duration={1200}
-              data-aos-easing="linear"
-            >
-              <div className="service-after-before">
-                <div className="service2-icon">
-                  <img src="/assets/images/icons/icon4.png" alt="" />
-                </div>
-                <Link href="/servicemiddle">
-                  <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                  Proactive Health Assessment
-                  </h1>
-                </Link>
-                <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                Enciphercare Apperception is an analytics solution designed to assist health plans and providers in identifying critical patient health insights
-                </p>
-                <Link
-                  href="/servicemiddle"
-                  className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
-                >
-                  LEARN MORE{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span>
-                </Link>
-              </div>
-            </div>
+            
             {/* <div className="col-lg-4 col-md-6">
               <div
                 className="service-after-before"
@@ -191,6 +135,65 @@ export default function Service2() {
                         </div> */}
           </div>
           <div className="row">
+          <div
+              className="col-lg-6 col-md-8"
+              data-aos="fade-down"
+              data-aos-duration={1400}
+            >
+              <div className="service-after-before">
+                <div className="service2-icon">
+                  <img src="/assets/images/icons/icon3.svg" alt="" />
+                </div>
+                <Link href="/servicev2">
+                  <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                  Error Scrutiny
+                  </h1>
+                </Link>
+                <p className="font-outfit font-16 lineh-26 weight-400 color-15">
+                Vigilant scrutiny of medical records is paramount to identify missing diagnoses or potential errors.
+                </p>
+                {/* <Link
+                  href="/servicemiddle"
+                  className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                >
+                  LEARN MORE{" "}
+                  <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                </Link> */}
+              </div>
+            </div>
+            <div
+              className="col-lg-6 col-md-8"
+              data-aos="fade-up"
+              data-aos-duration={1200}
+              data-aos-easing="linear"
+            >
+              <div className="service-after-before">
+                <div className="service2-icon">
+                  <img src="/assets/images/icons/icon4.png" alt="" />
+                </div>
+                <Link href="/servicev2">
+                  <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                  Proactive Health Assessment
+                  </h1>
+                </Link>
+                <p className="font-outfit font-16 lineh-26 weight-400 color-15">
+                Enciphercare Apperception is an analytics solution designed to assist health plans and providers in identifying critical patient health insights
+                </p>
+                {/* <Link
+                  href="/servicemiddle"
+                  className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                >
+                  LEARN MORE{" "}
+                  <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                </Link> */}
+              </div>
+            </div>
+          </div>
+          <div className="row">
             <div
               className="col-lg-12 text-center"
               data-aos="fade-up"
@@ -198,10 +201,10 @@ export default function Service2() {
             >
               <div className="theme-btn4  d-inline-block margin-left service-center">
                 <Link
-                  href="/servicev1"
+                  href="/servicev2"
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
                 >
-                  view More services{" "}
+                  Learn More{" "}
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>

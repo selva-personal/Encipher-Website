@@ -15,7 +15,7 @@ export default function Header6({ scroll, isMobileMenu, handleMobileMenu }) {
                                     </div>
                                     <div className="main-menu-ex homepage3 homepage5 homepage6">
                                         <ul>
-                                            <li className="mega-dropdawn"><Link href="#" className="font-nunito">Home <i className="fa-solid fa-angle-down" /></Link>
+                                            <li className="mega-dropdawn"><Link href="#" className="font-nunito">Home ji <i className="fa-solid fa-angle-down" /></Link>
                                                 <ul className="mega-dropdawn-ul backgroudnone">
                                                     <div className="mega-menu-all">
                                                         <div className="row">

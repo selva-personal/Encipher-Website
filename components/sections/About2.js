@@ -6,8 +6,8 @@ export default function About2() {
 
       <div className="about2-section-area section-padding5">
         <div className="container">
-          <div className="row align-items-center">
-            <div className="col-lg-6">
+          <div className="column align-items-center">
+            {/* <div className="col-lg-6">
               <div className="about2-author-images">
                 <div
                   className="about2-scetion-images"
@@ -43,16 +43,18 @@ export default function About2() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
             <div
-              className="col-lg-6"
-              data-aos="fade-left"
+              className="col-lg-12"
+              data-aos="fade-center"
               data-aos-duration={800}
             >
+              
+
               <div className="about-2-textarea">
-                <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   About Us
-                </span>
+                </span> */}
                 <h1
                   className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
                   data-aos="fade-left"
@@ -76,14 +78,14 @@ export default function About2() {
                     measurable coding success.
                   </p>
                 </div>
-                <p className="font-outfit font-16 lineh-26 colorp weight-400">
+                {/* <p className="font-outfit font-16 lineh-26 colorp weight-400">
                   Our team brings years of experience across various
                   industries, allowing us to offer insights and strategies that
                   are tailored to your specific business needs. Results-Driven
                   Approach: We are committed to delivering tangible results and
                   measurable outcomes for our clients.
-                </p>
-                <div
+                </p> */}
+                {/* <div
                   className="theme-btn4 margin-t32 d-inline-block margn-left"
                   data-aos="fade-up"
                   data-aos-duration={1400}
@@ -97,7 +99,7 @@ export default function About2() {
                       <i className="fa-solid fa-arrow-right-long" />
                     </span>
                   </Link>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>

@@ -31,7 +31,7 @@ export default function Welcome2() {
                     href="/contact2"
                     className="theme-btn5 font-outfit font-16  weight-700 "
                   >
-                    Schedule a Consultation{" "}
+                    Get Start{" "}
                     <span>
                       <i className="fa-solid fa-arrow-right-long" />
                     </span>

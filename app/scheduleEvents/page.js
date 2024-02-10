@@ -48,13 +48,23 @@ const ScheduleEvents = ({ open, setOpen }) => {
             <div className={styles.detailsContainer}>
               <div className={styles.title}>
            
-                <h4>ENCIPHER HEALTH</h4>
+                <h4>Encipher Health</h4>
               </div>
             </div>
             <div className={styles.detailsContainer2}>
               <div className={styles.title}>           
                 <h6 className={styles.title2}>ENCIPHER HEALTH</h6>
                 <h4>AI-Powered Medical Coding Consultation</h4>
+                <div style={{display:"inline-block"}}>
+                <div className="site-logo main-menu-ex homepage5 mainmenuex margin-lr10">
+                  <ul>
+                    <li><img style={{marginLeft:"35px", color:"gray"}} height={20} width={20} src="/assets/images/icons1/time_6862163.png" alt=""/></li>
+                    <li> <p style={{marginLeft:"7px", color:"gray"}}>30 min</p></li>
+                  </ul>
+                  </div>
+                
+               
+                </div>
               </div>
             </div>
           </div>

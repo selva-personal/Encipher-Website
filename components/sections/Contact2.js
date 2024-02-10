@@ -21,7 +21,7 @@ export default function Contact2() {
                   Contuct Us
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Get in touch with us today 
+                  Get in touch with us today!  
                 </h1>
               </div>
             </div>
@@ -36,7 +36,7 @@ export default function Contact2() {
                 <div className="col-lg-6">
                   <div className="contact2-maincontact">
                     <h1 className="font-24 font-outfit lineh-24 color-17 weight-600 margin-b">
-                      Send Us A Message
+                      Send Us A Message 
                     </h1>
                     <p className="font-16 font-outfit lineh-26 weight-400 color-15 margin-b24">
                       Our response time is within 30 minutes during business
@@ -100,10 +100,11 @@ export default function Contact2() {
                             data-aos-duration={1200}
                           >
                             <Link
+                       
                               href="/contact1"
                               className="theme-btn5 font-outfit font-16  weight-700 "
                             >
-                              Submit{" "}
+                              Submit {" "}
                               <span>
                                 <i className="fa-solid fa-arrow-right-long" />
                               </span>
@@ -120,22 +121,31 @@ export default function Contact2() {
                     data-aos="fade-right"
                     data-aos-duration={1000}
                   >
-                    <div className="contact2-auhtor-section">
+                    <div className="contact2-auhtor-section margin-b20">
                       <div className="clock-area">
                         <img src="/assets/images/icons/clock1.svg" alt="" />
                       </div>
                       <div className="contact-location">
-                        <h1 className="font-20 font-outfit lineh-24 color-17 weight-600 margin-b">
-                          Contact us
+                        <h1 className="font-20 f lineh-24 color-17 weight-500 margin-b">
+                          Mailing Address
                         </h1>
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                        Flat No:4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu -
-                          600100
+                      <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">US Address</p>
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
+                        1007 N Orange St. 4th Floor Ste.
+                          1382<br /> Wilmington, New Castle - 19801 
                           {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
                           Woodlands, TX 77381 */}
                         </p>
+                        <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">India Address</p>
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
+                        Flat No:4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu -
+                          600100
+                         
+                        </p>
                       </div>
+                      
                     </div>
+                  
                   </div>
                   <div
                     className="contact-padding margin-t"
@@ -152,7 +162,7 @@ export default function Contact2() {
                         </h1>
                         <p className="font-outfit font-16 lineh-26 color weight-400 ">
                           <Link href="/tel:123-456-7890" className="color">
-                          9043686965
+                          +91-4447835097
                           </Link>
                         </p>
                       </div>
@@ -176,7 +186,7 @@ export default function Contact2() {
                             href="/mailto:info@taxvice.com"
                             className="color-17"
                           >
-                            admin@encipherhealth.com
+                           contact@encipherhealth.com
                           </Link>
                         </p>
                       </div>

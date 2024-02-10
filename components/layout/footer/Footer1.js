@@ -111,7 +111,7 @@ export default function Footer1() {
                           href="/mailto:info@taxvice.com"
                           className="font-16 lineh-24 color32 weight-400 font-ks"
                         >
-                         admin@encipherhealth.com
+                         contact@encipherhealth.com
                         </Link>
                       </div>
                       <span className="location-fooetr ">
@@ -127,14 +127,28 @@ export default function Footer1() {
                           Flat No:4, Vallalar Street<br /> Pallikaranai, chennai{" "}
                           <br /> Tamil Nadu - 600100
                         </Link>
+                        <img
+                          src="/assets/images/icons/location2.png"
+                          alt=""
+                          className="heightwidth"
+                        />
+                        <Link
+                          href="#"
+                          className="font-16 font-ks lineh-26 weight-500 color32 margin-t"
+                        >
+                          Flat No:4, Vallalar Street<br /> Pallikaranai, chennai{" "}
+                          <br /> Tamil Nadu - 600100
+                        </Link>
                       </span>
+                      
+                 
                       <div className="email4 margin-t">
                         <img src="/assets/images/icons/phone5.svg" alt="" />
                         <Link
                           href="/tel:123-456-7890"
                           className="font-16 lineh-24 color32 weight-400 font-ks"
                         >
-                          9043686965
+                          +91-4447835097
                         </Link>
                       </div>
                     </div>

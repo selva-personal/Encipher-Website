@@ -11,17 +11,17 @@ export default function Client6() {
                 {/* <span className="font-16 lineh-16 weight-600 color-h10 about10span d-inline-block margin-b20">
                   How It Works
                 </span> */}
-                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-lora margin-b24s margin-b20">
+                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-outfit margin-b24s margin-b20">
                   M.E.A.T. Validation
                 </h1>
                 {" "}
-                <p className="margin-b20" >
+                <p className="margin-b20 font-outfit " >
                   Encipherhealth performs a retrospective examination of
                   clinical notes, diagnostic imagery, and specialist reports
                   associated with every patient interaction.
                 </p>
                 {""}
-                <p>
+                <p className="font-outfit">
                   Encipherhealth validates the M.E.A.T. criteria and detects
                   Clinical Documentation Improvement (CDI) prospects in
                   accordance with CMS guidelines. This entire procedure is
@@ -67,11 +67,11 @@ export default function Client6() {
                   </div>
                   <Link
                     href="/servicemiddle"
-                    className="font-lora font-20 lineh-20 weight-600 colorhp3 ts d-inline-block margin-b"
+                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Monitor
                   </Link>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-p10 ts">
+                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Continuous observation of a patient's  <br />
                   health status and vital signs.
                   </p>
@@ -106,11 +106,11 @@ export default function Client6() {
                   </div>
                   <Link
                     href="/servicemiddle"
-                    className="font-lora font-20 lineh-20 weight-600 colorhp3 ts d-inline-block margin-b"
+                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Evaluate
                   </Link>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-p10 ts">
+                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Analysis and interpretation of clinical  <br />
                   data to assess the effectiveness of interventions.    
                   </p>
@@ -145,11 +145,11 @@ export default function Client6() {
                   </div>
                   <Link
                     href="/servicemiddle"
-                    className="font-lora font-20 lineh-20 weight-600 colorhp3 ts d-inline-block margin-b"
+                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Assessment
                   </Link>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-p10 ts">
+                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Comprehensive gathering of medical  <br />
                   history and symptoms to understand patient needs.
                   </p>
@@ -184,11 +184,11 @@ export default function Client6() {
                   </div>
                   <Link
                     href="/servicemiddle"
-                    className="font-lora font-20 lineh-20 weight-600 colorhp3 ts d-inline-block margin-b"
+                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Treatment
                   </Link>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-p10 ts">
+                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Implementation of medical interventions  <br />
                   to address health issues or manage symptoms.
                   </p>

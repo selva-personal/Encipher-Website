@@ -21,7 +21,7 @@ export default function Home() {
     };
     return (
         <>
-            <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="Get in touch with us!">
+            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Get in touch with us!">
                 <div>
                     <div className="contcatinner2-scetio-area section-padding5">
                         <div className="container">

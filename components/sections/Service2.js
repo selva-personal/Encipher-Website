@@ -17,11 +17,11 @@ export default function Service2() {
               data-aos-duration={800}
             >
               <div className="service-haeder-text text-center margin-b60">
-                <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Our Services
-                </span>
+                </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
-                  HCC Risk Adjustment Coding Services 
+                  AI Driven HCC Risk Adjustment Coding Services
                 </h1>
               </div>
             </div>
@@ -34,7 +34,11 @@ export default function Service2() {
             >
               <div className="service-after-before">
                 <div className="service2-icon">
-                  <img src="/assets/images/icons/icon2.svg" alt="" />
+                  <img
+                    width={40}
+                    src="/assets/images/icons1/targeting_13904788 (1).png"
+                    alt=""
+                  />
                 </div>
                 <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
@@ -63,7 +67,9 @@ export default function Service2() {
             >
               <div className="service-after-before">
                 <div className="service2-icon">
-                  <img src="/assets/images/icons/icon1.svg" alt="" />
+                  <img 
+                  width={40}
+                  src="/assets/images/icons1/record_10229169.png" alt="" />
                 </div>
                 <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
@@ -86,7 +92,7 @@ export default function Service2() {
                 </Link> */}
               </div>
             </div>
-            
+
             {/* <div className="col-lg-4 col-md-6">
               <div
                 className="service-after-before"
@@ -135,22 +141,23 @@ export default function Service2() {
                         </div> */}
           </div>
           <div className="row">
-          <div
+            <div
               className="col-lg-6 col-md-8"
               data-aos="fade-down"
               data-aos-duration={1400}
             >
               <div className="service-after-before">
                 <div className="service2-icon">
-                  <img src="/assets/images/icons/icon3.svg" alt="" />
+                  <img width={40} src="/assets/images/icons1/risk-management_9188094.png" alt="" />
                 </div>
                 <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                  Error Scrutiny
+                    Error Scrutiny
                   </h1>
                 </Link>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                Vigilant scrutiny of medical records is paramount to identify missing diagnoses or potential errors.
+                  Vigilant scrutiny of medical records is paramount to identify
+                  missing diagnoses or potential errors.
                 </p>
                 {/* <Link
                   href="/servicemiddle"
@@ -171,15 +178,17 @@ export default function Service2() {
             >
               <div className="service-after-before">
                 <div className="service2-icon">
-                  <img src="/assets/images/icons/icon4.png" alt="" />
+                  <img width={40} src="/assets/images/icons1/health-screening_12193829.png" alt="" />
                 </div>
                 <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                  Proactive Health Assessment
+                    Proactive Health Assessment
                   </h1>
                 </Link>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                Enciphercare Apperception is an analytics solution designed to assist health plans and providers in identifying critical patient health insights
+                  Enciphercare Apperception is an analytics solution designed to
+                  assist health plans and providers in identifying critical
+                  patient health insights
                 </p>
                 {/* <Link
                   href="/servicemiddle"

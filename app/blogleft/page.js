@@ -197,7 +197,7 @@ export default function Home() {
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                       <Link href="/casemiddle5" className="color-17">
                       HCC risk adjustment coding services
-                      </Link>
+                      </Link> 
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                     HCC codes are instrumental in accurately categorising health statuses by leveraging diagnostic codes found in medical records.{" "}

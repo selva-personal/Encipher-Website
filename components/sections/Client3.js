@@ -59,7 +59,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1 margin-b30">
                   <div className="service3-icon">
-                    <img src="/assets/images/icons/document1.png" alt="" />
+                    <img width={40} src="/assets/images/icons1/process_6078787.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <Link href="/servicemiddle" className="color-ni">
@@ -82,7 +82,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1 margin-b30">
                   <div className="service3-icon">
-                    <img src="/assets/images/icons/document2.png" alt="" />
+                    <img width={40} src="/assets/images/icons1/magnifying-glass_3539648.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <Link href="/servicemiddle" className="color-ni">
@@ -105,7 +105,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1">
                   <div className="service3-icon">
-                    <img src="/assets/images/icons/document3.png" alt="" />
+                    <img width={40} src="/assets/images/icons1/computer-screen_14122579.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <Link href="/servicemiddle" className="color-ni">

@@ -51,7 +51,7 @@ export default function About2() {
             >
               
 
-              <div className="about-2-textarea">
+              <div className="about-2-textarea" style={{ textAlign: 'center' }}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   About Us
                 </span> */}

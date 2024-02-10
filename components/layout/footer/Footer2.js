@@ -56,7 +56,7 @@ export default function Footer2() {
                           <li>
                             <Link
                               href="/servicev2"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400"
+                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block "
                             >
                               Precision HCC code detection
                             </Link>
@@ -144,7 +144,7 @@ export default function Footer2() {
                               href="/casestudy1"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Case Study
+                              Solution
                             </Link>
                           </li>
                           <li>
@@ -160,15 +160,78 @@ export default function Footer2() {
                               href="/contact2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Contact
+                              Contact Us
                             </Link>
                           </li>
                         </ul>
                       </div>
                     </div>
                   </div>
-                  <div className="col-lg-3 col-md-6">
-                    <div className="contact-footer">
+                  <div className="col-lg-2 col-md-6">
+                    <div className="our-service-area">
+                      <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
+                        Contact Us
+                      </h1>
+                      <div className="servicefooter-list">
+                        <ul>
+                          <li>
+                          <div className="email4">
+                        <img src="/assets/images/icons/email4.svg" alt="" />
+                        <Link
+                          href="/mailto:info@taxvice.com"
+                          className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                        >
+                          contact@encipherhealth.com
+                        </Link>
+                      </div>
+                          </li>
+                          <li>
+                          <div className="email4 margin-t">
+                        <img src="/assets/images/icons/location3.svg" alt="" />
+                        <Link
+                          href="/mailto:info@taxvice.com"
+                          className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                        >
+                           1007 N Orange St. 4th Floor Ste.
+                          1382<br /> Wilmington, New Castle - 19801 
+                        
+                        
+                        </Link>
+                      </div>
+                          </li>
+                          <li>
+                          <div className="email4 margin-t">
+                        <img src="/assets/images/icons/location3.svg" alt="" />
+                        <Link
+                          href="/mailto:info@taxvice.com"
+                          className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                        >
+                          Flat No:4, Vallalar Street
+                          <br /> Pallikaranai, chennai <br /> Tamil Nadu -
+                          600100
+                        </Link>
+                      </div>
+                          </li>
+                          <li>
+                          <div className="email4 margin-t">
+                        <img src="/assets/images/icons/phone5.svg" alt="" />
+                        <Link
+                          href="/tel:123-456-7890"
+                          className="font-16 lineh-24 color-21 weight-400 font-outfit "
+                        >
+                          +91-4447835097
+                        </Link>
+                      </div>
+                          </li>
+                         
+                          
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  {/* <div className="col-lg-3 col-md-6">
+                    <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Contact Us
                       </h1>
@@ -178,7 +241,19 @@ export default function Footer2() {
                           href="/mailto:info@taxvice.com"
                           className="font-16 lineh-24 color-21 weight-400 font-outfit"
                         >
-                          admin@encipherhealth.com
+                          contact@encipherhealth.com
+                        </Link>
+                      </div>
+                      <div className="email4 margin-t">
+                        <img src="/assets/images/icons/location3.svg" alt="" />
+                        <Link
+                          href="/mailto:info@taxvice.com"
+                          className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                        >
+                          Encipher Health Inc. 1007 N<br /> Orange St. 4th Floor Ste.
+                          1382<br /> Wilmington, New Castle - 19801 
+                        
+                        
                         </Link>
                       </div>
                       <div className="email4 margin-t">
@@ -196,13 +271,14 @@ export default function Footer2() {
                         <img src="/assets/images/icons/phone5.svg" alt="" />
                         <Link
                           href="/tel:123-456-7890"
-                          className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                          className="font-16 lineh-24 color-21 weight-400 font-outfit "
                         >
-                          9043686965
+                          +91-4447835097
                         </Link>
                       </div>
                     </div>
                   </div>
+                   */}
                 </div>
               </div>
             </div>
@@ -216,7 +292,7 @@ export default function Footer2() {
                 <p className="font-outfit font-16 lineh-26 weight-400 ">
                   {/* © {new Date().getFullYear()} Business Consulting Consalt. All
                   Rights Reserved Designed By Fleexstudio */}
-                  ©2023encipherhealth. All rights reserved.
+                  © 2023 Encipher Health Private Limited. All rights reserved.
                 </p>
               </div>
             </div>

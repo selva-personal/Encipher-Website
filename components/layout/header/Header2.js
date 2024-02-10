@@ -28,10 +28,23 @@ export default function Header2({
             <div className="row">
               <div className="col-12">
                 <div className="header-elements">
-                  <div className="site-logo">
-                    <Link href="/index1">
-                      <img src="/assets/images/logo/logo3.png " alt="" />
+                  <div className="site-logo main-menu-ex homepage5 mainmenuex">
+                    
+                  <ul>
+                    <li>
+                    <Link href="/index2">
+                      <img
+                      width={150}
+                      height={150}
+                        src="/assets/images/icons1/Encipher health logo3.png"
+                        alt=""
+                      />
                     </Link>
+                    </li>
+                    <li>
+                      <h5 style={{marginLeft:"-44px", color:"black", fontSize:"20px", color: scroll || color ? "black" : "white"}}>Encipher Health</h5>
+                    </li>
+                  </ul>
                   </div>
                   <div className="main-menu-ex homepage5 mainmenuex">
                     <ul>
@@ -541,18 +554,64 @@ export default function Header2({
                         <Link
                           href="/about"
                           className="font-outfit font-18 weight-500 color-1"
-                         style={{ color: scroll || color ? "black" : "white" }}
+                          style={{ color: scroll || color ? "black" : "white" }}
                         >
                           About Us
                         </Link>
                       </li>
                       <li>
                         <Link
+                          href="/casestudy1"
+                          className="font-outfit font-18 weight-500 color-1"
+                          style={{ color: scroll || color ? "black" : "white" }}
+                        >
+                          Solution{" "}
+                          {/* <span>
+                            <i className="fa-solid fa-angle-down" />
+                          </span> */}
+                        </Link>
+                        {/* <ul>
+                          <li>
+                            <Link
+                              href="/casestudy1"
+                              className="font-outfit font-16 weight-500 color"
+                            >
+                              Case Study
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/caseleft"
+                              className="font-outfit font-16 weight-500 color"
+                            >
+                              Case Details left
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/caseright"
+                              className="font-outfit font-16 weight-500 color"
+                            >
+                              Case Details Right
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/casemiddle"
+                              className="font-outfit font-16 weight-500 color"
+                            >
+                              Single Case
+                            </Link>
+                          </li>
+                        </ul> */}
+                      </li>
+                      <li>
+                        <Link
                           href="/servicev2"
                           className="font-outfit font-18 weight-500 color-1"
-                         style={{ color: scroll || color ? "black" : "white" }}
+                          style={{ color: scroll || color ? "black" : "white" }}
                         >
-                          Services{" "}
+                          Product{" "}
                           {/* <span>
                             <i className="fa-solid fa-angle-down" />
                           </span> */}
@@ -625,57 +684,12 @@ export default function Header2({
                           </li>
                         </ul> */}
                       </li>
-                      <li>
-                        <Link
-                          href="/casestudy1"
-                          className="font-outfit font-18 weight-500 color-1"
-                         style={{ color: scroll || color ? "black" : "white" }}
-                        >
-                          Solution{" "}
-                          {/* <span>
-                            <i className="fa-solid fa-angle-down" />
-                          </span> */}
-                        </Link>
-                        {/* <ul>
-                          <li>
-                            <Link
-                              href="/casestudy1"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Case Study
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/caseleft"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Case Details left
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/caseright"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Case Details Right
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/casemiddle"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Single Case
-                            </Link>
-                          </li>
-                        </ul> */}
-                      </li>
+                    
                       <li>
                         <Link
                           href="#"
                           className="font-outfit font-18 weight-500 color-1"
-                         style={{ color: scroll || color ? "black" : "white" }}
+                          style={{ color: scroll || color ? "black" : "white" }}
                         >
                           {" "}
                           Resources{" "}
@@ -787,9 +801,9 @@ export default function Header2({
                         <Link
                           href="/contact2"
                           className="font-outfit font-18 weight-500 color-1"
-                         style={{ color: scroll || color ? "black" : "white" }}
+                          style={{ color: scroll || color ? "black" : "white" }}
                         >
-                          Contact{" "}
+                          Contact Us{" "}
                           <span>
                             {/* <i className="fa-solid fa-angle-down" /> */}
                           </span>
@@ -841,7 +855,7 @@ export default function Header2({
                   </div>
                   <div className="contact-3 d-lg-block d-none">
                     <div className="all-3-btn theme-btn1">
-                      <div className="theme-btn-2">
+                      {/* <div className="theme-btn-2">
                         <img
                           src="/assets/images/icons/phone2.svg"
                           alt=""
@@ -855,18 +869,33 @@ export default function Header2({
                         >
                           123-456-7890
                         </Link>
-                      </div>
-                      <div className="theme-btn4 schedule_btn">
+                      </div> */}
+                      <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" >
                         <div
                           onClick={() => {
                             openEventScdule();
                           }}
-                          className="theme-btn5 font-outfit font-16  weight-700 "
-                         style={{ color: "white" }}
+                          className="theme-btn5 font-outfit font-35  weight-700  "
+                          style={{ color: "white" }}
                         >
-                          Schedule Event{" "}
+                          Schedule a Demo{" "}
                         </div>
                       </div>
+                      {/* <div
+                  className="theme-btn4 margin-t32 d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <Link
+                    href="/contact2"
+                    className="theme-btn5 font-outfit font-16  weight-700 "
+                  >
+                    Get Start{" "}
+                    <span>
+                      <i className="fa-solid fa-arrow-right-long" />
+                    </span>
+                  </Link>
+                </div> */}
                     </div>
                   </div>
                 </div>

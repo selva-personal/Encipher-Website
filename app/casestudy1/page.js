@@ -44,14 +44,15 @@ export default function Home() {
                                 <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">Provide professional advice
                                     and guidance on legal matters, helping clients understand their rights, obligations.</p> */}
                   <div className="accordian-area">
-                    <div className="accordion accordian4" id="accordionExample">
+                    <div className="accordion accordian4 " id="accordionExample">
                       <div
-                        className="accordion-item"
+                        className="accordion-item "
                         data-aos="fade-right"
                         data-aos-duration={800}
                       >
                         <h2
-                          className="accordion-header"
+                          className="accordion-header "
+                         
                           onClick={() => handleClick(1)}
                         >
                           <button
@@ -65,8 +66,9 @@ export default function Home() {
                             data-bs-target="#collapseOne"
                             aria-expanded="true"
                             aria-controls="collapseOne"
+                           
                           >
-                            Data Integration & Aggregation
+                            Data Integration & Aggregation 
                           </button>
                         </h2>
                         <div

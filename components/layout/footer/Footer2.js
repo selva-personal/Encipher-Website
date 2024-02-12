@@ -193,7 +193,7 @@ export default function Footer2() {
                           className="font-16 lineh-24 color-21 weight-400 font-outfit"
                         >
                            1007 N Orange St. 4th Floor Ste.
-                          1382<br /> Wilmington, New Castle - 19801 
+                          1382<br /> Wilmington, New Castle, DE - 19801 
                         
                         
                         </Link>
@@ -207,7 +207,7 @@ export default function Footer2() {
                           className="font-16 lineh-24 color-21 weight-400 font-outfit"
                         >
                           Flat No:4, Vallalar Street
-                          <br /> Pallikaranai, chennai <br /> Tamil Nadu -
+                           Pallikaranai, chennai <br /> Tamil Nadu -
                           600100
                         </Link>
                       </div>
@@ -292,7 +292,7 @@ export default function Footer2() {
                 <p className="font-outfit font-16 lineh-26 weight-400 ">
                   {/* © {new Date().getFullYear()} Business Consulting Consalt. All
                   Rights Reserved Designed By Fleexstudio */}
-                  © 2023 Encipher Health Private Limited. All rights reserved.
+                  © 2023 Encipher Health Private Limited.<Link href="/about1">Privacy Tool</Link>. All rights reserved.
                 </p>
               </div>
             </div>

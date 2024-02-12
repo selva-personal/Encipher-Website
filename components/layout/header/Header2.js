@@ -34,21 +34,24 @@ export default function Header2({
                     <li>
                     <Link href="/index2">
                       <img
-                      width={150}
-                      height={150}
-                        src="/assets/images/icons1/Encipher health logo3.png"
+                      width={100}
+                      height={40}
+                      style={{margin:"0px", padding:"0px"}}
+                        src="/assets/images/icons1/WhatsApp Image 2024-02-12 at 5.54.00 PM.jpeg"
                         alt=""
                       />
                     </Link>
                     </li>
                     <li>
-                      <h5 style={{marginLeft:"-44px", color:"black", fontSize:"20px", color: scroll || color ? "black" : "white"}}>Encipher Health</h5>
+                    {/* <Link href="/index2">
+                      <h5 style={{marginLeft:"-19px", color:"black", fontSize:"20px", color: scroll || color ? "black" : "white"}}>Encipher Health</h5>
+                      </Link> */}
                     </li>
                   </ul>
                   </div>
                   <div className="main-menu-ex homepage5 mainmenuex">
                     <ul>
-                      <li className="mega-dropdawn">
+                      <li className="mega-dropdawn font-outfit font-18 weight-500 color-1" >
                         <Link
                           href="#"
                           style={{ color: scroll || color ? "black" : "white" }}

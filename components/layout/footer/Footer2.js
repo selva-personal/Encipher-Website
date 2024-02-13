@@ -292,7 +292,7 @@ export default function Footer2() {
                 <p className="font-outfit font-16 lineh-26 weight-400 ">
                   {/* © {new Date().getFullYear()} Business Consulting Consalt. All
                   Rights Reserved Designed By Fleexstudio */}
-                  © 2023 Encipher Health Private Limited.<Link href="/about1">Privacy Tool</Link>. All rights reserved.
+                  © 2023 Encipher Health Private Limited. All rights reserved.<Link href="/about1">Privacy Policy</Link>.
                 </p>
               </div>
             </div>

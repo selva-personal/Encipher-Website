@@ -11,7 +11,7 @@ export default function Cta3() {
             >
               <div className="cta2-textarea">
                 <h1 className="font-outfit font-44 lineh-52 color weight-600 margin-b">
-                  Let us help your grow business
+                Don't Miss Out on Important News and Insights
                 </h1>
                 <p className="font-outfit font-16 lineh-26 weight-400 color">
                 Unlock the future of healthcare coding with our AI-driven Risk Adjustment Solutions. Let us simplify your ICD-10 and HCC coding challenges!

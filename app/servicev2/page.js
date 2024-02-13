@@ -7,7 +7,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Services We Offer"
+        breadcrumbTitle="Products"
       >
         <div>
           <Service13/>
@@ -533,14 +533,22 @@ export default function Home() {
                         <img src="/assets/images/icons/clock1.svg" alt="" />
                       </div>
                       <div className="contact-location">
-                        <h1 className="font-20 font-outfit lineh-24 color-17 weight-600 margin-b">
-                          Contact us
-                        </h1>
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                          8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
-                          Woodlands, TX 77381
-                        </p>
-                      </div>
+                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                                Contact us
+                              </h1>
+                              <p>US Address</p>
+                              <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
+                                1007 N Orange St. 4th Floor Ste. 1382
+                                Wilmington,
+                                <br /> New Castle, DE - 19801
+                              </p>
+                              <p>India Address</p>
+                              <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                                Flat No:4, Vallalar Street,
+                                Pallikaranai,Chennai,
+                                <br /> Tamil Nadu-600100
+                              </p>
+                            </div>
                     </div>
                   </div>
                   <div
@@ -558,7 +566,7 @@ export default function Home() {
                         </h1>
                         <p className="font-outfit font-16 lineh-26 color weight-400 ">
                           <Link href="/tel:123-456-7890" className="color">
-                            123-456-7890
+                          +91-4447835097
                           </Link>
                         </p>
                       </div>
@@ -582,7 +590,7 @@ export default function Home() {
                             href="/mailto:info@taxvice.com"
                             className="color-17"
                           >
-                            info@taxvice.com
+                           contact@encipherhealth.com
                           </Link>
                         </p>
                       </div>

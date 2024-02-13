@@ -21,7 +21,7 @@ export default function Service2() {
                   Our Services
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
-                  AI Driven HCC Risk Adjustment Coding Services
+                  AI Driven HCC Risk Adjustment Coding Product
                 </h1>
               </div>
             </div>
@@ -35,19 +35,20 @@ export default function Service2() {
               <div className="service-after-before">
                 <div className="service2-icon">
                   <img
-                    width={40}
-                    src="/assets/images/icons1/targeting_13904788 (1).png"
+                    width={60}
+                    src="/assets/images/icons1/CAICell.png"
                     alt=""
                   />
                 </div>
                 <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                    Precision HCC code detection
+                    Cogent AI
                   </h1>
                 </Link>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                  Thoroughly abstracting medical records for all Hierarchical
-                  Condition Category (HCC) conditions is a meticulous process
+                  Cogent AI, a ProviderAssist designed for concurrent assessment
+                  of clinical documentation within Electronic Health Record
+                  (EHR) systems in real-time.
                 </p>
                 {/* <Link
                   href="/servicemiddle"
@@ -67,19 +68,21 @@ export default function Service2() {
             >
               <div className="service-after-before">
                 <div className="service2-icon">
-                  <img 
-                  width={40}
-                  src="/assets/images/icons1/record_10229169.png" alt="" />
+                  <img
+                    width={40}
+                    src="/assets/images/icons1/sedatecell.png"
+                    alt=""
+                  />
                 </div>
                 <Link href="/servicev2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                    Diligence in RAF Score
+                    Sedate AI
                   </h1>
                 </Link>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                  The RAF score is calculated by assigning different weights to
-                  each HCC based on the expected cost of caring for a patient
-                  with that condition.
+                  Sedate AI swiftly identifies crucial components including the
+                  Anesthesia Procedure , Diagnosis, Postoperative Pain
+                  Blocks, and other relevant Anesthesia-related codes.
                 </p>
                 {/* <Link
                   href="/servicemiddle"
@@ -140,7 +143,7 @@ export default function Service2() {
                             </div>
                         </div> */}
           </div>
-          <div className="row">
+          {/* <div className="row">
             <div
               className="col-lg-6 col-md-8"
               data-aos="fade-down"
@@ -159,7 +162,7 @@ export default function Service2() {
                   Vigilant scrutiny of medical records is paramount to identify
                   missing diagnoses or potential errors.
                 </p>
-                {/* <Link
+                <Link
                   href="/servicemiddle"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
@@ -167,7 +170,7 @@ export default function Service2() {
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link> */}
+                </Link>
               </div>
             </div>
             <div
@@ -190,7 +193,7 @@ export default function Service2() {
                   assist health plans and providers in identifying critical
                   patient health insights
                 </p>
-                {/* <Link
+                <Link
                   href="/servicemiddle"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
@@ -198,10 +201,10 @@ export default function Service2() {
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link> */}
+                </Link>
               </div>
             </div>
-          </div>
+          </div> */}
           <div className="row">
             <div
               className="col-lg-12 text-center"

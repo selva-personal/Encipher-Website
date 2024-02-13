@@ -34,10 +34,11 @@ export default function Header2({
                     <li>
                     <Link href="/index2">
                       <img
-                      width={100}
-                      height={40}
-                      style={{margin:"0px", padding:"0px"}}
-                        src="/assets/images/icons1/WhatsApp Image 2024-02-12 at 5.54.00 PM.jpeg"
+                      width={150}
+                      height={90}
+                      style={{marginTop : "0px"
+,                      marginBottom: "0px"}}
+                        src="/assets/images/icons1/Untitled design 5.png"
                         alt=""
                       />
                     </Link>

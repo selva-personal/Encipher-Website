@@ -28,7 +28,12 @@ export default function Team3() {
               <div className="team11-parent-boxarea">
                 <div className="team11-boxarea">
                   <div className="team11imges">
-                    <img height={100} src="/assets/images/icons1/image-027.jpg" alt="" />
+                    <img
+                      height={100}
+                      style={{height:"535px"}}
+                      src="/assets/images/icons1/image-027.jpg"
+                      alt=""
+                    />
                   </div>
                   <div className="team11-social-links">
                     <ul>
@@ -64,7 +69,7 @@ export default function Team3() {
                       Sanjeeth Jayabalan
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                    Coding Expert
+                      Coding Expert
                     </p>
                   </div>
                   <div className="shareicon">
@@ -84,7 +89,12 @@ export default function Team3() {
               <div className="team11-parent-boxarea">
                 <div className="team11-boxarea">
                   <div className="team11imges">
-                    <img height={100} src="/assets/images/icons1/image-028.jpg" alt="" />
+                    <img
+                      height={200}
+                      style={{height:"535px"}}
+                      src="/assets/images/icons1/image-028.jpg"
+                      alt=""
+                    />
                   </div>
                   <div className="team11-social-links">
                     <ul>
@@ -120,7 +130,7 @@ export default function Team3() {
                       Prem Kumar
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                    Technology & Performance & Quality Expert
+                      Technology & Performance & Quality Expert
                     </p>
                   </div>
                   <div className="shareicon">
@@ -140,7 +150,12 @@ export default function Team3() {
               <div className="team11-parent-boxarea">
                 <div className="team11-boxarea">
                   <div className="team11imges">
-                    <img height={100} src="/assets/images/icons1/image-030.jpg" alt="" />
+                    <img
+                      height={200}
+                      style={{height:"535px"}}
+                      src="/assets/images/icons1/image-030.jpg"
+                      alt=""
+                    />
                   </div>
                   <div className="team11-social-links">
                     <ul>
@@ -176,7 +191,7 @@ export default function Team3() {
                       Mike Lazar
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                    Billing Expert
+                      Billing Expert
                     </p>
                   </div>
                   <div className="shareicon">

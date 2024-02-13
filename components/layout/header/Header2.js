@@ -35,9 +35,10 @@ export default function Header2({
                     <Link href="/index2">
                       <img
                       width={150}
-                      height={150}
-                      style={{margin:"0px", padding:"0px"}}
-                        src="/assets/images/icons1/Finallogo-04.png"
+                      height={90}
+                      style={{marginTop : "0px"
+,                      marginBottom: "0px"}}
+                        src="/assets/images/icons1/Untitled design 5.png"
                         alt=""
                       />
                     </Link>

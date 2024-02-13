@@ -11883,7 +11883,7 @@ img.elementor-19 {
 
 button.accordion-button.collapsed {
   color: var(--main-color, #1D2940);
-  font-family: 'Lora', serif;
+  /* font-family: 'Outfit', sans-serif; */
   font-size: 20px;
   font-style: normal;
   font-weight: 600;
@@ -11920,8 +11920,11 @@ button.accordion-button {
 }
 
 h2.accordion-header {
+  font-family:'Kumbh Sans', sans-serif !important ;
   border: none;
   border-radius: 0;
+  font-size: 16px;
+  font-weight: 500;
 }
 
 .accordion-button:not(.collapsed)::after {

@@ -3,59 +3,74 @@ import Layout from "@/components/layout/Layout";
 import Link from "next/link";
 import { useState } from "react";
 export default function Home() {
-    const [isActive, setIsActive] = useState({
+  const [isActive, setIsActive] = useState({
+    status: false,
+    key: "",
+  });
+  const handleClick = (key) => {
+    if (isActive.key === key) {
+      setIsActive({
         status: false,
-        key: ""
-    });
-    const handleClick = (key) => {
-        if (isActive.key === key) {
-            setIsActive({
-                status: false
-            });
-        } else {
-            setIsActive({
-                status: true,
-                key
-            });
-        }
-    };
-    return (
-        <>
-            <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Get in touch with us!">
-                <div>
-                    <div className="contcatinner2-scetio-area section-padding5">
-                        <div className="container">
+      });
+    } else {
+      setIsActive({
+        status: true,
+        key,
+      });
+    }
+  };
+  return (
+    <>
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle="Get in touch with us!"
+      >
+        <div>
+          <div className="contcatinner2-scetio-area section-padding5">
+            <div className="container">
+              <div className="row">
+                <div className="col-lg-12">
+                  <div className="contact2-all-contact contact2inner">
+                    <div className="row align-items-center">
+                      <div className="col-lg-6">
+                        <div className="contact2-maincontact">
+                          <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
+                            Send Us A Message
+                          </h1>
+                          <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
+                            Our response time is within 30 minutes during
+                            business hours
+                          </p>
+                          <div className="contact-from-area">
                             <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="contact2-all-contact contact2inner">
-                                        <div className="row align-items-center">
-                                            <div className="col-lg-6">
-                                                <div className="contact2-maincontact">
-                                                    <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">Send Us A Message</h1>
-                                                    <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">Our response time is within 30 minutes during business hours</p>
-                                                    <div className="contact-from-area">
-                                                        <div className="row">
-                                                            <div className="col-lg-6">
-                                                                <div className="first-input">
-                                                                    <input type="text" placeholder="First Name" />
-                                                                </div>
-                                                            </div>
-                                                            <div className="col-lg-6">
-                                                                <div className="first-input">
-                                                                    <input type="text" placeholder="Last Name" />
-                                                                </div>
-                                                            </div>
-                                                            <div className="col-lg-6">
-                                                                <div className="first-input">
-                                                                    <input type="number" placeholder=" Phone Number" />
-                                                                </div>
-                                                            </div>
-                                                            <div className="col-lg-6">
-                                                                <div className="first-input">
-                                                                    <input type="email" placeholder="Email Address" />
-                                                                </div>
-                                                            </div>
-                                                            {/* <div className="col-lg-12">
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input type="text" placeholder="First Name" />
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input type="text" placeholder="Last Name" />
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="number"
+                                    placeholder=" Phone Number"
+                                  />
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="email"
+                                    placeholder="Email Address"
+                                  />
+                                </div>
+                              </div>
+                              {/* <div className="col-lg-12">
                                                                 <div className="first-input">
                                                                     <div className="first-name-input">
                                                                         <select name="country" id="country" className="country-area nice-select6">
@@ -71,91 +86,129 @@ export default function Home() {
                                                                     </div>
                                                                 </div>
                                                             </div> */}
-                                                            <div className="col-lg-12">
-                                                                <div className="textarea">
-                                                                    <textarea cols="30" rows="10" placeholder="Message"></textarea>
-                                                                </div>
-                                                            </div>
-                                                            <div className="col-lg-12">
-                                                                <div className="contact5-btn5 text-left">
-                                                                    <button className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5" type="submit">
-                                                                        Submit{" "}
-                                                                        <span>
-                                                                            <i className="fa-solid fa-arrow-right-long"></i>
-                                                                        </span>
-                                                                    </button>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="contact-padding">
-                                                    <div className="contact2-auhtor-section contacrtblogbg">
-                                                        <div className="clock-area">
-                                                            <img src="assets/images/icons/clock1.svg" alt="" />
-                                                        </div>
-                                                        <div className="contact-location">
-                                                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Contact us</h1>
-                                                            <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                                               Flat No:4, Vallalar Street, Pallikaranai,Chennai,
-                                                                <br /> Tamil Nadu-600100
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="contact-padding margin-t">
-                                                    <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
-                                                        <div className="clock-area">
-                                                            <img src="assets/images/icons/phone4.svg" alt="" />
-                                                        </div>
-                                                        <div className="contact-location">
-                                                            <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">Call or text</h1>
-                                                            <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                                                <a href="tel:123-456-7890" className="color">
-                                                                    9043686465
-                                                                </a>
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="contact-padding margin-t ">
-                                                    <div className="contact2-auhtor-section contacrtblogbg">
-                                                        <div className="clock-area">
-                                                            <img src="assets/images/icons/email3.svg" alt="" />
-                                                        </div>
-                                                        <div className="contact-location">
-                                                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">Email us today</h1>
-                                                            <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                                                <a href="mailto:info@taxvice.com" className="color-17">
-                                                                    admin@encipherhealth.com
-                                                                </a>
-                                                            </p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
+                              <div className="col-lg-12">
+                                <div className="textarea">
+                                  <textarea
+                                    cols="30"
+                                    rows="10"
+                                    placeholder="Message"
+                                  ></textarea>
                                 </div>
-                            </div>
-                            <div className="row">
-                                <div className="col-lg-12 margin-t60">
-                                    <div className="map-section-area">
-                                        <div className="mapouter">
-                                            <div className="gmap_canvas">
-                                                <iframe className="gmap_iframe" src="https://maps.google.com/maps?width=1598&amp;height=673&amp;hl=en&amp;q=University of Oxford&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe>
-                                            </div>
-                                        </div>
-                                    </div>
+                              </div>
+                              <div className="col-lg-12">
+                                <div className="contact5-btn5 text-left">
+                                  <button
+                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                    type="submit"
+                                  >
+                                    Submit{" "}
+                                    <span>
+                                      <i className="fa-solid fa-arrow-right-long"></i>
+                                    </span>
+                                  </button>
                                 </div>
+                              </div>
                             </div>
+                          </div>
                         </div>
+                      </div>
+                      <div className="col-lg-6">
+                        <div className="contact-padding">
+                          <div className="contact2-auhtor-section contacrtblogbg">
+                            <div className="clock-area">
+                              <img
+                                src="assets/images/icons/clock1.svg"
+                                alt=""
+                              />
+                            </div>
+
+                            <div className="contact-location">
+                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                                Contact us
+                              </h1>
+                              <p>US Address</p>
+                              <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
+                                1007 N Orange St. 4th Floor Ste. 1382
+                                Wilmington,
+                                <br /> New Castle, DE - 19801
+                              </p>
+                              <p>India Address</p>
+                              <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                                Flat No:4, Vallalar Street,
+                                Pallikaranai,Chennai,
+                                <br /> Tamil Nadu-600100
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="contact-padding margin-t">
+                          <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
+                            <div className="clock-area">
+                              <img
+                                src="assets/images/icons/phone4.svg"
+                                alt=""
+                              />
+                            </div>
+                            <div className="contact-location">
+                              <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                                Call or text
+                              </h1>
+                              <p className="font-ks font-16 lineh-26 color weight-400 ">
+                                <a href="tel:123-456-7890" className="color">
+                                  +91-4447835097
+                                </a>
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="contact-padding margin-t ">
+                          <div className="contact2-auhtor-section contacrtblogbg">
+                            <div className="clock-area">
+                              <img
+                                src="assets/images/icons/email3.svg"
+                                alt=""
+                              />
+                            </div>
+                            <div className="contact-location">
+                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                                Email us today
+                              </h1>
+                              <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
+                                <a
+                                  href="mailto:info@taxvice.com"
+                                  className="color-17"
+                                >
+                                  contact@encipherhealth.com
+                                </a>
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
                     </div>
-                    {/*===== CONTACT  END=======*/}
-                    {/*===== FAQ STARTS=======*/}
-                    {/* <div className="faq-section-area section-padding5">
+                  </div>
+                </div>
+              </div>
+              <div className="row">
+                <div className="col-lg-12 margin-t60">
+                  <div className="map-section-area">
+                    <div className="mapouter">
+                      <div className="gmap_canvas">
+                        <iframe
+                          className="gmap_iframe"
+                          // src="https://maps.google.com/maps?width=1598&amp;height=673&amp;hl=en&amp;q=University of Oxford&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+                          src="https://www.google.com/maps/d/edit?mid=14T-5vDmqkucGzVp_IwL2-tzai3eRR6Y&usp=sharing"
+                        ></iframe>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          {/*===== CONTACT  END=======*/}
+          {/*===== FAQ STARTS=======*/}
+          {/* <div className="faq-section-area section-padding5">
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
@@ -282,9 +335,9 @@ export default function Home() {
                         </div>
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
                     </div> */}
-                    {/*===== FAQ END=======*/}
-                    {/*===== CTA STARST=======*/}
-                    {/* <div className="cta5-section-area section-padding4">
+          {/*===== FAQ END=======*/}
+          {/*===== CTA STARST=======*/}
+          {/* <div className="cta5-section-area section-padding4">
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
@@ -315,8 +368,8 @@ export default function Home() {
                         </div>
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div> */}
-                </div>
-            </Layout>
-        </>
-    );
+        </div>
+      </Layout>
+    </>
+  );
 }

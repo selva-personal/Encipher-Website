@@ -19,7 +19,7 @@ Location:
 input,
 textarea,
 select,
-option,
+option
 {
 max-width: 100%;
 }
@@ -91,7 +91,8 @@ textarea::placeholder {}
 
 /* font area */
 .font-ks {
-    font-family: var(--kumbh-font-family);
+    /* font-family: var(--kumbh-font-family); */
+    font-family:var(--outfit-font-family);
 
 }
 
@@ -907,7 +908,7 @@ textarea::placeholder {}
 }
 
 .section-padding5 {
-    padding: 100px 0 100px;
+    padding: 10px 0 100px;
 }
 
 .section-padding2 {
@@ -1205,3 +1206,10 @@ textarea::placeholder {}
 .backgroundall {
     background: #F6F6F6;
 }
+
+button.accordion-button.collapsed {
+   
+   
+    font-family:var(--outfit-font-family);
+ 
+  }

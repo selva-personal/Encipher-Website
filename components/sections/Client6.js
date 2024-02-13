@@ -15,13 +15,13 @@ export default function Client6() {
                   M.E.A.T. Validation
                 </h1>
                 {" "}
-                <p className="margin-b20 font-outfit " >
+                <p className="margin-b20 font-outfit font-18 " >
                   Encipherhealth performs a retrospective examination of
                   clinical notes, diagnostic imagery, and specialist reports
                   associated with every patient interaction.
                 </p>
                 {""}
-                <p className="font-outfit">
+                <p className="font-outfit font-18">
                   Encipherhealth validates the M.E.A.T. criteria and detects
                   Clinical Documentation Improvement (CDI) prospects in
                   accordance with CMS guidelines. This entire procedure is

@@ -12,7 +12,7 @@ export default function Service13() {
         <div className="container">
           <div className="row">
             <div className="col-lg-6 m-auto" style={{ width: "100%" }}>
-              <div className="service10-header text-center margin-b60 ">
+              <div className="service10-header text-center margin-b40 ">
                 {/* <span className="font-16 lineh-16 weight-600 color-h10 about10span d-inline-block margin-b20">
                   Our Service
                 </span> */}
@@ -31,7 +31,7 @@ export default function Service13() {
             <div
               className="col-lg-6 col-md-6"
               data-aos="zoom-in"
-              data-aos-duration={800}
+              data-aos-duration={1000}
               data-aos-easing="linear"
             >
               <div className="service10-boxarea text-center">
@@ -39,12 +39,12 @@ export default function Service13() {
                   <img
                     src="/assets/images/elementor/elementor64.png"
                     alt=""
-                    className="keyframe3 ts"
+                    className="keyframe4 ts"
                   />
                   <div className="elips-icon6 ts">
                     <img
-                      style={{ height: "50px" }}
-                      src="/assets/images/icons1/targeting_13904788 (1).png"
+                      style={{ height: "60px" }}
+                      src="/assets/images/icons1/CAICell.png"
                       alt=""
                       className="ts"
                     />
@@ -52,24 +52,59 @@ export default function Service13() {
                 </div>
                 <Link
                   href="/servicemiddle"
-                  className="font-lora font-24 weight-600 colorhp3 d-inline-block margin-b ts"
+                  className="font-ks font-24 weight-600 colorhp3 d-inline-block margin-b ts"
                 >
-                  Precision HCC code detection
+                  Cogent AI
                 </Link>
-                <p className="font-ks font-16 weight-500 color-p10 lineh-26 margin-b24 ts ">
-                  Thoroughly abstracting medical records for all Hierarchical
-                  Condition Category (HCC) conditions is a meticulous process,
-                  encompassing the extraction and validation of relevant
-                  diagnostic codes to ensure precise risk adjustment. Adherence
-                  to coding standards and regular audits are vital, enhancing
-                  payment accuracy and optimizing reimbursement strategies. This
-                  meticulous approach not only improves financial outcomes but
-                  also facilitates enhanced patient care within the healthcare
-                  system. By meticulously abstracting medical records,
-                  healthcare providers can effectively identify and address HCC
-                  conditions, thereby fostering improved patient outcomes and
-                  operational efficiency across the continuum of care.
+                <p className="font-ks font-20 weight-500  lineh-26  margin-b10 ts">
+                  Cogent AI, a ProviderAssist designed for concurrent assessment
+                  of clinical documentation within Electronic Health Record
+                  (EHR) systems in real-time.
                 </p>
+
+                <ul
+                  className="font-ks font-20 weight-500  lineh-26  margin-b10 ts "
+                  style={{ marginLeft: "30px" }}
+                >
+                  <li
+                    className="font-outfit font-16  color-17 "
+                      // style={{ listStyleType: "disc" }}
+                  >
+                    <ol>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b10 ts "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        It swiftly identifies coding and documentation
+                        deficiencies during patient encounters.
+                      </li>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b10 ts"
+                        style={{ listStyleType: "disc" }}
+                      >
+                        The system evaluates the severity of each patient's
+                        condition and recommends actions for their care.
+                      </li>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b10 ts "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Cogent AI aligns clinical documentation with M.E.A.T.
+                        criteria for HCC codes, streamlining daily coding tasks
+                        for healthcare providers.
+                      </li>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b10 ts "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        By ensuring accuracy in documentation, Cogent AI
+                        enhances efficiency and compliance in healthcare coding
+                        workflows.
+                      </li>
+                    </ol>
+                  </li>
+                </ul>
+
                 {/* <Link
                   href="/servicemiddle"
                   className="font-16 font-ks weight-700 colorhp3 lineh-16 ts"
@@ -100,8 +135,8 @@ export default function Service13() {
                   />
                   <div className="elips-icon6 ts">
                     <img
-                      style={{ height: "54px" }}
-                      src="/assets/images/icons1/record_10229169.png"
+                      style={{ height: "40px" }}
+                      src="/assets/images/icons1/sedatecell.png"
                       alt=""
                       className="ts"
                     />
@@ -109,24 +144,52 @@ export default function Service13() {
                 </div>
                 <Link
                   href="/servicemiddle"
-                  className="font-lora font-24 weight-600 colorhp3 d-inline-block margin-b ts"
+                  className="font-ks font-24 weight-600 colorhp3 d-inline-block margin-b ts"
                 >
-                  Diligence in RAF Score
+                  Sedate AI
                 </Link>
-                <p className="font-ks font-16 weight-500 color-p10 lineh-26 margin-b24 ts">
-                  The RAF score is derived by assigning varying weights to each
-                  Hierarchical Condition Category (HCC) based on the anticipated
-                  cost of managing a patient with that condition. Severity and
-                  complexity dictate higher weights. The RAF score represents
-                  the cumulative sum of these weights. Precision in RAF scoring
-                  depends heavily on meticulous documentation of chronic
-                  conditions aligning with HCCs. Accurate recording ensures the
-                  RAF score effectively reflects the patient's health status,
-                  aiding healthcare providers in resource allocation and care
-                  planning. Thorough documentation thus becomes paramount for
-                  optimizing RAF scores, enabling more accurate risk adjustment
-                  and better-informed decision-making in healthcare management.
+                <p className="font-ks font-20 weight-500  lineh-26  margin-b10 ts">
+                  Sedate AI swiftly identifies crucial components including the
+                  Anesthesia Procedure , Diagnosis, Postoperative Pain Blocks,
+                  and other relevant Anesthesia-related codes.
                 </p>
+
+                <ul
+                  className="font-ks font-20 weight-500  lineh-26  margin-b10 ts "
+                  style={{ marginLeft: "30px" }}
+                >
+                  <li
+                    className="font-outfit font-16  color-17 "
+                      // style={{ listStyleType: "disc" }}
+                  >
+                    <ol>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b15 ts "
+                        style={{ listStyleType: "disc" }}
+                      >
+                      Ensures precise ASA code determination from sparse inputs, primarily handling handwritten Anesthesia procedure records 
+                      </li>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b15 ts"
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Adheres to rules specified by clients, as well as common
+                        Anesthesia procedures such as prioritizing the highest
+                        base value ASA code, which are tailored to each client's
+                        requirements.
+                      </li>
+                      <li
+                        className="font-ks font-16 weight-500  lineh-26  margin-b10 ts "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        All functionalities available in Cogent AI seamlessly
+                        integrate into this system, encompassing features like
+                        Allocation, Auditing, Flags, Communication, and more
+                      </li>
+                    </ol>
+                  </li>
+                </ul>
+
                 {/* <Link
                   href="/servicemiddle"
                   className="font-16 font-ks weight-700 colorhp3 lineh-16 ts"
@@ -142,7 +205,103 @@ export default function Service13() {
                 </Link> */}
               </div>
             </div>
-            <div
+            <div className="mission-area-starts section-padding5">
+              <div className="container">
+                <div className="row align-items-center">
+                  <div className="col-lg-6 ">
+                    <div className="missiontextarea ">
+                    <p className="font-ks font-20 lineh-26 weight-500 color-30 margin-b10">
+                      Advantages
+                      </p>
+                      <ul>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          
+                          Minimize the time span of HCC code inspection in the patient’s
+                        <div style={{marginLeft:"25px"}}> chart.</div>
+                        </li>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          Tackle coding complexities with precision, leveraging OCR, AI, 
+                          <div style={{marginLeft:"25px"}}>ML, and NLP.</div>
+                        </li>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          Provides a searchable database of all past inspections. 
+                        </li>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          Provides an automated platform for the coders to validate the 
+                          <div style={{marginLeft:"25px"}}>patient’s charts.</div>
+                        </li>
+                      </ul>
+                      {/* <Link
+                      href="/servicev1"
+                      className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32"
+                    >
+                      Learn More{" "}
+                      <span>
+                        <i className="fa-solid fa-arrow-right" />
+                      </span>
+                    </Link> */}
+                    </div>
+                  </div>
+                  <div className="col-lg-6" style={{marginTop:"-37px"}}>
+                    <div className="missiontextarea">
+                    
+                      <p className="font-ks font-20 lineh-26 weight-500 color-30 margin-b">
+                        Advantages
+                      </p>
+                      <ul>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          Efficiency reduces file processing time.
+                        </li>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          Secure channels fortify data protection.
+                        </li>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          Efficient tracking streamlines file oversight.
+                        </li>
+                        <li className="font-ks font-16 lineh-16 weight-600 color-17">
+                          <span>
+                            <img src="/assets/images/icons/check1.png" alt="" />
+                          </span>
+                          
+                          Holistic overview fosters proactive management.
+                        </li>
+                      </ul>
+                      {/* <Link
+                      href="/servicev1"
+                      className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32"
+                    >
+                      Learn More{" "}
+                      <span>
+                        <i className="fa-solid fa-arrow-right" />
+                      </span>
+                    </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            {/* <div
               className="col-lg-6 col-md-6"
               data-aos="zoom-in"
               data-aos-duration={1200}
@@ -185,7 +344,7 @@ export default function Service13() {
                   can uphold the highest standards of care delivery while
                   minimizing the risk of adverse outcomes.
                 </p>
-                {/* <Link
+                <Link
                   href="/servicemiddle"
                   className="font-16 font-ks weight-700 colorhp3 lineh-16 ts"
                 >
@@ -197,7 +356,7 @@ export default function Service13() {
                       className="ts"
                     />
                   </span>
-                </Link> */}
+                </Link>
               </div>
             </div>
             <div
@@ -242,7 +401,7 @@ export default function Service13() {
                   acceptance, ensuring comprehensive diagnosis capture and
                   accurate documentation before claims submission.
                 </p>
-                {/* <Link
+                <Link
                   href="/servicemiddle"
                   className="font-16 font-ks weight-700 colorhp3 lineh-16 ts"
                 >
@@ -254,9 +413,9 @@ export default function Service13() {
                       className="ts"
                     />
                   </span>
-                </Link> */}
+                </Link>
               </div>
-            </div>
+            </div> */}
             {/* <div
               className="col-lg-4 col-md-6"
               data-aos="zoom-in"

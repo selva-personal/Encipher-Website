@@ -7,7 +7,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Services We Offer"
+        breadcrumbTitle="Products"
       >
         <div>
           <Service13/>

@@ -8,10 +8,10 @@ export default function Team3() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="team11-header text-center margin-b60">
-                <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
+                {/* <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
                   <img src="/assets/images/icons/aroplanicons2.svg" alt="" />
                   Our Team
-                </span>
+                </span> */}
                 <h1 className="font-outfit font-40 lineh-52 weight-600 colorhp11 text-capitalize">
                   Meet Our Expert Consultants
                 </h1>
@@ -37,11 +37,7 @@ export default function Team3() {
                   </div>
                   <div className="team11-social-links">
                     <ul>
-                      <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-x-twitter" />
-                        </Link>
-                      </li>
+                     
                       <li>
                         <Link href="#">
                           <i className="fa-brands fa-linkedin" />
@@ -55,6 +51,11 @@ export default function Team3() {
                       <li>
                         <Link href="#">
                           <i className="fa-brands fa-facebook-f" />
+                        </Link>
+                      </li>
+                       <li>
+                        <Link href="#">
+                          <i className="fa-brands fa-x-twitter" />
                         </Link>
                       </li>
                     </ul>

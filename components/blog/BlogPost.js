@@ -65,7 +65,7 @@ export default function BlogPost({ style, showItem, showPagination }) {
                     {style === 3 && <BlogCard3 item={item} />}
                 </React.Fragment>
             ))}
-
+{/* 
             {showPagination &&
                 <Pagination
                     getPaginationGroup={
@@ -77,7 +77,7 @@ export default function BlogPost({ style, showItem, showPagination }) {
                     prev={prev}
                     handleActive={handleActive}
                 />
-            }
+            } */}
         </>
     )
 }

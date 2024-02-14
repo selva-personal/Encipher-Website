@@ -34,10 +34,10 @@ export default function Header2({
                     <li>
                     <Link href="/index2">
                       <img
-                      width={150}
+                      width={180}
                       height={90}
-                      style={{marginTop : "0px"
-,                      marginBottom: "0px"}}
+  //                       style={{marginTop : "0px"
+  // ,                      marginBottom: "0px", margin:"20px"}}
                         src="/assets/images/icons1/Untitled design 5.png"
                         alt=""
                       />
@@ -857,7 +857,7 @@ export default function Header2({
                       </li>
                     </ul>
                   </div>
-                  <div className="contact-3 d-lg-block d-none">
+                  <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
                     <div className="all-3-btn theme-btn1">
                       {/* <div className="theme-btn-2">
                         <img

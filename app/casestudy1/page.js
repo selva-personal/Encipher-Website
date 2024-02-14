@@ -351,7 +351,7 @@ export default function Home() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/sectionimg/client2.png"
+                    src="/assets/images/sectionImage1/asian-microbiologists-wrapped-up-discussion 1.png"
                     alt=""
                     data-aos="zoom-in"
                     data-aos-duration={1200}

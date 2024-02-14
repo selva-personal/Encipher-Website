@@ -97,7 +97,8 @@ textarea::placeholder {}
 }
 
 .font-lora {
-    font-family: var(--lora-font-family);
+    /* font-family: var(--lora-font-family); */
+    font-family:var(--outfit-font-family);
 }
 
 .font-nunito {

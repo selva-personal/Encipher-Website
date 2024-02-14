@@ -132,7 +132,7 @@ export default function Contact2() {
                       <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">US Address</p>
                         <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
                         1007 N Orange St. 4th Floor Ste.
-                          1382<br /> Wilmington, New Castle - 19801 
+                          1382<br /> Wilmington, New Castle, DE - 19801 
                           {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
                           Woodlands, TX 77381 */}
                         </p>

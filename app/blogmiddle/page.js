@@ -1,5 +1,6 @@
 import VideoPopup from "@/components/elements/VideoPopup";
 import Layout from "@/components/layout/Layout";
+import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 export default function Home() {
   return (
@@ -462,7 +463,7 @@ Customer: US Healthcare Providers & Medical Coders
                     <img
                       src="/assets/images/icons1/EncipherHealth Overview 1_page-0007.png"
                       alt=""
-                      className="w-100 innerimg"
+                      className="w-100 innerimg margin-b20" 
                     />
                     <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
                       Conclusion:
@@ -498,12 +499,12 @@ Customer: US Healthcare Providers & Medical Coders
 
                     <div className="border30" />
 
-                    <img
+                    {/* <img
                       src="/assets/images/sectionimg/blogleftimg2.png"
                       alt=""
                       className="w-100 innerimg"
-                    />
-                    <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t32">
+                    /> */}
+                    {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t32">
                       Organizational Development And Leadership Consulting
                     </h1>
                     <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
@@ -514,8 +515,8 @@ Customer: US Healthcare Providers & Medical Coders
                       to disrupt the market or an established corporation
                       looking to streamline operations, our tailored approach
                       ensures that your unique needs are met.
-                    </p>
-                    <div className="checkservice-area">
+                    </p> */}
+                    {/* <div className="checkservice-area">
                       <ul>
                         <li>
                           <p className="font-ks font-16 lineh-16 weight-600 color-29">
@@ -529,8 +530,8 @@ Customer: US Healthcare Providers & Medical Coders
                           </p>
                         </li>
                       </ul>
-                    </div>
-                    <div className="checkservice-area">
+                    </div> */}
+                    {/* <div className="checkservice-area">
                       <ul>
                         <li>
                           <p className="font-ks font-16 lineh-16 weight-600 color-29">
@@ -544,8 +545,8 @@ Customer: US Healthcare Providers & Medical Coders
                           </p>
                         </li>
                       </ul>
-                    </div>
-                    <div className="checkservice-area">
+                    </div> */}
+                    {/* <div className="checkservice-area">
                       <ul>
                         <li>
                           <p className="font-ks font-16 lineh-16 weight-600 color-29">
@@ -560,8 +561,8 @@ Customer: US Healthcare Providers & Medical Coders
                           </p>
                         </li>
                       </ul>
-                    </div>
-                    <div className="checkservice-area m-0">
+                    </div> */}
+                    {/* <div className="checkservice-area m-0">
                       <ul>
                         <li>
                           <p className="font-ks font-16 lineh-16 weight-600 color-29">
@@ -576,8 +577,8 @@ Customer: US Healthcare Providers & Medical Coders
                           </p>
                         </li>
                       </ul>
-                    </div>
-                    <div className="peragraph-pera peragraeabg">
+                    </div> */}
+                    {/* <div className="peragraph-pera peragraeabg">
                       <p className="font-16 font-ks font-16 lineh-26 weight-500 color ts">
                         Don't just take our word for it. Explore our case
                         studies to see how we've transformed to be businesses
@@ -587,8 +588,8 @@ Customer: US Healthcare Providers & Medical Coders
                         technology to transform your business and meet evolving
                         customer demands.
                       </p>
-                    </div>
-                    <div className="row align-items-center">
+                    </div> */}
+                    {/* <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="moda-blog-area">
                           <div className="modal-img">
@@ -658,9 +659,9 @@ Customer: US Healthcare Providers & Medical Coders
                           </div>
                         </div>
                       </div>
-                    </div>
-                    <div className="border30 borderpadding" />
-                    <div className="postsocial-area">
+                    </div> */}
+                    {/* <div className="border30 borderpadding" /> */}
+                    {/* <div className="postsocial-area">
                       <div className="posttags">
                         <ul>
                           <li>
@@ -718,12 +719,12 @@ Customer: US Healthcare Providers & Medical Coders
                           </li>
                         </ul>
                       </div>
-                    </div>
-                    <div className="boredr30 borderpadding1" />
-                    <h1 className="font-24 weight-600 color-29 font-lora ">
+                    </div> */}
+                    {/* <div className="boredr30 borderpadding1" /> */}
+                    {/* <h1 className="font-24 weight-600 color-29 font-lora ">
                       Blog Comments (2)
-                    </h1>
-                    <div className="reply-section-area margin-b30 margin-t32">
+                    </h1> */}
+                    {/* <div className="reply-section-area margin-b30 margin-t32">
                       <div className="replyfleex-area">
                         <div className="repl-boxarea">
                           <div className="replyimg">
@@ -758,8 +759,8 @@ Customer: US Healthcare Providers & Medical Coders
                         provided game-changing insights that not only increased
                         my revenue but also helped me optimize my operations.{" "}
                       </p>
-                    </div>
-                    <div className="reply-section-area">
+                    </div> */}
+                    {/* <div className="reply-section-area">
                       <div className="replyfleex-area">
                         <div className="repl-boxarea">
                           <div className="replyimg">
@@ -792,8 +793,8 @@ Customer: US Healthcare Providers & Medical Coders
                         provided game-changing insights that not only increased
                         my revenue but also helped me optimize my operations.{" "}
                       </p>
-                    </div>
-                    <div className="blogontact-section-area">
+                    </div> */}
+                    {/* <div className="blogontact-section-area">
                       <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                         Leave a Reply
                       </h1>
@@ -867,7 +868,7 @@ Customer: US Healthcare Providers & Medical Coders
                           </div>
                         </div>
                       </div>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </div>
@@ -875,7 +876,7 @@ Customer: US Healthcare Providers & Medical Coders
           </div>
           {/*===== BLOGLEFT  END=======*/}
           {/*===== BLOGLEFT BLOG STARTS=======*/}
-          <div className="blogleft-blog-section-area section-padding8">
+          {/* <div className="blogleft-blog-section-area section-padding8">
             <div className="container">
               <div className="row">
                 <div className="col-lg-6 m-auto">
@@ -997,10 +998,11 @@ Customer: US Healthcare Providers & Medical Coders
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
           {/*===== BLOGLEFT BLOG END=======*/}
           {/*===== CTA STARST=======*/}
-          <div className="cta5-section-area section-padding4">
+          <Cta3/>
+          {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"
               alt=""
@@ -1050,7 +1052,7 @@ Customer: US Healthcare Providers & Medical Coders
               alt=""
               className="elementors73"
             />
-          </div>
+          </div> */}
         </div>
       </Layout>
     </>

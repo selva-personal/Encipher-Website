@@ -11,7 +11,7 @@ export default function Footer1() {
                 <div className="row">
                   <div className="col-lg-3">
                     <div className="contact5-logo5-text">
-                      <img src="/assets/images/logo/logo7.png" alt="" />{" "}
+                      <img src="/assets/images/icons1/Cogent AI logo 3 (1).png" alt="" />{" "}
                       <p className="font-ks font-16 weight-500 lineh-26 color32 margin-t margin-b24">
                         {/* Include any additional information that may be relevant
                         or helpful for visitors, such as FAQs, pricing options,

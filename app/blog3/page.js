@@ -13,7 +13,7 @@ export default function Home() {
                         <div className="container">
                             <div className="row">
                                 <BlogPost showItem={6} style={2} showPagination />
-                            </div>
+                            </div>                                                      
                         </div>
                     </div>
                     {/*===== BLOG 3 END=======*/}

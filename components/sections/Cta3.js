@@ -1,4 +1,28 @@
+"use client";
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { subscribePost } from "../../app/ApiService/page";
+
 export default function Cta3() {
+
+  const [inputValue, setInputValue] = useState({
+    email:"",
+  });
+
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+  };
+
+  const formSubmit = async(event) =>{
+    console.log(event)
+    console.log(inputValue)
+    const form = event.currentTarget;
+    event.preventDefault();
+    var result  = await subscribePost(inputValue);
+  }
+
   return (
     <>
       <div className="cta2-section-area section-padding7">
@@ -25,13 +49,12 @@ export default function Cta3() {
               data-aos-duration={1000}
             >
               <div className="cta2-from-area">
-                <form>
+                <form onSubmit={formSubmit}>
                   <div className="input1-area">
-                    <input type="email" placeholder="Email Address" />
+                    <input type="email" placeholder="Email Address" id="email" name="email"  onChange={handleChange} />
                   </div>
                   <div className="theme5-btn">
                     <button
-                      type="submit"
                       className="font-16 weight-700 lineh-16 color font-outfit"
                     >
                       Subscribe

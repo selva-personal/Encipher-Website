@@ -926,8 +926,10 @@ ul.dropdown-padding.color-s-4 li:hover {
 
 /* homepage-2 header */
 a.theme-btn5 {
-  border-radius: 4px;
-  background: #1A237E;
+  /* border-radius: 4px; */
+  border-radius: 30px;
+  /* background: #1A237E; */
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
   color: #ffff;
   padding: 14px 20px;
   text-transform: uppercase;
@@ -936,7 +938,7 @@ a.theme-btn5 {
   position: relative;
   z-index: 2;
   overflow: hidden;
-  border: 1px solid #1A237E;
+  /* border: 1px solid #1A237E; */
 }
 
 a.theme-btn5 span {
@@ -14522,11 +14524,19 @@ a.solutions2 span i {
   background-color: rgb(0 0 0 / 0%) !important;
 }
 
-.ant-modal {
+
+.schedule_events > .ant-modal-content {
   min-width: 900px;
   max-width: 1060px;
-
+  margin-left: -35%;
 }
+.schedule_events_small > .ant-modal-content {
+  min-width: 700px;
+  max-width: 1060px;
+  margin-left: -20%;
+}
+
+
 
 .ant-modal-content {
   padding: 0 !important;
@@ -14663,7 +14673,7 @@ a.solutions2 span i {
 }
 
 .dz-calender .react-datepicker__day--weekend {
-  color: #FF5E5E !important;
+  color: #FF5E5E;
 }
 
 .dz-calender .react-datepicker__current-month {
@@ -14679,12 +14689,11 @@ a.solutions2 span i {
 .dz-calender .react-datepicker__time-name {
   width: unset;
   flex: 1 1 0%;
-  height: 50px;
   line-height: 52px;
   font-size: 15px;
   font-weight: 600;
   color: #847272;
-  margin: 0px;
+  font-family: 'Kumbh Sans', sans-serif;
 }
 
 .dz-calender .react-datepicker__day--selected {
@@ -14727,10 +14736,38 @@ button.ant-modal-close {
 .react-datepicker__day--disabled{
   color: #cac3c3 !important;
 }
-.schedule_btn{
+/* .schedule_btn{
   background: #1a237e;
     padding: 10px;
     color: #fff;
     border-radius: 6px;
     cursor: pointer;
+} */
+.schedule_btn{
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
+  border: transparent !important;
+  border-radius: 50px;
+  color: #fff;
+  padding: 14px 20px;
+  transition: all .4s ease-in-out;
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  border: 1px solid #1a237e;
+  cursor: pointer;
 }
+/* .pera-background::after,.contact2-auhtor-section:hover,.contact-phonr-bg,.countre2-boxarea:hover,.cta2-section-area{
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%) !important;
+}
+.service10-boxarea::after{
+  border-radius: 40px !important;
+  color: #fff !important;
+}
+.welcomeabout-area{
+  background: linear-gradient(110deg, hsla(171, 87%, 67%, 1) 0%, hsl(236deg 32.03% 71.73%) 100%) !important;
+  padding: 100px 0 0px !important;
+}
+.header.sticky,.service10-boxarea::after,.blog1-padding:hover{
+  background: linear-gradient(90deg, hsl(0deg 0% 93.39%) 0%, hsl(236deg 28.36% 76.7%) 100%) !important;
+} */

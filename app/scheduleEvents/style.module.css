@@ -90,8 +90,7 @@
   height: 45px;
 }
 .formContainer{
-  margin: 30px;
-  width: 390px;
+  margin: 30px 0px 0px 20px;
 }
 .submitBtn{
   background: #0069ff !important;
@@ -118,4 +117,8 @@
   font-size: 15px;
   cursor: pointer;
 
+}
+.logoheader{
+  display: flex;
+  justify-content: center;
 }

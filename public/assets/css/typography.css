@@ -1208,9 +1208,28 @@ textarea::placeholder {}
     background: #F6F6F6;
 }
 
-button.accordion-button.collapsed {
-   
-   
+button.accordion-button.collapsed {  
     font-family:var(--outfit-font-family);
- 
-  }
+}
+input,.ant-form-item-label,.ant-form-item-explain-error,.formControl,.ant-input,.ant-modal-content,.react-datepicker ,
+.react-datepicker__day-name,.react-datepicker__day,.ant-btn,.input{
+    font-family:var(--outfit-font-family) !important;
+}
+
+.submitBtn{
+    border-radius: 4px;
+    background: #1a237e;
+    color: #fff;
+    padding: 14px 20px;
+    text-transform: uppercase;
+    transition: all .4s ease-in-out;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    border: 1px solid #1a237e;
+}
+.react-datepicker__navigation-icon--next{
+    left: 0px !important;
+}
+

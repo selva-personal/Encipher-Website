@@ -1,207 +1,279 @@
-"use client"
+"use client";
 import { useEffect, useState } from "react";
 import { Modal } from "antd";
 import DatePicker from "react-datepicker";
 import { Button, Form, Input, Space } from "antd";
+import moment from "moment";
 import { ArrowLeftOutlined } from "@ant-design/icons";
 import styles from "./style.module.css";
 import "react-datepicker/dist/react-datepicker.css";
+import { eventSchedulePost } from "../ApiService/page";
+import  Toaster  from "../../components/toaster/page";
 
+
+const { TextArea } = Input;
 const ScheduleEvents = ({ open, setOpen }) => {
   const [form] = Form.useForm();
   const [isTimeSelect, setIsTimeSelect] = useState(null);
   const [isFormEnable, setIsFormEnable] = useState(false);
+  const [isTimeShow, setIsTimeShow] = useState(false);
+  const [selectDate, setSelectDate] = useState(null);
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState("Schedule demo Sucessfully");
+
   const timeList = [
-    { value: "11:00 AM" },
-    { value: "12:00 PM" },
-    { value: "01:00 PM" },
-    { value: "02:00 PM" },
-    { value: "03:00 PM" },
-    { value: "04:00 PM" },
-    { value: "05:00 PM" },
-    { value: "06:00 PM" },
-    { value: "07:00 PM" },
-    { value: "08:00 PM" },
+    { label: "11:00 AM",value: "11:00"},
+    { label: "12:00 PM",value: "12:00" },
+    { label: "01:00 PM",value: "13:00" },
+    { label: "02:00 PM",value: "14:00" },
+    { label: "03:00 PM",value: "15:00" },
+    { label: "04:00 PM",value: "16:00" },
+    { label: "05:00 PM",value: "17:00" },
+    { label: "06:00 PM",value: "18:00" },
+    { label: "07:00 PM",value: "19:00" },
+    { label: "08:00 PM",value: "20:00" },
   ];
   const selectTime = (value) => {
     setIsTimeSelect(value);
   };
-  const onFinish = (form) => {
+  const onFinish = async (form) => {
+    var dateFormat = selectDate + "T" + isTimeSelect;
+    form.datetime = dateFormat;
+    console.log(form);
+    setToasterOpen(true);
+    setOpen(false);
+    // var result = await eventSchedulePost(form);
   };
-  const onFinishFailed = (form) => {
-  };
+  const onFinishFailed = (form) => {};
   const gotoForm = (form) => {
-    setIsFormEnable(true)
+    setIsFormEnable(true);
   };
+
+  const handleOnChangePicker = (date) => {
+    console.log(date);
+    var dateForamt = moment(date).format("YYYY-MM-DD");
+    setSelectDate(dateForamt)
+    setIsTimeShow(true);
+  };
+
+  
+  useEffect(() => {
+    setIsFormEnable(false)
+    setIsTimeShow(false);
+    setIsTimeSelect(null); 
+   }, [open]);
 
   return (
     <>
-      <Modal open={open} centered onCancel={() => setOpen(false)} footer={false}>
+      <Modal
+        open={open}
+        centered
+        className={!isTimeShow ? "schedule_events_small" : "schedule_events"}
+        onCancel={() => setOpen(false)}
+        footer={false}
+      >
         <div className="row">
           <div className="col-xl-4">
-          {isFormEnable ?
-            <div className={styles.backArrow}  onClick={() => {
-              setIsFormEnable(false);
-            }}>
-            <ArrowLeftOutlined className={styles.backArrowBtn} />
-            </div>:null}
+            {isFormEnable ? (
+              <div
+                className={styles.backArrow}
+                onClick={() => {
+                  setIsFormEnable(false);
+                }}
+              >
+                <ArrowLeftOutlined className={styles.backArrowBtn} />
+              </div>
+            ) : null}
             <div className={styles.detailsContainer}>
-              <div className={styles.title}>
-           
-                <h4>Encipher Health</h4>
+              <div className={styles.logoheader}>
+                <div style={{ width: "70%" }}>
+                  <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
+                </div>
               </div>
             </div>
             <div className={styles.detailsContainer2}>
-              <div className={styles.title}>           
-                <h6 className={styles.title2}>ENCIPHER HEALTH</h6>
+              <div className={styles.title}>
                 <h4>AI-Powered Medical Coding Consultation</h4>
-                <div style={{display:"inline-block"}}>
-                <div className="site-logo main-menu-ex homepage5 mainmenuex margin-lr10">
-                  <ul>
-                    <li><img style={{marginLeft:"35px", color:"gray"}} height={20} width={20} src="/assets/images/icons1/time_6862163.png" alt=""/></li>
-                    <li> <p style={{marginLeft:"7px", color:"gray"}}>30 min</p></li>
-                  </ul>
-                  </div>
-                
-               
-                </div>
-              </div>
-            </div>
-          </div>
-          {!isFormEnable ?
-          <> 
-          <div className="col-xl-5">
-            <div className={styles.calenderContainer}>
-              <div className={styles.calenderContainer2}>
-                <h4>Select a Date & Time</h4>
-                <div className={styles.calenderMain}>
-                  <div className="schedules-cal p-2 dz-calender">
-                    <DatePicker
-                      className="form-control"
-                      dateFormat="MM-dd-yyyy"
-                      inline
-                      minDate={new Date()}
-
-                    />
+                <div style={{ display: "inline-block" }}>
+                  <div className="site-logo main-menu-ex homepage5 mainmenuex margin-lr10">
+                    <ul>
+                      <li>
+                        <img
+                          style={{ marginLeft: "35px", color: "gray" }}
+                          height={20}
+                          width={20}
+                          src="/assets/images/icons1/time_6862163.png"
+                          alt=""
+                        />
+                      </li>
+                      <li>
+                        {" "}
+                        <p style={{ marginLeft: "7px", color: "gray" }}>
+                          30 min
+                        </p>
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div className="col-xl-3">
-            <div className={styles.timesContainer}>
-              {timeList.map((item) => (
-                <div className="d-flex">
-                  <button
-                    onClick={() => selectTime(item.value)}
-                    className={
-                      isTimeSelect != item.value
-                        ? `${styles.timeBtn}`
-                        : `${styles.timeClickBtn}`
-                    }
+          {!isFormEnable ? (
+            <>
+              <div className={!isTimeShow ? "col-xl-8" : "col-xl-5"}>
+                <div className={styles.calenderContainer}>
+                  <div className={styles.calenderContainer2}>
+                    <h4>Select a Date & Time</h4>
+                    <div className={styles.calenderMain}>
+                      <div className="schedules-cal p-2 dz-calender">
+                        <DatePicker
+                          className="form-control"
+                          dateFormat="MM-dd-yyyy"
+                          inline
+                          minDate={new Date()}
+                          onChange={(date) => {
+                            handleOnChangePicker(date);
+                          }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              {isTimeShow ? (
+                <div className="col-xl-3">
+                  <div className={styles.timesContainer}>
+                    {timeList.map((item) => (
+                      <div className="d-flex">
+                        <button
+                          onClick={() => selectTime(item.value)}
+                          className={
+                            isTimeSelect != item.value
+                              ? `${styles.timeBtn}`
+                              : `${styles.timeClickBtn}`
+                          }
+                        >
+                          {item.label}
+                        </button>
+                        {isTimeSelect == item.value ? (
+                          <button
+                            onClick={() => gotoForm()}
+                            className={styles.nextBtn}
+                          >
+                            NEXT
+                          </button>
+                        ) : null}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+            </>
+          ) : (
+            <div className="col-xl-8">
+              <div className={styles.calenderContainer}>
+                <div className={styles.calenderContainer2}>
+                  <h4>Enter Details</h4>
+                </div>
+                <div className={styles.formContainer}>
+                  <Form
+                    name="validateOnly"
+                    layout="vertical"
+                    autoComplete="off"
+                    initialValues={{
+                      remember: true,
+                    }}
+                    onFinish={onFinish}
+                    onFinishFailed={onFinishFailed}
                   >
-                    {item.value}
-                  </button>
-                  {isTimeSelect == item.value ? (
-                    <button
-                      onClick={() => gotoForm()}
-                      className={styles.nextBtn}
-                    >
-                      NEXT
-                    </button>
-                  ) : null}
+                    <div className="row">
+                      <div className="col-xl-6">
+                        <Form.Item
+                          label="Name"
+                          name="name"
+                          rules={[
+                            {
+                              required: true,
+                            },
+                          ]}
+                        >
+                          <Input name="name" className={styles.formControl} />
+                        </Form.Item>
+                      </div>
+                      <div className="col-xl-6">
+                        <Form.Item
+                          label="Email"
+                          name="email"
+                          rules={[
+                            {
+                              required: true,
+                            },
+                          ]}
+                        >
+                          <Input name="email" className={styles.formControl} />
+                        </Form.Item>
+                      </div>
+                      <div className="col-xl-6">
+                        <Form.Item label="Name of the Company" name="company">
+                          <Input
+                            name="company"
+                            className={styles.formControl}
+                          />
+                        </Form.Item>
+                      </div>
+                      <div className="col-xl-6">
+                        <Form.Item label="Role" name="role">
+                          <Input name="role" className={styles.formControl} />
+                        </Form.Item>
+                      </div>
+                      <div className="col-xl-6">
+                        <Form.Item label="Current Team Size" name="team_size">
+                          <Input
+                            name="team_size"
+                            className={styles.formControl}
+                          />
+                        </Form.Item>
+                      </div>
+                      <div className="col-xl-6">
+                        <Form.Item label="Role" name="role">
+                          <Input name="role" className={styles.formControl} />
+                        </Form.Item>
+                      </div>
+                      <div className="col-xl-12">
+                        <Form.Item label="Message" name="message">
+                          <TextArea
+                            name="message"
+                            className={styles.formControl}
+                            autoSize={{ minRows: 3, maxRows: 5 }}
+                          />
+                        </Form.Item>
+                      </div>
+                    </div>
+
+                    <Form.Item>
+                      <Space>
+                        <Button
+                          className={styles.submitBtn}
+                          type="primary"
+                          htmlType="submit"
+                        >
+                          Submit
+                        </Button>
+                        <Button className={styles.resetBtn} htmlType="reset">
+                          Reset
+                        </Button>
+                      </Space>
+                    </Form.Item>
+                  </Form>
                 </div>
-              ))}
+              </div>
             </div>
-          </div></>:
-          
-          <div className="col-xl-8">
-            <div className={styles.calenderContainer}>
-            <div className={styles.calenderContainer2}>
-                <h4>Enter Details</h4></div>
-               <div  className={styles.formContainer}>
-               <Form
-                name="validateOnly"
-                layout="vertical"
-                autoComplete="off"
-                initialValues={{
-                  remember: true,
-                }}
-                onFinish={onFinish}
-                onFinishFailed={onFinishFailed}
-              >
-                <Form.Item
-                  label="Name"
-                  name="name"
-                  rules={[
-                    {
-                      required: true,
-                    },
-                  ]}
-                >
-                  <Input name="name" className={styles.formControl} />
-                </Form.Item>
-                <Form.Item
-                  label="Email"
-                  name="email"
-                  rules={[
-                    {
-                      required: true,
-                    },
-                  ]}
-                >
-                  <Input name="email" className={styles.formControl}/>
-                </Form.Item>
-                <Form.Item
-                  label="Name of the Company
-"
-                  name="email"
-                  rules={[
-                    {
-                      required: true,
-                    },
-                  ]}
-                >
-                  <Input name="email" className={styles.formControl}/>
-                </Form.Item>
-                <Form.Item
-                  label="Role
-"
-                  name="email"
-                  rules={[
-                    {
-                      required: true,
-                    },
-                  ]}
-                >
-                  <Input name="email" className={styles.formControl}/>
-                </Form.Item>
-                <Form.Item
-                  label="Current Team Size
-"
-                  name="email"
-                  rules={[
-                    {
-                      required: true,
-                    },
-                  ]}
-                >
-                  <Input name="email" className={styles.formControl}/>
-                </Form.Item>
-                <Form.Item>
-                  <Space>
-                    <Button className={styles.submitBtn} type="primary" htmlType="submit">
-                    Schedule Event
-                    </Button>
-                    <Button className={styles.resetBtn} htmlType="reset">Reset</Button>
-                  </Space>
-                </Form.Item>
-              </Form>
-               </div>
-            </div>
-          </div>}
+          )}
         </div>
       </Modal>
+      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
+
     </>
   );
 };

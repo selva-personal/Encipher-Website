@@ -1,0 +1,46 @@
+
+/* toster css */
+.toasterGrid_cust {
+    width: auto;
+    height: auto;
+    position: fixed;
+    right: 17px;
+    top: 43px;
+    border-radius: 1px;
+    padding: 13px 15px 13px 57px;
+    text-align: left;
+    font-size: 14px;
+    min-width: 200px;
+    z-index: 9999;
+    border-left: 5px solid #fff;
+    -webkit-box-shadow: 13px 10px 45px -13px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 13px 10px 45px -13px rgba(0, 0, 0, 0.75);
+    box-shadow: 13px 10px 45px -13px rgba(0, 0, 0, 0.75);
+  }
+  
+  .toasterGrid_cust h5 {
+    margin-bottom: 5px;
+    color: #464646;
+    font-size: 20px;
+  }
+  
+  .toasterGrid_cust p {
+    margin-bottom: 2px;
+    color: #656565;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+  
+  .warnToaster_red {
+    background: #ffffff url(../../public/assets/toaster/red.svg) no-repeat;
+    background-position: 16px;
+    background-size: 30px;
+    border-left: 5px solid #ffa34f;
+  }
+  
+  .sucToaster_Gre {
+    background: #ffffff url(../../public/assets/toaster/green.svg) no-repeat;
+    background-position: 16px;
+    background-size: 30px;
+    border-left: 5px solid #86f075;
+  }

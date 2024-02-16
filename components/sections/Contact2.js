@@ -1,6 +1,41 @@
+"use client";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { sendMessagePost } from "../../app/ApiService/page";
+import  Toaster  from "../../components/toaster/page";
 
 export default function Contact2() {
+
+  const [inputValue, setInputValue] = useState({
+    first_name:"",
+    last_name:"",
+    email:"",
+    phone_number:"",
+    message:""
+  });
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+
+
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+  };
+
+  const formSubmit=async()=>{
+    console.log(inputValue)
+    setToasterOpen(true)
+    // var result  = await sendMessagePost(inputValue);
+  }
+
+  useEffect(() => {
+
+  }, []);
+
+
+
   return (
     <>
       <div className="contact2-section-area section-padding5">
@@ -46,22 +81,22 @@ export default function Contact2() {
                       <div className="row">
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="text" placeholder="First Name" />
+                            <input type="text" placeholder="First Name"  id="first_name" name="first_name"  onChange={handleChange}/>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="text" placeholder="Last Name" />
+                            <input type="text" placeholder="Last Name" id="last_name" name="last_name"  onChange={handleChange} />
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="number" placeholder=" Phone Number" />
+                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number"  onChange={handleChange} />
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="email" placeholder="Email Address" />
+                            <input type="email" placeholder="Email Address" id="email" name="email"  onChange={handleChange} />
                           </div>
                         </div>
                         {/* <div className="col-lg-12">
@@ -89,7 +124,10 @@ export default function Contact2() {
                             <textarea
                               cols={30}
                               rows={10}
+                              id="message"
+                              name="message"
                               placeholder="Message"
+                              onChange={handleChange}
                             />
                           </div>
                         </div>
@@ -99,16 +137,14 @@ export default function Contact2() {
                             data-aos="fade-left"
                             data-aos-duration={1200}
                           >
-                            <Link
-                       
-                              href="/contact1"
-                              className="theme-btn5 font-outfit font-16  weight-700 "
+                            <button   onClick={() => formSubmit()}                       
+                              className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                             >
                               Submit {" "}
                               <span>
                                 <i className="fa-solid fa-arrow-right-long" />
                               </span>
-                            </Link>
+                            </button>
                           </div>
                         </div>
                       </div>
@@ -202,6 +238,7 @@ export default function Contact2() {
           alt=""
         />
       </div>
+      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
     </>
   );
 }

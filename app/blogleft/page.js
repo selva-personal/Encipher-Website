@@ -37,7 +37,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/asian-microbiologists-wrapped-up-discussion.jpg" alt="" style={{height:"390px", borderRadius:"5px"}}/>
+                    <img src="/assets/images/sectionImage1/info1.png" alt="" style={{height:"390px", borderRadius:"5px"}}/>
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -68,7 +68,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/colleagues-working-together-using-laptop-documents-talking.jpg" alt="" style={{height:"390px", borderRadius:"5px"}} />
+                    <img src="/assets/images/sectionImage1/info2.png" alt="" style={{height:"390px", borderRadius:"5px"}} />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -99,7 +99,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/consulting-with-lawyer.jpg" alt=""  style={{height:"390px", borderRadius:"5px"}}/>
+                    <img src="/assets/images/sectionImage1/info3.png" alt=""  style={{height:"390px", borderRadius:"5px"}}/>
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -130,7 +130,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/hands-unrecognizable-female-doctor-writing-form-typing-laptop-keyboard.jpg" alt="" style={{height:"390px", borderRadius:"5px"}} />
+                    <img src="/assets/images/sectionImage1/info4.png" alt="" style={{height:"390px", borderRadius:"5px"}} />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -161,7 +161,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/healthcare-worker-sitting-medical-examination-room-talking-phone-with-someone.jpg" alt="" style={{height:"390px", borderRadius:"5px"}} />
+                    <img src="/assets/images/sectionImage1/info5.png" alt="" style={{height:"390px", borderRadius:"5px"}} />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -192,7 +192,7 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/scientist-using-digital-tablet-working-modern-medical-research-laboratory-analyzing-dna-informa.jpg" alt="" style={{height:"390px", borderRadius:"5px"}}/>
+                    <img src="/assets/images/sectionImage1/info6.png" alt="" style={{height:"390px", borderRadius:"5px"}}/>
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">

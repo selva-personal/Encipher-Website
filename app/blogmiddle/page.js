@@ -14,7 +14,7 @@ export default function Home() {
                 <div className="col-lg-10">
                   <div className="blogleftinner3-area p-0">
                     <img
-                      src="/assets/images/sectionImage1/concentrated-doctor-using-medical-application.png"
+                      src="/assets/images/sectionImage1/casestudy.png"
                       alt=""
                       className="w-100 innerimg"
                     />

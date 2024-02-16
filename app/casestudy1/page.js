@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Layout from "@/components/layout/Layout";
+import Cta3 from "@/components/sections/Cta3";
 
 export default function Home() {
   const [isActive, setIsActive] = useState({
@@ -33,18 +34,28 @@ export default function Home() {
             <div className="row align-items-center">
               <div
                 className="col-lg-6"
+
                 data-aos="fade-right"
                 data-aos-duration={800}
               >
                 <div className="client3-section-textarea">
                   {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">How
-                                    it works</span>
-                                <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">Our works
-                                    process.</h1>
-                                <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">Provide professional advice
-                                    and guidance on legal matters, helping clients understand their rights, obligations.</p> */}
+                                    it works</span> */}
+                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                    {" "}
+                    Integrated Digital Health Data Acquisition
+                  </h1>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                    Acquire essential data swiftly with adaptable EHR data
+                    services, tailored to your organization and healthcare
+                    partners' needs for seamless collaboration and efficient
+                    operations
+                  </p>
                   <div className="accordian-area">
-                    <div className="accordion accordian4 " id="accordionExample">
+                    <div
+                      className="accordion accordian4 "
+                      id="accordionExample"
+                    >
                       <div
                         className="accordion-item "
                         data-aos="fade-right"
@@ -52,7 +63,6 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header "
-                         
                           onClick={() => handleClick(1)}
                         >
                           <button
@@ -66,9 +76,8 @@ export default function Home() {
                             data-bs-target="#collapseOne"
                             aria-expanded="true"
                             aria-controls="collapseOne"
-                           
                           >
-                            Data Integration & Aggregation 
+                            Data Integration & Aggregation
                           </button>
                         </h2>
                         <div
@@ -824,10 +833,12 @@ export default function Home() {
                     How it works
                   </span> */}
                   <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                  Interoperability
+                    Interoperability
                   </h1>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
-                  Obtaining timely access to healthcare data and insights has remained a persistent challenge for both payers and providers.
+                    Obtaining timely access to healthcare data and insights has
+                    remained a persistent challenge for both payers and
+                    providers.
                   </p>
                   <div className="accordian-area">
                     <div className="accordion accordian4" id="accordionExample">
@@ -866,7 +877,12 @@ export default function Home() {
                         >
                           <div className="accordion-body">
                             <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                            Encipher Data Factory is a healthcare data interoperability platform that effectively and securely acquires both structured and unstructured patient data. Additionally, this platform provides Encipher indicator at the point of care, streamlining provider workflows.
+                              Encipher Data Factory is a healthcare data
+                              interoperability platform that effectively and
+                              securely acquires both structured and unstructured
+                              patient data. Additionally, this platform provides
+                              Encipher indicator at the point of care,
+                              streamlining provider workflows.
                             </p>
                           </div>
                         </div>
@@ -906,7 +922,12 @@ export default function Home() {
                         >
                           <div className="accordion-body">
                             <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                            Encipher Plotting zone is a health data management solution that empowers healthcare organizations to centralize their charts and leverage Encipher's advanced analytics. This facilitates streamlined processes and generates actionable insights within value-based care programs.
+                              Encipher Plotting zone is a health data management
+                              solution that empowers healthcare organizations to
+                              centralize their charts and leverage Encipher's
+                              advanced analytics. This facilitates streamlined
+                              processes and generates actionable insights within
+                              value-based care programs.
                             </p>
                           </div>
                         </div>
@@ -1004,6 +1025,7 @@ export default function Home() {
         </div>
 
         <div>
+          <Cta3/>
           {/* <div className="casestudy-section-area section-padding5">
                         <div className="container">
                             <div className="row">

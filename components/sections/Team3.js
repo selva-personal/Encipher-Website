@@ -110,7 +110,7 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/team-details"
+                      href="/teamtwo"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Prem Kumar
@@ -171,7 +171,7 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/team-details"
+                      href="/teamthree"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Mike Lazar

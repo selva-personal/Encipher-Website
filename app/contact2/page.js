@@ -134,9 +134,9 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                Flat No:4, Vallalar Street,
+                                Flat No: 4, Vallalar Street,
                                 Pallikaranai,Chennai,
-                                <br /> Tamil Nadu- 600100
+                                <br />Tamil Nadu- 600100
                               </p>
                             </div>
                           </div>

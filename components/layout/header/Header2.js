@@ -28,19 +28,21 @@ export default function Header2({
             <div className="row">
               <div className="col-12">
                 <div className="header-elements">
-                  <div className="site-logo main-menu-ex homepage5 mainmenuex">
+                  <div className="site-logo main-menu-ex homepage5 mainmenuex" style={{width:"32%"}}>
                     
                   <ul>
                     <li>
                     <Link href="/index2">
+                      <div style={{width:"45%"}}>
                       <img
-                      width={140}
-                      height={55}
-                        style={{marginTop : "5px"
-  ,                      marginBottom: "0px"}}
-                        src="/assets/images/icons1/Untitled design 5.png"
+                      // width={140}
+                      // height={55}
+  //                       style={{marginTop : "5px"
+  // ,                      marginBottom: "0px"}}
+                        src="/assets/images/icons1/Untitleddesign5.png"
                         alt=""
                       />
+                      </div>
                     </Link>
                     </li>
                     <li>
@@ -51,15 +53,16 @@ export default function Header2({
                   </ul>
                   </div>
                   <div className="main-menu-ex homepage5 mainmenuex">
-                    <ul>
+                    <ul style={{marginLeft:"-202px"}}>
                       <li className="mega-dropdawn font-outfit font-18 weight-500 color-1" >
                         <Link
-                          href="#"
+                          href="/index2"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
-                          Home <i className="fa-solid fa-angle-down" />
+                          Home 
+                          {/* <i className="fa-solid fa-angle-down" /> */}
                         </Link>
-                        <ul className="mega-dropdawn-ul backgroundnone">
+                        {/* <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">
                             <div className="row">
                               <div className="col-lg-3">
@@ -552,7 +555,7 @@ export default function Header2({
                               </div>
                             </div>
                           </div>
-                        </ul>
+                        </ul> */}
                       </li>
                       <li>
                         <Link

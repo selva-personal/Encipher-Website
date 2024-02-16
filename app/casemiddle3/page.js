@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <>
       <Layout headerStyle={2}
-        footerStyle={2} breadcrumbTitle="MEAT validation">
+        footerStyle={2} breadcrumbTitle="MEAT Criteria">
         <div>
           <div className="serviceleft-section-area section-padding5">
             <div className="container">

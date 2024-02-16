@@ -143,7 +143,7 @@ export default function Home() {
                 <div className="col-lg-6">
                   <div className="missionimg">
                     <img
-                      src="/assets/images/sectionimg/missionimg1.png"
+                      src="/assets/images/icons1/visionpage1.png"
                       alt=""
                       className="missionimg2"
                     />

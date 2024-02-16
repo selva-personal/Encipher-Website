@@ -1,4 +1,5 @@
 import Layout from "@/components/layout/Layout";
+import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
 import Link from "next/link";
 export default function Home() {
@@ -426,7 +427,7 @@ export default function Home() {
             >
               <div className="contact2-header text-center margin-b60">
                 <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Contuct Us
+                  Contuct Us 
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                   Get in touch with us today 
@@ -540,13 +541,13 @@ export default function Home() {
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
                                 1007 N Orange St. 4th Floor Ste. 1382
                                 Wilmington,
-                                <br /> New Castle, DE - 19801
+                                <br /> New Castle, DE- 19801
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                Flat No:4, Vallalar Street,
+                                Flat No: 4, Vallalar Street,
                                 Pallikaranai,Chennai,
-                                <br /> Tamil Nadu-600100
+                                <br /> Tamil Nadu- 600100
                               </p>
                             </div>
                     </div>
@@ -658,6 +659,7 @@ export default function Home() {
               className="elementors73"
             />
           </div> */}
+          <Cta3/>
         </div>
       </Layout>
     </>

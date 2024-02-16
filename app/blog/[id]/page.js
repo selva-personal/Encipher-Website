@@ -5,6 +5,7 @@ import data from "@/util/blog.json";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
+import Cta3 from "@/components/sections/Cta3";
 
 export default function BlogDetails() {
   let Router = useParams();
@@ -37,10 +38,10 @@ export default function BlogDetails() {
                       />
                       <div className="afteralex-area">
                         <div className="alex">
-                          <img
+                          {/* <img
                             src="/assets/images/sectionimg/alex1.png"
                             alt=""
-                          />
+                          /> */}
                           <Link href="#" className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29">
                               {blogPost.author}
@@ -60,7 +61,7 @@ export default function BlogDetails() {
                           <img src="/assets/images/icons/tag1.png" alt="" />
                           <Link href="#" className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29">
-                              Business Evaluation
+                              Healthcare
                             </p>
                           </Link>
                         </div>
@@ -242,40 +243,86 @@ export default function BlogDetails() {
                                             </div> */}
                       {/* <div className="border30 borderpadding" /> */}
                       <div className="postsocial-area">
-                        <div className="posttags">
-                          <ul>
-                            <li>
-                              <p className="font-ks fon-16 lineh-16 weight-600 color-29">
+                        <div  style={{display:"flex", width:"100%"}}>
+                          <div    style={{width:"10%"}}>   <p className="font-ks fon-16 lineh-16 weight-600 color-29"
+                          
+                              >
+
+                                Post Tags:
+                              </p></div>
+                      
+                       <div style={{width:"90%", display:"flex"}}>
+                           
+                            {/* <li>
+                              <p className="font-ks fon-16 lineh-16 weight-600 color-29"
+                              // style={{}}
+                              >
+
                                 Post Tags:
                               </p>
-                            </li>
-                            <li>
-                              <Link
-                                href="#"
-                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                            </li> */}
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29 "
+                                style={{marginRight:"10px", marginLeft:"-30px"}}
                               >
-                                Consulting
-                              </Link>
-                            </li>
-                            <li>
-                              <Link
-                                href="#"
+                                {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;
+                                {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;
+                                {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;
+                                {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;
+                                {blogPost.tag5}&nbsp;&nbsp;&nbsp;&nbsp;
+                                {blogPost.tag6}&nbsp;&nbsp;&nbsp;&nbsp;
+                                {blogPost.tag7}&nbsp;&nbsp;&nbsp;&nbsp;
+                              </span>
+                           
+                              {/* <span
                                 className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
                               >
-                                Business
-                              </Link>
-                            </li>
-                            <li>
-                              <Link
-                                href="#"
+                                 
+                              </span>
+                          
+                         
+                              <span
                                 className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
                               >
-                                Finance
-                              </Link>
-                            </li>
-                          </ul>
+                                  {blogPost.tag3}
+                              </span>
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                 {blogPost.tag4}
+                              </span>
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                 {blogPost.tag5}
+                              </span>
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                   {blogPost.tag6}
+                              </span>
+                         
+                           
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                  {blogPost.tag7}
+                              </span>
+                        
+                          */}
+                          </div>
                         </div>
-                        <div className="share-area">
+                        {/* <div className="share-area">
                           <ul>
                             <li>
                               <p className="font-ks fon-16 lineh-16 weight-600 color-29">
@@ -298,7 +345,7 @@ export default function BlogDetails() {
                               </Link>
                             </li>
                           </ul>
-                        </div>
+                        </div> */}
                       </div>
                       <div className="boredr30 borderpadding1" />
                       <h1 className="font-24 weight-600 color-29 font-lora ">
@@ -534,6 +581,7 @@ export default function BlogDetails() {
                                 </div>
                             </div>
                         </div> */}
+                        <Cta3/>
             {/*===== BLOGLEFT BLOG END=======*/}
             {/*===== CTA STARST=======*/}
             {/* <div className="cta5-section-area section-padding4">

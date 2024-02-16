@@ -371,7 +371,7 @@ export default function Home() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/sectionimg/client2.png"
+                    src="/assets/images/sectionImage1/biotechnology-specialist-laboratory-conducting-experiments 2.png"
                     alt=""
                     data-aos="zoom-in"
                     data-aos-duration={1200}
@@ -787,7 +787,7 @@ export default function Home() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/sectionimg/client2.png"
+                    src="/assets/images/sectionImage1/colleagues-working-together-using-laptop-documents-talking.jpg"
                     alt=""
                     data-aos="zoom-in"
                     data-aos-duration={1200}
@@ -807,7 +807,7 @@ export default function Home() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/sectionimg/client2.png"
+                    src="/assets/images/sectionImage1/consulting-with-lawyer.jpg"
                     alt=""
                     data-aos="zoom-in"
                     data-aos-duration={1200}

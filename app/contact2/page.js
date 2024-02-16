@@ -130,13 +130,13 @@ export default function Home() {
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
                                 1007 N Orange St. 4th Floor Ste. 1382
                                 Wilmington,
-                                <br /> New Castle, DE - 19801
+                                <br /> New Castle, DE- 19801
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
                                 Flat No:4, Vallalar Street,
                                 Pallikaranai,Chennai,
-                                <br /> Tamil Nadu-600100
+                                <br /> Tamil Nadu- 600100
                               </p>
                             </div>
                           </div>
@@ -189,21 +189,21 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="row">
+              {/* <div className="row">
                 <div className="col-lg-12 margin-t60">
                   <div className="map-section-area">
                     <div className="mapouter">
                       <div className="gmap_canvas">
                         <iframe
                           className="gmap_iframe"
-                          // src="https://maps.google.com/maps?width=1598&amp;height=673&amp;hl=en&amp;q=University of Oxford&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
-                          src="https://www.google.com/maps/d/edit?mid=14T-5vDmqkucGzVp_IwL2-tzai3eRR6Y&usp=sharing"
+                           src="https://maps.google.com/maps?width=1598&amp;height=673&amp;hl=en&amp;q=University of Oxford&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+                         
                         ></iframe>
                       </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
           {/*===== CONTACT  END=======*/}

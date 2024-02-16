@@ -34,10 +34,10 @@ export default function Header2({
                     <li>
                     <Link href="/index2">
                       <img
-                      width={180}
-                      height={90}
-  //                       style={{marginTop : "0px"
-  // ,                      marginBottom: "0px", margin:"20px"}}
+                      width={140}
+                      height={55}
+                        style={{marginTop : "5px"
+  ,                      marginBottom: "0px"}}
                         src="/assets/images/icons1/Untitled design 5.png"
                         alt=""
                       />

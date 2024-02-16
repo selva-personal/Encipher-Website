@@ -1,6 +1,7 @@
 import VideoPopup from "@/components/elements/VideoPopup";
 import Layout from "@/components/layout/Layout";
 import Casestudy1 from "@/components/sections/Casestudy1";
+import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 export default function Home() {
   return (
@@ -227,6 +228,7 @@ export default function Home() {
             className="elementor-11"
           />
         </div>
+        <Cta3/>
 
         {/* <div className="blogleft-section-area section-padding5">
           <div className="container">

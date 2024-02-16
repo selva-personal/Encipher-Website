@@ -38,7 +38,7 @@ export default function Team3() {
                   <div className="team11-social-links">
                     <ul>
                      
-                      <li>
+                      {/* <li>
                         <Link href="#">
                           <i className="fa-brands fa-linkedin" />
                         </Link>
@@ -47,17 +47,17 @@ export default function Team3() {
                         <Link href="#">
                           <i className="fa-brands fa-instagram" />
                         </Link>
-                      </li>
+                      </li> */}
                       <li>
                         <Link href="#">
-                          <i className="fa-brands fa-facebook-f" />
+                          <i className="fa-brands fa-linkedin" />
                         </Link>
                       </li>
-                       <li>
+                       {/* <li>
                         <Link href="#">
                           <i className="fa-brands fa-x-twitter" />
                         </Link>
-                      </li>
+                      </li> */}
                     </ul>
                   </div>
                 </div>
@@ -101,22 +101,7 @@ export default function Team3() {
                     <ul>
                       <li>
                         <Link href="#">
-                          <i className="fa-brands fa-x-twitter" />
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="#">
                           <i className="fa-brands fa-linkedin" />
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-instagram" />
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-facebook-f" />
                         </Link>
                       </li>
                     </ul>
@@ -160,17 +145,17 @@ export default function Team3() {
                   </div>
                   <div className="team11-social-links">
                     <ul>
-                      <li>
+                      {/* <li>
                         <Link href="#">
                           <i className="fa-brands fa-x-twitter" />
                         </Link>
-                      </li>
+                      </li> */}
                       <li>
                         <Link href="#">
                           <i className="fa-brands fa-linkedin" />
                         </Link>
                       </li>
-                      <li>
+                      {/* <li>
                         <Link href="#">
                           <i className="fa-brands fa-instagram" />
                         </Link>
@@ -179,7 +164,7 @@ export default function Team3() {
                         <Link href="#">
                           <i className="fa-brands fa-facebook-f" />
                         </Link>
-                      </li>
+                      </li> */}
                     </ul>
                   </div>
                 </div>

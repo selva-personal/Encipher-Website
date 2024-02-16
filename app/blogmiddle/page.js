@@ -14,7 +14,7 @@ export default function Home() {
                 <div className="col-lg-10">
                   <div className="blogleftinner3-area p-0">
                     <img
-                      src="/assets/images/icons1/EncipherHealth Overview 1_page-0007.png"
+                      src="/assets/images/sectionImage1/concentrated-doctor-using-medical-application.png"
                       alt=""
                       className="w-100 innerimg"
                     />

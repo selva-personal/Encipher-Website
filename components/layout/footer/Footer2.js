@@ -12,8 +12,8 @@ export default function Footer2() {
                   <div className="col-lg-4 col-md-6">
                     <div className="footer-logo2">
                       <img
-                      width={150}
-                      height={50}
+                      width={140}
+                      height={55}
 
                         src="/assets/images/icons1/Untitled design 5.png"
                         alt=""
@@ -197,11 +197,13 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
+                              style={{marginTop:"-65px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
                               <div
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                                style={{marginLeft:"18px"}}
                               >
                                 1007 N Orange St. 4th Floor Ste. 1382
                                 <br /> Wilmington, New Castle, DE - 19801
@@ -211,11 +213,13 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
+                               style={{marginTop:"-65px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
                               <div
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                                style={{marginLeft:"18px"}}
                               >
                                 Flat No:4, Vallalar Street Pallikaranai, chennai{" "}
                                 <br /> Tamil Nadu - 600100

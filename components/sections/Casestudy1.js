@@ -49,7 +49,7 @@ export default function Casestudy1() {
                       of this process.
                     </p>
                     <Link
-                      href="/casemiddle"
+                      href="/blog/1"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -82,7 +82,7 @@ export default function Casestudy1() {
                       classification.
                     </p>
                     <Link
-                      href="/casemiddle"
+                      href="/blog2"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -115,7 +115,7 @@ export default function Casestudy1() {
                       health index.
                     </p>
                     <Link
-                      href="/casemiddle"
+                      href="/blog/3"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}

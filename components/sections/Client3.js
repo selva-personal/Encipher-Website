@@ -21,7 +21,7 @@ export default function Client3() {
                     Solutions
                   </span>
                 </h1>
-                <p className="font-nunito font-16 lineh-26 color-26 weight-500 margin-b">
+                <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                   AI-driven coding enhances documentation accuracy, while
                   predictive analytics support proactive interventions and
                   personalized care management strategies. These practices not
@@ -34,7 +34,7 @@ export default function Client3() {
                   we'll provide educational resources and <br /> workshops to
                   help you enhance your financial knowledge. */}
                 </p>
-                <p className="font-nunito font-16 lineh-26 color-26 weight-500">
+                <p className="font-outfit font-16 lineh-26 color-26 weight-500">
                   By employing algorithms and analytics, healthcare providers
                   can efficiently identify patients at risk for chronic
                   conditions or high-risk medical issues. 
@@ -45,7 +45,7 @@ export default function Client3() {
                 </p>
                 <Link
                   href="/casestudy1"
-                  className="font-16 lineh-16 font-nunit weight-700 color unlock-btn margin-t32"
+                  className="font-16 lineh-16 font-outfit weight-700 color unlock-btn margin-t32"
                 >
                   Discover Our Solutions
                 </Link>
@@ -63,11 +63,11 @@ export default function Client3() {
                   </div>
                   <div className="service3-auhtor3">
                     <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                      <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                         Data Integration & Aggregation
                       </h1>
                     </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
+                    <p className="font-16 font-outfit lineh-26 color-26">
                       Integrate data from multiple sources, such as Electronic
                       Health Records (EHRs), claims data,lab results and other
                       relevant healthcare systems.
@@ -86,11 +86,11 @@ export default function Client3() {
                   </div>
                   <div className="service3-auhtor3">
                     <Link href="/servicemiddle" className="color-ni">
-                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                      <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                         Risk Identification & Stratification
                       </h1>
                     </Link>
-                    <p className="font-16 font-nunito lineh-26 color-26">
+                    <p className="font-16 font-outfit lineh-26 color-26">
                       Utilize algorithms and analytics to identify patients with
                       potential chronic conditions or high-risk medical
                       conditions.

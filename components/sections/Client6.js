@@ -11,17 +11,17 @@ export default function Client6() {
                 {/* <span className="font-16 lineh-16 weight-600 color-h10 about10span d-inline-block margin-b20">
                   How It Works
                 </span> */}
-                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-outfit margin-b24s margin-b20">
+                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-outfit margin-b24s margin-b20" style={{marginLeft:"-77px"}}>
                   M.E.A.T. Validation
                 </h1>
                 {" "}
-                <p className="margin-b20 font-outfit font-18 " >
+                <p className="margin-b20 font-outfit font-18 " style={{textAlign:"justify"}} >
                   Encipherhealth performs a retrospective examination of
                   clinical notes, diagnostic imagery, and specialist reports
                   associated with every patient interaction.
                 </p>
                 {""}
-                <p className="font-outfit font-18">
+                <p className="font-outfit font-18" style={{textAlign:"justify"}}>
                   Encipherhealth validates the M.E.A.T. criteria and detects
                   Clinical Documentation Improvement (CDI) prospects in
                   accordance with CMS guidelines. This entire procedure is

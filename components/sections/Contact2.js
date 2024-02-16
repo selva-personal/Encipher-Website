@@ -138,7 +138,7 @@ export default function Contact2() {
                         </p>
                         <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">India Address</p>
                         <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                        Flat No:4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu- 600100
+                        Flat No: 4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu- 600100
                          
                         </p>
                       </div>

@@ -69,8 +69,8 @@ export default function Service2() {
               <div className="service-after-before">
                 <div className="service2-icon">
                   <img
-                    width={40}
-                    src="/assets/images/icons1/sedatecell.png"
+                    width={60}
+                    src="/assets/images/icons1/Sedate AIlogoF.png"
                     alt=""
                   />
                 </div>

@@ -1,6 +1,7 @@
 
 import BlogPost from "@/components/blog/BlogPost"
 import Layout from "@/components/layout/Layout"
+import Cta3 from "@/components/sections/Cta3"
 import Link from "next/link"
 export default function Home() {
 
@@ -18,7 +19,7 @@ export default function Home() {
                     </div>
                     {/*===== BLOG 3 END=======*/}
                     {/*===== CTA STARST=======*/}
-                    <div className="cta5-section-area section-padding4">
+                    {/* <div className="cta5-section-area section-padding4">
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
@@ -43,8 +44,10 @@ export default function Home() {
                             </div>
                         </div>
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div>
+                    </div> */}
+                     <Cta3/>
                 </div>
+               
 
             </Layout>
         </>

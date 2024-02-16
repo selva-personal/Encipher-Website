@@ -13445,7 +13445,7 @@ img.elementors81 {
 }
 
 .team11-parent-boxarea:hover .team11-social-links {
-  height: 300px;
+  height: 110px !important;
   transition: all .4s ease-in-out;
   visibility: visible;
   opacity: 1;

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { sendMessagePost } from "../../app/ApiService/page";
+import { sendMessagePost } from "../../app/ApiService/apiservice";
 import  Toaster  from "../../components/toaster/page";
 
 export default function Contact2() {

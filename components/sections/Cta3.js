@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { subscribePost } from "../../app/ApiService/page";
+import { subscribePost } from "../../app/ApiService/apiservice";
 
 export default function Cta3() {
 

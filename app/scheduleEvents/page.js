@@ -7,7 +7,7 @@ import moment from "moment";
 import { ArrowLeftOutlined } from "@ant-design/icons";
 import styles from "./style.module.css";
 import "react-datepicker/dist/react-datepicker.css";
-import { eventSchedulePost } from "../ApiService/page";
+import { eventSchedulePost } from "../ApiService/apiservice";
 import  Toaster  from "../../components/toaster/page";
 
 

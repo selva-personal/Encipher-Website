@@ -1,8 +1,37 @@
 "use client";
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { sendMessagePost } from "../../app/ApiService/apiservice";
+import Toaster from "../../components/toaster/page";
 export default function Home() {
+  const [inputValue, setInputValue] = useState({
+    first_name: "",
+    last_name: "",
+    email: "",
+    phone_number: "",
+    message: "",
+  });
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState(
+    "Send message Sucessfully"
+  );
+
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+  };
+
+  const formSubmit = async () => {
+    console.log(inputValue);
+    setToasterOpen(true);
+    var result = await sendMessagePost(inputValue);
+  };
+
+  useEffect(() => {}, []);
+
   const [isActive, setIsActive] = useState({
     status: false,
     key: "",
@@ -46,12 +75,24 @@ export default function Home() {
                             <div className="row">
                               <div className="col-lg-6">
                                 <div className="first-input">
-                                  <input type="text" placeholder="First Name" />
+                                  <input
+                                    type="text"
+                                    placeholder="First Name"
+                                    id="first_name"
+                                    name="first_name"
+                                    onChange={handleChange}
+                                  />
                                 </div>
                               </div>
                               <div className="col-lg-6">
                                 <div className="first-input">
-                                  <input type="text" placeholder="Last Name" />
+                                  <input
+                                    type="text"
+                                    placeholder="Last Name"
+                                    id="last_name"
+                                    name="last_name"
+                                    onChange={handleChange}
+                                  />
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -59,6 +100,9 @@ export default function Home() {
                                   <input
                                     type="number"
                                     placeholder=" Phone Number"
+                                    id="phone_number"
+                                    name="phone_number"
+                                    onChange={handleChange}
                                   />
                                 </div>
                               </div>
@@ -67,43 +111,53 @@ export default function Home() {
                                   <input
                                     type="email"
                                     placeholder="Email Address"
+                                    id="email"
+                                    name="email"
+                                    onChange={handleChange}
                                   />
                                 </div>
                               </div>
                               {/* <div className="col-lg-12">
-                                                                <div className="first-input">
-                                                                    <div className="first-name-input">
-                                                                        <select name="country" id="country" className="country-area nice-select6">
-                                                                            <option value="1" data-display="Service Type">
-                                                                                Service Type
-                                                                            </option>
-                                                                            <option value="">Belgium</option>
-                                                                            <option value="">Brezil</option>
-                                                                            <option value="">Argentina</option>
-                                                                            <option value="">Bangladesh</option>
-                                                                            <option value="">Germany</option>
-                                                                        </select>
-                                                                    </div>
-                                                                </div>
-                                                            </div> */}
+                          <div className="first-input">
+                            <div className="first-name-input">
+                              <select
+                                name="country"
+                                id="country"
+                                className="country-area nice-select6"
+                              >
+                                <option value={1} data-display="Service Type">
+                                  Service Type
+                                </option>
+                                <option value>Belgium</option>
+                                <option value>Brezil</option>
+                                <option value>Argentina</option>
+                                <option value>Bangladesh</option>
+                                <option value>Germany</option>
+                              </select>
+                            </div>
+                          </div>
+                        </div> */}
                               <div className="col-lg-12">
                                 <div className="textarea">
                                   <textarea
-                                    cols="30"
-                                    rows="10"
+                                    cols={30}
+                                    rows={10}
+                                    id="message"
+                                    name="message"
                                     placeholder="Message"
-                                  ></textarea>
+                                    onChange={handleChange}
+                                  />
                                 </div>
                               </div>
                               <div className="col-lg-12">
-                                <div className="contact5-btn5 text-left">
+                                <div className="contact5-btn5 margin-t32 text-left">
                                   <button
-                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
-                                    type="submit"
+                                    onClick={() => formSubmit()}
+                                    className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                                   >
                                     Submit{" "}
                                     <span>
-                                      <i className="fa-solid fa-arrow-right-long"></i>
+                                      <i className="fa-solid fa-arrow-right-long" />
                                     </span>
                                   </button>
                                 </div>
@@ -136,7 +190,8 @@ export default function Home() {
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
                                 Flat No: 4, Vallalar Street,
                                 Pallikaranai,Chennai,
-                                <br />Tamil Nadu- 600100
+                                <br />
+                                Tamil Nadu- 600100
                               </p>
                             </div>
                           </div>

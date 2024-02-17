@@ -1215,6 +1215,9 @@ input,.ant-form-item-label,.ant-form-item-explain-error,.formControl,.ant-input,
 .react-datepicker__day-name,.react-datepicker__day,.ant-btn,.input{
     font-family:var(--outfit-font-family) !important;
 }
+button.ant-btn {
+    border-radius: 30px;
+}
 
 .submitBtn{
     border-radius: 4px;

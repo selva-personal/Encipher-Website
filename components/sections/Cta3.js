@@ -2,12 +2,17 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { subscribePost } from "../../app/ApiService/apiservice";
+import Toaster from "../toaster/page";
 
 export default function Cta3() {
 
   const [inputValue, setInputValue] = useState({
     email:"",
   });
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState("Subscribed Sucessfully");
+  const [btnTitle, setBtnTitle] = useState("Subscribe");
 
   const handleChange = async (e) => {
     const key = e.target.name;
@@ -16,11 +21,24 @@ export default function Cta3() {
   };
 
   const formSubmit = async(event) =>{
-    console.log(event)
-    console.log(inputValue)
+    setBtnTitle("Loading...")
     const form = event.currentTarget;
     event.preventDefault();
     var result  = await subscribePost(inputValue);
+    if(result?.status == 200){
+      setInputValue({
+        email:"",
+      });
+      setBtnTitle("Subscribe")
+      setToasterOpen(true)
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Subscribed Sucessfully");
+    }else{
+      setBtnTitle("Subscribe")
+      setToasterOpen(true)
+      setToasterCondition("FAILURE");
+      setToasterMessage("Subscribed Failed");
+    }
   }
 
   return (
@@ -51,14 +69,14 @@ export default function Cta3() {
               <div className="cta2-from-area">
                 <form onSubmit={formSubmit}>
                   <div className="input1-area">
-                    <input type="email" placeholder="Email Address" id="email" name="email"  onChange={handleChange} />
+                    <input type="email" placeholder="Email Address" value={inputValue.email} id="email" name="email"  onChange={handleChange} />
                   </div>
                   <div className="theme5-btn">
-                    <button
+                    <button 
                       className="font-16 weight-700 lineh-16 color font-outfit"
                     >
-                      Subscribe
-                      <span>
+                      {btnTitle}
+                      <span className="ml-10">
                         <i className="fa-solid fa-arrow-right-long" />
                       </span>
                     </button>
@@ -74,6 +92,8 @@ export default function Cta3() {
           className="elementor-13"
         />
       </div>
+      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
+
     </>
   );
 }

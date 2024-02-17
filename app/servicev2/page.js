@@ -1,8 +1,66 @@
+
+"use client";
+import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
 import Link from "next/link";
+import { sendMessagePost } from "../../app/ApiService/apiservice";
+import  Toaster  from "../../components/toaster/page";
 export default function Home() {
+
+
+  const [inputValue, setInputValue] = useState({
+    first_name:"",
+    last_name:"",
+    email:"",
+    phone_number:"",
+    message:""
+  });
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+  const [btnTitle, setBtnTitle] = useState("Submit");
+
+
+
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+  };
+
+  const formSubmit=async()=>{
+    if(inputValue.email !="" ){
+    setBtnTitle("Loading...")
+    var result  = await sendMessagePost(inputValue);
+    if(result?.status == 200){
+      setInputValue({
+        first_name:"",
+        last_name:"",
+        email:"",
+        phone_number:"",
+        message:""
+      });
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Send Message Sucessfully");
+    }else{
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("FAILURE");
+      setToasterMessage("Send Message Failed");
+    }
+  }
+  }
+
+  useEffect(() => {
+
+  }, []);
+
+
+  
   return (
     <>
       <Layout
@@ -445,7 +503,7 @@ export default function Home() {
                 <div className="col-lg-6">
                   <div className="contact2-maincontact">
                     <h1 className="font-24 font-outfit lineh-24 color-17 weight-600 margin-b">
-                      Send Us A Message
+                      Send Us A Message 
                     </h1>
                     <p className="font-16 font-outfit lineh-26 weight-400 color-15 margin-b24">
                       Our response time is within 30 minutes during business
@@ -455,22 +513,22 @@ export default function Home() {
                       <div className="row">
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="text" placeholder="First Name" />
+                            <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="text" placeholder="Last Name" />
+                            <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="number" placeholder=" Phone Number" />
+                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="email" placeholder="Email Address" />
+                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
                           </div>
                         </div>
                         {/* <div className="col-lg-12">
@@ -496,9 +554,13 @@ export default function Home() {
                         <div className="col-lg-12">
                           <div className="textarea">
                             <textarea
+                            value={inputValue.message}
                               cols={30}
                               rows={10}
+                              id="message"
+                              name="message"
                               placeholder="Message"
+                              onChange={handleChange}
                             />
                           </div>
                         </div>
@@ -508,15 +570,14 @@ export default function Home() {
                             data-aos="fade-left"
                             data-aos-duration={1200}
                           >
-                            <Link
-                              href="/contact1"
-                              className="theme-btn5 font-outfit font-16  weight-700 "
+                            <button   onClick={() => formSubmit()}                       
+                              className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                             >
-                              Submit{" "}
-                              <span>
+                              {btnTitle}
+                              <span className="ml-10">
                                 <i className="fa-solid fa-arrow-right-long" />
                               </span>
-                            </Link>
+                            </button>
                           </div>
                         </div>
                       </div>
@@ -529,28 +590,30 @@ export default function Home() {
                     data-aos="fade-right"
                     data-aos-duration={1000}
                   >
-                    <div className="contact2-auhtor-section">
+                    <div className="contact2-auhtor-section margin-b20">
                       <div className="clock-area">
                         <img src="/assets/images/icons/clock1.svg" alt="" />
                       </div>
                       <div className="contact-location">
-                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
-                                Contact us
-                              </h1>
-                              <p>US Address</p>
-                              <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
-                                1007 N Orange St. 4th Floor Ste. 1382
-                                Wilmington,
-                                <br /> New Castle, DE- 19801
-                              </p>
-                              <p>India Address</p>
-                              <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                Flat No: 4, Vallalar Street,
-                                Pallikaranai,Chennai,
-                                <br /> Tamil Nadu- 600100
-                              </p>
-                            </div>
+                        <h1 className="font-20 f lineh-24 color-17 weight-500 margin-b">
+                          Mailing Address
+                        </h1>
+                      <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">US Address</p>
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
+                        1007 N Orange St. 4th Floor Ste.
+                          1382<br /> Wilmington, New Castle, DE- 19801 
+                          {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
+                          Woodlands, TX 77381 */}
+                        </p>
+                        <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">India Address</p>
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
+                        Flat No: 4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu- 600100
+                         
+                        </p>
+                      </div>
+                      
                     </div>
+                  
                   </div>
                   <div
                     className="contact-padding margin-t"
@@ -662,6 +725,8 @@ export default function Home() {
           <Cta3/>
         </div>
       </Layout>
+      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
+
     </>
   );
 }

@@ -1,11 +1,13 @@
 import axios from "axios";
 
-const API_ENDPOINT ="https://encipherhealth.javagcai.com/api"
+axios.defaults.headers.post['Access-Control-Allow-Origin'] = '*';
+
+const API_ENDPOINT ="https://encipherhealth.com/api"
 
 export const eventSchedulePost = async (data) => {
     try {
       const response = await axios.post(
-        `${API_ENDPOINT}/securityservice/gateway/scheduledemo`,
+        `${API_ENDPOINT}/scheduledemo`,
         data,
       );
       return response;
@@ -17,7 +19,7 @@ export const eventSchedulePost = async (data) => {
   export const sendMessagePost = async (data) => {
     try {
       const response = await axios.post(
-        `${API_ENDPOINT}/securityservice/gateway/sendMessage`,
+        `${API_ENDPOINT}/sendMessage`,
         data,
       );
       return response;
@@ -30,7 +32,7 @@ export const eventSchedulePost = async (data) => {
   export const subscribePost = async (data) => {
     try {
       const response = await axios.post(
-        `${API_ENDPOINT}/securityservice/gateway/getEmail`,
+        `${API_ENDPOINT}/getEmail`,
         data,
       );
       return response;

@@ -41,7 +41,7 @@ export default function Footer2() {
                               <i className="fa-brands fa-facebook-f"></i>
                             </a>
                           </li>
-                          <li>
+                          <li style={{marginLeft:"5px"}}>
                           <a
                               href="https://www.linkedin.com/company/encipher-health-private-limited/?viewAsMember=true"
                               target="_blank"
@@ -50,7 +50,7 @@ export default function Footer2() {
                              
                             </a>
                           </li>
-                          <li>
+                          <li style={{marginLeft:"5px"}}>
                           
                           <a
                               href="https://www.instagram.com/encipher_health/"
@@ -139,7 +139,7 @@ export default function Footer2() {
                         <ul>
                           <li>
                             <Link
-                              href="/"
+                              href="#"
                               className="font-outfit font-16 color-21 lineh-16 weight-400"
                             >
                               Home
@@ -171,7 +171,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/blog2"
+                              href="#"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                               Resources
@@ -326,7 +326,7 @@ export default function Footer2() {
                   <div className="font-outfit font-16 lineh-26 weight-400 ">
                     {" "}
                     © 2023 Encipher Health Private Limited. All rights reserved.
-                    <Link href="/about1">&nbsp;&nbsp;Privacy Policy</Link>.
+                    <Link href="/about1">&nbsp;Privacy Policy</Link>.
                   </div>
                 </p>
               </div>

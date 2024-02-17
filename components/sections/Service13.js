@@ -6,7 +6,7 @@ export default function Service13() {
     <>
       <div className="service10-section-area section-padding8">
         <img
-          src="/assets/images/elementor/elementor62.png"
+          src="/assets/images/icons2/semicircle.png"
           alt=""
           className="elementors62"
         />
@@ -512,7 +512,7 @@ export default function Service13() {
           </div>
         </div>
         <img
-          src="/assets/images/elementor/elementor63.png"
+          src="/assets/images/icons2/line1(1).png"
           alt=""
           className="elementors63"
         />

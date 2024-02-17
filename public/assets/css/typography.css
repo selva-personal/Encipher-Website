@@ -219,7 +219,7 @@ textarea::placeholder {}
 }
 
 .color-25 {
-    color: #044E7C;
+    color: #860dcc;
 }
 
 .color-26 {
@@ -909,7 +909,7 @@ textarea::placeholder {}
 }
 
 .section-padding5 {
-    padding: 10px 0 100px;
+    padding: 24px 0 40px;
 }
 
 .section-padding2 {
@@ -1236,6 +1236,18 @@ button.ant-btn {
     left: 0px !important;
 }
 
+.header-elements {
+    margin-top: 10px;
+    background: #fff;
+    border-radius: 20px;
+    height: 99px;
+}
+.main-menu-ex li a {
+    color: #000 !important;
+}
+
+
+
 .cta2-from-area form {
     border-radius: 30px !important;
     border: 1px solid #fff !important;
@@ -1249,5 +1261,10 @@ button.ant-btn {
     padding: 22px 22px !important;
     color: #1A237E;
     text-transform: uppercase;
+}
+
+
+.header-index-2{
+    background: transparent !important;
 }
 

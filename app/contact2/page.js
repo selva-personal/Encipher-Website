@@ -150,8 +150,14 @@ export default function Home() {
                               <div className="col-lg-12">
                                 <div className="contact5-btn5 margin-t32 text-left">
                                   <button
+
+                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                    type="submit"
+                                    style={{background: "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
+
                                     onClick={() => formSubmit()}
-                                    className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
+                                
+
                                   >
                                     {btnTitle}
                                     <span className="ml-10">

@@ -6,7 +6,7 @@ export default function Casestudy1() {
    
       <div className="case-study-scetion-area section-padding8">
         <img
-          src="/assets/images/elementor/elementor8.png"
+          src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-5 aniamtion-key-1"
         />
@@ -130,7 +130,7 @@ export default function Casestudy1() {
           </div>
         </div>
         <img
-          src="/assets/images/elementor/elementor11.png"
+          src="/assets/images/icons2/line4.png"
           alt=""
           className="elementor-11"
         />

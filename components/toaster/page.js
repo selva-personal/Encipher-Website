@@ -5,7 +5,7 @@ const Toaster = ({ open, setOpen, message, condition }) => {
   useEffect(() => {
     setTimeout(() => {
       setOpen(false);
-    }, 1000);
+    }, 3000);
   }, [open]);
 
   return (

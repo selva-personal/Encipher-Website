@@ -414,7 +414,7 @@ export default function Home() {
 
           <div className="contact2-section-area section-padding5">
         <img
-          src="/assets/images/elementor/elementor8.png"
+          src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor14 aniamtion-key-1"
         />
@@ -427,7 +427,7 @@ export default function Home() {
             >
               <div className="contact2-header text-center margin-b60">
                 <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Contuct Us 
+                  Contuct Us  
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                   Get in touch with us today 
@@ -603,7 +603,7 @@ export default function Home() {
           </div>
         </div>
         <img
-          src="/assets/images/elementor/elementor12.png"
+          src="/assets/images/icons2/line1(1).png"
           className="elementor13"
           alt=""
         />

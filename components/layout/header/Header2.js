@@ -33,7 +33,7 @@ export default function Header2({
                   <ul>
                     <li>
                     <Link href="/index2">
-                      <div style={{width:"45%"}}>
+                      <div style={{width:"35%", marginLeft:"5px"}}>
                       <img
                       // width={140}
                       // height={55}
@@ -877,7 +877,7 @@ export default function Header2({
                           123-456-7890
                         </Link>
                       </div> */}
-                      <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" >
+                      <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
                         <div
                           onClick={() => {
                             openEventScdule();

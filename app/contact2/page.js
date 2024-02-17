@@ -100,6 +100,7 @@ export default function Home() {
                                   <button
                                     className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
                                     type="submit"
+                                    style={{background: "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
                                   >
                                     Submit{" "}
                                     <span>

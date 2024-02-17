@@ -5,7 +5,7 @@ export default function Counter1() {
     <>
       <div className="counter2-section-area">
         <img
-          src="/assets/images/elementor/elementor10.png"
+          src="/assets/images/icons2/line3.png"
           alt=""
           className="elementor-10"
         />
@@ -19,7 +19,7 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={95} />{" "}
+                    <CounterUp count={98} />{" "}
                     <span
                      
                     >
@@ -57,7 +57,7 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={80} />
+                    <CounterUp count={90} />
                     <span>%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
@@ -74,7 +74,7 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={20} />
+                    <CounterUp count={70} />
                     <span>%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
@@ -86,7 +86,7 @@ export default function Counter1() {
           </div>
         </div>
         <img
-          src="/assets/images/elementor/elementor8.png"
+          src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-3 aniamtion-key-2"
         />

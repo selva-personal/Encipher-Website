@@ -70,7 +70,7 @@ export default function Welcome2() {
                     className="elementor-8 aniamtion-key-1"
                   />
                   <img
-                    src="/assets/images/elementor/elementor8.png"
+                    src="/assets/images/icons2/halfcircle.png"
                     alt=""
                     className="elementor9 aniamtion-key-2"
                   />
@@ -80,7 +80,7 @@ export default function Welcome2() {
           </div>
         </div>
         <img
-          src="/assets/images/elementor/elementor6.png"
+          src="/assets/images/icons2/line1(1).png"
           alt=""
           className="elementor-6"
         />

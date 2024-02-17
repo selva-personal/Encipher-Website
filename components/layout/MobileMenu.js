@@ -40,7 +40,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 className="mobile-nav-icon dots-menu"
                 onClick={handleMobileMenu}
               >
-                <i className="fa-solid fa-bars" />
+                <i className="fa-solid fa-bars" style={{color:"black"}} />
               </div>
             </div>
           </div>
@@ -58,7 +58,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             </Link>
           </div>
           <div className="menu-close" onClick={handleMobileMenu}>
-            <i className="fa-solid fa-xmark" />
+            <i className="fa-solid fa-xmark" style={{color:"white"}}  />
           </div>
         </div>
         <div className="mobile-nav">
@@ -74,7 +74,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <em />
               </span> */}
-              <Link href="#" className="font-ks font-16 weight-500 color">
+              <Link href="/index2" className="font-ks font-16 weight-500 color">
                 Home{" "}
               </Link>
               {/* <ul
@@ -431,7 +431,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                           }}
               className="font-ks font-18 lineh-18 weight-700 color mobilemenubtn">
             
-              Get Started
+              Schedule a Demo
               </div>
             <div className="single-footer single-footer-menu single-footer4">
               <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">

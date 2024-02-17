@@ -17,7 +17,9 @@ export default function Client3() {
                 </span> */}
                 <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
                   Healthcare Data Integration: Enhancing Information Management{" "}
-                  <span className="success1 font-44 lineh-54 color-25">
+                  <span className="success1 font-44 lineh-54 color-25" 
+                  // style={{color:"#F5F6FE"}}
+                  >
                     Solutions
                   </span>
                 </h1>
@@ -46,6 +48,8 @@ export default function Client3() {
                 <Link
                   href="/casestudy1"
                   className="font-16 lineh-16 font-outfit weight-700 color unlock-btn margin-t32"
+                  style={{ background:" linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
+                 
                 >
                   Discover Our Solutions
                 </Link>
@@ -62,11 +66,12 @@ export default function Client3() {
                     <img width={40} src="/assets/images/icons1/process_6078787.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
+                    <div
+                     className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                         Data Integration & Aggregation
                       </h1>
-                    </Link>
+                    </div>
                     <p className="font-16 font-outfit lineh-26 color-26">
                       Integrate data from multiple sources, such as Electronic
                       Health Records (EHRs), claims data,lab results and other
@@ -85,11 +90,12 @@ export default function Client3() {
                     <img width={40} src="/assets/images/icons1/magnifying-glass_3539648.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
+                    <div
+                     className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                         Risk Identification & Stratification
                       </h1>
-                    </Link>
+                    </div>
                     <p className="font-16 font-outfit lineh-26 color-26">
                       Utilize algorithms and analytics to identify patients with
                       potential chronic conditions or high-risk medical
@@ -108,11 +114,12 @@ export default function Client3() {
                     <img width={40} src="/assets/images/icons1/computer-screen_14122579.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
-                    <Link href="/servicemiddle" className="color-ni">
+                    <div
+                     className="color-ni">
                       <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
                         Coding Accuracy
                       </h1>
-                    </Link>
+                    </div>
                     <p className="font-16 font-nunito lineh-26 color-26">
                       AI driven capability to assign appropriate codes to
                       patients based on their health status and medical

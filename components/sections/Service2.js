@@ -5,7 +5,7 @@ export default function Service2() {
     <>
       <div className="service2-section-areas section-padding8">
         <img
-          src="/assets/images/elementor/elementor9.png"
+          src="/assets/images/icons2/line2.png"
           alt=""
           className="elementoe5"
         />
@@ -226,7 +226,7 @@ export default function Service2() {
           </div>
         </div>
         <img
-          src="/assets/images/elementor/elementor8.png"
+          src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-7 aniamtion-key-2"
         />

@@ -11,7 +11,7 @@ export default function Client6() {
                 {/* <span className="font-16 lineh-16 weight-600 color-h10 about10span d-inline-block margin-b20">
                   How It Works
                 </span> */}
-                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-outfit margin-b24s margin-b20" style={{marginLeft:"-77px"}}>
+                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-outfit margin-b24s margin-b20" style={{marginLeft:"-30px"}}>
                   M.E.A.T. Validation
                 </h1>
                 {" "}
@@ -65,12 +65,11 @@ export default function Client6() {
                       </p>
                     </div>
                   </div>
-                  <Link
-                    href="/servicemiddle"
+                  <div
                     className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Monitor
-                  </Link>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Continuous observation of a patient's  <br />
                   health status and vital signs.
@@ -104,12 +103,11 @@ export default function Client6() {
                       </p>
                     </div>
                   </div>
-                  <Link
-                    href="/servicemiddle"
+                <div
                     className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Evaluate
-                  </Link>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Analysis and interpretation of clinical  <br />
                   data to assess the effectiveness of interventions.    
@@ -143,12 +141,11 @@ export default function Client6() {
                       </p>
                     </div>
                   </div>
-                  <Link
-                    href="/servicemiddle"
+                  <div
                     className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Assessment
-                  </Link>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Comprehensive gathering of medical  <br />
                   history and symptoms to understand patient needs.
@@ -182,12 +179,11 @@ export default function Client6() {
                       </p>
                     </div>
                   </div>
-                  <Link
-                    href="/servicemiddle"
+                  <div
                     className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Treatment
-                  </Link>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Implementation of medical interventions  <br />
                   to address health issues or manage symptoms.

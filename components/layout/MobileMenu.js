@@ -51,9 +51,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
       >
         <div className="logoicons-area">
           <div className="logos">
+            <Link href="/index2">
           <div style={{width:"45%"}}>
             <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
             </div>
+            </Link>
           </div>
           <div className="menu-close" onClick={handleMobileMenu}>
             <i className="fa-solid fa-xmark" />
@@ -62,7 +64,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
         <div className="mobile-nav">
           <ul className="mobile-nav-list">
             <li className="has-sub hash-has-sub">
-              <span
+              {/* <span
                 className={
                   isActive.key == 1
                     ? "submenu-button submenu-opened"
@@ -71,11 +73,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 onClick={() => handleToggle(1)}
               >
                 <em />
-              </span>
+              </span> */}
               <Link href="#" className="font-ks font-16 weight-500 color">
                 Home{" "}
               </Link>
-              <ul
+              {/* <ul
                 className="sub-menu"
                 style={{ display: `${isActive.key == 1 ? "block" : "none"}` }}
               >
@@ -175,7 +177,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     Visa Consulting 02
                   </Link>
                 </li>
-              </ul>
+              </ul> */}
             </li>
             <li className="has-sub hash-has-sub">
               <Link href="/about" className="font-ks font-18 weight-600 color">

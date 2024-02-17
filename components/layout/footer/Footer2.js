@@ -31,25 +31,39 @@ export default function Footer2() {
                       <div className="social2-links">
                         <ul>
                           <li>
-                            <Link href="#">
+                            {/* <Link href="#">
                               <i className="fa-brands fa-facebook-f" />
-                            </Link>
+                            </Link> */}
+                            <a
+                              href="https://www.facebook.com/profile.php?id=61555319109778"
+                              target="_blank"
+                            >
+                              <i className="fa-brands fa-facebook-f"></i>
+                            </a>
                           </li>
                           <li>
-                            <Link href="#" className="ml1">
-                              <i className="fa-brands fa-google-plus-g" />
-                            </Link>
+                          <a
+                              href="https://www.linkedin.com/company/encipher-health-private-limited/?viewAsMember=true"
+                              target="_blank"
+                            >
+                                 <i className="fa-brands fa-linkedin-in" />
+                             
+                            </a>
                           </li>
                           <li>
-                            <Link href="#" className="ml1">
-                              <i className="fa-brands fa-linkedin-in" />
-                            </Link>
+                          
+                          <a
+                              href="https://www.instagram.com/encipher_health/"
+                              target="_blank"
+                            >
+                           <i className="fa-brands fa-instagram" />
+                          </a>
                           </li>
-                          <li>
+                          {/* <li>
                             <Link href="#" className="ml1">
                               <i className="fa-brands fa-youtube" />
                             </Link>
-                          </li>
+                          </li> */}
                         </ul>
                       </div>
                     </div>
@@ -308,19 +322,11 @@ export default function Footer2() {
               <div className="copyright1">
                 <p className="font-outfit font-16 lineh-26 weight-400 ">
                   {/* © {new Date().getFullYear()} Business Consulting Consalt. All
-                  Rights Reserved Designed By Fleexstudio */}
-                  <div style={{display:"flex",width:"29%",margin:"auto"}}>
+                  Rights Reserved Designed By Fleexstudio */}{" "}
+                  <div className="font-outfit font-16 lineh-26 weight-400 ">
                     {" "}
-                    <div style={{display:"flex",width:"100%",justifyContent:"space-between"}}>
-                    <div className="w-[80%] font-outfit font-16 lineh-26 weight-400 ">
-                      {" "}
-                      © 2023 Encipher Health Private Limited. All rights
-                      reserved.
-                    </div>
-                    <div className="w-[10%] ml-[20px]" >
-                      <Link href="/about1">Privacy Policy</Link>.
-                    </div>
-                    </div>
+                    © 2023 Encipher Health Private Limited. All rights reserved.
+                    <Link href="/about1">&nbsp;&nbsp;Privacy Policy</Link>.
                   </div>
                 </p>
               </div>

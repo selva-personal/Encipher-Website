@@ -17,6 +17,8 @@ export default function Home() {
   const [toasterMessage, setToasterMessage] = useState(
     "Send message Sucessfully"
   );
+  const [btnTitle, setBtnTitle] = useState("Submit");
+
 
   const handleChange = async (e) => {
     const key = e.target.name;
@@ -24,11 +26,30 @@ export default function Home() {
     setInputValue({ ...inputValue, [key]: value });
   };
 
-  const formSubmit = async () => {
-    console.log(inputValue);
-    setToasterOpen(true);
-    var result = await sendMessagePost(inputValue);
-  };
+  const formSubmit=async()=>{
+    if(inputValue.email != ""){
+      setBtnTitle("Loading...")
+    var result  = await sendMessagePost(inputValue);
+    if(result?.status == 200){
+      setInputValue({
+        first_name:"",
+        last_name:"",
+        email:"",
+        phone_number:"",
+        message:""
+      });
+      setToasterOpen(true)
+      setBtnTitle("Submit")
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Send Message Sucessfully");
+    }else{
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("FAILURE");
+      setToasterMessage("Send Message Failed");
+    }
+  }
+  }
 
   useEffect(() => {}, []);
 
@@ -73,51 +94,27 @@ export default function Home() {
                           </p>
                           <div className="contact-from-area">
                             <div className="row">
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="text"
-                                    placeholder="First Name"
-                                    id="first_name"
-                                    name="first_name"
-                                    onChange={handleChange}
-                                  />
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="text"
-                                    placeholder="Last Name"
-                                    id="last_name"
-                                    name="last_name"
-                                    onChange={handleChange}
-                                  />
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="number"
-                                    placeholder=" Phone Number"
-                                    id="phone_number"
-                                    name="phone_number"
-                                    onChange={handleChange}
-                                  />
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="email"
-                                    placeholder="Email Address"
-                                    id="email"
-                                    name="email"
-                                    onChange={handleChange}
-                                  />
-                                </div>
-                              </div>
-                              {/* <div className="col-lg-12">
+                            <div className="col-lg-6">
+                          <div className="first-input">
+                            <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
+                          </div>
+                        </div>
+                        <div className="col-lg-6">
+                          <div className="first-input">
+                            <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
+                          </div>
+                        </div>
+                        <div className="col-lg-6">
+                          <div className="first-input">
+                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
+                          </div>
+                        </div>
+                        <div className="col-lg-6">
+                          <div className="first-input">
+                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
+                          </div>
+                        </div>
+                        {/* <div className="col-lg-12">
                           <div className="first-input">
                             <div className="first-name-input">
                               <select
@@ -137,25 +134,26 @@ export default function Home() {
                             </div>
                           </div>
                         </div> */}
-                              <div className="col-lg-12">
-                                <div className="textarea">
-                                  <textarea
-                                    cols={30}
-                                    rows={10}
-                                    id="message"
-                                    name="message"
-                                    placeholder="Message"
-                                    onChange={handleChange}
-                                  />
-                                </div>
-                              </div>
+                        <div className="col-lg-12">
+                          <div className="textarea">
+                            <textarea
+                            value={inputValue.message}
+                              cols={30}
+                              rows={10}
+                              id="message"
+                              name="message"
+                              placeholder="Message"
+                              onChange={handleChange}
+                            />
+                          </div>
+                        </div>
                               <div className="col-lg-12">
                                 <div className="contact5-btn5 margin-t32 text-left">
                                   <button
                                     onClick={() => formSubmit()}
                                     className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                                   >
-                                    Submit{" "}
+                                    {btnTitle}
                                     <span>
                                       <i className="fa-solid fa-arrow-right-long" />
                                     </span>
@@ -425,6 +423,8 @@ export default function Home() {
                     </div> */}
         </div>
       </Layout>
+      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
+
     </>
   );
 }

@@ -4,7 +4,7 @@ import styles from "./styles.module.css";
 const Toaster = ({ open, setOpen, message, condition }) => {
   useEffect(() => {
     setTimeout(() => {
-    //   setOpen(false);
+      setOpen(false);
     }, 1000);
   }, [open]);
 

@@ -27,7 +27,7 @@ export default function Contact2() {
   const formSubmit=async()=>{
     console.log(inputValue)
     setToasterOpen(true)
-    // var result  = await sendMessagePost(inputValue);
+    var result  = await sendMessagePost(inputValue);
   }
 
   useEffect(() => {

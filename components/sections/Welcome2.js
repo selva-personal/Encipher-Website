@@ -65,7 +65,7 @@ export default function Welcome2() {
                     />
                   </div>
                   <img
-                    src="/assets/images/elementor/elementor7.png"
+                    src="/assets/images/icons2/round.png"
                     alt=""
                     className="elementor-8 aniamtion-key-1"
                   />

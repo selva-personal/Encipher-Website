@@ -1268,3 +1268,27 @@ button.ant-btn {
     background: transparent !important;
 }
 
+.mtop-3{
+    margin-top: 3px;
+}
+.service10-boxarea::after {
+    background: linear-gradient(90deg, hsl(35deg 79% 68% / 51%) 0%, hsl(286deg 44% 49% / 54%) 100%) !important;
+        border-radius: 30px !important;
+    /* background-image: url(../images/background2/Frame12.png) !important; */
+}
+/* .service10-boxarea {
+    background: linear-gradient(90deg, hsl(35deg 79% 68% / 51%) 0%, hsl(286deg 44% 49% / 54%) 100%) !important;
+    border-radius: 30px !important;
+} */
+.about5-authorarea:hover {    
+background: linear-gradient(90deg, hsla(35, 79%, 68%, 1) 0%, hsla(286, 44%, 49%, 1) 100%) !important;
+}
+
+.textStart{
+    text-align: start;
+}
+.textStart::marker{ 
+    width: 100px !important;
+    color: #8cccd6;
+    font-size: 20px;
+}

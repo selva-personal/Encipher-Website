@@ -16,6 +16,7 @@ export default function Contact2() {
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+  const [btnTitle, setBtnTitle] = useState("Submit");
 
 
   const handleChange = async (e) => {
@@ -25,9 +26,28 @@ export default function Contact2() {
   };
 
   const formSubmit=async()=>{
-    console.log(inputValue)
-    setToasterOpen(true)
-    var result  = await sendMessagePost(inputValue);
+    if(inputValue.email !="" ){
+      setBtnTitle("Loading...")
+      var result  = await sendMessagePost(inputValue);
+      if(result?.status == 200){
+        setInputValue({
+          first_name:"",
+          last_name:"",
+          email:"",
+          phone_number:"",
+          message:""
+        });
+        setBtnTitle("Submit")
+        setToasterOpen(true)
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Send Message Sucessfully");
+      }else{
+        setBtnTitle("Submit")
+        setToasterOpen(true)
+        setToasterCondition("FAILURE");
+        setToasterMessage("Send Message Failed");
+      }
+    }
   }
 
   useEffect(() => {
@@ -81,22 +101,22 @@ export default function Contact2() {
                       <div className="row">
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="text" placeholder="First Name"  id="first_name" name="first_name"  onChange={handleChange}/>
+                            <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="text" placeholder="Last Name" id="last_name" name="last_name"  onChange={handleChange} />
+                            <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number"  onChange={handleChange} />
+                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="email" placeholder="Email Address" id="email" name="email"  onChange={handleChange} />
+                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
                           </div>
                         </div>
                         {/* <div className="col-lg-12">
@@ -122,6 +142,7 @@ export default function Contact2() {
                         <div className="col-lg-12">
                           <div className="textarea">
                             <textarea
+                            value={inputValue.message}
                               cols={30}
                               rows={10}
                               id="message"
@@ -140,7 +161,7 @@ export default function Contact2() {
                             <button   onClick={() => formSubmit()}                       
                               className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                             >
-                              Submit {" "}
+                             {btnTitle}
                               <span>
                                 <i className="fa-solid fa-arrow-right-long" />
                               </span>

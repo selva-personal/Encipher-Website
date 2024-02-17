@@ -21,6 +21,8 @@ const ScheduleEvents = ({ open, setOpen }) => {
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState("Schedule demo Sucessfully");
+  const [btnTitle, setBtnTitle] = useState("Submit");
+
 
   const timeList = [
     { label: "11:00 AM",value: "11:00"},
@@ -38,12 +40,22 @@ const ScheduleEvents = ({ open, setOpen }) => {
     setIsTimeSelect(value);
   };
   const onFinish = async (form) => {
-    var dateFormat = selectDate + "T" + isTimeSelect;
+    setBtnTitle("Loading...")
+    var dateFormat = selectDate + "T" + isTimeSelect+":00.000Z";
     form.datetime = dateFormat;
-    console.log(form);
-    setToasterOpen(true);
-    setOpen(false);
-    // var result = await eventSchedulePost(form);
+    var result = await eventSchedulePost(form);
+    if(result?.status == 200){
+      setOpen(false);
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Schedule Demo Sucessfully");
+    }else{
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("FAILURE");
+      setToasterMessage("Schedule Demo Sucessfully");
+    }
   };
   const onFinishFailed = (form) => {};
   const gotoForm = (form) => {
@@ -253,7 +265,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                           type="primary"
                           htmlType="submit"
                         >
-                          Submit
+                          {btnTitle}
                         </Button>
                         <Button className={styles.resetBtn} htmlType="reset">
                           Reset

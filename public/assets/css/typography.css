@@ -1247,6 +1247,7 @@ button.ant-btn {
 }
 
 
+
 .cta2-from-area form {
     border-radius: 30px !important;
     border: 1px solid #fff !important;
@@ -1262,4 +1263,8 @@ button.ant-btn {
     text-transform: uppercase;
 }
 
+
+.header-index-2{
+    background: transparent !important;
+}
 

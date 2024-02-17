@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
+import { usePathname } from 'next/navigation'
 
 export default function Header2({
   scroll,
@@ -15,7 +16,7 @@ export default function Header2({
   };
 
   console.log(scroll, "scroll");
-
+  const pathname = usePathname();
   return (
     <>
       <header className="header about-bg d-none d-lg-block">
@@ -27,7 +28,8 @@ export default function Header2({
           <div className="container">
             <div className="row">
               <div className="col-12">
-                <div className="header-elements">
+                {/* <div className="header-elements"> */}
+                <div className={ pathname == "/index2" || pathname == "/" ? "header-elements header-index-2" : "header-elements"}>
                   <div className="site-logo main-menu-ex homepage5 mainmenuex" style={{width:"32%"}}>
                     
                   <ul>

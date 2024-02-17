@@ -16,14 +16,14 @@ const Toaster = ({ open, setOpen, message, condition }) => {
           <div
             className={`${styles.toasterGrid_cust} ${styles.sucToaster_Gre}`}
           >
-            <h5>Success</h5>
-            <p>{message}</p>
+            <h5 className="font-outfit">Success</h5>
+            <p className="font-outfit">{message}</p>
           </div> :condition == "FAILURE" ?
           <div
             className={`${styles.toasterGrid_cust} ${styles.warnToaster_red}`}
           >
-            <h5>Error</h5>
-            <p>{message}</p>
+            <h5 className="font-outfit">Error</h5>
+            <p className="font-outfit">{message}</p>
           </div>:null}
         </>
       ) : null}

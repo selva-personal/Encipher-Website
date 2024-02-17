@@ -14771,3 +14771,7 @@ button.ant-modal-close {
 .header.sticky,.service10-boxarea::after,.blog1-padding:hover{
   background: linear-gradient(90deg, hsl(0deg 0% 93.39%) 0%, hsl(236deg 28.36% 76.7%) 100%) !important;
 } */
+
+.ml-10{
+  margin-left: 10px;
+}

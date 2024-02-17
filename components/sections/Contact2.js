@@ -162,7 +162,7 @@ export default function Contact2() {
                               className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                             >
                              {btnTitle}
-                              <span>
+                              <span className="ml-10">
                                 <i className="fa-solid fa-arrow-right-long" />
                               </span>
                             </button>

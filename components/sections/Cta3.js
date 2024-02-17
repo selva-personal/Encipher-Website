@@ -76,7 +76,7 @@ export default function Cta3() {
                       className="font-16 weight-700 lineh-16 color font-outfit"
                     >
                       {btnTitle}
-                      <span>
+                      <span className="ml-10">
                         <i className="fa-solid fa-arrow-right-long" />
                       </span>
                     </button>

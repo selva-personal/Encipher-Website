@@ -212,10 +212,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                             name="team_size"
                             className={styles.formControl}
                           />
-                        </Form.Item>
-                        <Form.Item label="Role" name="role">
-                          <Input name="role" className={styles.formControl} />
-                        </Form.Item>
+                        </Form.Item>                    
                         <Form.Item label="Message" name="message">
                           <TextArea
                             name="message"

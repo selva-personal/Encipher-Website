@@ -235,11 +235,6 @@ const ScheduleEvents = ({ open, setOpen }) => {
                           />
                         </Form.Item>
                       </div>
-                      <div className="col-xl-6">
-                        <Form.Item label="Role" name="role">
-                          <Input name="role" className={styles.formControl} />
-                        </Form.Item>
-                      </div>
                       <div className="col-xl-12">
                         <Form.Item label="Message" name="message">
                           <TextArea

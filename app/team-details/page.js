@@ -41,13 +41,18 @@ export default function Home() {
                       Subject Matter Experts
                     </span>
                     <h1 className="font-lora font-48 lineh-54 weight-600 color-29 margin-b">
-                      Johnathan Stehr
+                      Sanjeeth Jayabalan
                     </h1>
+                   
                     <p className="font-16 lineh-26 weight-500 color-30 font-ks">
-                      Business consulting teams are composed of professionals
-                      with specialized knowledge and expertise various aspects
-                      business, such as strategy, finance, marketing,
-                      operations, and more.{" "}
+                      He holds doctorate in molecular biology from Madras
+                      University and postgraduate degree in applied microbiology
+                      from Bharathiyar University in India. He also holds CPC,
+                      CEDC, and CCC certifications from the AAPC. He has been
+                      working with the US healthcare system's training division
+                      since 2009, focusing on medical coding, HCC and HEDIS. He
+                      has up until now trained over a thousand coders for AAPC
+                      certifications.
                     </p>
                     <div className="team-details-location margin-t32">
                       <div className="team-detailsemail">
@@ -58,10 +63,10 @@ export default function Home() {
                           Quick Email
                         </span>
                         <Link
-                          href="/mailto:Consaltdemo@gmail.com"
+                          href="/mailto:sanjeeth@encipherhealth.com"
                           className="font-20 lineh-26 weight-700 color-29 font-ks d-block"
                         >
-                          Consaltdemo@gmail.com
+                          sanjeeth@encipherhealth.com
                         </Link>
                       </div>
                     </div>
@@ -77,7 +82,7 @@ export default function Home() {
                           href="/mailto:123-456-7890"
                           className="font-20 lineh-26 weight-700 color-29 font-ks d-block"
                         >
-                          123-456-7890
+                          +91 94444824402
                         </Link>
                       </div>
                     </div>
@@ -97,7 +102,7 @@ export default function Home() {
                         </Link>
                       </div>
                     </div> */}
-                    <Link
+                    {/* <Link
                       href="/contact1"
                       className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32 d-inline-block"
                     >
@@ -105,7 +110,7 @@ export default function Home() {
                       <span>
                         <i className="fa-solid fa-arrow-right" />
                       </span>
-                    </Link>
+                    </Link> */}
                   </div>
                 </div>
               </div>

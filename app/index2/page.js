@@ -34,7 +34,7 @@ export default function Home() {
                 {/* <Testimonial2 /> */}
                 
                 {/* <Blog2 /> */}
-                <Contact2 />
+                {/* <Contact2 /> */}
                 <Cta3 />
             </Layout>
         </>

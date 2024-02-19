@@ -1,3 +1,4 @@
+import { message } from "antd";
 import axios from "axios";
 
 axios.defaults.headers.post['Access-Control-Allow-Origin'] = '*';
@@ -22,11 +23,19 @@ export const eventSchedulePost = async (data) => {
         `${API_ENDPOINT}/sendMessage`,
         data,
       );
+      message.success("Message submitted successfully!");
       return response;
     } catch (err) {
+      if (err.response && err.response.data && err.response.data.message) {
+        message.error(err.response.data.message);
+      } else {
+        message.error("Failed to submit message");
+      }
       console.log(err);
+      throw err;
     }
   };
+ 
 
 
   export const subscribePost = async (data) => {

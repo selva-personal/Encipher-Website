@@ -49,9 +49,7 @@ export default function Team3() {
                         </Link>
                       </li> */}
                       <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-linkedin" />
-                        </Link>
+                      
                       </li>
                        {/* <li>
                         <Link href="#">
@@ -64,13 +62,13 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/team-details"
+                      href="#"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Sanjeeth Jayabalan
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                      Coding Expert
+                    CEO/Co-founder
                     </p>
                   </div>
                   <div className="shareicon">
@@ -100,9 +98,11 @@ export default function Team3() {
                   <div className="team11-social-links">
                     <ul>
                       <li>
-                        <Link href="#">
+                      <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                      target="blanlk"
+                      >
                           <i className="fa-brands fa-linkedin" />
-                        </Link>
+                        </a>
                       </li>
                     </ul>
                   </div>
@@ -110,13 +110,13 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/teamtwo"
+                      href="#"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Prem Kumar
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                      Technology & Performance & Quality Expert
+                    Chairman /Co-Founder
                     </p>
                   </div>
                   <div className="shareicon">
@@ -151,9 +151,12 @@ export default function Team3() {
                         </Link>
                       </li> */}
                       <li>
-                        <Link href="#">
+                      <a href="https://www.linkedin.com/in/mike-lazar-191165270/"
+                      target="blanlk"
+                      >
                           <i className="fa-brands fa-linkedin" />
-                        </Link>
+                        </a>
+                          
                       </li>
                       {/* <li>
                         <Link href="#">
@@ -171,13 +174,13 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/teamthree"
+                      href="#"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Mike Lazar
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                      Billing Expert
+                    COO /Co-Founder
                     </p>
                   </div>
                   <div className="shareicon">

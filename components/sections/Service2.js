@@ -92,8 +92,8 @@ export default function Service2() {
                   </h1>
                 </Link>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                  Sedate AI swiftly identifies crucial components including the
-                  Anesthesia Procedure , Diagnosis, Postoperative Pain
+                  Sedate AI, swiftly identifies crucial components including the
+                  Anesthesia Procedure, Diagnosis, Postoperative Pain
                   Blocks, and other relevant Anesthesia-related codes.
                 </p>
                 {/* <Link

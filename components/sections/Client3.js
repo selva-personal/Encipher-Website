@@ -74,7 +74,7 @@ export default function Client3() {
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26">
                       Integrate data from multiple sources, such as Electronic
-                      Health Records (EHRs), claims data,lab results and other
+                      Health Records (EHRs), claims data, lab results and other
                       relevant healthcare systems.
                     </p>
                   </div>

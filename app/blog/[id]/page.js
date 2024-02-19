@@ -26,7 +26,7 @@ export default function BlogDetails() {
         >
           <>
             <div className="blogleft-section-area section-padding5">
-              <div className="container">
+              <div className="col-11 m-auto">
                 <div className="row">
                   <div className="col-lg-1" />
                   <div className="col-lg-10">

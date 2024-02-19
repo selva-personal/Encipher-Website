@@ -25,7 +25,7 @@ export default function Header2({
           style={{ color: "white" }}
           id="header"
         >
-          <div className="container">
+          <div className="col-11 m-auto">
             <div className="row">
               <div className="col-12">
                 {/* <div className="header-elements"> */}
@@ -62,9 +62,9 @@ export default function Header2({
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
-                          {/* <i className="fa-solid fa-angle-down" /> */}
+                          <i className="fa-solid fa-angle-down" />
                         </Link>
-                        {/* <ul className="mega-dropdawn-ul backgroundnone">
+                        <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">
                             <div className="row">
                               <div className="col-lg-3">
@@ -557,7 +557,7 @@ export default function Header2({
                               </div>
                             </div>
                           </div>
-                        </ul> */}
+                        </ul>
                       </li>
                       <li>
                         <Link

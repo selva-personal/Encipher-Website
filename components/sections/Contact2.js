@@ -76,7 +76,7 @@ export default function Contact2() {
                   Contuct Us
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Get in touch with us today!  
+                  Get in touch with us today! 
                 </h1>
               </div>
             </div>
@@ -195,7 +195,7 @@ export default function Contact2() {
                         </p>
                         <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">India Address</p>
                         <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                        Flat No: 4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu- 600100
+                        Flat No: 4, Vallalar Street, Pallikaranai, hennai,<br /> Tamil Nadu- 600100
                          
                         </p>
                       </div>
@@ -218,7 +218,7 @@ export default function Contact2() {
                         </h1>
                         <p className="font-outfit font-16 lineh-26 color weight-400 ">
                           <Link href="/tel:123-456-7890" className="color">
-                          +91-4447835097
+                          1 (302) 956-4566
                           </Link>
                         </p>
                       </div>

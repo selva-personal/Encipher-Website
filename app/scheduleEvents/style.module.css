@@ -24,6 +24,7 @@
 .detailsContainer2 h4{
   margin: 10px;
   text-align: center;
+  border-bottom: 1px solid #efeaea;
 }
 .calenderMain{
   margin-top: 20px;

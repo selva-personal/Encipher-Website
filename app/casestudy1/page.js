@@ -31,9 +31,9 @@ export default function Home() {
       >
         <div className="client3-section-area section-padding5">
           <div className="container">
-            <div className="row align-items-center">
+            <div className="row ">
               <div
-                className="col-lg-6"
+                className="col-lg-6 align-items-center"
 
                 data-aos="fade-right"
                 data-aos-duration={800}
@@ -92,7 +92,7 @@ export default function Home() {
                           <div className="accordion-body">
                             <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
                               Integrate data from multiple sources, such as
-                              Electronic Health Records (EHRs), claims data,lab
+                              Electronic Health Records (EHRs), claims data, lab
                               results and other relevant healthcare systems.
                             </p>
                           </div>
@@ -354,7 +354,7 @@ export default function Home() {
                 </div>
               </div>
               <div
-                className="col-lg-6"
+                className="col-lg-6 align-items-start"
                 data-aos="fade-left"
                 data-aos-duration={1000}
               >
@@ -413,11 +413,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(1)}
+                          onClick={() => handleClick(8)}
                         >
                           <button
                             className={
-                              isActive.key == 1
+                              isActive.key == 8
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -433,7 +433,7 @@ export default function Home() {
                         <div
                           id="collapseOne"
                           className={
-                            isActive.key == 1
+                            isActive.key == 8
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -457,11 +457,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(2)}
+                          onClick={() => handleClick(9)}
                         >
                           <button
                             className={
-                              isActive.key == 2
+                              isActive.key == 9
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -477,7 +477,7 @@ export default function Home() {
                         <div
                           id="collapseTwo"
                           className={
-                            isActive.key == 2
+                            isActive.key == 9
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -502,11 +502,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(3)}
+                          onClick={() => handleClick(10)}
                         >
                           <button
                             className={
-                              isActive.key == 3
+                              isActive.key == 11
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -522,7 +522,7 @@ export default function Home() {
                         <div
                           id="collapseThree"
                           className={
-                            isActive.key == 3
+                            isActive.key == 12
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -616,11 +616,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(1)}
+                          onClick={() => handleClick(13)}
                         >
                           <button
                             className={
-                              isActive.key == 1
+                              isActive.key == 13
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -636,7 +636,7 @@ export default function Home() {
                         <div
                           id="collapseOne"
                           className={
-                            isActive.key == 1
+                            isActive.key == 13
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -660,11 +660,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(2)}
+                          onClick={() => handleClick(14)}
                         >
                           <button
                             className={
-                              isActive.key == 2
+                              isActive.key == 14
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -680,7 +680,7 @@ export default function Home() {
                         <div
                           id="collapseTwo"
                           className={
-                            isActive.key == 2
+                            isActive.key == 14
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -705,11 +705,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(3)}
+                          onClick={() => handleClick(15)}
                         >
                           <button
                             className={
-                              isActive.key == 3
+                              isActive.key == 15
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -725,7 +725,7 @@ export default function Home() {
                         <div
                           id="collapseThree"
                           className={
-                            isActive.key == 3
+                            isActive.key == 15
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -849,11 +849,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(1)}
+                          onClick={() => handleClick(16)}
                         >
                           <button
                             className={
-                              isActive.key == 1
+                              isActive.key == 16
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -869,7 +869,7 @@ export default function Home() {
                         <div
                           id="collapseOne"
                           className={
-                            isActive.key == 1
+                            isActive.key == 16
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }
@@ -894,11 +894,11 @@ export default function Home() {
                       >
                         <h2
                           className="accordion-header"
-                          onClick={() => handleClick(2)}
+                          onClick={() => handleClick(17)}
                         >
                           <button
                             className={
-                              isActive.key == 2
+                              isActive.key == 17
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -914,7 +914,7 @@ export default function Home() {
                         <div
                           id="collapseTwo"
                           className={
-                            isActive.key == 2
+                            isActive.key == 17
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }

@@ -74,7 +74,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Get in touch with us!"
+        breadcrumbTitle="Get in touch with us! "
       >
         <div>
           <div className="contcatinner2-scetio-area section-padding5">
@@ -86,7 +86,7 @@ export default function Home() {
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
                           <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
-                            Send Us A Message
+                            Send Us A Message 
                           </h1>
                           <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
                             Our response time is within 30 minutes during
@@ -192,8 +192,8 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                Flat No: 4, Vallalar Street,
-                                Pallikaranai,Chennai,
+                                Flat No: 4, Vallalar Street, 
+                                Pallikaranai, Chennai,
                                 <br />
                                 Tamil Nadu- 600100
                               </p>
@@ -214,7 +214,7 @@ export default function Home() {
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
                                 <a href="tel:123-456-7890" className="color">
-                                  +91-4447835097
+                                1 (302) 956-4566
                                 </a>
                               </p>
                             </div>

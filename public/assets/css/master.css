@@ -146,7 +146,7 @@ FOOTER AREA CSS
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 80px;
+  width: 80%;
   text-align: center;
 }
 
@@ -938,6 +938,7 @@ a.theme-btn5 {
   position: relative;
   z-index: 2;
   overflow: hidden;
+  border:1px solid #860dcc;
   /* border: 1px solid #1A237E; */
 }
 
@@ -1751,7 +1752,7 @@ a.unlock-btn {
   transition: all .4s ease-in-out;
   position: relative;
   z-index: 1;
-  border: 1px solid #044E7C;
+  border: 1px solid #860dcc;
 
 
 }
@@ -1763,7 +1764,7 @@ a.unlock-btn {
 }
 
 a.unlock-btn:hover {
-  color: #044E7C;
+  color: #860dcc;
 }
 
 a.unlock-btn::after {
@@ -6003,7 +6004,7 @@ img.elementors63 {
   text-align: center;
   border-radius: 50%;
   position: absolute;
-  left: 262px;
+  left: 263px;
   top: 9px;
 }
 
@@ -10999,7 +11000,7 @@ button.contcat5:hover {
 }
 
 .contact5-btn5 {
-  text-align: end;
+  text-align: start;
 }
 
 .contcat5-textarea5 {
@@ -12025,7 +12026,7 @@ h2.accordion-header {
 }
 
 .client10-boxarea:hover .numbericon p {
-  color: #86B03C;
+  color: #091693;
   transition: all .4s ease-in-out;
 }
 
@@ -14777,4 +14778,11 @@ button.ant-modal-close {
 
 .ml-10{
   margin-left: 10px;
+}
+.servicefooter-list ul{
+  padding-left: 0 !important;
+}
+.header-elements ul{
+   margin-bottom: 0 !important;
+   padding-left: 0 !important;
 }

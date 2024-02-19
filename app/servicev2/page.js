@@ -564,6 +564,7 @@ export default function Home() {
                             />
                           </div>
                         </div>
+                        
                         <div className="col-lg-12">
                           <div
                             className="theme-btn4 margin-t32 margn-left"
@@ -601,13 +602,13 @@ export default function Home() {
                       <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">US Address</p>
                         <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
                         1007 N Orange St. 4th Floor Ste.
-                          1382<br /> Wilmington, New Castle, DE- 19801 
+                          1382<br /> Wilmington, New Castle, DE- 19801  
                           {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
                           Woodlands, TX 77381 */}
                         </p>
                         <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">India Address</p>
                         <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                        Flat No: 4, Vallalar Street, Pallikaranai, chennai,<br /> Tamil Nadu- 600100
+                        Flat No: 4, Vallalar Street, Pallikaranai, Chennai,<br /> Tamil Nadu- 600100
                          
                         </p>
                       </div>
@@ -630,7 +631,7 @@ export default function Home() {
                         </h1>
                         <p className="font-outfit font-16 lineh-26 color weight-400 ">
                           <Link href="/tel:123-456-7890" className="color">
-                          +91-4447835097
+                          1 (302) 956-4566
                           </Link>
                         </p>
                       </div>

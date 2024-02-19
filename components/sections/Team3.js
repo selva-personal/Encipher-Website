@@ -62,13 +62,13 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/team-details"
+                      href="#"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Sanjeeth Jayabalan
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                      Coding Expert
+                    CEO/Co-founder
                     </p>
                   </div>
                   <div className="shareicon">
@@ -110,13 +110,13 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/teamtwo"
+                      href="#"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Prem Kumar
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                      Technology & Performance & Quality Expert
+                    Chairman /Co-Founder
                     </p>
                   </div>
                   <div className="shareicon">
@@ -174,13 +174,13 @@ export default function Team3() {
                 <div className="team11-textarea">
                   <div className="teamsname">
                     <Link
-                      href="/teamthree"
+                      href="#"
                       className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
                     >
                       Mike Lazar
                     </Link>
                     <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                      Billing Expert
+                    COO /Co-Founder
                     </p>
                   </div>
                   <div className="shareicon">

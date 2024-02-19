@@ -11,7 +11,7 @@ export default function Footer2() {
                 <div className="row">
                   <div className="col-lg-4 col-md-6">
                     <div className="footer-logo2">
-                      <div style={{ width: "45%" }}>
+                      <div style={{ width: "35%" }}>
                         <img
                           // width={140}
                           // height={55}
@@ -189,12 +189,12 @@ export default function Footer2() {
                       </div>
                     </div>
                   </div>
-                  <div className="col-lg-2 col-md-6">
-                    <div className="our-service-area">
+                  <div className="col-lg-2 col-md-6" >
+                    <div className="our-service-area" style={{width:"230px"}}>
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Contact Us
                       </h1>
-                      <div className="servicefooter-list">
+                      <div className="servicefooter-list" >
                         <ul>
                           <li>
                             <div className="email4">
@@ -222,7 +222,7 @@ export default function Footer2() {
                                 style={{ marginLeft: "18px" }}
                               >
                                 1007 N Orange St. 4th Floor Ste. 1382
-                                <br /> Wilmington, New Castle, DE - 19801
+                                <br /> Wilmington, New Castle, DE- 19801
                               </div>
                             </div>
                           </li>
@@ -237,8 +237,8 @@ export default function Footer2() {
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
                                 style={{ marginLeft: "18px" }}
                               >
-                                Flat No:4, Vallalar Street Pallikaranai, chennai{" "}
-                                <br /> Tamil Nadu - 600100
+                                Flat No: 4, Vallalar Street Pallikaranai,<br/> Chennai
+                               Tamil Nadu- 600100
                               </div>
                             </div>
                           </li>
@@ -252,7 +252,7 @@ export default function Footer2() {
                                 href="/tel:123-456-7890"
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit "
                               >
-                                +91-4447835097
+                                1 (302) 956-4566
                               </Link>
                             </div>
                           </li>
@@ -315,7 +315,7 @@ export default function Footer2() {
             </div>
           </div>
         </div>
-        <div className="border-10" />
+        {/* <div className="border-10" /> */}
         <div className="copyright">
           <div className="row">
             <div className="col-lg-12 text-center">

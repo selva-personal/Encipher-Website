@@ -106,7 +106,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             </div>
             <div className={styles.detailsContainer2}>
               <div className={styles.title}>
-                <h4>AI-Powered Medical Coding Consultation</h4>
+                <h4 style={{padding:"24px"}}> All Transforming healthcare reimbursements.</h4>
                 <div style={{ display: "inline-block" }}>
                   <div className="site-logo main-menu-ex homepage5 mainmenuex margin-lr10">
                     <ul>

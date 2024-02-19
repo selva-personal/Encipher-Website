@@ -447,7 +447,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                       href="/tel:+3(924)4596512"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
-                      +91-4447835097
+                      1 (302) 956-4566
                     </Link>
                   </div>
                 </div>

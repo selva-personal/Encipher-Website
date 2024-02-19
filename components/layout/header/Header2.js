@@ -62,7 +62,7 @@ export default function Header2({
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
-                          <i className="fa-solid fa-angle-down" />
+                          {/* <i className="fa-solid fa-angle-down" /> */}
                         </Link>
                         <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">

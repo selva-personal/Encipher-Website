@@ -1,6 +1,18 @@
+'use client'
+
 import Link from "next/link";
+import { useSearchParams } from 'next/router';
+import { useEffect } from "react";
+
 
 export default function Service2() {
+  const searchParams = useSearchParams();
+
+  const scheduledemo = searchParams.get('scheduledemo');
+
+  useEffect(() => {
+   
+  }, []);
   return (
     <>
       <div className="service2-section-areas section-padding8">

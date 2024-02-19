@@ -1292,3 +1292,21 @@ background: linear-gradient(90deg, hsla(35, 79%, 68%, 1) 0%, hsla(286, 44%, 49%,
     color: #8cccd6;
     font-size: 20px;
 }
+/* .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+    max-width:95%;
+} */
+.works9-boxarea::after {
+    background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%) !important;
+}
+.works-author-icon::after {
+   display: none !important;
+}
+.works9-boxarea {
+    border-radius: 30px !important;
+    background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%) !important;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.works9-boxarea::after {
+    background: transparent !important; 
+}
+

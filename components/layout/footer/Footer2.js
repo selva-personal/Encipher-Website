@@ -9,7 +9,7 @@ export default function Footer2() {
             <div className="col-lg-12">
               <div className="footer-all-padding section-padding5">
                 <div className="row">
-                  <div className="col-lg-4 col-md-6">
+                  <div className="col-lg-3 col-md-6">
                     <div className="footer-logo2">
                       <div style={{ width: "35%" }}>
                         <img
@@ -68,7 +68,7 @@ export default function Footer2() {
                       </div>
                     </div>
                   </div>
-                  <div className="col-lg-2 col-md-6">
+                  <div className="col-lg-3 col-md-6">
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Our services
@@ -129,7 +129,6 @@ export default function Footer2() {
                       </div>
                     </div>
                   </div>
-                  <div className="col-lg-1" />
                   <div className="col-lg-2 col-md-6">
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
@@ -213,7 +212,7 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
-                                style={{ marginTop: "-65px" }}
+                               
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
@@ -229,7 +228,7 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
-                                style={{ marginTop: "-65px" }}
+                               
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />

@@ -1,7 +1,27 @@
 import Link from "next/link";
 import Cta3 from "./Cta3";
+import { useEffect, useState } from "react";
+import ScheduleEvents from "@/app/scheduleEvents/page";
+import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 
 export default function Service13() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
+
+  useEffect(() => {
+    const queryString = window.location.search;
+    const urlParams = new URLSearchParams(queryString);
+    const encodedParams = urlParams.get("params");
+    console.log(window.innerWidth)
+    if(encodedParams == "scheduledemo"){
+      if(window.innerWidth <1200){
+        setIsModalOpenMobile(true)
+      }else{
+        setIsModalOpen(true);
+      }
+    }
+
+  }, []);
   return (
     <>
       <div className="service10-section-area section-padding8">
@@ -622,6 +642,9 @@ export default function Service13() {
         />
         
       </div>
+      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
+      <ScheduleEventsMobile open={isModalOpenMobile} setOpen={setIsModalOpenMobile} />
+
     </>
   );
 }

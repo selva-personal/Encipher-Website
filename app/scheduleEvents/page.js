@@ -281,7 +281,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
           )}
         </div>
       </Modal>
-      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
+      {/* <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/> */}
 
     </>
   );

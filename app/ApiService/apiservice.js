@@ -1,5 +1,7 @@
 import { message } from "antd";
 import axios from "axios";
+import Swal from 'sweetalert2'
+
 
 axios.defaults.headers.post['Access-Control-Allow-Origin'] = '*';
 
@@ -11,9 +13,18 @@ export const eventSchedulePost = async (data) => {
         `${API_ENDPOINT}/scheduledemo`,
         data,
       );
+      Swal.fire({
+        icon: "success",
+        title: "Schedule demo successfully!",
+      });
+      
       return response;
     } catch (err) {
-      console.log(err);
+      Swal.fire({
+        icon: "error",
+        title: "Schedule demo failed!",
+      });
+      
     }
   };
 
@@ -23,16 +34,16 @@ export const eventSchedulePost = async (data) => {
         `${API_ENDPOINT}/sendMessage`,
         data,
       );
-      message.success("Message submitted successfully!");
+      Swal.fire({
+        icon: "success",
+        title: "Message submitted successfully!",
+      });
       return response;
     } catch (err) {
-      if (err.response && err.response.data && err.response.data.message) {
-        message.error(err.response.data.message);
-      } else {
-        message.error("Failed to submit message");
-      }
-      console.log(err);
-      throw err;
+      Swal.fire({
+        icon: "error",
+        title: "Message submitted failed!",
+      });
     }
   };
  
@@ -44,9 +55,16 @@ export const eventSchedulePost = async (data) => {
         `${API_ENDPOINT}/getEmail`,
         data,
       );
+      Swal.fire({
+        icon: "success",
+        title: "Subscribed Sucessfully!",
+      });
       return response;
     } catch (err) {
-      console.log(err);
+      Swal.fire({
+        icon: "error",
+        title: "Subscribed failed!",
+      });
     }
   };
   

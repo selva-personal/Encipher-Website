@@ -1212,7 +1212,7 @@ button.accordion-button.collapsed {
     font-family:var(--outfit-font-family);
 }
 input,.ant-form-item-label,.ant-form-item-explain-error,.formControl,.ant-input,.ant-modal-content,.react-datepicker ,
-.react-datepicker__day-name,.react-datepicker__day,.ant-btn,.input,input::placeholder{
+.react-datepicker__day-name,.react-datepicker__day,.ant-btn,.input,input::placeholder,.swal2-container{
     font-family:var(--outfit-font-family) !important;
 }
 button.ant-btn {

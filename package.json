@@ -21,6 +21,7 @@
         "react-dom": "18.2.0",
         "react-modal-video": "^2.0.1",
         "sass": "^1.69.5",
+        "sweetalert2": "^11.10.5",
         "swiper": "^11.0.4",
         "wowjs": "^1.1.3"
     }

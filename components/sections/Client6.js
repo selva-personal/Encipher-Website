@@ -6,7 +6,7 @@ export default function Client6() {
       <div className="client10-section-area section-padding8">
         <div className="container">
       
-        <div className="blog-11-section-area section-padding8">
+        <div className="blog-11-section-area section-padding8" style={{paddingTop:"150px"}}>
         <div className="container">
                     <div className="row">
                         <div className="col-lg-6 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={1000}>

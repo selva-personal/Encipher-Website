@@ -49,9 +49,7 @@ export default function Team3() {
                         </Link>
                       </li> */}
                       <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-linkedin" />
-                        </Link>
+                      
                       </li>
                        {/* <li>
                         <Link href="#">
@@ -100,9 +98,11 @@ export default function Team3() {
                   <div className="team11-social-links">
                     <ul>
                       <li>
-                        <Link href="#">
+                      <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                      target="blanlk"
+                      >
                           <i className="fa-brands fa-linkedin" />
-                        </Link>
+                        </a>
                       </li>
                     </ul>
                   </div>
@@ -151,9 +151,12 @@ export default function Team3() {
                         </Link>
                       </li> */}
                       <li>
-                        <Link href="#">
+                      <a href="https://www.linkedin.com/in/mike-lazar-191165270/"
+                      target="blanlk"
+                      >
                           <i className="fa-brands fa-linkedin" />
-                        </Link>
+                        </a>
+                          
                       </li>
                       {/* <li>
                         <Link href="#">

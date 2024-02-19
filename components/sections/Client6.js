@@ -5,32 +5,42 @@ export default function Client6() {
     <>
       <div className="client10-section-area section-padding8">
         <div className="container">
-          <div className="row">
-            <div className="col-lg-6 m-auto">
-              <div className="client10-header text-center margin-b60">
-                {/* <span className="font-16 lineh-16 weight-600 color-h10 about10span d-inline-block margin-b20">
-                  How It Works
-                </span> */}
-                <h1 className="font-44 lineh-54 weight-600 colorhp3 font-outfit margin-b24s margin-b20" style={{marginLeft:"-30px"}}>
-                  M.E.A.T. Validation
-                </h1>
-                {" "}
-                <p className="margin-b20 font-outfit font-18 " style={{textAlign:"justify"}} >
-                  Encipherhealth performs a retrospective examination of
+      
+        <div className="blog-11-section-area section-padding8">
+        <div className="container">
+                    <div className="row">
+                        <div className="col-lg-6 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={1000}>
+                            <div className="works9-boxarea margin-b30">
+                                <div className="works-author-icon margin-b24" style={{display:"flex",justifyContent:"center"}}>
+                                    <h1 className=" weight-600 lineh-40  color font-outfit" style={{marginLeft:"20px"}}>M.E.A.T. Validation</h1>
+                                </div>                               
+                                <p className="font-outfit font-20 lineh-36 weight-500 color ts">Encipherhealth performs a retrospective examination of
                   clinical notes, diagnostic imagery, and specialist reports
-                  associated with every patient interaction.
-                </p>
-                {""}
-                <p className="font-outfit font-18" style={{textAlign:"justify"}}>
-                  Encipherhealth validates the M.E.A.T. criteria and detects
+                  associated with every patient interaction.</p>
+                  <p className="font-outfit font-20 lineh-36 weight-500 color ts" style={{marginTop:"10px"}}> Encipherhealth validates the M.E.A.T. criteria and detects
                   Clinical Documentation Improvement (CDI) prospects in
                   accordance with CMS guidelines. This entire procedure is
                   accomplished in less than 5 minutes daily, simplifying a
-                  traditionally outsourced and time-intensive undertaking.
-                </p>
-              </div>
+                  traditionally outsourced and time-intensive undertaking.</p>
+                            </div>
+                        </div>
+          
+                   
+                        <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
+                            <div className="blogsection-divided">
+                                <div className="row align-items-center">
+                                    <div className="col-lg-12 col-md-12">
+                                        <div className="blog-divided1 margin-b20">
+                                            <img src="/assets/images/meat/meatanimation2.gif" alt="" className=" w-100 h-100" />
+                                        </div>
+                                    </div>
+                                 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
           <div className="worksall-section-area">
             <img
               src="/assets/images/elementor/elementor67.png"
@@ -60,17 +70,17 @@ export default function Client6() {
                       />
                     </div>
                     <div className="numbericon ts">
-                      <p className="font-16 lineh-24 font-ks weight-700 color r ts">
+                      <p className="font-16 lineh-24 font-outfit weight-700 color r ts">
                         1
                       </p>
                     </div>
                   </div>
                   <div
-                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
+                    className="font-outfit font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Monitor
                   </div>
-                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
+                  <p className="font-outfit font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Continuous observation of a patient's  <br />
                   health status and vital signs.
                   </p>
@@ -98,17 +108,17 @@ export default function Client6() {
                       />
                     </div>
                     <div className="numbericon ts">
-                      <p className="font-16 lineh-24 font-ks weight-700 color r ts">
+                      <p className="font-16 lineh-24 font-outfit weight-700 color r ts">
                         2
                       </p>
                     </div>
                   </div>
                 <div
-                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
+                    className="font-outfit font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Evaluate
                   </div>
-                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
+                  <p className="font-outfit font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Analysis and interpretation of clinical  <br />
                   data to assess the effectiveness of interventions.    
                   </p>
@@ -136,17 +146,17 @@ export default function Client6() {
                       />
                     </div>
                     <div className="numbericon ts">
-                      <p className="font-16 lineh-24 font-ks weight-700 color r ts">
+                      <p className="font-16 lineh-24 font-outfit weight-700 color r ts">
                         3
                       </p>
                     </div>
                   </div>
                   <div
-                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
+                    className="font-outfit font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Assessment
                   </div>
-                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
+                  <p className="font-outfit font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Comprehensive gathering of medical  <br />
                   history and symptoms to understand patient needs.
                   </p>
@@ -174,17 +184,17 @@ export default function Client6() {
                       />
                     </div>
                     <div className="numbericon ts">
-                      <p className="font-16 lineh-24 font-ks weight-700 color r ts">
+                      <p className="font-16 lineh-24 font-outfit weight-700 color r ts">
                         4
                       </p>
                     </div>
                   </div>
                   <div
-                    className="font-lora font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
+                    className="font-outfit font-20 lineh-20 weight-600 font-outfit colorhp3 ts d-inline-block margin-b"
                   >
                    Treatment
                   </div>
-                  <p className="font-ks font-16 lineh-26 weight-500 font-outfit color-p10 ts">
+                  <p className="font-outfit font-16 lineh-26 weight-500 font-outfit color-p10 ts">
                   Implementation of medical interventions  <br />
                   to address health issues or manage symptoms.
                   </p>

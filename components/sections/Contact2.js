@@ -60,7 +60,7 @@ export default function Contact2() {
     <>
       <div className="contact2-section-area section-padding5">
         <img
-          src="/assets/images/icons2/halfcircle.png"
+          src="/assets/images/elementor/elementor8.png"
           alt=""
           className="elementor14 aniamtion-key-1"
         />
@@ -254,7 +254,7 @@ export default function Contact2() {
           </div>
         </div>
         <img
-          src="/assets/images/icons2/line1(1).png"
+          src="/assets/images/elementor/elementor12.png"
           className="elementor13"
           alt=""
         />

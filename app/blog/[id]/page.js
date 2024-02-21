@@ -120,8 +120,7 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer8}
                       </p>
-                      <h12
-                      className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                      <h12 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
                         {blogPost.question9}
                       </h12>
@@ -149,7 +148,6 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer12}
                       </p>
-                      
 
                       <div className="border30" />
                       {/* <img src="/assets/images/sectionimg/blogleftimg2.png" alt="" className="w-100 innerimg" />
@@ -243,16 +241,15 @@ export default function BlogDetails() {
                                             </div> */}
                       {/* <div className="border30 borderpadding" /> */}
                       <div className="postsocial-area">
-                        <div  style={{display:"flex", width:"100%"}}>
-                          <div    style={{width:"10%"}}>   <p className="font-ks fon-16 lineh-16 weight-600 color-29"
-                          
-                              >
+                        <div style={{ display: "flex", width: "100%" }}>
+                          <div style={{ width: "10%" }}>
+                            {" "}
+                            <p className="font-ks fon-16 lineh-16 weight-600 color-29">
+                              Post Tags:
+                            </p>
+                          </div>
 
-                                Post Tags:
-                              </p></div>
-                      
-                       <div style={{width:"90%", display:"flex"}}>
-                           
+                          <div style={{ width: "90%", display: "flex" }}>
                             {/* <li>
                               <p className="font-ks fon-16 lineh-16 weight-600 color-29"
                               // style={{}}
@@ -261,21 +258,24 @@ export default function BlogDetails() {
                                 Post Tags:
                               </p>
                             </li> */}
-                            
-                              <span
-                                className="font-ks font-16 lineh-16 weight-500 color-29 "
-                                style={{marginRight:"10px", marginLeft:"-30px"}}
-                              >
-                                {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;
-                                {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;
-                                {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;
-                                {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;
-                                {blogPost.tag5}&nbsp;&nbsp;&nbsp;&nbsp;
-                                {blogPost.tag6}&nbsp;&nbsp;&nbsp;&nbsp;
-                                {blogPost.tag7}&nbsp;&nbsp;&nbsp;&nbsp;
-                              </span>
-                           
-                              {/* <span
+
+                            <span
+                              className="font-ks font-16 lineh-16 weight-500 color-29 "
+                              style={{
+                                marginRight: "10px",
+                                marginLeft: "-30px",
+                              }}
+                            >
+                              {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;
+                              {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;
+                              {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;
+                              {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;
+                              {blogPost.tag5}&nbsp;&nbsp;&nbsp;&nbsp;
+                              {blogPost.tag6}&nbsp;&nbsp;&nbsp;&nbsp;
+                              {blogPost.tag7}&nbsp;&nbsp;&nbsp;&nbsp;
+                            </span>
+
+                            {/* <span
                                 className="font-ks font-16 lineh-16 weight-500 color-29"
                                 style={{marginRight:"10px"}}
                               >
@@ -381,11 +381,13 @@ export default function BlogDetails() {
                           </Link>
                         </div>
                         <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                          As a small business owner, I was struggling to
-                          identify the best growth strategies. Your Consulting
-                          Firm Name] provided game-changing insights that not
-                          only increased my revenue but also helped me optimize
-                          my operations.{" "}
+                          This article effectively highlights how AI is
+                          revolutionizing revenue cycle management in
+                          healthcare, from improved coding accuracy to
+                          personalized patient experiences. The integration of
+                          machine learning and automation is reshaping the
+                          industry, offering a more efficient and
+                          patient-centric approach to financial management.{" "}
                         </p>
                       </div>
                       <div className="reply-section-area">
@@ -416,11 +418,13 @@ export default function BlogDetails() {
                           </span>
                         </div>
                         <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                          As a small business owner, I was struggling to
-                          identify the best growth strategies. Your Consulting
-                          Firm Name] provided game-changing insights that not
-                          only increased my revenue but also helped me optimize
-                          my operations.{" "}
+                          This article adeptly showcases AI's transformative
+                          impact on healthcare's revenue cycle management, from
+                          enhancing coding precision to personalizing patient
+                          interactions. The integration of machine learning and
+                          automation is fundamentally changing the sector,
+                          providing a more streamlined and patient-focused
+                          financial management approach.{" "}
                         </p>
                       </div>
                       <div className="blogontact-section-area">
@@ -581,7 +585,7 @@ export default function BlogDetails() {
                                 </div>
                             </div>
                         </div> */}
-                        <Cta3/>
+            <Cta3 />
             {/*===== BLOGLEFT BLOG END=======*/}
             {/*===== CTA STARST=======*/}
             {/* <div className="cta5-section-area section-padding4">

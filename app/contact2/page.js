@@ -214,7 +214,7 @@ export default function Home() {
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
                                 <a href="tel:123-456-7890" className="color">
-                                1 (302) 956-4566
+                                +1 (302) 956-4566
                                 </a>
                               </p>
                             </div>

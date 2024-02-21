@@ -5,43 +5,93 @@ export default function Client6() {
     <>
       <div className="client10-section-area section-padding8">
         <div className="container">
-      
-        <div className="blog-11-section-area section-padding8" style={{paddingTop:"150px"}}>
-        <div className="container">
-                    <div className="row">
-                        <div className="col-lg-6 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={1000}>
-                            <div className="works9-boxarea margin-b30">
-                                <div className="works-author-icon margin-b24" style={{display:"flex",justifyContent:"center"}}>
-                                    <h1 className=" weight-600 lineh-40  color font-outfit" style={{marginLeft:"20px"}}>M.E.A.T. Validation</h1>
-                                </div>                               
-                                <p className="font-outfit font-20 lineh-36 weight-500 color ts">Encipherhealth performs a retrospective examination of
-                  clinical notes, diagnostic imagery, and specialist reports
-                  associated with every patient interaction.</p>
-                  <p className="font-outfit font-20 lineh-36 weight-500 color ts" style={{marginTop:"10px"}}> Encipherhealth validates the M.E.A.T. criteria and detects
-                  Clinical Documentation Improvement (CDI) prospects in
-                  accordance with CMS guidelines. This entire procedure is
-                  accomplished in less than 5 minutes daily, simplifying a
-                  traditionally outsourced and time-intensive undertaking.</p>
-                            </div>
-                        </div>
-          
-                   
-                        <div className="col-lg-6" data-aos="fade-left" data-aos-duration={1000}>
-                            <div className="blogsection-divided">
-                                <div className="row align-items-center">
-                                    <div className="col-lg-12 col-md-12">
-                                        <div className="blog-divided1 margin-b20">
-                                            <img src="/assets/images/meat/meatanimation2.gif" alt="" className=" w-100 h-100" />
-                                        </div>
-                                    </div>
-                                 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+          <div
+            className="blog-11-section-area section-padding8 margin-b30"
+            style={{ paddingTop: "150px" }}
+          >
+            <div className="column align-items-center">
+              
+              <div
+                className="col-lg-12"
+                data-aos="fade-center"
+                data-aos-duration={800}
+              >
+                <div
+                  className="about-2-textarea"
+                  style={{ textAlign: "center" }}
+                >
+                  <h1
+                    className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                    data-aos="fade-left"
+                    data-aos-duration={1000}
+                  >
+                   M.E.A.T. Validation
+                  </h1>
                 </div>
+              </div>
             </div>
-          <div className="worksall-section-area">
+            <div className="container">
+              <div className="row">
+                <div
+                  className="col-lg-6 col-md-6"
+                  data-aos="zoom-in"
+                  data-aos-easing="linear"
+                  data-aos-duration={1000}
+                >
+                  <div className="works9-boxarea margin-b30">
+                    {/* <div
+                      className="works-author-icon margin-b24"
+                      style={{ display: "flex", justifyContent: "center" }}
+                    >
+                      <h1
+                        className=" weight-600 lineh-40  color font-outfit"
+                        style={{ marginLeft: "20px" }}
+                      >
+                        M.E.A.T. Validation
+                      </h1>
+                    </div> */}
+                    <p className="font-outfit font-20 lineh-36 weight-500 color ts">
+                      Encipherhealth performs a retrospective examination of
+                      clinical notes, diagnostic imagery, and specialist reports
+                      associated with every patient interaction.
+                    </p>
+                    <p
+                      className="font-outfit font-20 lineh-36 weight-500 color ts"
+                      style={{ marginTop: "10px" }}
+                    >
+                      {" "}
+                      Encipherhealth validates the M.E.A.T. criteria and detects
+                      Clinical Documentation Improvement (CDI) prospects in
+                      accordance with CMS guidelines. This entire procedure is
+                      accomplished in less than 5 minutes daily, simplifying a
+                      traditionally outsourced and time-intensive undertaking.
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  className="col-lg-6"
+                  data-aos="fade-left"
+                  data-aos-duration={1000}
+                >
+                  <div className="blogsection-divided">
+                    <div className="row align-items-center">
+                      <div className="col-lg-12 col-md-12">
+                        <div className="blog-divided1 margin-b20">
+                          <img
+                            src="/assets/images/meat/meatanimation2.gif"
+                            alt=""
+                            className=" w-100 h-100"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          {/* <div className="worksall-section-area">
             <img
               src="/assets/images/elementor/elementor67.png"
               alt=""
@@ -201,7 +251,7 @@ export default function Client6() {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </>

@@ -19,12 +19,7 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={98} />{" "}
-                    <span
-                     
-                    >
-                      %
-                    </span>
+                    <CounterUp count={95} /> <span>%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
                     Accuracy
@@ -61,7 +56,8 @@ export default function Counter1() {
                     <span>%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
-                    Reduction in manuval work load
+                    Reduction in manual work load
+                    
                   </p>
                 </div>
               </div>

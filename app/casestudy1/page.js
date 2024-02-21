@@ -370,7 +370,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="client3-section-area section-padding5">
+        <div className="client3-section-area section-padding5 margin-b30">
           <div className="container">
             <div className="row align-items-center">
               <div
@@ -587,7 +587,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="client3-section-area section-padding5">
+        <div className="client3-section-area section-padding5 margin-b30">
           <div className="container">
             <div className="row align-items-center">
               <div
@@ -806,7 +806,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="client3-section-area section-padding5">
+        <div className="client3-section-area section-padding5 margin-b30">
           <div className="container">
             <div className="row align-items-center">
               <div

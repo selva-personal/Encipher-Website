@@ -26,6 +26,7 @@ export default function Home() {
                     <img
                       src="/assets/images/sectionImage1/Encipherhealth2.png"
                       alt=""
+                      style={{marginBottom:"20px"}}
                     />
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}

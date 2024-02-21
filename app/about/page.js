@@ -162,7 +162,7 @@ export default function Home() {
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
                       Connected Health Ecosystem to provide accurate and real
                       time information which helps identify risk on a timely
-                      manner and deliver better care
+                      manner and deliver better care.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
                       The Encipher Suite of healthcare information services and
@@ -191,7 +191,7 @@ export default function Home() {
                         <span>
                           <img src="/assets/images/icons/check1.png" alt="" />
                         </span>
-                        Identify risks promptly,
+                        Identify risks promptly
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17">
                         <span>
@@ -397,7 +397,7 @@ export default function Home() {
           </div> */}
           {/*===== VISSION END=======*/}
           {/*===== TEAM STARTS=======*/}
-          {/* <div className="team1-section-area section-padding8">
+          <div className="team1-section-area section-padding8">
             <div className="container">
               <div className="row">
                 <div className="col-lg-12">
@@ -578,8 +578,8 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          </div> */}
-          <Team3/>
+          </div>
+          {/* <Team3/> */}
           {/*===== TEAM END=======*/}
           {/*===== CTA STARST=======*/}
           {/* <div className="cta5-section-area section-padding4">

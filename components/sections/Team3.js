@@ -13,73 +13,13 @@ export default function Team3() {
                   Our Team
                 </span> */}
                 <h1 className="font-outfit font-40 lineh-52 weight-600 colorhp11 text-capitalize">
-                  Meet Our Expert Consultants
+                  Meet Our Core Team
                 </h1>
               </div>
             </div>
           </div>
           <div className="row">
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="zoom-in"
-              data-aos-duration={1000}
-              data-aos-easing="linear"
-            >
-              <div className="team11-parent-boxarea">
-                <div className="team11-boxarea">
-                  <div className="team11imges">
-                    <img
-                      height={100}
-                      style={{height:"535px"}}
-                      src="/assets/images/icons1/image-027.jpg"
-                      alt=""
-                    />
-                  </div>
-                  <div className="team11-social-links">
-                    <ul>
-                     
-                      {/* <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-linkedin" />
-                        </Link>
-                      </li>
-                      <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-instagram" />
-                        </Link>
-                      </li> */}
-                      <li>
-                      
-                      </li>
-                       {/* <li>
-                        <Link href="#">
-                          <i className="fa-brands fa-x-twitter" />
-                        </Link>
-                      </li> */}
-                    </ul>
-                  </div>
-                </div>
-                <div className="team11-textarea">
-                  <div className="teamsname">
-                    <Link
-                      href="#"
-                      className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
-                    >
-                      Sanjeeth Jayabalan
-                    </Link>
-                    <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                    CEO/Co-founder
-                    </p>
-                  </div>
-                  <div className="shareicon">
-                    <Link href="#">
-                      <i className="fa-solid fa-share-nodes" />
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div
+          <div
               className="col-lg-4 col-md-6"
               data-aos="zoom-in"
               data-aos-duration={1200}
@@ -89,8 +29,8 @@ export default function Team3() {
                 <div className="team11-boxarea">
                   <div className="team11imges">
                     <img
-                      height={200}
-                      style={{height:"535px"}}
+                     
+                      style={{height:"500px",borderRadius:"50%", border:"1px solid #d9d9d9"}}
                       src="/assets/images/icons1/image-028.jpg"
                       alt=""
                     />
@@ -130,6 +70,73 @@ export default function Team3() {
             <div
               className="col-lg-4 col-md-6"
               data-aos="zoom-in"
+              data-aos-duration={1000}
+              data-aos-easing="linear"
+            >
+              <div className="team11-parent-boxarea">
+                <div className="team11-boxarea">
+                  <div className="team11imges">
+                    <img
+                      
+                       style={{height:"500px", borderRadius:"50%", border:"1px solid #d9d9d9"}}
+                      src="/assets/images/icons1/image-027.jpg"
+                      alt=""
+                    />
+                  </div>
+                  <div className="team11-social-links">
+                    <ul>
+                     
+                      {/* <li>
+                        <Link href="#">
+                          <i className="fa-brands fa-linkedin" />
+                        </Link>
+                      </li>
+                      <li>
+                        <Link href="#">
+                          <i className="fa-brands fa-instagram" />
+                        </Link>
+                      </li> */}
+                      <li>
+                      <li>
+                      <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                      target="blanlk"
+                      >
+                          <i className="fa-brands fa-linkedin" />
+                        </a>
+                      </li>
+                      </li>
+                       {/* <li>
+                        <Link href="#">
+                          <i className="fa-brands fa-x-twitter" />
+                        </Link>
+                      </li> */}
+                    </ul>
+                  </div>
+                </div>
+                <div className="team11-textarea">
+                  <div className="teamsname">
+                    <Link
+                      href="#"
+                      className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"
+                    >
+                      Sanjeeth Jayabalan
+                    </Link>
+                    <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
+                    CEO/Co-founder
+                    </p>
+                  </div>
+                  <div className="shareicon">
+                    <Link href="#">
+                      <i className="fa-solid fa-share-nodes" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+           
+            <div
+              className="col-lg-4 col-md-6"
+              data-aos="zoom-in"
               data-aos-duration={1400}
               data-aos-easing="linear"
             >
@@ -137,8 +144,8 @@ export default function Team3() {
                 <div className="team11-boxarea">
                   <div className="team11imges">
                     <img
-                      height={200}
-                      style={{height:"535px"}}
+                    
+                      style={{height:"500px", borderRadius:"50%", border:"1px solid #d9d9d9"}}
                       src="/assets/images/icons1/image-030.jpg"
                       alt=""
                     />

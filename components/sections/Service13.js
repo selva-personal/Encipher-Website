@@ -3,6 +3,8 @@ import Cta3 from "./Cta3";
 import { useEffect, useState } from "react";
 import ScheduleEvents from "@/app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
+import { useLottie } from "lottie-react";
+import animationData from "@/util/112581-about-us.json";
 
 export default function Service13() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -22,14 +24,133 @@ export default function Service13() {
     }
 
   }, []);
+  const options = {
+    animationData: animationData,
+    loop: true
+  };
+
+  const { View } = useLottie(options);
   return (
     <>
+       <div className="about7-section-area section-padding5 margin-b40 margin-t50">
+        <div className="container">
+          <div className="row align-items-center">
+           
+            <div
+              className="col-lg-6"
+              data-aos="fade-left"
+              data-aos-duration={1400}
+            >
+              <div className="about-7textarea">
+                {/* <span className="about-span font-ks font-16 lineh-16 weight-600 color-ks1">
+                  About Us
+                </span> */}
+                <h1
+                  className="font-lora font-44 lineh-52 weight-500 color-h7 margin-b20"
+                  data-aos="fade-left"
+                  data-aos-duration={1200}
+                >
+                  Secure your family's future with expert estate planning
+                </h1>
+                <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
+                  Expert counsel for businesses to make informed decisions,
+                  manage risks, and achieve growth. Comprehensive contract
+                  support, from drafting to consult negotiation, safeguarding
+                  your agreements.
+                </p>
+                <div className="row">
+                  <div className="col-lg-6">
+                    <div className="uncommonlist">
+                      <div className="listarea1">
+                        <span>
+                          <i className="fa-solid fa-check" />
+                        </span>
+                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                          Financial Freedom Consulting
+                        </p>
+                      </div>
+                      <div className="listarea2">
+                        <span>
+                          <i className="fa-solid fa-check" />
+                        </span>
+                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                          Money Management Consulting
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="uncommonlist">
+                      <div className="listarea1">
+                        <span>
+                          <i className="fa-solid fa-check" />
+                        </span>
+                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                          Next Genaration Accounting
+                        </p>
+                      </div>
+                      <div className="listarea2">
+                        <span>
+                          <i className="fa-solid fa-check" />
+                        </span>
+                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                          Short-Range Finance Planning
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-t28">
+                  Explain your approach to mediation and arbitration for
+                  efficient conflict resolution. Introduce key members of your
+                  legal team, including.
+                </p>
+                <div data-aos="fade-up" data-aos-duration={1400}>
+                  <Link
+                    href="/about"
+                    className="font-ks font-16 weight-700 color lineh-16 shedulebtn3 margin-t32"
+                  >
+                    More About Us
+                  </Link>
+                </div>
+              </div>
+            </div>
+            <div
+              className="col-lg-6"
+              data-aos="zoom-out"
+              data-aos-duration={1000}
+            >
+              {/* <div className="about7-images">
+                <img
+                  src="/assets/images/sectionimg/about7-img1.png"
+                  alt=""
+                  className="about7images"
+                />
+                <img
+                  src="/assets/images/elementor/elementor44.png"
+                  alt=""
+                  className="elementors10 keyframe3"
+                />
+              </div> */}
+               <div className="card-img-left justify-content-center row-cols-sm-1 "
+                data-aos='fade-down-right'>
+             
+                {View}
+              </div>
+            </div>
+            {/* background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%); */}
+          </div>
+        </div>
+      </div>
       <div className="service10-section-area section-padding8">
         <img
           src="/assets/images/icons2/semicircle.png"
           alt=""
           className="elementors62"
         />
+        {/* product ------------------------------------------------------------------------------- */}
+     
+        {/* product ------------------------------------------------------------------------------- */}
         <div className="container">
           <div className="row">
             <div className="col-lg-6 m-auto" style={{ width: "100%" }}>

@@ -35,13 +35,13 @@ export default function Header2({
                   <ul>
                     <li>
                     <Link href="/index2">
-                      <div style={{width:"35%", marginLeft:"5px"}}>
+                      <div style={{width:"47%", marginLeft:"5px"}}>
                       <img
                       // width={140}
                       // height={55}
   //                       style={{marginTop : "5px"
   // ,                      marginBottom: "0px"}}
-                        src="/assets/images/icons1/Untitleddesign5.png"
+                        src="/assets/images/icons1/ELogo2.png"
                         alt=""
                       />
                       </div>

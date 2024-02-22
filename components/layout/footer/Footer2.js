@@ -11,7 +11,7 @@ export default function Footer2() {
                 <div className="row">
                   <div className="col-lg-3 col-md-6">
                     <div className="footer-logo2">
-                      <div style={{ width: "35%" }}>
+                      <div style={{ width: "47%" }}>
                         <img
                           // width={140}
                           // height={55}

@@ -2400,11 +2400,12 @@ a.shedule-btn3:hover {
 
 a.shedulebtn3 {
   border-radius: 2px;
-  background: #EB7C3A;
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);;
   padding: 18px 28px;
   display: inline-block;
   transition: all .4s;
-  border: 1px solid #EB7C3A;
+  border: 1px solid #860dcc;
+  border-radius: 30px;
 
 }
 

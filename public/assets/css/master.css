@@ -322,6 +322,8 @@ FOOTER AREA CSS
 
 .main-menu-ex.homepage5.mainmenuex ul li ul li a:hover {
   background: #1A237E;
+  color:#ffffff !important;
+ 
 }
 
 .quick_contact_content small {
@@ -4458,15 +4460,17 @@ img.elementors10 {
 
 span.about-span {
   border-radius: 2px;
-  background: rgba(235, 124, 58, 0.20);
+  /* background: rgba(235, 124, 58, 0.20); */
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
   padding: 10px 16px;
   margin-bottom: 24px;
   display: inline-block;
+  color:#ffffff;
 }
 
 .listarea1 span {
   border-radius: 160px;
-  background: rgba(235, 124, 58, 0.20);
+      background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
   height: 20px;
   width: 20px;
   display: inline-block;
@@ -4475,7 +4479,7 @@ span.about-span {
 }
 
 .listarea1 span svg {
-  color: #EB7C3A;
+  color: black;
   font-size: 12px;
   font-weight: 700;
 }
@@ -4491,7 +4495,7 @@ span.about-span {
 
 .listarea2 span {
   border-radius: 160px;
-  background: rgba(235, 124, 58, 0.20);
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
   height: 20px;
   width: 20px;
   display: inline-block;
@@ -4500,7 +4504,7 @@ span.about-span {
 }
 
 .listarea2 span svg {
-  color: #EB7C3A;
+  color: black;
   font-size: 12px;
   font-weight: 700;
 }

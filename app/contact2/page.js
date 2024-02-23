@@ -2,7 +2,7 @@
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { sendMessagePost } from "../../app/ApiService/apiservice";
+import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({

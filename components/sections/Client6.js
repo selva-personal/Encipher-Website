@@ -5,6 +5,7 @@ export default function Client6() {
     <>
       <div className="client10-section-area section-padding8">
         <div className="container">
+          
           <div
             className="blog-11-section-area section-padding8 margin-b30"
             style={{ paddingTop: "150px" }}
@@ -16,7 +17,7 @@ export default function Client6() {
                 data-aos="fade-center"
                 data-aos-duration={800}
               >
-                <div
+                {/* <div
                   className="about-2-textarea"
                   style={{ textAlign: "center" }}
                 >
@@ -27,7 +28,7 @@ export default function Client6() {
                   >
                    M.E.A.T. Validation
                   </h1>
-                </div>
+                </div> */}
               </div>
             </div>
             <div className="container">
@@ -39,7 +40,7 @@ export default function Client6() {
                   data-aos-duration={1000}
                 >
                   <div className="works9-boxarea margin-b30">
-                    {/* <div
+                    <div
                       className="works-author-icon margin-b24"
                       style={{ display: "flex", justifyContent: "center" }}
                     >
@@ -49,7 +50,7 @@ export default function Client6() {
                       >
                         M.E.A.T. Validation
                       </h1>
-                    </div> */}
+                    </div>
                     <p className="font-outfit font-20 lineh-36 weight-500 color ts">
                       Encipherhealth performs a retrospective examination of
                       clinical notes, diagnostic imagery, and specialist reports
@@ -79,7 +80,7 @@ export default function Client6() {
                       <div className="col-lg-12 col-md-12">
                         <div className="blog-divided1 margin-b20">
                           <img
-                            src="/assets/images/meat/meatanimation2.gif"
+                            src="/assets/images/meat/Meat.gif"
                             alt=""
                             className=" w-100 h-100"
                           />

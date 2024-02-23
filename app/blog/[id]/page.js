@@ -65,9 +65,9 @@ export default function BlogDetails() {
                             </p>
                           </Link>
                         </div>
-                        <div className="alex alex1">
+                        <div className="alex alex1" >
                           <img src="/assets/images/icons/cmnt1.svg" alt="" />
-                          <Link href="#" className="color-29">
+                          <Link href="#blog_details" className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29">
                               2 Comments
                             </p>
@@ -348,7 +348,9 @@ export default function BlogDetails() {
                         </div> */}
                       </div>
                       <div className="boredr30 borderpadding1" />
-                      <h1 className="font-24 weight-600 color-29 font-lora ">
+
+                     <div id="blog_details">
+                     <h1 className="font-24 weight-600 color-29 font-lora ">
                         Blog Comments (2)
                       </h1>
                       <div className="reply-section-area margin-b30 margin-t32">
@@ -427,6 +429,7 @@ export default function BlogDetails() {
                           financial management approach.{" "}
                         </p>
                       </div>
+                     </div>
                       <div className="blogontact-section-area">
                         <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                           Leave a Reply

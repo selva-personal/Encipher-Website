@@ -22,7 +22,7 @@ export default function Counter3() {
                                 <img src="/assets/images/icons/briefcase1.png" alt="" />
                                 <div className="teamconnection-text">
                                     <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={450} /></h1>
-                                    <p className="font-nunito font-18 lineh-18 color-27 ">Completed Projects</p>
+                                    <p className="font-nunito font-18 lineh-18 color-27 ">Completed Projects </p>
                                 </div>
                             </div>
                         </div>

@@ -17,6 +17,7 @@ export default function Home() {
                       src="/assets/images/sectionImage1/casestudy.png"
                       alt=""
                       className="w-100 innerimg"
+                      style={{ marginBottom: "20px" }}
                     />
                     {/* <div className="afteralex-area">
                       <div className="alex">
@@ -53,22 +54,27 @@ export default function Home() {
                         </Link>
                       </div>
                     </div> */}
-                    <h1 className="font-outfit font-40 lineh-50 weight-600 color-29 margin-b20">
+                    <h1 className="font-outfit font-30 lineh-50 weight-600 color-29 margin-b20">
                       Precision Coding Challenge: EHR Manual Input and Revenue
                       Optimization.
                     </h1>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30  ">
-                    Outline: Transforming Healthcare Revenue with Automated Coding Accuracy
-
-</p>
-<p className="font-ks fotn-16 weight-500 lineh-26 color-30  ">
-                 
-Customer: US Healthcare Providers & Medical Coders
-</p>
-<p className="font-ks fotn-16 weight-500 lineh-26 color-30  ">Company: EncipherHealth</p>
-<p className="font-ks fotn-16 weight-500 lineh-26 color-30  ">Industry: Healthcare</p>
-<p className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20 ">Author: Santhosh Gopynadhan</p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  ">
+                      Outline: Transforming Healthcare Revenue with Automated
+                      Coding Accuracy
+                    </p>
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  ">
+                      Customer: US Healthcare Providers & Medical Coders
+                    </p>
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  ">
+                      Company: EncipherHealth
+                    </p>
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  ">
+                      Industry: Healthcare
+                    </p>
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17 margin-b20 ">
+                      Author: Santhosh Gopynadhan
+                    </p>
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
                       A healthcare provider was grappling with manual coding
                       challenges within Electronic Health Record (EHR) clinical
                       notes, resulting in inaccurate Risk Adjustment Factor
@@ -76,7 +82,7 @@ Customer: US Healthcare Providers & Medical Coders
                       optimize revenue and deliver precise patient risk
                       assessments.
                     </p>
-                    <h3 className="font-ks fotn-16 weight-500 lineh-26 color-30 ">
+                    <h3 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
                       Previous Scenario:
                     </h3>
                     <ul
@@ -125,7 +131,7 @@ Customer: US Healthcare Providers & Medical Coders
                         </ol>
                       </li>
                     </ul>
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
+                    <h2 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
                       InAccurate Risk Adjustment Factor:
                     </h2>
                     <ul
@@ -152,18 +158,18 @@ Customer: US Healthcare Providers & Medical Coders
                         </ol>
                       </li>
                     </ul>
-                    <h4 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
+                    <h4 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
                       Solution: Implementing Automated Coding Accuracy
                     </h4>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30 ">
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17">
                       (Intelligence-Powered Discovery and Reconciliation)
                     </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
                       To address this challenge, the healthcare providers were
                       given an automated coding solution to enhance accuracy and
                       streamline the coding process.
                     </p>
-                    <h3 className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b10">
+                    <h3 className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20" style={{color:"black"}}>
                       Key Benefits of the Solution:
                     </h3>
                     <ul
@@ -224,7 +230,7 @@ Customer: US Healthcare Providers & Medical Coders
                         </ol>
                       </li>
                     </ul>
-                    <h3 className="font-ks fotn-16 weight-500 lineh-26 color-30 ">
+                    <h3 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
                       Results:
                     </h3>
                     <ul
@@ -266,10 +272,10 @@ Customer: US Healthcare Providers & Medical Coders
                       </li>
                     </ul>
 
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10 ">
+                    <h2 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
                       After implementing AI tool
                     </h2>
-                    <h3 className="font-ks fotn-16 weight-500 lineh-26 color-30 ">
+                    <h3 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
                       Current Scenario:
                     </h3>
                     <ul
@@ -358,7 +364,7 @@ Customer: US Healthcare Providers & Medical Coders
                         </ol>
                       </li>
                     </ul>
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
+                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
                       Accurate Risk Adjustment Factor:
                     </h2>
                     <ul
@@ -385,7 +391,7 @@ Customer: US Healthcare Providers & Medical Coders
                         </ol>
                       </li>
                     </ul>
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
+                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
                       Net Impact:
                     </h2>
                     <ul
@@ -465,10 +471,10 @@ Customer: US Healthcare Providers & Medical Coders
                       alt=""
                       className="w-100 innerimg margin-b20" 
                     /> */}
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
+                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
                       Conclusion:
                     </h2>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
                       The implementation of real-time risk adjustment, featuring
                       accurate ICD-10/HCC mapping, M.E.A.T. compliance, and
                       coder assist, has proven to be transformative for
@@ -479,7 +485,7 @@ Customer: US Healthcare Providers & Medical Coders
                       elimination of provider abrasion demonstrate the system's
                       comprehensive success.
                     </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
                       The remarkable efficiency of closing gaps in patient
                       records in less than 10 minutes per member per year
                       signifies a shift towards streamlined and patient-centric
@@ -488,7 +494,7 @@ Customer: US Healthcare Providers & Medical Coders
                       during patient encounters, showcase the adaptability and
                       integration capabilities of this innovative solution.
                     </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17 margin-b20">
                       In a healthcare landscape where precision, compliance, and
                       efficiency are paramount, this real-time risk adjustment
                       solution emerges as a beacon of success, empowering
@@ -1001,7 +1007,7 @@ Customer: US Healthcare Providers & Medical Coders
           </div> */}
           {/*===== BLOGLEFT BLOG END=======*/}
           {/*===== CTA STARST=======*/}
-          <Cta3/>
+          <Cta3 />
           {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"

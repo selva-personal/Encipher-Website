@@ -63,9 +63,9 @@ export default function Header2({
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
-                          <i className="fa-solid fa-angle-down" />
+                          {/* <i className="fa-solid fa-angle-down" /> */}
                         </Link>
-                        <ul className="mega-dropdawn-ul backgroundnone">
+                        {/* <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">
                             <div className="row">
                               <div className="col-lg-3">
@@ -558,11 +558,11 @@ export default function Header2({
                               </div>
                             </div>
                           </div>
-                        </ul>
+                        </ul> */}
                       </li>
                       <li>
                         <Link
-                          href="#"
+                          href="/solution"
                           className="font-ks font-16 weight-500 color-1"
                         >
                           Solutions{" "}
@@ -573,7 +573,7 @@ export default function Header2({
                         <ul className="dropdown-padding">
                           <li>
                             <Link
-                              href="/about"
+                              href="#"
                               className="font-ks font-16 weight-500 color"
                             >
                               {" "}
@@ -585,7 +585,7 @@ export default function Header2({
                             <ul>
                               <li>
                                 <Link
-                                  href="/servicev1"
+                                  href="/product"
                                   className="font-ks font-16 weight-500 color"
                                 >
                                 
@@ -594,89 +594,51 @@ export default function Header2({
                                
                                 </Link>
 
-                                <p style={{color:"black", marginLeft:"50px", width:"250px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
+                                <p style={{color:"black", marginLeft:"20px", width:"250px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
                               </li>
+                           
+                            </ul>
+                          </li>
+                          <li>
+                            <Link
+                              href="/about"
+                              className="font-ks font-16 weight-500 color"
+                            >
+                              {" "}
+                              Data Solution{" "}
+                              <span>
+                                <i className="fa-solid fa-angle-right" />
+                              </span>
+                            </Link>
+                            <ul>
+                            
                               <li>
                                 <Link
-                                  href="/servicev2"
+                                  href="/product2"
                                   className="font-ks font-16 weight-500 color"
                                 >
                                 Sedate AI
                                 </Link>
-                                <p style={{color:"black", marginLeft:"10px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
+                                <p style={{color:"black", marginLeft:"20px", width:"250px"}}>AI based solution for anesthesia centred extraction.</p>
 
                               </li>
                             </ul>
                           </li>
-                         
                         </ul>
                       </li>
+                    
+                     
                       <li>
-                        <Link
-                          href="/about"
-                          className="font-outfit font-18 weight-500 color-1"
-                          style={{ color: scroll || color ? "black" : "white" }}
-                        >
-                          About Us
-                        </Link>
-                      </li>
-                      <li>
-                        <Link
-                          href="/solution"
-                          className="font-outfit font-18 weight-500 color-1"
-                          style={{ color: scroll || color ? "black" : "white" }}
-                        >
-                          Services{" "}
-                          {/* <span>
-                            <i className="fa-solid fa-angle-down" />
-                          </span> */}
-                        </Link>
-                        {/* <ul>
-                          <li>
-                            <Link
-                              href="/casestudy1"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Case Study
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/caseleft"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Case Details left
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/caseright"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Case Details Right
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/casemiddle"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Single Case
-                            </Link>
-                          </li>
-                        </ul> */}
-                      </li>
-                      <li>
-                        <Link
+                        {/* <Link
                           href="/product"
                           className="font-outfit font-18 weight-500 color-1"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
-                          Product{" "}
+                          Product{" "} */}
                           {/* <span>
                             <i className="fa-solid fa-angle-down" />
                           </span> */}
-                        </Link>
+                        {/* </Link> */}
                         {/* <ul className="dropdown-padding">
                           <li>
                             <Link
@@ -860,11 +822,20 @@ export default function Header2({
                       </li>
                       <li>
                         <Link
+                          href="/about"
+                          className="font-outfit font-18 weight-500 color-1"
+                          style={{ color: scroll || color ? "black" : "white" }}
+                        >
+                          About Us
+                        </Link>
+                      </li>
+                      <li>
+                        <Link
                           href="/contact2"
                           className="font-outfit font-18 weight-500 color-1"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
-                          Contact Us{" "}
+                          Contact {" "}
                           <span>
                             {/* <i className="fa-solid fa-angle-down" /> */}
                           </span>

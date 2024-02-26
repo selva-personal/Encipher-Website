@@ -25,7 +25,7 @@ export default function Service16() {
                                 <div className="row">
                                     <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={800}>
                                         <div className="immigrationarea">
-                                            <Link href="/servicemiddle" className="font-16 font-outfit lineh-16 weight-600 color ts"><span className="ts"><i className="fa-solid fa-check" /></span>Time and Cost Savings</Link>
+                                            <Link href="/servicemiddle" className="font-16 font-outfit lineh-16 weight-600 color ts"><span className="ts"><i className="fa-solid fa-check" /></span>Time and Cost Savings jii</Link>
                                         </div>
                                     </div>
                                     <div className="col-lg-6" data-aos="zoom-in" data-aos-duration={1000}>

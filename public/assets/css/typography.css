@@ -324,7 +324,7 @@ textarea::placeholder {}
 }
 
 .color-h11 {
-    color: #22BFCA;
+    color: #b549f3;
 }
 
 .color-p2 {
@@ -909,8 +909,14 @@ textarea::placeholder {}
 }
 
 .section-padding5 {
-    padding: 24px 0 0px;
+    padding: 86px 0 0px;
 }
+
+.section1-padding5 {
+    padding: 80px 0 80px;
+}
+
+
 
 .section-padding2 {
     padding: 50px 0 50px;

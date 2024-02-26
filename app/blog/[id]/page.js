@@ -97,6 +97,13 @@ export default function BlogDetails() {
                         {blogPost.question3}
                       </h2>
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                        {blogPost.answer3}
+                      </p>
+                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        {" "}
+                        {blogPost.question4}
+                      </h2>
+                      <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer4}
                       </p>
                       <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
@@ -104,12 +111,19 @@ export default function BlogDetails() {
                         {blogPost.question5}
                       </h2>
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                        {blogPost.answer6}
+                        {blogPost.answer5}
                       </p>
                       <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
-                        {blogPost.question7}
+                        {blogPost.question6}
                       </h2>
+                      <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                        {blogPost.answer6}
+                      </p>
+                      <h12 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        {" "}
+                        {blogPost.question7}
+                      </h12>
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer7}
                       </p>
@@ -120,10 +134,10 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer8}
                       </p>
-                      <h12 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
                         {blogPost.question9}
-                      </h12>
+                      </h2>
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer9}
                       </p>
@@ -147,6 +161,20 @@ export default function BlogDetails() {
                       </h2>
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer12}
+                      </p>
+                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        {" "}
+                        {blogPost.question10}
+                      </h2>
+                      <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                        {blogPost.answer1o}
+                      </p>
+                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        {" "}
+                        {blogPost.question10}
+                      </h2>
+                      <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                        {blogPost.answer1o}
                       </p>
 
                       <div className="border30" />

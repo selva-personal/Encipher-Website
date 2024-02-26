@@ -25,7 +25,7 @@ export default function Service9() {
                                     <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
                                 </div>
                                 <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Tax
-                                    Planning</Link>
+                                    Planning ji</Link>
                                 <p className="font-ks font-16 weight-500 colorhp1 lineh-26 margin-b24 ts">Tax consultants can help
                                     individual and businesses develop effective tax planning strategies to reduce tax
                                     liabilities legally.</p>

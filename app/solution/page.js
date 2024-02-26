@@ -33,150 +33,10 @@ export default function Home() {
 
 
         
-<div className="servicebenefites8-section-area section-padding8">
-            <div className="container">
-              <div className="row">
-                <div className="col-lg-5 m-auto">
-                  <div className="servicebenifites8 text-center margin-b60">
-                    <span className=" about8 font-ks font-16 lineh-16 color39 weight-500 margin-b20 d-inline-block">
-                      Service Benefit
-                    </span>
-                    <h1 className="font-lora font-44 weight-600 lineh-52 color39 margin-b20">
-                      Success With Expert <br />
-                      Tax Consulting
-                    </h1>
-                  </div>
-                </div>
-              </div>
-              <div className="row">
-                <div
-                  className="col-lg-6"
-                  data-aos="zoom-out"
-                  data-aos-duration={1000}
-                >
-                  <div className="servicebrne8area margin-b30">
-                    <div className="servicebene-icons ts">
-                      <img
-                        src="/assets/images/icons/tax-consulting6.png"
-                        alt=""
-                        className="ts"
-                      />
-                    </div>
-                    <Link
-                      href="/servicemiddle"
-                      className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts"
-                    >
-                      HCC risk adjustment coding services
-                    </Link>
-                    <p className="font-16 weight-500 font-ks colorhp1 lineh-26 ts">
-                      The Hierarchical Condition Category coding (HCC) process
-                      plays a vital role in ensuring accurate payments for
-                      health plans. HCC codes are employed by Medicare Advantage
-                      plans to categorize health status using diagnostic codes
-                      found in medical records. This constitutes a crucial step
-                      in enhancing risk adjustment and increasing payment
-                      accuracy.
-                    </p>
-                  </div>
-                </div>
-                <div
-                  className="col-lg-6"
-                  data-aos="zoom-out"
-                  data-aos-duration={1200}
-                >
-                  <div className="servicebrne8area margin-b30">
-                    <div className="servicebene-icons ts">
-                      <img
-                        src="/assets/images/icons/taxconsulting1.png"
-                        alt=""
-                        className="ts"
-                      />
-                    </div>
-                    <Link
-                      href="/servicemiddle"
-                      className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts"
-                    >
-                      Precision HCC code detection
-                    </Link>
-                    <p className="font-16 weight-500 font-ks colorhp1 lineh-26 ts">
-                      Thoroughly abstracting medical records for all
-                      Hierarchical Condition Category (HCC) conditions is a
-                      meticulous process. It involves extracting and validating
-                      relevant diagnostic codes, ensuring accurate risk
-                      adjustment. Adhering to coding standards and regular
-                      audits enhance payment accuracy, optimizing reimbursement
-                      strategies for improved patient care and financial
-                      outcomes in the healthcare system.
-                    </p>
-                  </div>
-                </div>
-                <div
-                  className="col-lg-6"
-                  data-aos="zoom-out"
-                  data-aos-duration={1400}
-                >
-                  <div className="servicebrne8area margin-b30">
-                    <div className="servicebene-icons ts">
-                      <img
-                        src="/assets/images/icons/tax-consulting4.png"
-                        alt=""
-                        className="ts"
-                      />
-                    </div>
-                    <Link
-                      href="/servicemiddle"
-                      className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts"
-                    >
-                      Diligence in RAF Score
-                    </Link>
-                    <p className="font-16 weight-500 font-ks colorhp1 lineh-26 ts">
-                      The RAF score is calculated by assigning different weights
-                      to each HCC based on the expected cost of caring for a
-                      patient with that condition. The more severe or complex
-                      the condition, the higher the weight assigned. The RAF
-                      score is the sum of these weights. The precision of RAF
-                      scores hinges on the meticulous documentation of chronic
-                      conditions that align with Hierarchical Condition
-                      Categories (HCCs).
-                    </p>
-                  </div>
-                </div>
-                <div
-                  className="col-lg-6"
-                  data-aos="zoom-out"
-                  data-aos-duration={1600}
-                >
-                  <div className="servicebrne8area margin-b30">
-                    <div className="servicebene-icons ts">
-                      <img
-                        src="/assets/images/icons/tax-consulting2.png"
-                        alt=""
-                        className="ts"
-                      />
-                    </div>
-                    <Link
-                      href="/servicemiddle"
-                      className="font-20 lineh-20 weight-600 color39 d-inline-block margin-b14 font-lora ts"
-                    >
-                      Error Scrutiny
-                    </Link>
-                    <p className="font-16 weight-500 font-ks colorhp1 lineh-26 ts">
-                      Vigilant scrutiny of medical records is paramount to
-                      identify missing diagnoses or potential errors. Healthcare
-                      professionals meticulously cross-check documentation,
-                      collaborate with providers, and utilize decision support
-                      tools. Regular audits and ongoing education ensure
-                      accuracy, enabling improved patient care and compliance
-                      with coding standards.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+
           
 
-        <div className="client3-section-area section-padding5">
+        <div className="client3-section-area section-padding5 margin-b30">
           <div className="container">
             <div className="row ">
               <div
@@ -733,7 +593,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="client3-section-area section-padding5 margin-b30">
+        {/* <div className="client3-section-area section-padding5 margin-b30">
           <div className="container">
             <div className="row align-items-center">
               <div
@@ -742,9 +602,9 @@ export default function Home() {
                 data-aos-duration={800}
               >
                 <div className="client3-section-textarea">
-                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
+                  <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
                     How it works
-                  </span> */}
+                  </span>
                   <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                     Clinical Guidance
                   </h1>
@@ -889,7 +749,7 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
-                      {/* <div
+                      <div
                         className="accordion-item"
                         data-aos="fade-right"
                         data-aos-duration={1400}
@@ -930,7 +790,7 @@ export default function Home() {
                             </p>
                           </div>
                         </div>
-                      </div> */}
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -951,25 +811,11 @@ export default function Home() {
               </div>
             </div>
           </div>
-        </div>
+        </div> */}
         <div className="client3-section-area section-padding5 margin-b30">
           <div className="container">
             <div className="row align-items-center">
-              <div
-                className="col-lg-6"
-                data-aos="fade-left"
-                data-aos-duration={1000}
-              >
-                <div className="client4-img1">
-                  <img
-                    src="/assets/images/sectionImage1/consulting-with-lawyer.jpg"
-                    alt=""
-                    data-aos="zoom-in"
-                    data-aos-duration={1200}
-                  />
-                </div>
-              </div>
-              <div
+            <div
                 className="col-lg-6"
                 data-aos="fade-right"
                 data-aos-duration={800}
@@ -1166,6 +1012,21 @@ export default function Home() {
                   </div>
                 </div>
               </div>
+              <div
+                className="col-lg-6"
+                data-aos="fade-left"
+                data-aos-duration={1000}
+              >
+                <div className="client4-img1">
+                  <img
+                    src="/assets/images/sectionImage1/consulting-with-lawyer.jpg"
+                    alt=""
+                    data-aos="zoom-in"
+                    data-aos-duration={1200}
+                  />
+                </div>
+              </div>
+             
             </div>
           </div>
         </div>

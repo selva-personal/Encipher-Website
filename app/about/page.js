@@ -451,7 +451,7 @@ export default function Home() {
                     <div className="team-pera text-center margin-t">
                       <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
                         <Link href="#" className="color-29">
-                        Prem Kumar
+                        Prem Kumar 
                         </Link>
                       </h1>
                       <p className="font-16 lineh-16 weight-500 color-30 font-ks">
@@ -468,7 +468,9 @@ export default function Home() {
                     <div className="project-content-two">
                       <ul>
                       <li>
-                      <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                      <a
+                      
+                      href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"
                       target="blanlk"
                       >
                           <i className="fa-brands fa-linkedin" />

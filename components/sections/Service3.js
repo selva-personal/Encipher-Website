@@ -23,7 +23,7 @@ export default function Service3() {
                 <h1 className="font-lora font-42 lineh-50 weight-500 margin-b24 color34">
                   Tax consultants assist businesses with their corporate tax
                   obligations, including{" "}
-                  <span className="tax-palnning">tax planning</span>
+                  <span className="tax-palnning">tax planning </span>
                 </h1>
               </div>
             </div>

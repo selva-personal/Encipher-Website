@@ -1,4 +1,3 @@
-
 "use client";
 import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
@@ -6,24 +5,22 @@ import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
 import Link from "next/link";
 import { sendMessagePost } from "../../app/ApiService/apiservice";
-import  Toaster  from "../../components/toaster/page";
+import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";
 export default function Home() {
-
-
   const [inputValue, setInputValue] = useState({
-    first_name:"",
-    last_name:"",
-    email:"",
-    phone_number:"",
-    message:""
+    first_name: "",
+    last_name: "",
+    email: "",
+    phone_number: "",
+    message: "",
   });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+  const [toasterMessage, setToasterMessage] = useState(
+    "Send message Sucessfully"
+  );
   const [btnTitle, setBtnTitle] = useState("Submit");
-
-
 
   const handleChange = async (e) => {
     const key = e.target.name;
@@ -31,34 +28,32 @@ export default function Home() {
     setInputValue({ ...inputValue, [key]: value });
   };
 
-  const formSubmit=async()=>{
-    if(inputValue.email !="" ){
-    setBtnTitle("Loading...")
-    var result  = await sendMessagePost(inputValue);
-    if(result?.status == 200){
-      setInputValue({
-        first_name:"",
-        last_name:"",
-        email:"",
-        phone_number:"",
-        message:""
-      });
-      setBtnTitle("Submit")
-      setToasterOpen(true)
-      setToasterCondition("SUCCESS");
-      setToasterMessage("Send Message Sucessfully");
-    }else{
-      setBtnTitle("Submit")
-      setToasterOpen(true)
-      setToasterCondition("FAILURE");
-      setToasterMessage("Send Message Failed");
+  const formSubmit = async () => {
+    if (inputValue.email != "") {
+      setBtnTitle("Loading...");
+      var result = await sendMessagePost(inputValue);
+      if (result?.status == 200) {
+        setInputValue({
+          first_name: "",
+          last_name: "",
+          email: "",
+          phone_number: "",
+          message: "",
+        });
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Send Message Sucessfully");
+      } else {
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("FAILURE");
+        setToasterMessage("Send Message Failed");
+      }
     }
-  }
-  }
+  };
 
-  useEffect(() => {
-
-  }, []);
+  useEffect(() => {}, []);
 
   const [isActive, setIsActive] = useState({
     status: false,
@@ -78,8 +73,6 @@ export default function Home() {
     }
   };
 
-
-  
   return (
     <>
       <Layout
@@ -89,12 +82,300 @@ export default function Home() {
         img="/"
       >
         <div>
+          <div className="about-section-area section-padding14 " style={{marginBottom:"191px"}}>
+            <div className="container">
+              <div className="row align-items-center">
+                <div
+                  className="col-lg-6"
+                  data-aos="zoom-out"
+                  data-aos-duration={1000}
+                >
+                  <div className="about-author-imges">
+                    <div className="about1-img">
+                      <img
+                        src="/assets/images/sectionImage1/DashboardCAI.png"
+                        alt=""
+                        className="about-img"
+                      />
+                      <img
+                        src="/assets/images/elementor/elementor4.png"
+                        alt=""
+                        className="elementor-4"
+                      />
+                    </div>
+                    <div
+                      className="about2-img"
+                      data-aos="fade-up"
+                      data-aos-duration={1200}
+                    >
+                      <img
+                        src="/assets/images/icons1/Frame569.png"
+                        alt=""
+                        className="about-img2 aniamtion-key-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-6"
+                  data-aos="fade-left"
+                  data-aos-duration={1000}
+                  
+                >
+                  <div className="about-pages-area" style={{marginLeft:"60px"}}>
+                    <div className="about-textarea">
+                      <div
+                        className="theme-btn2 margin-t32 margin-b10"
+                        data-aos="fade-left"
+                        data-aos-duration={1200}
+                        
+                      >
+                        <div>
+                          <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                            Cogent AI
+                          </div>
+                        </div>
+                      </div>
+                      <h1
+                        className="font-lora font-22 lineh-17 weight-500 margin-b24 color-17"
+                        data-aos="fade-left"
+                        data-aos-duration={1000}
+                      >
+                        Real-Time Clinical Documentation Assessment for Enhanced
+                        Healthcare Coding.
+                      </h1>
+                      <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
+                        Cogent AI, a Provider Assistant tool, conducts real-time
+                        concurrent assessment of clinical documentation within
+                        EHR systems, swiftly identifying coding and
+                        documentation deficiencies during patient encounters. It
+                        evaluates the severity of each patient's condition,
+                        aligns clinical documentation with M.E.A.T. criteria for
+                        HCC codes, and enhances efficiency and compliance in
+                        healthcare coding workflows.
+                      </p>
+                      <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
+                        By ensuring accuracy in documentation, Cogent AI
+                        significantly enhances efficiency and compliance in
+                        healthcare coding workflows, reducing the likelihood of
+                        coding errors and improving overall documentation
+                        quality. This not only benefits healthcare providers by
+                        saving time and resources but also ensures that patients
+                        receive the appropriate level of care and that
+                        healthcare organizations are reimbursed accurately for
+                        the services they provide.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
 
-        <div className="service-tax-area section-padding5">
+          <div className="servicebenefites11-section-area section1-padding5 ">
+            <div className="container">
+              <div className="row align-items-center">
+                <div
+                  className="col-lg-5"
+                  data-aos="fade-left"
+                  data-aos-duration={800}
+                  data-aos-easing="linear"
+                >
+                  <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
+                   
+                    Benefits
+                  </span>
+                  <h1
+                    className="font-outfit font-40 lineh-52 weight-600 color text-capitalize margin-b20"
+                    data-aos="fade-right"
+                    data-aos-duration={1000}
+                    data-aos-easing="linear"
+                    style={{color:"black"}}
+                  >
+                    Utilizing Technology for Efficient HCC Inspection
+                  </h1>
+                  <p className="font-outfit font-16 lineh-26 weight-400 color-21 margin-b" style={{color:"gray"}}>
+                   Efficient HCC code inspection. AI, OCR, and NLP simplify chart validation, reducing complexity and time spent. Access a searchable database for past inspections. Automate chart validation for precision.
+
+                  </p>
+                  {/* <p className="font-outfit font-16 lineh-26 weight-400 color-21">
+                    Our dedicated team of experienced to immigration experts is
+                    here to guide in so you through every step of the process.
+                  </p>
+                  <Link
+                    href="/servicemiddle"
+                    className="font-outfit font-16 lineh-16 weight-700 color themebtn11 d-inline-block margin-t32"
+                  >
+                    Immigration Guidance
+                  </Link> */}
+                </div>
+                <div className="col-lg-7">
+                  <div className="immigritation-listarea">
+                    <div className="column">
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={800}
+                      >
+                        <div className="immigrationarea">
+                          <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+                            <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            Minimize the time span of HCC code inspection in the
+                            patient’s chart.
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={1000}
+                      >
+                        <div className="immigrationarea">
+                        <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+                            <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            Tackle coding complexities with precision, leveraging OCR, AI,ML, and NLP.
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={1200}
+                      >
+                        <div className="immigrationarea">
+                        <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+                          
+                            <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            Provides a searchable database of all past inspections.
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={1400}
+                      >
+                        <div className="immigrationarea">
+                          
+                        <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+                            <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            Provides an automated platform for the coders to validate the patient’s charts.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <img
+              src="/assets/images/elementor/elementor77.png"
+              alt=""
+              className="elementors77"
+            />
+          </div>
+
+         
+
+          <div className="counter3-area section-padding7  ">
+            <div className="container">
+              <div className="row">
+                <div
+                  className="col-lg-3 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={800}
+                >
+                  <div className="teamconnection-area">
+                    <img
+                      src="/assets/images/icons/teamconnection1.svg"
+                      alt=""
+                    />
+                    <div className="teamconnection-text">
+                      {/* <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={1023} /></h1> */}
+                      <p className="font-nunito font-18 lineh-18 color-27 ">
+                        Enhanced risk adjustment precision
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-3 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                >
+                  <div className="teamconnection-area">
+                    <img src="/assets/images/icons/briefcase1.png" alt="" />
+                    <div className="teamconnection-text">
+                      {/* <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={450} /></h1> */}
+                      <p className="font-nunito font-18 lineh-18 color-27 ">
+                        {" "}
+                        Accurate diagnosis documentation
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-3 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <div className="teamconnection-area">
+                    <img src="/assets/images/icons/seller1.svg" alt="" />
+                    <div className="teamconnection-text">
+                      {/* <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={30} /></h1> */}
+                      <p className="font-nunito font-18 lineh-18 color-27 ">
+                        Patient-centric care
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-3 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1400}
+                >
+                  <div className="teamconnection-area">
+                    <img
+                      src="/assets/images/icons/teamconnection2.svg"
+                      alt=""
+                    />
+                    <div className="teamconnection-text">
+                      {/* <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={45} /></h1> */}
+                      <p className="font-nunito font-18 lineh-18 color-27 ">
+                        Enhanced data acquisition process
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="case-study-scetion-area section-padding8 margin-b100">
         <img
-          src="/assets/images/elementor/elementor5.png"
+          src="/assets/images/icons2/halfcircle.png"
           alt=""
-          className="elementoe5"
+          className="elementor-5 aniamtion-key-1"
         />
         <div className="container">
           <div className="row">
@@ -102,1084 +383,128 @@ export default function Home() {
               className="col-lg-12"
               data-aos="fade-down"
               data-aos-duration={800}
+              style={{marginTop:"150px"}}
             >
-              <div className="service-tax-header text-center p-0" >
-                <span className="font-18 font-ks lineh26 weight-500 color34 margin-b d-inline-block">
-                  Our Service
-                </span>
-                <h1 className="font-lora font-42 lineh-50 weight-500 margin-b24 color34">
-                  Tax consultants assist businesses with their corporate tax
-                  obligations, including{" "}
-                  <span className="tax-palnning">tax planning</span>
+              <div className="case-study-header text-center margin-b60">
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  View Our Blogs
                 </h1>
               </div>
             </div>
           </div>
           <div className="row">
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="fade-down"
-              data-aos-duration={1000}
-            >
-              <div className="tax-consulting-box text-center">
-                <div className="tax-box-area">
-                  <img src="/assets/images/icons/tax-icon.png" alt="" />
+            <div className="col-lg-4">
+              <div className="single-portfolio singlecase">
+                <div className="portfolio-images singleportfolio">
+                  <img src="/assets/images/sectionimg/case-img1.png" alt="" />
                 </div>
-                <Link href="/servicemiddle">
-                  <h1 className="font-lora font-24 lineh-26 weight-600 color-17 margin-b">
-                    Tax Planning jii
+                <div className="portfolio-textarea">
+                  <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <Link href="/casemiddle" className="color-17">
+                      AI Advancements in Revenue Cycle Management
+                    </Link>
                   </h1>
-                </Link>
-                <p className="font-ks font-16 lineh-26 colorp weight-500 margin-b24">
-                  Tax consultants can help individual and businesses develop
-                  effective tax planning strategies to reduce tax liabilities
-                  legally.
-                </p>
-                <Link
-                  href="/servicemiddle"
-                  className="font-ks font-16 lineh-16 weight-700 color-5 learnmore"
-                >
-                  Learn More{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right" />
-                  </span>
-                </Link>
-              </div>
-            </div>
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="fade-down"
-              data-aos-duration={1200}
-            >
-              <div className="tax-consulting-box text-center">
-                <div className="tax-box-area">
-                  <img src="/assets/images/icons/vat-icon.svg" alt="" />
-                </div>
-                <Link href="/servicemiddle">
-                  <h1 className="font-lora font-24 lineh-26 weight-600 color-17 margin-b">
-                    Income Tax Preparation
-                  </h1>
-                </Link>
-                <p className="font-ks font-16 lineh-26 colorp weight-500 margin-b24">
-                  Tax consultants can help individual and businesses develop
-                  effective tax planning strategies to reduce tax liabilities
-                  legally.
-                </p>
-                <Link
-                  href="/servicemiddle"
-                  className="font-ks font-16 lineh-16 weight-700 color-5 learnmore"
-                >
-                  Learn More{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right" />
-                  </span>
-                </Link>
-              </div>
-            </div>
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="fade-down"
-              data-aos-duration={1400}
-            >
-              <div className="tax-consulting-box text-center">
-                <div className="tax-box-area">
-                  <img src="/assets/images/icons/corporate-tax.svg" alt="" />
-                </div>
-                <Link href="/servicemiddle">
-                  <h1 className="font-lora font-24 lineh-26 weight-600 color-17 margin-b">
-                    Corporate Tax Services
-                  </h1>
-                </Link>
-                <p className="font-ks font-16 lineh-26 colorp weight-500 margin-b24">
-                  Tax consultants can help individual and businesses develop
-                  effective tax planning strategies to reduce tax liabilities
-                  legally.
-                </p>
-                <Link
-                  href="/servicemiddle"
-                  className="font-ks font-16 lineh-16 weight-700 color-5 learnmore"
-                >
-                  Learn More{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right" />
-                  </span>
-                </Link>
-              </div>
-            </div>
-            
-           
-          </div>
-         <div >
-         <div style={{display:"flex",justifyContent:"center",alignItems:"center"}}>
-            <div
-              className="col-lg-4 col-md-6"
-              data-aos="fade-down"
-              data-aos-duration={1000}
-             
-            >
-              <div className="tax-consulting-box text-center">
-                <div className="tax-box-area">
-                  <img src="/assets/images/icons/tax-icon.png" alt="" />
-                </div>
-                <Link href="/servicemiddle">
-                  <h1 className="font-lora font-24 lineh-26 weight-600 color-17 margin-b">
-                    Tax Planning jii
-                  </h1>
-                </Link>
-                <p className="font-ks font-16 lineh-26 colorp weight-500 margin-b24">
-                  Tax consultants can help individual and businesses develop
-                  effective tax planning strategies to reduce tax liabilities
-                  legally.
-                </p>
-                <Link
-                  href="/servicemiddle"
-                  className="font-ks font-16 lineh-16 weight-700 color-5 learnmore"
-                >
-                  Learn More{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right" />
-                  </span>
-                </Link>
-              </div>
-            </div>
-          
-         </div>
-  
-          </div>
-          {/* <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-up"
-              data-aos-duration={1200}
-            >
-              <div className="theme-btn2 margin-t32 text-center">
-                <Link
-                  href="/servicev1"
-                  className="font-16 weight-700 lineh-26 color font-ks theme-get-tex"
-                >
-                  Explore Our Services{" "}
-                  <img src="/assets/images/icons/arrowright.svg" alt="" />
-                </Link>
-              </div>
-            </div>
-          </div> */}
-        </div>
-      </div>
-
-
-
-
-
-
-
-
-
-      <div className="client3-section-area section-padding5" style={{marginTop:"30px"}}>
-          <div className="container">
-            <div className="row ">
-              <div
-                className="col-lg-6 align-items-center"
-
-                data-aos="fade-right"
-                data-aos-duration={800}
-              >
-                <div className="client3-section-textarea">
-                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">How
-                                    it works</span> */}
-                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                    {" "}
-                    Integrated Digital Health Data Acquisition
-                  </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
-                    Acquire essential data swiftly with adaptable EHR data
-                    services, tailored to your organization and healthcare
-                    partners' needs for seamless collaboration and efficient
-                    operations
+                  <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                    AI integration transforms healthcare, driving efficiency and
+                    precision.{" "}
                   </p>
-                  <div className="accordian-area">
-                    <div
-                      className="accordion accordian4 "
-                      id="accordionExample"
-                    >
-                      <div
-                        className="accordion-item "
-                        data-aos="fade-right"
-                        data-aos-duration={800}
-                      >
-                        <h2
-                          className="accordion-header "
-                          onClick={() => handleClick(1)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 1
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseOne"
-                            aria-expanded="true"
-                            aria-controls="collapseOne"
-                          >
-                            Data Integration & Aggregation
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseOne"
-                          className={
-                            isActive.key == 1
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Integrate data from multiple sources, such as
-                              Electronic Health Records (EHRs), claims data, lab
-                              results and other relevant healthcare systems.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1000}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(2)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 2
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseTwo"
-                            aria-expanded="false"
-                            aria-controls="collapseTwo"
-                          >
-                            Risk Identification & Stratification
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseTwo"
-                          className={
-                            isActive.key == 2
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Utilize algorithms and analytics to identify
-                              patients with potential chronic conditions or
-                              high-risk medical conditions.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1200}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(3)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 3
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseThree"
-                            aria-expanded="false"
-                            aria-controls="collapseThree"
-                          >
-                            Coding Accuracy
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseThree"
-                          className={
-                            isActive.key == 3
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              AI driven capability to assign appropriate codes
-                              to patients based on their health status and
-                              medical conditions.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1400}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(4)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 4
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseFour"
-                            aria-expanded="false"
-                            aria-controls="collapseFour"
-                          >
-                            Predictive Analytics
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseFour"
-                          className={
-                            isActive.key == 4
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Support proactive interventions and care
-                              management strategies based on risk predictions.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1600}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(5)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 5
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseFour"
-                            aria-expanded="false"
-                            aria-controls="collapseFour"
-                          >
-                            Documentation Improvements
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseFour"
-                          className={
-                            isActive.key == 5
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Facilitate better documentation practices to
-                              capture all relevant information for risk
-                              adjustment.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1800}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(6)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 6
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseFour"
-                            aria-expanded="false"
-                            aria-controls="collapseFour"
-                          >
-                            Compliance & Auditing
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseFour"
-                          className={
-                            isActive.key == 6
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Features that support compliance with regulatory
-                              requirements and guidelines ,such as those set by
-                              CMS.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={2000}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(7)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 7
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseFour"
-                            aria-expanded="false"
-                            aria-controls="collapseFour"
-                          >
-                            Reporting and Analytics
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseFour"
-                          className={
-                            isActive.key == 7
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Help providers understand their patient
-                              population's risk distribution and potential areas
-                              for improvement.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-
-
-              <div
-                className="col-lg-6"
-                data-aos="fade-right"
-                data-aos-duration={800}
-              >
-                <div className="client3-section-textarea">
-                  {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
-                    How it works
-                  </span> */}
-                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                    Risk Adjustment
-                  </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
-                    Risk adjustment programs are entrusted with optimizing value
-                    for their organizations while upholding the utmost standards
-                    of coding precision.
-                  </p>
-                  <div className="accordian-area">
-                    <div className="accordion accordian4" id="accordionExample">
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={800}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(8)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 8
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseOne"
-                            aria-expanded="true"
-                            aria-controls="collapseOne"
-                          >
-                            HCC Indicator
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseOne"
-                          className={
-                            isActive.key == 8
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Encipher's HCC Indicator is a platform designed
-                              for retrospective risk adjustment coding and
-                              quality assurance. It utilizes established
-                              technology to streamline and enhance comprehensive
-                              and accurate operations.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1000}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(9)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 9
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseTwo"
-                            aria-expanded="false"
-                            aria-controls="collapseTwo"
-                          >
-                            HCC Scrutinizer
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseTwo"
-                          className={
-                            isActive.key == 9
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Encipher's HCC scrutinizer is a cloud-based
-                              platform for risk adjustment auditing,
-                              incorporating state-of-the-art AI algorithms to
-                              verify source encounter notes related to submitted
-                              HCCs. This streamlines and simplifies the entire
-                              auditing process.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1200}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(10)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 11
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseThree"
-                            aria-expanded="false"
-                            aria-controls="collapseThree"
-                          >
-                            HCC Comprehensive
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseThree"
-                          className={
-                            isActive.key == 12
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              HCC Comprehensive is a platform for risk
-                              adjustment coding and auditing that empowers teams
-                              to conduct comprehensive chart reviews
-                              efficiently.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      {/* <div
-                        className="accordion-item"
-                        data-aos="fade-right"
-                        data-aos-duration={1400}
-                      >
-                        <h2
-                          className="accordion-header"
-                          onClick={() => handleClick(4)}
-                        >
-                          <button
-                            className={
-                              isActive.key == 4
-                                ? "accordion-button"
-                                : "accordion-button collapsed"
-                            }
-                            type="button"
-                            data-bs-toggle="collapse"
-                            data-bs-target="#collapseFour"
-                            aria-expanded="false"
-                            aria-controls="collapseFour"
-                          >
-                            Strategy Development
-                          </button>
-                        </h2>
-                        <div
-                          id="collapseFour"
-                          className={
-                            isActive.key == 4
-                              ? "accordion-collapse collapse show"
-                              : "accordion-collapse collapse"
-                          }
-                          data-bs-parent="#accordionExample"
-                        >
-                          <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                              Once the tailored solutions are presented, we will
-                              work to collaboratively with you to develop a
-                              strategic plan .
-                            </p>
-                          </div>
-                        </div>
-                      </div> */}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-      <div className="tax-counterarea section-padding5">
-        <div className="container backgroud-positions">
-          <div className="row align-items-center">
-            <div
-              className="col-lg-6"
-              data-aos="fade-left"
-              data-aos-duration={1000}
-            >
-              <div className="tax-consulttext">
-                <div className="tax-consult">
-                  <span className="font-18 font-ks lineh26 weight-500 color-17 margin-b d-inline-block">
-                    Tax Consulting Fact
-                  </span>
-                  <h1
-                    className="font-lora font-42 lineh-50 weight-500 margin-b24 color34"
-                    data-aos="fade-left"
-                    data-aos-duration={1200}
-                  >
-                    Reach out to our expert team today to schedule a{" "}
-                    <span className="consultant">consultation.</span>
-                  </h1>
-                  <p className="font-ks font-16 lineh-26 colorp weight-500">
-                    Confidentiality and Ethics: We adhere to the highest
-                    professional standards of confidentiality and ethics. You
-                    can trust us to handle your sensitive financial information
-                    with the utmost care and discretion.
-                  </p>
-                  <p className="font-ks font-16 lineh-26 colorp weight-500 margin-t">
-                    Proactive Strategies: We believe in proactive tax planning
-                    rather than reactive measures. By anticipating changes in
-                    tax laws and identifying help.{" "}
-                  </p>
-                  <div
-                    className="theme-btn2 margin-t32"
-                    data-aos="fade-left"
-                    data-aos-duration={1300}
-                  >
+                  <div className="portfolio-visible-textarea margin-t">
+                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      AI is significantly improving the accuracy and efficiency
+                      of this process.
+                    </p>
                     <Link
-                      href="/contact1"
-                      className="font-16 weight-700 lineh-26 color font-ks theme-get-tex"
+                      href="/blog/1"
+                      className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
-                      Schedule Consultation
-                      <img src="/assets/images/icons/arrowright.svg" alt="" />
+                      LEARN MORE{" "}
+                      <span>
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
                     </Link>
                   </div>
                 </div>
               </div>
             </div>
-            <div className="col-lg-6">
-              <div className="counter-area">
-                <img
-                  src="/assets/images/background/counetrbg.png"
-                  alt=""
-                  className="counetrbg"
-                />
-                <div className="row align-items-center">
-                  <div
-                    className="col-lg-6 col-md-6"
-                    data-aos="zoom-in"
-                    data-aos-duration={800}
-                  >
-                    <div className="counter1">
-                      <div className="counter-boxarea">
-                        <h1 className="font-40 font-lora weight-600 lineh-50 color-19 margin-b">
-                          {" "}
-                          <CounterUp count={499} />
-                        </h1>
-                        <p className="font-ks font-20 lineh-20 colorp weight-500">
-                          Tax Services
-                        </p>
-                      </div>
-                    </div>
+            <div className="col-lg-4">
+              <div className="single-portfolio singlecase">
+                <div className="portfolio-images singleportfolio">
+                  <img src="/assets/images/sectionimg/case-img2.png" alt="" />
+                </div>
+                <div className="portfolio-textarea">
+                  <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <Link href="/casemiddle" className="color-17">
+                      ICD-10: What Medical Coders Need to Know
+                    </Link>
+                  </h1>
+                  <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                    WHO introduced ICD-10, replacing ICD-9 for classification
+                    needs.{" "}
+                  </p>
+                  <div className="portfolio-visible-textarea margin-t">
+                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Alphanumeric coding enhances specificity in medical
+                      classification.
+                    </p>
+                    <Link
+                      href="/blog2"
+                      className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                    >
+                      LEARN MORE{" "}
+                      <span>
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </Link>
                   </div>
-                  <div
-                    className="col-lg-6 col-md-6"
-                    data-aos="zoom-in"
-                    data-aos-duration={1000}
-                  >
-                    <div className="counter1">
-                      <div className="counter-boxarea">
-                        <img
-                          src="/assets/images/elementor/elementor4.png"
-                          alt=""
-                          className="elementor6"
-                        />
-                        <h1 className="font-40 font-lora weight-600 color-19 margin-b lineh-50">
-                          {" "}
-                          <CounterUp count={35000} />
-                        </h1>
-                        <p className="font-ks font-20 lineh-20 colorp weight-500">
-                          Retail Investors
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6 col-md-6"
-                    data-aos="zoom-in"
-                    data-aos-duration={1200}
-                  >
-                    <div className="counter1">
-                      <div className="counter-boxarea">
-                        <h1 className="font-40 font-lora weight-600 color-19 margin-b">
-                          $<CounterUp count={300} />
-                          B+
-                        </h1>
-                        <p className="font-ks font-20 lineh-20 colorp weight-500">
-                          Trade value Filled
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6 col-md-6"
-                    data-aos="zoom-in"
-                    data-aos-duration={1400}
-                  >
-                    <div className="counter1">
-                      <div className="counter-boxarea">
-                        <h1 className="font-40 font-lora weight-600 lineh-50 color-19 margin-b">
-                          <CounterUp count={6} />
-                          M+
-                        </h1>
-                        <p className="font-ks font-20 lineh-20 colorp weight-500">
-                          Tax Return filed
-                        </p>
-                      </div>
-                    </div>
+                </div>
+              </div>
+            </div>
+            <div className="col-lg-4">
+              <div className="single-portfolio singlecase">
+                <div className="portfolio-images singleportfolio">
+                  <img src="/assets/images/sectionimg/case-img3.png" alt="" />
+                </div>
+                <div className="portfolio-textarea">
+                  <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <Link href="/casemiddle" className="color-17">
+                      How ENCIPHER AI Ensures Healthcare Law Compliance
+                    </Link>
+                  </h1>
+                  <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                    Tech transfer, compliance vital for modern healthcare's
+                    integrity.{" "}
+                  </p>
+                  <div className="portfolio-visible-textarea margin-t">
+                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      At the heart of this transition is the location of the
+                      health index.
+                    </p>
+                    <Link
+                      href="/blog/3"
+                      className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                    >
+                      LEARN MORE{" "}
+                      <span>
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </Link>
                   </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
+        <img
+          src="/assets/images/icons2/line4.png"
+          alt=""
+          className="elementor-11"
+        />
       </div>
 
-
-      <div className="about-section-area section-padding14 margin-b40">
-        <div className="container">
-          <div className="row align-items-center">
-          <div
-              className="col-lg-6"
-              data-aos="fade-left"
-              data-aos-duration={1000}
-            >
-              <div className="about-pages-area">
-                <div className="about-textarea">
-                  <span className="font-18 font-ks lineh26 weight-500 color34 margin-b d-inline-block">
-                    <div
-                      className="theme-btn2 margin-t32"
-                      data-aos="fade-left"
-                      data-aos-duration={1200}
-                    >
-                      <div className="font-30 weight-700 lineh-26 color font-ks theme-get-tex"  style={{width:"646px"}}>
-                        Cogent AI{" "}
-                        {/* <img src="/assets/images/icons/arrowright.svg" alt="" /> */}
-                      </div>
-                    </div>
-                  </span>
-
-                  <h1
-                    className="font-lora font-20 lineh-17 weight-500 margin-b10 color-17"
-                    data-aos="fade-left"
-                    data-aos-duration={1000}
-                  >
-                    Cogent AI: Real-Time Clinical Documentation Assessment for
-                    Enhanced Healthcare Coding.{" "}
-                    {/* <span className="financila">financial success.</span> */}
-                  </h1>
-                  <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
-                    Cogent AI, a Provider Assistant tool, conducts real-time
-                    concurrent assessment of clinical documentation within EHR
-                    systems, swiftly identifying coding and documentation
-                    deficiencies during patient encounters. It evaluates the
-                    severity of each patient's condition, aligns clinical
-                    documentation with M.E.A.T. criteria for HCC codes, and
-                    enhances efficiency and compliance in healthcare coding
-                    workflows.
-                  </p>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
-                    Advantages
-                  </p>
-                  <ul>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                      <span>
-                        <img
-                          src="/assets/images/icons/check1.png"
-                          alt=""
-                          style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }}
-                        />
-                      </span>
-                      Minimize the time span of HCC code inspection in the
-                      patient’s chart.
-                    </li>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }} />
-                      </span>
-                      Tackle coding complexities with precision, leveraging OCR,
-                      AI,ML, and NLP.
-                    </li>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }} />
-                      </span>
-                      Provides a searchable database of all past inspections.
-                    </li>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }} />
-                      </span>
-                      Provides a searchable database of all past inspections.
-                    </li>
-                  </ul>
-                  {/* <div
-
-                    className="theme-btn2 margin-t32"
-                    data-aos="fade-left"
-                    data-aos-duration={1200}
-                  >
-                    <Link
-                      href="/about"
-                      className="font-16 weight-700 lineh-26 color font-ks theme-get-tex"
-                    >
-                      Get Expert Guidance{" "}
-                      <img src="/assets/images/icons/arrowright.svg" alt="" />
-                    </Link>
-                  </div> */}
-                </div>
-              </div>
-            </div>
-            <div
-              className="col-lg-6"
-              data-aos="zoom-out"
-              data-aos-duration={1000}
-            >
-               <div
-                className="about-pages-area "
-            
-              >
-                <div className="about-textarea">
-                  <span className="font-18 font-ks lineh26 weight-500 color34 margin-b d-inline-block" style={{marginTop:"-20px"}}>
-                    <div
-                      className="theme-btn2 margin-t32"
-                      data-aos="fade-left"
-                      data-aos-duration={1200}
-                      style={{marginTop:"40px"}}
-                    >
-                      <div className="font-30 weight-700 lineh-26 color font-ks theme-get-tex " style={{width:"646px"}}>
-                        Sedate AI{" "}
-                        {/* <img src="/assets/images/icons/arrowright.svg" alt="" /> */}
-                      </div>
-                    </div>
-                  </span>
-                  <h1
-                    className="font-lora font-20 lineh-17 weight-500 margin-b20 color-17 "
-                    data-aos="fade-left"
-                    data-aos-duration={1000}
-                  >
-                    Enhanced Anesthesia Coding: Sedate AI Ensures ASA Code
-                    Precision{" "}
-                    {/* <span className="financila">financial success.</span> */}
-                  </h1>
-                  <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
-                    Sedate AI efficiently identifies essential anesthesia
-                    components, ensuring precise ASA code determination from
-                    sparse inputs, and adheres to client-specific and common
-                    anesthesia procedures. This facilitates acc urate billing
-                    and ensures compliance with regulatory requirements,
-                    enhancing efficiency and accuracy in anesthesia coding
-                    workflows.
-                  </p>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
-                    Advantages
-                  </p>
-                  <ul>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }} />
-                      </span>
-                      Efficiency reduces file processing time.
-                    </li>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }}/>
-                      </span>
-                      Secure channels fortify data protection.
-                    </li>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }} />
-                      </span>
-                      Efficient tracking streamlines file oversight.
-                    </li>
-                    <li className="font-ks font-16 lineh-16 weight-600 color-17">
-                      <span>
-                        <img src="/assets/images/icons/check1.png" alt=""  style={{
-                            background: "#060505",
-                            borderRadius: "50%",
-                            padding: "3px",
-                            marginRight: "5px",
-                          }} />
-                      </span>
-                      Holistic overview fosters proactive management.
-                    </li>
-                  </ul>
-                  {/* <div
-                    className="theme-btn2 margin-t32"
-                    data-aos="fade-left"
-                    data-aos-duration={1200}
-                  >
-                    <Link
-                      href="/about"
-                      className="font-16 weight-700 lineh-26 color font-ks theme-get-tex"
-                    >
-                      Get Expert Guidance{" "}
-                      <img src="/assets/images/icons/arrowright.svg" alt="" />
-                    </Link>
-                  </div> */}
-                </div>
-              </div>
-            </div>
-           
-          </div>
-        </div>
-      </div>
-
+        
 
           {/* <Service13/> */}
           {/* <div className="servicev1-section-area section-padding5">
@@ -1582,68 +907,99 @@ export default function Home() {
           {/*===== SERVCEV2 END=======*/}
           {/*===== CTA STARST=======*/}
 
-          <div className="contact2-section-area section-padding5" style={{marginTop:"124px"}}>
-        <img
-          src="/assets/images/icons2/halfcircle.png"
-          alt=""
-          className="elementor14 aniamtion-key-1"
-        />
-        <div className="container">
-          <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-            >
-              <div className="contact2-header text-center margin-b60">
-                <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Contuct Us  
-                </span>
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Get in touch with us today
-                </h1>
-              </div>
-            </div>
-          </div>
           <div
-            className="col-lg-12"
-            data-aos="fade-right"
-            data-aos-duration={1000}
+            className="contact2-section-area section-padding5"
+           
           >
-            <div className="contact2-all-contact">
-              <div className="row align-items-center">
-                <div className="col-lg-6">
-                  <div className="contact2-maincontact">
-                    <h1 className="font-24 font-outfit lineh-24 color-17 weight-600 margin-b">
-                      Send Us A Message 
+            <img
+              src="/assets/images/icons2/halfcircle.png"
+              alt=""
+              className="elementor14 aniamtion-key-1"
+            />
+            <div className="container">
+              <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                >
+                  <div className="contact2-header text-center margin-b60">
+                    <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                      Contuct Us
+                    </span>
+                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      Get in touch with us today
                     </h1>
-                    <p className="font-16 font-outfit lineh-26 weight-400 color-15 margin-b24">
-                      Our response time is within 30 minutes during business
-                      hours
-                    </p>
-                    <div className="contact-from-area">
-                      <div className="row">
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
-                          </div>
-                        </div>
-                        {/* <div className="col-lg-12">
+                  </div>
+                </div>
+              </div>
+              <div
+                className="col-lg-12"
+                data-aos="fade-right"
+                data-aos-duration={1000}
+              >
+                <div className="contact2-all-contact">
+                  <div className="row align-items-center">
+                    <div className="col-lg-6">
+                      <div className="contact2-maincontact">
+                        <h1 className="font-24 font-outfit lineh-24 color-17 weight-600 margin-b">
+                          Send Us A Message
+                        </h1>
+                        <p className="font-16 font-outfit lineh-26 weight-400 color-15 margin-b24">
+                          Our response time is within 30 minutes during business
+                          hours
+                        </p>
+                        <div className="contact-from-area">
+                          <div className="row">
+                            <div className="col-lg-6">
+                              <div className="first-input">
+                                <input
+                                  type="text"
+                                  placeholder="First Name"
+                                  value={inputValue.first_name}
+                                  id="first_name"
+                                  name="first_name"
+                                  onChange={handleChange}
+                                />
+                              </div>
+                            </div>
+                            <div className="col-lg-6">
+                              <div className="first-input">
+                                <input
+                                  type="text"
+                                  placeholder="Last Name"
+                                  id="last_name"
+                                  name="last_name"
+                                  value={inputValue.last_name}
+                                  onChange={handleChange}
+                                />
+                              </div>
+                            </div>
+                            <div className="col-lg-6">
+                              <div className="first-input">
+                                <input
+                                  type="number"
+                                  placeholder=" Phone Number"
+                                  id="phone_number"
+                                  name="phone_number"
+                                  value={inputValue.phone_number}
+                                  onChange={handleChange}
+                                />
+                              </div>
+                            </div>
+                            <div className="col-lg-6">
+                              <div className="first-input">
+                                <input
+                                  type="email"
+                                  placeholder="Email Address"
+                                  id="email"
+                                  name="email"
+                                  value={inputValue.email}
+                                  onChange={handleChange}
+                                />
+                              </div>
+                            </div>
+                            {/* <div className="col-lg-12">
                           <div className="first-input">
                             <div className="first-name-input">
                               <select
@@ -1663,127 +1019,131 @@ export default function Home() {
                             </div>
                           </div>
                         </div> */}
-                        <div className="col-lg-12">
-                          <div className="textarea">
-                            <textarea
-                            value={inputValue.message}
-                              cols={30}
-                              rows={10}
-                              id="message"
-                              name="message"
-                              placeholder="Message"
-                              onChange={handleChange}
-                            />
-                          </div>
-                        </div>
-                        
-                        <div className="col-lg-12">
-                          <div
-                            className="theme-btn4 margin-t32 margn-left"
-                            data-aos="fade-left"
-                            data-aos-duration={1200}
-                          >
-                            <button   onClick={() => formSubmit()}                       
-                              className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
-                            >
-                              {btnTitle}
-                              <span className="ml-10">
-                                <i className="fa-solid fa-arrow-right-long" />
-                              </span>
-                            </button>
+                            <div className="col-lg-12">
+                              <div className="textarea">
+                                <textarea
+                                  value={inputValue.message}
+                                  cols={30}
+                                  rows={10}
+                                  id="message"
+                                  name="message"
+                                  placeholder="Message"
+                                  onChange={handleChange}
+                                />
+                              </div>
+                            </div>
+
+                            <div className="col-lg-12">
+                              <div
+                                className="theme-btn4 margin-t32 margn-left"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                              >
+                                <button
+                                  onClick={() => formSubmit()}
+                                  className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
+                                >
+                                  {btnTitle}
+                                  <span className="ml-10">
+                                    <i className="fa-solid fa-arrow-right-long" />
+                                  </span>
+                                </button>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
                     </div>
-                  </div>
-                </div>
-                <div className="col-lg-6">
-                  <div
-                    className="contact-padding"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                  >
-                    <div className="contact2-auhtor-section margin-b20">
-                      <div className="clock-area">
-                        <img src="/assets/images/icons/clock1.svg" alt="" />
-                      </div>
-                      <div className="contact-location">
-                        <h1 className="font-20 f lineh-24 color-17 weight-500 margin-b">
-                          Mailing Address
-                        </h1>
-                      <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">US Address</p>
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
-                        1007 N Orange St. 4th Floor Ste.
-                          1382<br /> Wilmington, New Castle, DE- 19801  
-                          {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
+                    <div className="col-lg-6">
+                      <div
+                        className="contact-padding"
+                        data-aos="fade-right"
+                        data-aos-duration={1000}
+                      >
+                        <div className="contact2-auhtor-section margin-b20">
+                          <div className="clock-area">
+                            <img src="/assets/images/icons/clock1.svg" alt="" />
+                          </div>
+                          <div className="contact-location">
+                            <h1 className="font-20 f lineh-24 color-17 weight-500 margin-b">
+                              Mailing Address
+                            </h1>
+                            <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">
+                              US Address
+                            </p>
+                            <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
+                              1007 N Orange St. 4th Floor Ste. 1382
+                              <br /> Wilmington, New Castle, DE- 19801
+                              {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
                           Woodlands, TX 77381 */}
-                        </p>
-                        <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">India Address</p>
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                        Flat No: 4, Vallalar Street, Pallikaranai, Chennai,<br /> Tamil Nadu- 600100
-                         
-                        </p>
+                            </p>
+                            <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">
+                              India Address
+                            </p>
+                            <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
+                              Flat No: 4, Vallalar Street, Pallikaranai,
+                              Chennai,
+                              <br /> Tamil Nadu- 600100
+                            </p>
+                          </div>
+                        </div>
                       </div>
-                      
-                    </div>
-                  
-                  </div>
-                  <div
-                    className="contact-padding margin-t"
-                    data-aos="fade-right"
-                    data-aos-duration={1200}
-                  >
-                    <div className="contact2-auhtor-section contact-phonr-bg">
-                      <div className="clock-area">
-                        <img src="/assets/images/icons/phone4.svg" alt="" />
+                      <div
+                        className="contact-padding margin-t"
+                        data-aos="fade-right"
+                        data-aos-duration={1200}
+                      >
+                        <div className="contact2-auhtor-section contact-phonr-bg">
+                          <div className="clock-area">
+                            <img src="/assets/images/icons/phone4.svg" alt="" />
+                          </div>
+                          <div className="contact-location">
+                            <h1 className="font-20 font-outfit lineh-24 color weight-600 margin-b">
+                              Call or text
+                            </h1>
+                            <p className="font-outfit font-16 lineh-26 color weight-400 ">
+                              <Link href="/tel:123-456-7890" className="color">
+                                +1 (302) 956-4566
+                              </Link>
+                            </p>
+                          </div>
+                        </div>
                       </div>
-                      <div className="contact-location">
-                        <h1 className="font-20 font-outfit lineh-24 color weight-600 margin-b">
-                          Call or text
-                        </h1>
-                        <p className="font-outfit font-16 lineh-26 color weight-400 ">
-                          <Link href="/tel:123-456-7890" className="color">
-                          +1 (302) 956-4566
-                          </Link>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="contact-padding margin-t"
-                    data-aos="fade-right"
-                    data-aos-duration={1400}
-                  >
-                    <div className="contact2-auhtor-section">
-                      <div className="clock-area">
-                        <img src="/assets/images/icons/email3.svg" alt="" />
-                      </div>
-                      <div className="contact-location">
-                        <h1 className="font-20 font-outfit lineh-24 color-17 weight-600 margin-b">
-                          Email us today
-                        </h1>
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
-                          <Link
-                            href="/mailto:info@taxvice.com"
-                            className="color-17"
-                          >
-                           contact@encipherhealth.com
-                          </Link>
-                        </p>
+                      <div
+                        className="contact-padding margin-t"
+                        data-aos="fade-right"
+                        data-aos-duration={1400}
+                      >
+                        <div className="contact2-auhtor-section">
+                          <div className="clock-area">
+                            <img src="/assets/images/icons/email3.svg" alt="" />
+                          </div>
+                          <div className="contact-location">
+                            <h1 className="font-20 font-outfit lineh-24 color-17 weight-600 margin-b">
+                              Email us today
+                            </h1>
+                            <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
+                              <Link
+                                href="/mailto:info@taxvice.com"
+                                className="color-17"
+                              >
+                                contact@encipherhealth.com
+                              </Link>
+                            </p>
+                          </div>
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+            <img
+              src="/assets/images/icons2/line1(1).png"
+              className="elementor13"
+              alt=""
+            />
           </div>
-        </div>
-        <img
-          src="/assets/images/icons2/line1(1).png"
-          className="elementor13"
-          alt=""
-        />
-      </div>
           {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"
@@ -1835,11 +1195,15 @@ export default function Home() {
               className="elementors73"
             />
           </div> */}
-          <Cta3/>
+          <Cta3 />
         </div>
       </Layout>
-      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
-
+      <Toaster
+        open={toasterOpen}
+        setOpen={setToasterOpen}
+        message={toasterMessage}
+        condition={toasterCondition}
+      />
     </>
   );
 }

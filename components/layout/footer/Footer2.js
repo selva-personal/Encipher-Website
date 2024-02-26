@@ -68,7 +68,7 @@ export default function Footer2() {
                       </div>
                     </div>
                   </div>
-                  <div className="col-lg-3 col-md-6">
+                  {/* <div className="col-lg-3 col-md-6">
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Our services
@@ -88,7 +88,7 @@ export default function Footer2() {
                               href="/servicev2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              {/* Strategy &amp; Planning */}
+                            
                               Diligence in RAF Score
                             </Link>
                           </li>
@@ -97,7 +97,7 @@ export default function Footer2() {
                               href="/servicev2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              {/* Marketing &amp; Sales */}
+                             
                               Error Scrutiny
                             </Link>
                           </li>
@@ -109,27 +109,12 @@ export default function Footer2() {
                               Proactive Health Assessment
                             </Link>
                           </li>
-                          {/* <li>
-                            <Link
-                              href="#"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                              Change Managment
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="#"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                              Process Improvement
-                            </Link>
-                          </li> */}
+                       
                         </ul>
                       </div>
                     </div>
-                  </div>
-                  <div className="col-lg-2 col-md-6">
+                  </div> */}
+                  <div className="col-lg-2 col-md-6" style={{marginLeft:"544px"}}>
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Useful Links
@@ -138,42 +123,26 @@ export default function Footer2() {
                         <ul>
                           <li>
                             <Link
-                              href="#"
+                              href="/solution"
                               className="font-outfit font-16 color-21 lineh-16 weight-400"
                             >
-                              Home
+                              Solutions
                             </Link>
                           </li>
                           <li>
                             <Link
-                              href="/about"
+                              href="/product"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              About Us{" "}
+                              Cogent AI
                             </Link>
                           </li>
                           <li>
                             <Link
-                              href="/servicev1"
+                              href="/product2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Our Services
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/casestudy1"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                              Solution
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="#"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                              Resources
+                             Sedate AI
                             </Link>
                           </li>
                           <li>
@@ -181,9 +150,10 @@ export default function Footer2() {
                               href="/contact2"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
-                              Contact Us
+                             Our Vision
                             </Link>
                           </li>
+                         
                         </ul>
                       </div>
                     </div>
@@ -341,7 +311,7 @@ export default function Footer2() {
                   <div className="font-outfit font-16 lineh-26 weight-400 ">
                     {" "}
                     © 2023 Encipher Health Private Limited. All rights reserved.
-                    <Link href="/about1">&nbsp;Privacy Policy</Link>.
+                    {/* <Link href="/about1">&nbsp;Privacy Policy</Link>. */}
                   </div>
                 </p>
               </div>

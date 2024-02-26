@@ -1111,7 +1111,7 @@ a.shedule-btn2:hover {
 }
 
 .main-menu-ex.homepage5 ul li ul li ul {
-  width: 240px;
+  width: 300px;
 }
 
 .main-menu-ex.homepage5.mainmenuex1 ul li a {
@@ -1512,9 +1512,11 @@ img.imgw-100 {
 .theme-get-tex {
   display: inline-block;
   background: var(--button-linner, linear-gradient(130deg, #1252DE 0%, rgba(109, 15, 221, 0.53) 100%));
-  padding: 16px 24px;
+  padding: 16px 6px;
   border-radius: 5px;
   transition: all .4s ease-in-out;
+  width:629px;
+  font-size: 36px;
 }
 
 .theme-btn2 {
@@ -4027,9 +4029,9 @@ img.elementor-9 {
 }
 .welcomeabout-area1 {
   /* background-color: #002147; */
-  background-image: url('/assets/images/icons1/product2.png');
+  background-image: url('/assets/images/background2/cogentbanner1.png');
    background-repeat: no-repeat;
-   height: 391px;
+   height: 400px;
 
 }
 
@@ -4748,7 +4750,7 @@ span.about10span {
 
 span.aropaln2 {
   border-radius: 2px;
-  background: rgba(34, 191, 202, 0.10);
+  background: #ebcffc;
   padding: 10px 16px;
   border-radius: 4px;
 }
@@ -5778,7 +5780,7 @@ img.elementors12 {
 }
 
 .secvice8-section-area {
-  background: #EFF7F6;
+  background: #F5F6FE;
   position: relative;
 }
 
@@ -5800,7 +5802,7 @@ img.elementors14 {
   position: absolute;
   content: "";
   border-radius: 4px;
-  background: #196C68;
+  background: #091693;
   top: 0;
   left: 0;
   transition: all .4s ease-in-out;
@@ -5813,7 +5815,7 @@ img.elementors14 {
   position: absolute;
   content: "";
   border-radius: 0 4px 4px 0;
-  background: #196C68;
+  background: #091693;
   bottom: 0;
   right: 0;
   transition: all .4s ease-in-out;
@@ -6337,7 +6339,7 @@ img.elmentors66 {
 }
 
 .servicebenefites11-section-area {
-  background: #071A1C;
+  /* background: #F5F6FE; */
   position: relative;
 }
 
@@ -6348,16 +6350,17 @@ img.elementors77 {
 }
 
 .immigrationarea {
-  background: #203133;
+  background: #F4F8FF;
   padding: 16px;
   border-radius: 4px;
   position: relative;
   z-index: 1;
   transition: all .4s ease-in-out;
+  width: 650px;
 }
 
 .immigrationarea span {
-  background: #203F42;
+  background: #c2d8ff;
   height: 32px;
   width: 32px;
   display: inline-block;
@@ -6370,9 +6373,11 @@ img.elementors77 {
 }
 
 .immigrationarea:hover {
-  background: #1EA5AF;
+  /* background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);; */
   transition: all .4s ease-in-out;
   transform: translateY(-5px);
+  width: 650px;
+  color: white;
 
 }
 
@@ -6380,6 +6385,7 @@ img.elementors77 {
   width: 100%;
   transition: all .4s ease-in-out;
   z-index: -1;
+  color:"white"
 }
 
 .immigrationarea:hover a {
@@ -6393,13 +6399,13 @@ img.elementors77 {
 
 .immigrationarea:hover span {
   color: #fff;
-  background: #4BB7BF;
+  background: #c879f6;
   transition: all .4s ease-in-out;
 }
 
 .immigrationarea {
   margin-bottom: 16px;
-  width: 100%;
+  width: 650px;
 }
 
 .immigritation-listarea {
@@ -7769,6 +7775,7 @@ img.elementor-3 {
 
 .service-auhtor9-boxarea {
   margin-top: 32px;
+  margin-bottom: 50px;
 }
 
 /*----=========== COUNTER AREA CSS----============*/

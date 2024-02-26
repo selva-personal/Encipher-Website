@@ -406,7 +406,7 @@ export default function Home() {
                       Our Expert Attorneys
                     </span> */}
                     <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                    Meet Our Core Team
+                    Meet Our Core Team 
                     </h1>
                   </div>
                 </div>
@@ -415,7 +415,7 @@ export default function Home() {
                 <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
-                      <img src="/assets/images/sectionimg/team1.png" alt="" />
+                      <img  src="/assets/images/icons1/image-028.jpg" alt="" />
                     </div>
                     <div className="project-content-two">
                       <ul>
@@ -463,7 +463,7 @@ export default function Home() {
                 <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
-                      <img src="/assets/images/sectionimg/team2.png" alt="" />
+                      <img  src="/assets/images/icons1/image-027.jpg" alt="" />
                     </div>
                     <div className="project-content-two">
                       <ul>
@@ -511,7 +511,7 @@ export default function Home() {
                 <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
-                      <img src="/assets/images/sectionimg/team1.png" alt="" />
+                      <img src="/assets/images/icons1/IMG20240221185947.jpg" alt="" />
                     </div>
                     <div className="project-content-two">
                       <ul>

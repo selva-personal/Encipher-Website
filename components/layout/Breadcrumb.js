@@ -1,9 +1,9 @@
 import Link from "next/link"
 
-export default function Breadcrumb({ breadcrumbTitle }) {
+export default function Breadcrumb({ breadcrumbTitle,img }) {
     return (
         <>
-            <div className="welcomeabout-area">
+            <div className={img?"welcomeabout-area1":"welcomeabout-area"}>
                 <div className="row">
                     <div className="col-lg-12">
                         <div className="welcomeaboiut2 text-center">

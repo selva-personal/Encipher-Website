@@ -8,6 +8,7 @@ export default function Header2({
   isMobileMenu,
   handleMobileMenu,
   color,
+  img
 }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -561,6 +562,57 @@ export default function Header2({
                       </li>
                       <li>
                         <Link
+                          href="#"
+                          className="font-ks font-16 weight-500 color-1"
+                        >
+                          Solutions{" "}
+                          <span>
+                            <i className="fa-solid fa-angle-down" />
+                          </span>
+                        </Link>
+                        <ul className="dropdown-padding">
+                          <li>
+                            <Link
+                              href="/about"
+                              className="font-ks font-16 weight-500 color"
+                            >
+                              {" "}
+                              Risk Adjustment{" "}
+                              <span>
+                                <i className="fa-solid fa-angle-right" />
+                              </span>
+                            </Link>
+                            <ul>
+                              <li>
+                                <Link
+                                  href="/servicev1"
+                                  className="font-ks font-16 weight-500 color"
+                                >
+                                
+                                Cogent AI
+                                 
+                               
+                                </Link>
+
+                                <p style={{color:"black", marginLeft:"50px", width:"250px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/servicev2"
+                                  className="font-ks font-16 weight-500 color"
+                                >
+                                Sedate AI
+                                </Link>
+                                <p style={{color:"black", marginLeft:"10px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
+
+                              </li>
+                            </ul>
+                          </li>
+                         
+                        </ul>
+                      </li>
+                      <li>
+                        <Link
                           href="/about"
                           className="font-outfit font-18 weight-500 color-1"
                           style={{ color: scroll || color ? "black" : "white" }}
@@ -574,7 +626,7 @@ export default function Header2({
                           className="font-outfit font-18 weight-500 color-1"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
-                          Solution{" "}
+                          Services{" "}
                           {/* <span>
                             <i className="fa-solid fa-angle-down" />
                           </span> */}

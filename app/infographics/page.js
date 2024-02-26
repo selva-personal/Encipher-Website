@@ -10,11 +10,11 @@ export default function Home() {
         
 
         <div className="case-study-scetion-area section-padding8">
-          <img
+          {/* <img
             src="/assets/images/elementor/elementor8.png"
             alt=""
             className="elementor-5 aniamtion-key-1"
-          />
+          /> */}
           <div className="container">
             <div className="row">
               
@@ -222,11 +222,11 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <img
+          {/* <img
             src="/assets/images/elementor/elementor11.png"
             alt=""
             className="elementor-11"
-          />
+          /> */}
         </div>
         <Cta3/>
 

@@ -15,7 +15,7 @@ export default function Pricing1() {
             <div className="col-lg-12" data-aos-duration={800}>
               <div className="pricing-pan2-header text-center">
                 <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Pricing Plan
+                  Pricing Plan 
                 </span>
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                   Smart solution for your digital business

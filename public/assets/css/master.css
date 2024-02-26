@@ -1630,7 +1630,7 @@ img.about-img {
 }
 
 .about-textarea {
-  padding: 0 0 0 35px;
+  padding: 0 0 0 0px;
 }
 
 img.elementor-4 {
@@ -3746,7 +3746,7 @@ img.about-img {
 }
 
 .about-textarea {
-  padding: 0 0 0 35px;
+  padding: 0 0 0 0px;
 }
 
 img.elementor-4 {
@@ -3824,7 +3824,7 @@ span.financila {
 }
 
 .about-2-textarea {
-  padding: 0 0 0 70px;
+  padding: 0 0 0 0;
 }
 
 /* homepage-2-about starts */
@@ -4023,6 +4023,13 @@ img.elementor-9 {
   /* background-color: #002147; */
   background-image: url('/assets/images/background2/solution page1.png');
    background-repeat: no-repeat;
+
+}
+.welcomeabout-area1 {
+  /* background-color: #002147; */
+  background-image: url('/assets/images/icons1/product2.png');
+   background-repeat: no-repeat;
+   height: 391px;
 
 }
 
@@ -4333,7 +4340,7 @@ img.about5ims {
 }
 
 .about5-authorarea:hover {
-  background: #071018;
+  /* background: #071018; */
   transition: all .4s ease-in-out;
 }
 
@@ -4462,7 +4469,16 @@ span.about-span {
   border-radius: 2px;
   /* background: rgba(235, 124, 58, 0.20); */
   background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
-  padding: 10px 16px;
+  padding:17px 9px 17px 9px;
+  margin-bottom: 24px;
+  display: inline-block;
+  color:#ffffff;
+}
+span.about1-span {
+  border-radius: 2px;
+  /* background: rgba(235, 124, 58, 0.20); */
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
+  padding:17px 348px 17px 9px;
   margin-bottom: 24px;
   display: inline-block;
   color:#ffffff;
@@ -4812,7 +4828,8 @@ span.aropaln2 {
 
 /*----=========== SERVICE AREA CSS----============*/
 .service-tax-area {
-  background-image: url(../images/background/ourservice-bacground.png);
+  /* background-image: url(../images/background/ourservice-bacground.png); */
+  background-color: #F5F6FE !important;
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -5968,7 +5985,7 @@ img.elementors60 {
 
 .service10-section-area {
   position: relative;
-  background: #F5F6FE;
+  /* background: #F5F6FE; */
 }
 
 img.elementors62 {
@@ -6199,7 +6216,7 @@ img.elmentors66 {
 }
 
 .service11-section-area {
-  background: #F6F6F6;
+  /* background: #F6F6F6; */
   position: relative;
 }
 
@@ -6257,7 +6274,8 @@ img.elmentors66 {
   position: absolute;
   content: "";
   border-radius: 0px 0px 4px 4px;
-  background: #22BFCA;
+  /* background: #22BFCA; */
+  background:  rgba(0,94,224,238);
   height: 0;
   width: 100%;
   left: 0;
@@ -7186,7 +7204,7 @@ span.consult-reason {
 
 .works9-boxarea {
   border-radius: 4px;
-  background: #EFF7FF;
+  /* background: #EFF7FF; */
   padding: 32px 20px 42px 20px;
   position: relative;
   z-index: 1;
@@ -12063,7 +12081,7 @@ img.elementors67 {
 
 /*----=========== CASE STUDY AREA CSS----============*/
 .case-study-scetion-area {
-  background-image: url(../images/background2/background3.png);
+  /* background-image: url(../images/background2/background3.png); */
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -13241,7 +13259,7 @@ img.elementors81 {
 
 .project-thumb-two img {
   width: 100%;
-  height: 100%;
+  height: 537px;
   object-fit: cover;
 }
 

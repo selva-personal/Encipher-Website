@@ -111,7 +111,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
               <div className={styles.title}>
                 <div style={{ display: "inline-block", justifyContent:"start" }}>
                   <div className="site-logo main-menu-ex homepage5 mainmenuex margin-lr10">
-                    <ul>
+                    <ul style={{paddingRight:"44px"}}>
                       <li>
                         <img
                           style={{ marginLeft: "35px", color: "gray" }}
@@ -123,7 +123,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                       </li>
                       <li>
                         {" "}
-                        <p style={{ marginLeft: "7px", color: "gray" }}>
+                        <p style={{ marginLeft: "7px" }}>
                           30 min
                         </p>
                       </li>

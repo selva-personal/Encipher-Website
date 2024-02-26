@@ -137,7 +137,7 @@ export default function Home() {
                     </div> */}
           {/*===== LAW PROVIDE END=======*/}
           {/*===== MISSION STARTS=======*/}
-          <div className="mission-area-starts section-padding5">
+          <div className="mission-area-starts section-padding5 margin-b30">
             <div className="container">
               <div className="row align-items-center">
                 <div className="col-lg-6">
@@ -402,24 +402,31 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-12">
                   <div className="team-section-textarea text-center margin-b60">
-                    <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
+                    {/* <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">
                       Our Expert Attorneys
-                    </span>
+                    </span> */}
                     <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                      Meet Our Expert Law <br /> Consulting Team
+                    Meet Our Core Team
                     </h1>
                   </div>
                 </div>
               </div>
               <div className="row">
-                <div className="col-lg-3 margin-b30 col-md-6">
+                <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
                       <img src="/assets/images/sectionimg/team1.png" alt="" />
                     </div>
                     <div className="project-content-two">
                       <ul>
-                        <li>
+                      <li>
+                      <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                      target="blanlk"
+                      >
+                          <i className="fa-brands fa-linkedin" />
+                        </a>
+                      </li>
+                        {/* <li>
                           <Link href="#">
                             <i className="fa-brands fa-x-twitter" />
                           </Link>
@@ -438,29 +445,36 @@ export default function Home() {
                           <Link href="#">
                             <i className="fa-brands fa-linkedin" />
                           </Link>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div className="team-pera text-center margin-t">
                       <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                        <Link href="/team" className="color-29">
-                          Johnathan Stehr
+                        <Link href="#" className="color-29">
+                        Prem Kumar
                         </Link>
                       </h1>
                       <p className="font-16 lineh-16 weight-500 color-30 font-ks">
-                        Subject Matter Experts
+                      Chairman/Co-Founder
                       </p>
                     </div>
                   </div>
                 </div>
-                <div className="col-lg-3 margin-b30 col-md-6">
+                <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
                       <img src="/assets/images/sectionimg/team2.png" alt="" />
                     </div>
                     <div className="project-content-two">
                       <ul>
-                        <li>
+                      <li>
+                      <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                      target="blanlk"
+                      >
+                          <i className="fa-brands fa-linkedin" />
+                        </a>
+                      </li>
+                        {/* <li>
                           <Link href="#">
                             <i className="fa-brands fa-x-twitter" />
                           </Link>
@@ -479,29 +493,37 @@ export default function Home() {
                           <Link href="#">
                             <i className="fa-brands fa-linkedin" />
                           </Link>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div className="team-pera text-center margin-t">
                       <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                        <Link href="/team" className="color-29">
-                          Brian Ebert DVM
+                        <Link href="#" className="color-29">
+                        Sanjeeth Jayabalan
                         </Link>
                       </h1>
                       <p className="font-16 lineh-16 weight-500 color-30 font-ks">
-                        Educational Consultantst
+                      CEO/Co-Founder
                       </p>
                     </div>
                   </div>
                 </div>
-                <div className="col-lg-3 margin-b30 col-md-6">
+                <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
                       <img src="/assets/images/sectionimg/team1.png" alt="" />
                     </div>
                     <div className="project-content-two">
                       <ul>
-                        <li>
+                      <li>
+                      <a href="https://www.linkedin.com/in/mike-lazar-191165270/"
+                      target="blanlk"
+                      >
+                          <i className="fa-brands fa-linkedin" />
+                        </a>
+                          
+                      </li>
+                        {/* <li>
                           <Link href="#">
                             <i className="fa-brands fa-x-twitter" />
                           </Link>
@@ -520,22 +542,22 @@ export default function Home() {
                           <Link href="#">
                             <i className="fa-brands fa-linkedin" />
                           </Link>
-                        </li>
+                        </li> */}
                       </ul>
                     </div>
                     <div className="team-pera text-center margin-t">
                       <h1 className="font-lora font-24 lineh-24 color-29 weight-600 margin-b12">
-                        <Link href="/team" className="color-29">
-                          Marion Blanda PhD
+                        <Link href="#" className="color-29">
+                        Mike Lazar
                         </Link>
                       </h1>
                       <p className="font-16 lineh-16 weight-500 color-30 font-ks">
-                        Nonprofit Consultants
+                      COO/Co-Founder
                       </p>
                     </div>
                   </div>
                 </div>
-                <div className="col-lg-3 margin-b30 col-md-6">
+                {/* <div className="col-lg-3 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">
                       <img src="/assets/images/sectionimg/team3.png" alt="" />
@@ -575,7 +597,7 @@ export default function Home() {
                       </p>
                     </div>
                   </div>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>

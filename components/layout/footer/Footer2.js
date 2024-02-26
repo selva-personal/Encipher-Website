@@ -209,8 +209,8 @@ export default function Footer2() {
                               </Link>
                             </div>
                           </li>
-                          <li>
-                            <div className="email4 margin-t">
+                          <li style={{marginBottom:"36px"}}>
+                            <div className="email4 margin-t margin-b10">
                               <img
                                style={{marginTop:"-67px"}}
                                 src="/assets/images/icons/location3.svg"
@@ -234,7 +234,7 @@ export default function Footer2() {
                               />
                               <div
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
-                                style={{ marginLeft: "18px" }}
+                                style={{ marginLeft: "18px", marginTop:"-20px" }}
                               >
                                 Flat No: 4, Vallalar Street Pallikaranai, Chennai<br/>
                                TN- 600100

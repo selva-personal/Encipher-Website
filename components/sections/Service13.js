@@ -1,11 +1,23 @@
+"@use-client";
 import Link from "next/link";
 import Cta3 from "./Cta3";
 import { useEffect, useState } from "react";
 import ScheduleEvents from "@/app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
-import { useLottie } from "lottie-react";
 import animationData from "@/util/112581-about-us.json";
+import animationData1 from "@/util/Animation.json";
+import { useLottie } from "lottie-react";
+import Testing from "./Test";
+import Testing2 from "./Test2";
 
+// const options = {
+//   animationData: animationData,
+//   loop: true
+// };
+// const options1 = {
+//   animationData: animationData1,
+//   loop: true
+// };
 export default function Service13() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
@@ -14,134 +26,146 @@ export default function Service13() {
     const queryString = window.location.search;
     const urlParams = new URLSearchParams(queryString);
     const encodedParams = urlParams.get("params");
-    console.log(window.innerWidth)
-    if(encodedParams == "scheduledemo"){
-      if(window.innerWidth <1200){
-        setIsModalOpenMobile(true)
-      }else{
+    if (encodedParams == "scheduledemo") {
+      if (window.innerWidth < 1200) {
+        setIsModalOpenMobile(true);
+      } else {
         setIsModalOpen(true);
       }
     }
-
   }, []);
-  const options = {
-    animationData: animationData,
-    loop: true
-  };
 
-  const { View } = useLottie(options);
+  const { View: View } = useLottie({
+    animationData: animationData,
+    loop: true,
+  });
+  const { View1: View1 } = useLottie({
+    animationData: animationData1,
+    loop: true,
+  });
+
   return (
     <>
-       <div className="about7-section-area section-padding5 margin-b40 margin-t50">
+      <Testing />
+      <Testing2 />
+      <div className="about-section-area section-padding14">
         <div className="container">
           <div className="row align-items-center">
-           
-            <div
-              className="col-lg-6"
-              data-aos="fade-left"
-              data-aos-duration={1400}
-            >
-              <div className="about-7textarea">
-                {/* <span className="about-span font-ks font-16 lineh-16 weight-600 color-ks1">
-                  About Us
-                </span> */}
-                <h1
-                  className="font-lora font-44 lineh-52 weight-500 color-h7 margin-b20"
-                  data-aos="fade-left"
-                  data-aos-duration={1200}
-                >
-                  Secure your family's future with expert estate planning
-                </h1>
-                <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
-                  Expert counsel for businesses to make informed decisions,
-                  manage risks, and achieve growth. Comprehensive contract
-                  support, from drafting to consult negotiation, safeguarding
-                  your agreements.
-                </p>
-                <div className="row">
-                  <div className="col-lg-6">
-                    <div className="uncommonlist">
-                      <div className="listarea1">
-                        <span>
-                          <i className="fa-solid fa-check" />
-                        </span>
-                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
-                          Financial Freedom Consulting
-                        </p>
-                      </div>
-                      <div className="listarea2">
-                        <span>
-                          <i className="fa-solid fa-check" />
-                        </span>
-                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
-                          Money Management Consulting
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="col-lg-6">
-                    <div className="uncommonlist">
-                      <div className="listarea1">
-                        <span>
-                          <i className="fa-solid fa-check" />
-                        </span>
-                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
-                          Next Genaration Accounting
-                        </p>
-                      </div>
-                      <div className="listarea2">
-                        <span>
-                          <i className="fa-solid fa-check" />
-                        </span>
-                        <p className="font-ks font-16 weight-600 color-h7 lineh-16">
-                          Short-Range Finance Planning
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-t28">
-                  Explain your approach to mediation and arbitration for
-                  efficient conflict resolution. Introduce key members of your
-                  legal team, including.
-                </p>
-                <div data-aos="fade-up" data-aos-duration={1400}>
-                  <Link
-                    href="/about"
-                    className="font-ks font-16 weight-700 color lineh-16 shedulebtn3 margin-t32"
-                  >
-                    More About Us
-                  </Link>
-                </div>
-              </div>
-            </div>
             <div
               className="col-lg-6"
               data-aos="zoom-out"
               data-aos-duration={1000}
             >
-              {/* <div className="about7-images">
-                <img
-                  src="/assets/images/sectionimg/about7-img1.png"
-                  alt=""
-                  className="about7images"
-                />
-                <img
-                  src="/assets/images/elementor/elementor44.png"
-                  alt=""
-                  className="elementors10 keyframe3"
-                />
-              </div> */}
-               <div className="card-img-left justify-content-center row-cols-sm-1 "
-                data-aos='fade-down-right'>
-             
-                {View}
+              {/* <div className="about-author-imges">
+                                <div className="about1-img">
+                                    <img src="/assets/images/sectionimg/about1-img.png" alt="" className="about-img" />
+                                    <img src="/assets/images/elementor/elementor4.png" alt="" className="elementor-4" />
+                                </div>
+                                <div className="about2-img" data-aos="fade-up" data-aos-duration={1200}>
+                                    <img src="/assets/images/sectionimg/about2-img.png" alt="" className="about-img2 aniamtion-key-2" />
+                                </div>
+                            </div> */}
+              <div className="about-pages-area">
+                <div className="about-textarea">
+                  {/* <span className="font-18 font-ks lineh26 weight-500 color34 margin-b d-inline-block">About
+                                        Us</span> */}
+                  <div
+                    className="theme-btn2 margin-t32"
+                    data-aos="fade-left"
+                    data-aos-duration={1200}
+                  >
+                    <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                      Cogent AI{" "}
+                      {/* <img src="/assets/images/icons/arrowright.svg" alt="" /> */}
+                    </div>
+                  </div>
+                  <h1
+                    className="font-lora font-42 lineh-50 weight-500 margin-b24 color-17"
+                    data-aos="fade-left"
+                    data-aos-duration={1000}
+                  >
+                    We aim to minimize their tax burden and maximize their{" "}
+                    <span className="financila">financial success.</span>
+                  </h1>
+                  <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
+                    Cogent AI, a Provider Assistant tool, conducts real-time
+                    concurrent assessment of clinical documentation within EHR
+                    systems, swiftly identifying coding and documentation
+                    deficiencies during patient encounters. It evaluates the
+                    severity of each patient's condition, aligns clinical
+                    documentation with M.E.A.T. criteria for HCC codes, and
+                    enhances efficiency and compliance in healthcare coding
+                    workflows.
+                  </p>
+                  <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
+                    Tax Controversy and Resolution: Dealing with tax disputes
+                    can be stressful and time-consuming. Our experienced tax
+                    professionals provide representation and support during
+                    audits, appeals, and other tax-related controversies. We
+                    work diligently to protect your rights and negotiate
+                    favorable resolutions with tax authorities.
+                  </p>
+                  {/* <div className="theme-btn2 margin-t32" data-aos="fade-left" data-aos-duration={1200}>
+                                        <Link href="/about" className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">Get
+                                            Expert Guidance <img src="/assets/images/icons/arrowright.svg" alt="" /></Link>
+                                    </div> */}
+                </div>
               </div>
             </div>
-            {/* background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%); */}
+            <div
+              className="col-lg-6"
+              data-aos="fade-left"
+              data-aos-duration={1000}
+            >
+              <div className="about-pages-area">
+                <div className="about-textarea">
+                  {/* <span className="font-18 font-ks lineh26 weight-500 color34 margin-b d-inline-block">About
+                                        Us</span> */}
+                  <div
+                    className="theme-btn2 margin-t32"
+                    data-aos="fade-left"
+                    data-aos-duration={1200}
+                  >
+                    <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                      Sedate AI
+                      {/* <img src="/assets/images/icons/arrowright.svg" alt="" /> */}
+                    </div>
+                  </div>
+                  <h1
+                    className="font-lora font-42 lineh-50 weight-500 margin-b24 color-17"
+                    data-aos="fade-left"
+                    data-aos-duration={1000}
+                  >
+                    We aim to minimize their tax burden and maximize their{" "}
+                    <span className="financila">financial success.</span>
+                  </h1>
+                  <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
+                    Sedate AI efficiently identifies essential anesthesia
+                    components, ensuring precise ASA code determination from
+                    sparse inputs, and adheres to client-specific and common
+                    anesthesia procedures. This facilitates acc urate billing and
+                    ensures compliance with regulatory requirements, enhancing
+                    efficiency and accuracy in anesthesia coding workflows.
+                  </p>
+                  <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
+                    Tax Controversy and Resolution: Dealing with tax disputes
+                    can be stressful and time-consuming. Our experienced tax
+                    professionals provide representation and support during
+                    audits, appeals, and other tax-related controversies. We
+                    work diligently to protect your rights and negotiate
+                    favorable resolutions with tax authorities.
+                  </p>
+                  {/* <div className="theme-btn2 margin-t32" data-aos="fade-left" data-aos-duration={1200}>
+                                        <Link href="/about" className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">Get
+                                            Expert Guidance <img src="/assets/images/icons/arrowright.svg" alt="" /></Link>
+                                    </div> */}
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
+
       <div className="service10-section-area section-padding8">
         <img
           src="/assets/images/icons2/semicircle.png"
@@ -149,7 +173,7 @@ export default function Service13() {
           className="elementors62"
         />
         {/* product ------------------------------------------------------------------------------- */}
-     
+
         {/* product ------------------------------------------------------------------------------- */}
         <div className="container">
           <div className="row">
@@ -204,15 +228,13 @@ export default function Service13() {
                   (EHR) systems in real-time.
                 </p>
 
-                
-
                 <ul
                   className="font-outfit font-20 weight-500  lineh-26  margin-b10 ts "
                   style={{ marginLeft: "30px" }}
                 >
                   <li
                     className="font-outfit font-16  color-17 "
-                      // style={{ listStyleType: "disc" }}
+                    // style={{ listStyleType: "disc" }}
                   >
                     <ol>
                       <li
@@ -304,14 +326,16 @@ export default function Service13() {
                 >
                   <li
                     className="font-outfit font-16  color-17 "
-                      // style={{ listStyleType: "disc" }}
+                    // style={{ listStyleType: "disc" }}
                   >
                     <ol>
                       <li
                         className="font-outfit font-16 weight-500  lineh-26 textStart  margin-b15 ts "
                         style={{ listStyleType: "disclosure-closed" }}
                       >
-                      Ensures precise ASA code determination from sparse inputs, primarily handling handwritten Anesthesia procedure records 
+                        Ensures precise ASA code determination from sparse
+                        inputs, primarily handling handwritten Anesthesia
+                        procedure records
                       </li>
                       <li
                         className="font-outfit font-16 weight-500  lineh-26 textStart  margin-b15 ts"
@@ -352,198 +376,202 @@ export default function Service13() {
             <div className="mission-area-starts section-padding5">
               <div className="">
                 <div className="row">
-                    <div
-                      className="col-lg-6"
-                      data-aos="fade-right"
-                      data-aos-duration={800}
-                    >
-                      <div className="">
-                        <span className="font-16 font-outfit weight-500 lineh-16 color36 d-inline-block consultingspan margin-b20">
-                          Advantage
-                        </span>
+                  <div
+                    className="col-lg-6"
+                    data-aos="fade-right"
+                    data-aos-duration={800}
+                  >
+                    <div className="">
+                      <span className="font-16 font-outfit weight-500 lineh-16 color36 d-inline-block consultingspan margin-b20">
+                        Advantage
+                      </span>
 
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={800}
-                        >
-                          <div className="about5-authorarea margin-t30">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
-                              Minimize the time span of HCC code inspection in the patient’s chart.
-                              </a>
-                            </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={800}
+                      >
+                        <div className="about5-authorarea margin-t30">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
+                          </div>
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                              Minimize the time span of HCC code inspection in
+                              the patient’s chart.
+                            </a>
                           </div>
                         </div>
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={600}
-                        >
-                          <div className="about5-authorarea margin-t32">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
-                              Tackle coding complexities with precision, leveraging OCR, AI,ML, and NLP.
-                              </a>
-                            </div>
+                      </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={600}
+                      >
+                        <div className="about5-authorarea margin-t32">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
+                          </div>
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                              Tackle coding complexities with precision,
+                              leveraging OCR, AI,ML, and NLP.
+                            </a>
                           </div>
                         </div>
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={600}
-                        >
-                          <div className="about5-authorarea margin-t32">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
-                              Provides a searchable database of all past inspections.
-                              </a>
-                            </div>
+                      </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={600}
+                      >
+                        <div className="about5-authorarea margin-t32">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
+                          </div>
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                              Provides a searchable database of all past
+                              inspections.
+                            </a>
                           </div>
                         </div>
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={600}
-                        >
-                          <div className="about5-authorarea margin-t32">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
-                              Provides an automated platform for the coders to validate the patient’s charts.
-                              </a>
-                            </div>
+                      </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={600}
+                      >
+                        <div className="about5-authorarea margin-t32">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
                           </div>
-                        </div>                      
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                              Provides an automated platform for the coders to
+                              validate the patient’s charts.
+                            </a>
+                          </div>
+                        </div>
                       </div>
                     </div>
-                    <div
-                      className="col-lg-6"
-                      data-aos="fade-right"
-                      data-aos-duration={800}
-                    >
-                      <div className="">
-                        <span className="font-16 font-outfit weight-500 lineh-16 color36 d-inline-block consultingspan margin-b20">
-                          Advantage
-                        </span>
+                  </div>
+                  <div
+                    className="col-lg-6"
+                    data-aos="fade-right"
+                    data-aos-duration={800}
+                  >
+                    <div className="">
+                      <span className="font-16 font-outfit weight-500 lineh-16 color36 d-inline-block consultingspan margin-b20">
+                        Advantage
+                      </span>
 
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={800}
-                        >
-                          <div className="about5-authorarea margin-t30">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={800}
+                      >
+                        <div className="about5-authorarea margin-t30">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
+                          </div>
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
                               Efficiency reduces file processing time.
-                              </a>
-                            </div>
+                            </a>
                           </div>
                         </div>
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={600}
-                        >
-                          <div className="about5-authorarea margin-t32">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                      </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={600}
+                      >
+                        <div className="about5-authorarea margin-t32">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
+                          </div>
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
                               Secure channels fortify data protection.
-                              </a>
-                            </div>
+                            </a>
                           </div>
                         </div>
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={600}
-                        >
-                          <div className="about5-authorarea margin-t32">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                      </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={600}
+                      >
+                        <div className="about5-authorarea margin-t32">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
+                          </div>
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
                               Efficient tracking streamlines file oversight.
-                              </a>
-                            </div>
+                            </a>
                           </div>
                         </div>
-                        <div
-                          className="animationcss"
-                          data-aos="fade-right"
-                          data-aos-easing="linear"
-                          data-aos-duration={600}
-                        >
-                          <div className="about5-authorarea margin-t32">
-                            <div className="author0mages mtop-3">
-                              <img
-                                src="/assets/images/icons/check1.png"
-                                alt=""
-                                className="ts"
-                              />
-                            </div>
-                            <div className="about5-authortext">
-                              <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
-                              Holistic overview fosters proactive management.
-                              </a>
-                            </div>
+                      </div>
+                      <div
+                        className="animationcss"
+                        data-aos="fade-right"
+                        data-aos-easing="linear"
+                        data-aos-duration={600}
+                      >
+                        <div className="about5-authorarea margin-t32">
+                          <div className="author0mages mtop-3">
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt=""
+                              className="ts"
+                            />
                           </div>
-                        </div>                      
+                          <div className="about5-authortext">
+                            <a className="font-15 weight-600 color37 d-inline-block font-outfit ts">
+                              Holistic overview fosters proactive management.
+                            </a>
+                          </div>
+                        </div>
                       </div>
                     </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -761,11 +789,12 @@ export default function Service13() {
           alt=""
           className="elementors63"
         />
-        
       </div>
       <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
-      <ScheduleEventsMobile open={isModalOpenMobile} setOpen={setIsModalOpenMobile} />
-
+      <ScheduleEventsMobile
+        open={isModalOpenMobile}
+        setOpen={setIsModalOpenMobile}
+      />
     </>
   );
 }

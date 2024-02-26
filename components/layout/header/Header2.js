@@ -34,7 +34,7 @@ export default function Header2({
                     
                   <ul>
                     <li>
-                    <Link href="/index2">
+                    <Link href="/">
                       <div style={{width:"47%", marginLeft:"5px"}}>
                       <img
                       // width={140}
@@ -570,7 +570,7 @@ export default function Header2({
                       </li>
                       <li>
                         <Link
-                          href="/casestudy1"
+                          href="/solution"
                           className="font-outfit font-18 weight-500 color-1"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
@@ -616,7 +616,7 @@ export default function Header2({
                       </li>
                       <li>
                         <Link
-                          href="/servicev2"
+                          href="/product"
                           className="font-outfit font-18 weight-500 color-1"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
@@ -709,7 +709,7 @@ export default function Header2({
                         <ul>
                           <li>
                             <Link
-                              href="/blog3"
+                              href="/blogs"
                               className="font-outfit font-16 weight-500 color"
                             >
                               Our Blog
@@ -736,7 +736,7 @@ export default function Header2({
                           </li>
                           <li>
                             <Link
-                              href="/blogmiddle"
+                              href="/casestudy"
                               className="font-outfit font-16 weight-500 color"
                             >
                               Case Study{" "}
@@ -771,7 +771,7 @@ export default function Header2({
                           </li>
                           <li>
                             <Link
-                              href="/blogleft"
+                              href="/infographics"
                               className="font-outfit font-16 weight-500 color"
                             >
                               Infographics{" "}

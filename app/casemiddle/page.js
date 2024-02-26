@@ -14,7 +14,7 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30"> 
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 "> 
                     Optimise healthcare with Risk Adjustment! Boost financial
                     stability, ensure accurate reimbursement, and enhance
                     patient care. Target interventions, allocate resources
@@ -23,11 +23,14 @@ export default function Home() {
                     with efficiency, accuracy, and patient-centric care.
                   </p>
                   {" "}
-                  <div className="serviceauthior-area p-0 ">
+                  <div className="serviceauthior-area p-0 margin-b20">
+                    <div style={{width:"100%", height:"100%"}}>
                     <img
                       src="/assets/images/sectionImage1/KeyBenefitsof.png"
                       alt=""
+                      style={{marginBottom:"20px"}}
                     />
+                    </div>
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">

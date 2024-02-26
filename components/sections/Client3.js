@@ -17,8 +17,8 @@ export default function Client3() {
                 </span> */}
                 <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
                   Healthcare Data Integration: Enhancing Information Management{" "}
-                  <span className="success1 font-44 lineh-54 color-25" 
-                  // style={{color:"#F5F6FE"}}
+                  <span className="success font-44 lineh-54 color-25" 
+                  style={{border:"none"}}
                   >
                     Solutions
                   </span>
@@ -45,14 +45,35 @@ export default function Client3() {
                   into your goals, we'll conduct a thorough <br /> analysis of
                   your current financial statusto go any consultants. */}
                 </p>
-                <Link
+                {/* <Link
                   href="/casestudy1"
                   className="font-16 lineh-16 font-outfit weight-700 color unlock-btn margin-t32"
                   style={{ background:" linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
                  
                 >
-                  Discover Our Solutions
+                  Discover Our Solutions{" "}
+                  <span>
+                      <i className="fa-solid fa-arrow-right-long" />
+                    </span>
+                </Link> */}
+               
+                <div
+              className="col-lg-12 text-start"
+              data-aos="fade-up"
+              data-aos-duration={1200}
+            >
+              <div className="theme-btn4  d-inline-block margin-left service-center">
+                <Link
+                  href="/casestudy1"
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                >
+                   Discover Our Solutions{" "}
+                  <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
                 </Link>
+              </div>
+            </div>
               </div>
             </div>
             <div className="col-lg-6">

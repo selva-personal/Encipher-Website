@@ -212,7 +212,7 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
-                               
+                               style={{marginTop:"-67px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
@@ -228,7 +228,7 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
-                               
+                                style={{marginTop:"-67px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
@@ -236,8 +236,8 @@ export default function Footer2() {
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
                                 style={{ marginLeft: "18px" }}
                               >
-                                Flat No: 4, Vallalar Street Pallikaranai,<br/> Chennai
-                               Tamil Nadu- 600100
+                                Flat No: 4, Vallalar Street Pallikaranai, Chennai<br/>
+                               TN- 600100
                               </div>
                             </div>
                           </li>
@@ -247,12 +247,12 @@ export default function Footer2() {
                                 src="/assets/images/icons/phone5.svg"
                                 alt=""
                               />
-                              <Link
-                                href="/tel:123-456-7890"
+                              <div
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit "
+                                style={{marginLeft:"9px"}}
                               >
-                                1 (302) 956-4566
-                              </Link>
+                                +1 (302) 956-4566
+                              </div>
                             </div>
                           </li>
                         </ul>

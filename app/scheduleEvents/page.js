@@ -109,7 +109,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             </div>
             <div className={styles.detailsContainer3}>
               <div className={styles.title}>
-                <div style={{ display: "inline-block" }}>
+                <div style={{ display: "inline-block", justifyContent:"start" }}>
                   <div className="site-logo main-menu-ex homepage5 mainmenuex margin-lr10">
                     <ul>
                       <li>

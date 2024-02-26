@@ -62,7 +62,7 @@ export default function Header2({
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
-                          {/* <i className="fa-solid fa-angle-down" /> */}
+                          <i className="fa-solid fa-angle-down" />
                         </Link>
                         <ul className="mega-dropdawn-ul backgroundnone">
                           <div className="mega-menu-all">
@@ -879,6 +879,7 @@ export default function Header2({
                           123-456-7890
                         </Link>
                       </div> */}
+               
                       <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
                         <div
                           onClick={() => {
@@ -888,6 +889,9 @@ export default function Header2({
                           style={{ color: "white" }}
                         >
                           Schedule a Demo{" "}
+                          <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
                         </div>
                       </div>
                       {/* <div

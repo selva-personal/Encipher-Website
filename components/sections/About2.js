@@ -51,7 +51,7 @@ export default function About2() {
             >
               
 
-              <div className="about-2-textarea" style={{ textAlign: 'center' }}>
+              <div className="about-2-textarea" style={{ textAlign: 'center',marginBottom:"101px" }}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   About Us
                 </span> */}
@@ -59,6 +59,7 @@ export default function About2() {
                   className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
                   data-aos="fade-left"
                   data-aos-duration={1000}
+                  style={{marginTop:"61px"}}
                 >
                   Modern AI-Powered Risk Adjustment Solution Provider
                 </h1>
@@ -67,7 +68,7 @@ export default function About2() {
                   data-aos="fade-left"
                   data-aos-duration={1200}
                 >
-                  <p className="font-outfit font-16 lineh-26 color-17 weight-500">
+                  <p className="font-outfit font-16 lineh-26 color-17 weight-500" >
                     Experience a coding transformation with the Encipher Health
                     Platform – an AI innovation turning raw patient data into
                     actionable insights. Tackle coding complexities with

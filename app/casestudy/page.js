@@ -460,11 +460,11 @@ Customer: US Healthcare Providers & Medical Coders
                         </ol>
                       </li>
                     </ul>
-                    <img
+                    {/* <img
                       src="/assets/images/icons1/EncipherHealth Overview 1_page-0007.png"
                       alt=""
                       className="w-100 innerimg margin-b20" 
-                    />
+                    /> */}
                     <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b10">
                       Conclusion:
                     </h2>

@@ -24,7 +24,7 @@ export default function Testing() {
 
   return (
     <>
-      <div className="about7-section-area section-padding5 margin-b40 margin-t50">
+      <div className="about7-section-area section-padding5 margin-b40 margin-t30">
         <div className="container">
           <div className="row align-items-center">
             <div
@@ -33,13 +33,14 @@ export default function Testing() {
               data-aos-duration={1400}
             >
               <div className="about-7textarea">
-                <span className="about-span font-ks font-16 lineh-16 weight-600 color-ks1">
+                <span className="about-span font-ks font-40 lineh-16 weight-600 color-ks1" style={{padding:"17px 345px 17px 2px"}}>
                   Challenges
                 </span>
                 <h1
-                  className="font-lora font-44 lineh-52 weight-500 color-h7 margin-b20"
+                  className="font-lora font-20 lineh-17 weight-500 color-h7 margin-b20"
                   data-aos="fade-left"
                   data-aos-duration={1200}
+                  style={{color:"black"}}
                 >
                   Healthcare Providers Confront the following Operational
                   Challenges
@@ -56,7 +57,7 @@ export default function Testing() {
                     <div className="uncommonlist">
                       <div className="listarea1">
                         <span>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p className="font-ks font-16 weight-600 color-h7 lineh-16">
                           Navigating Accuracy
@@ -64,7 +65,7 @@ export default function Testing() {
                       </div>
                       <div className="listarea2">
                         <span>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}}/>
                         </span>
                         <p className="font-ks font-16 weight-600 color-h7 lineh-16">
                           Financial Integrity
@@ -76,7 +77,7 @@ export default function Testing() {
                     <div className="uncommonlist">
                       <div className="listarea1">
                         <span>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p className="font-ks font-16 weight-600 color-h7 lineh-16">
                           Adhering to Compliance
@@ -84,7 +85,7 @@ export default function Testing() {
                       </div>
                       <div className="listarea2">
                         <span>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}}/>
                         </span>
                         <p className="font-ks font-16 weight-600 color-h7 lineh-16">
                           Enhanced Care Management

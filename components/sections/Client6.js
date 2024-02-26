@@ -8,7 +8,7 @@ export default function Client6() {
           
           <div
             className="blog-11-section-area section-padding8 margin-b30"
-            style={{ paddingTop: "150px" }}
+           
           >
             <div className="column align-items-center">
               
@@ -38,6 +38,7 @@ export default function Client6() {
                   data-aos="zoom-in"
                   data-aos-easing="linear"
                   data-aos-duration={1000}
+                  style={{paddingTop:"80px"}}
                 >
                   <div className="works9-boxarea margin-b30">
                     <div
@@ -46,19 +47,19 @@ export default function Client6() {
                     >
                       <h1
                         className=" weight-600 lineh-40  color font-outfit"
-                        style={{ marginLeft: "20px" }}
+                        style={{ marginLeft: "20px", color:"black" }}
                       >
                         M.E.A.T. Validation
                       </h1>
                     </div>
-                    <p className="font-outfit font-20 lineh-36 weight-500 color ts">
+                    <p className="font-outfit font-20 lineh-36 weight-500 color ts" style={{color:"black"}}>
                       Encipherhealth performs a retrospective examination of
                       clinical notes, diagnostic imagery, and specialist reports
                       associated with every patient interaction.
                     </p>
                     <p
                       className="font-outfit font-20 lineh-36 weight-500 color ts"
-                      style={{ marginTop: "10px" }}
+                      style={{ marginTop: "10px", color:"black" }}
                     >
                       {" "}
                       Encipherhealth validates the M.E.A.T. criteria and detects
@@ -66,6 +67,13 @@ export default function Client6() {
                       accordance with CMS guidelines. This entire procedure is
                       accomplished in less than 5 minutes daily, simplifying a
                       traditionally outsourced and time-intensive undertaking.
+                    </p>
+                    <p
+                      className="font-outfit font-20 lineh-36 weight-500 color ts"
+                      style={{ marginTop: "10px" }}
+                    >
+                      {" "}
+                   
                     </p>
                   </div>
                 </div>
@@ -79,11 +87,14 @@ export default function Client6() {
                     <div className="row align-items-center">
                       <div className="col-lg-12 col-md-12">
                         <div className="blog-divided1 margin-b20">
+                        
                           <img
-                            src="/assets/images/meat/Meat.gif"
+                            src="/assets/images/meat/meatgif.gif"
                             alt=""
                             className=" w-100 h-100"
+                            style={{padding:"36px"}}
                           />
+                        
                         </div>
                       </div>
                     </div>

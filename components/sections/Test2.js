@@ -57,13 +57,14 @@ export default function Testing2() {
               data-aos-duration={1400}
             >
               <div className="about-7textarea">
-                <span className="about-span font-ks font-16 lineh-16 weight-600 color-ks1">
-                  Solutions
+                <span className="about-span font-ks font-40 lineh-16 weight-600 color-ks1" style={{width:"100%"}}>
+                Why choose Encipher Health
                 </span>
                 <h1
-                  className="font-lora font-44 lineh-52 weight-500 color-h7 margin-b20"
+                  className="font-lora font-20 lineh-17 weight-500 color-h7 margin-b20"
                   data-aos="fade-left"
                   data-aos-duration={1200}
+                  style={{color:"black"}}
                 >
                   Integrated Digital Health Data Acquisition
                 </h1>
@@ -78,7 +79,7 @@ export default function Testing2() {
                     <div className="uncommonlist">
                       <div className="listarea1">
                         <span style={{ width: "51px", marginTop: "-30px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check"style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"
@@ -90,7 +91,7 @@ export default function Testing2() {
                       </div>
                       <div className="listarea2">
                         <span style={{ width: "51px", marginTop: "-50px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"
@@ -107,11 +108,11 @@ export default function Testing2() {
                     <div className="uncommonlist">
                       <div className="listarea1">
                         <span style={{ width: "51px", marginTop: "-30px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"
-                          style={{ lineHeight: "20px" }}
+                          style={{ lineHeight: "20px"  }}
                         >
                           Documentation Improvements: Improve documentation to
                           capture all relevant risk-adjustment information
@@ -119,7 +120,7 @@ export default function Testing2() {
                       </div>
                       <div className="listarea2">
                         <span style={{ width: "51px", marginTop: "-30px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"
@@ -137,7 +138,7 @@ export default function Testing2() {
                     <div className="uncommonlist">
                       <div className="listarea1">
                         <span style={{ width: "35px", marginTop: "-30px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"
@@ -149,7 +150,7 @@ export default function Testing2() {
                       </div>
                       <div className="listarea2">
                         <span style={{ width: "51px", marginTop: "-30px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"
@@ -166,7 +167,7 @@ export default function Testing2() {
                     <div className="uncommonlist">
                       <div className="listarea1">
                         <span style={{ width: "51px", marginTop: "-30px" }}>
-                          <i className="fa-solid fa-check" />
+                          <i className="fa-solid fa-check" style={{color:"white"}} />
                         </span>
                         <p
                           className="font-ks font-16 weight-400 color-h7 lineh-16"

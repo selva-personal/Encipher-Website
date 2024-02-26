@@ -44,7 +44,7 @@ import Header7 from './header/Header7'
 import Header8 from './header/Header8'
 import Header9 from './header/Header9'
 
-export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumbTitle, children ,color}) {
+export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumbTitle, children ,color,img}) {
     const [scroll, setScroll] = useState(0)
     // Moblile Menu
     const [isMobileMenu, setMobileMenu] = useState(false)
@@ -96,7 +96,7 @@ export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumb
             <MobileMenu  isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu}/>
 
 
-            {breadcrumbTitle && <Breadcrumb breadcrumbTitle={breadcrumbTitle} />}
+            {breadcrumbTitle && <Breadcrumb breadcrumbTitle={breadcrumbTitle}  img={img}/>}
 
             {children}
 

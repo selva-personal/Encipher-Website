@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Welcome2() {
   return (
     <>
-      <div className="welcome2-section-area">
+      <div className="welcome2-section-area ">
         <div className="container">
           <div className="row align-items-center">
             <div className="col-lg-5">
@@ -45,24 +45,27 @@ export default function Welcome2() {
               data-aos="zoom-out"
               data-aos-duration={1200}
             >
-              <div className="welcome2-images-area">
+              <div className="welcome2-images-area margin-b40">
                 <div className="welcome-imgs-area">
                   <div className="main-img">
+                 
                     <img
                       src="/assets/images/sectionimg/welcome-img-2.png"
                       alt=""
                       className="main-imgs"
                     />
+                  <div >
                     <img
-                      src="/assets/images/sectionImage1/accuracyscorechart.png"
+                      src=" /assets/images/sectionImage1/DashboardCAI.png"
                       alt=""
                       className="ecommer aniamtion-key-2"
                       data-aos="fade-left"
                       data-aos-duration={1400}
                       width={350}
-                      height={200}
+                      height={250}
                       style={{borderRadius:"10px"}}
                     />
+                    </div>
                   </div>
                   <img
                     src="/assets/images/icons2/round.png"

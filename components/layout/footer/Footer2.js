@@ -244,6 +244,22 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img
+                                style={{marginTop:"-67px"}}
+                                src="/assets/images/icons/location3.svg"
+                                alt=""
+                              />
+                              <div
+                                className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                                style={{ marginLeft: "18px", marginTop:"-7px" }}
+                              >
+                                No 11, Ground Floor, Rajiv Gandhi Salai (OMR), Thoraipakkam, Chennai<br/>
+                               TN- 600097
+                              </div>
+                            </div>
+                          </li>
+                          <li>
+                            <div className="email4 margin-t">
+                              <img
                                 src="/assets/images/icons/phone5.svg"
                                 alt=""
                               />

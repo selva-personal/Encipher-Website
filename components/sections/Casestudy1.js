@@ -139,7 +139,7 @@ export default function Casestudy1() {
                   href="/blogs"
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
                 >
-                  Learn More{" "}
+                  View More{" "}
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>

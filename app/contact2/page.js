@@ -234,7 +234,7 @@ export default function Home() {
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
                                 <a
-                                  href="mailto:info@taxvice.com"
+                                  href="*"
                                   className="color-17"
                                 >
                                   contact@encipherhealth.com

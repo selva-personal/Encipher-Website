@@ -1107,7 +1107,7 @@ export default function Home() {
                               Call or text
                             </h1>
                             <p className="font-outfit font-16 lineh-26 color weight-400 ">
-                              <Link href="/tel:123-456-7890" className="color">
+                              <Link href="*" className="color">
                                 +1 (302) 956-4566
                               </Link>
                             </p>
@@ -1129,7 +1129,7 @@ export default function Home() {
                             </h1>
                             <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
                               <Link
-                                href="/mailto:info@taxvice.com"
+                                href="*"
                                 className="color-17"
                               >
                                 contact@encipherhealth.com

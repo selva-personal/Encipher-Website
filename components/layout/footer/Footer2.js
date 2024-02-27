@@ -171,12 +171,12 @@ export default function Footer2() {
                                 src="/assets/images/icons/email4.svg"
                                 alt=""
                               />
-                              <Link
-                                href="/mailto:info@taxvice.com"
-                                className="font-16 lineh-24 color-21 weight-400 font-outfit"
+                              <div
+                             
+                                className="font-16 lineh-24 color-21 weight-400 font-outfit" style={{marginLeft:'13px'}}
                               >
                                 contact@encipherhealth.com
-                              </Link>
+                              </div>
                             </div>
                           </li>
                           <li style={{marginBottom:"36px"}}>

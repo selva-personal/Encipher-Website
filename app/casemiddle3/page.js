@@ -20,11 +20,13 @@ export default function Home() {
                     process with MEAT excellence!
                   </p>{" "}
                   <div className="serviceauthior-area p-0 ">
+                  <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
                       src="/assets/images/sectionImage1/MEATCriteria.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
+                    </div>
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">

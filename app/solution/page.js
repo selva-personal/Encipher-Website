@@ -11,6 +11,7 @@ export default function Home() {
   });
 
   const handleClick = (key) => {
+   
     if (isActive.key === key) {
       setIsActive({
         status: false,
@@ -21,6 +22,7 @@ export default function Home() {
         key,
       });
     }
+   
   };
 
   return (
@@ -512,7 +514,7 @@ export default function Home() {
                         >
                           <button
                             className={
-                              isActive.key == 11
+                              isActive.key == 10
                                 ? "accordion-button"
                                 : "accordion-button collapsed"
                             }
@@ -528,7 +530,7 @@ export default function Home() {
                         <div
                           id="collapseThree"
                           className={
-                            isActive.key == 12
+                            isActive.key == 10
                               ? "accordion-collapse collapse show"
                               : "accordion-collapse collapse"
                           }

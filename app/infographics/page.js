@@ -6,7 +6,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Hierarchical Condition Category Coding Infographics">
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
         
 
         <div className="case-study-scetion-area section-padding8">
@@ -15,7 +15,7 @@ export default function Home() {
             alt=""
             className="elementor-5 aniamtion-key-1"
           /> */}
-          <div className="container">
+          <div className="container " style={{marginBottom:"36px"}} >
             <div className="row">
               
               <div
@@ -27,9 +27,9 @@ export default function Home() {
                   {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  {/* <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                   A place to get an insight into the information and inspirational trends.
-                  </h1>
+                  </h1> */}
                 </div>
               </div>
             </div>

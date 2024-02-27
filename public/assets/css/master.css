@@ -11057,11 +11057,11 @@ button.contcat5:hover {
 
 .contact2-auhtor-section.contacrtblogbg:hover {
   border-radius: 2px;
-  background: var(--main-text-color, #1D2940);
+  background: var(--main-text-color, #1A237E);
 }
 
 .contacblogbg {
-  background: var(--main-text-color, #1D2940);
+  background: var(--main-text-color, #1A237E);
 }
 
 .gmap_canvas {
@@ -12673,7 +12673,9 @@ a.hovertext:hover {
 .theme5-btn button span {
   padding-left: 9px;
 }
-
+.changecontact:hover{
+  color: white;
+}
 .input1-area input {
   background: none;
   border: none;

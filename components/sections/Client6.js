@@ -52,14 +52,14 @@ export default function Client6() {
                         M.E.A.T. Validation
                       </h1>
                     </div>
-                    <p className="font-outfit font-20 lineh-36 weight-500 color ts" style={{color:"black"}}>
+                    <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b" style={{color:"#676A72"}}>
                       Encipherhealth performs a retrospective examination of
                       clinical notes, diagnostic imagery, and specialist reports
                       associated with every patient interaction.
                     </p>
                     <p
-                      className="font-outfit font-20 lineh-36 weight-500 color ts"
-                      style={{ marginTop: "10px", color:"black" }}
+                      className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b"
+                      style={{ marginTop: "10px", color:"#676A72" }}
                     >
                       {" "}
                       Encipherhealth validates the M.E.A.T. criteria and detects
@@ -69,7 +69,7 @@ export default function Client6() {
                       traditionally outsourced and time-intensive undertaking.
                     </p>
                     <p
-                      className="font-outfit font-20 lineh-36 weight-500 color ts"
+                      className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b"
                       style={{ marginTop: "10px" }}
                     >
                       {" "}

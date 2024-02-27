@@ -162,20 +162,7 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer12}
                       </p>
-                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
-                        {" "}
-                        {blogPost.question10}
-                      </h2>
-                      <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                        {blogPost.answer1o}
-                      </p>
-                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
-                        {" "}
-                        {blogPost.question10}
-                      </h2>
-                      <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                        {blogPost.answer1o}
-                      </p>
+                     
 
                       <div className="border30" />
                       {/* <img src="/assets/images/sectionimg/blogleftimg2.png" alt="" className="w-100 innerimg" />
@@ -518,19 +505,17 @@ export default function BlogDetails() {
                               />
                             </div>
                           </div>
-                          <div className="col-lg-12 text-right">
-                            <div className="textbtn">
-                              <button
-                                type="submit"
-                                className="quitobtn font-ks font-16 lineh-16 weight-700 color text-right"
-                              >
-                                Submit Now{" "}
-                                <span>
-                                  <i className="fa-solid fa-arrow-right" />
-                                </span>
-                              </button>
-                            </div>
-                          </div>
+                          <div className="theme-btn4  d-inline-block margin-left service-center">
+                <Link
+                  href=""
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                >
+                   Submit{" "}
+                  <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                </Link>
+              </div>
                         </div>
                       </div>
                     </div>

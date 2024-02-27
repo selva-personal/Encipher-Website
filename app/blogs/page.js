@@ -13,7 +13,7 @@ export default function Home() {
                     <div className="cloginner-3-sevtion-area section-padding5">
                         <div className="container">
                             <div className="row">
-                                <BlogPost showItem={9} style={2} showPagination />
+                                <BlogPost showItem={6} style={2} showPagination />
                             </div>                                                      
                         </div>
                     </div>

@@ -7,8 +7,8 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
 
   return (
     <>
-      <div className={img ? "welcomeabout-area1" : "welcomeabout-area"}>
-        <div className="row">
+      <div className={img ? "welcomeabout-area1" : "welcomeabout-area"} >
+        <div className="row" >
           <div className="col-lg-12">
             <div className="welcomeaboiut2 text-center">
               <h1 className="font-outfit font-60 lineh-64 weight-500 color margin-b24">
@@ -19,10 +19,11 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                 <div
                   style={{
                     width: "100%",
-                    marginTop: "89px",
-                    marginRight: "1210px",
+                    marginTop: "70px",
+                    marginRight: "auto", // Use auto for centering on mobile
+                    marginLeft: "auto", // Use auto for centering on mobile
                     color: "white",
-                    marginLeft: "36px",
+                    padding: "0 20px", 
                   }}
                 >
                   <div

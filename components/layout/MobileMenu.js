@@ -74,7 +74,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <em />
               </span> */}
-              <Link href="/index2" className="font-ks font-16 weight-500 color">
+              <Link href="/" className="font-ks font-16 weight-500 color">
                 Home{" "}
               </Link>
               {/* <ul
@@ -179,13 +179,9 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </li>
               </ul> */}
             </li>
+           
             <li className="has-sub hash-has-sub">
-              <Link href="/about" className="font-ks font-18 weight-600 color">
-                About
-              </Link>
-            </li>
-            <li className="has-sub hash-has-sub">
-              {/* <span
+              <span
                 className={
                   isActive.key == 2
                     ? "submenu-button submenu-opened"
@@ -194,31 +190,31 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 onClick={() => handleToggle(2)}
               >
                 <em />
-              </span> */}
+              </span>
               <Link href="/casestudy1" className="font-ks font-16 weight-500 color">
                 Solution{" "}
               </Link>
-              {/* <ul
+              <ul
                 className="sub-menu"
                 style={{ display: `${isActive.key == 2 ? "block" : "none"}` }}
               >
                 <li>
                   <Link
-                    href="/servicev1"
+                    href="/product"
                     className="font-ks font-16 weight-500 color-1"
                   >
-                    Servics V1
+                    Cogent AI
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/servicev2"
+                    href="/product2"
                     className="font-ks font-16 weight-500 color"
                   >
-                    Servics V2
+                   Sedate AI
                   </Link>
                 </li>
-                <li>
+                {/* <li>
                   <Link
                     href="/serviceleft"
                     className="font-ks font-16 weight-500 color"
@@ -226,16 +222,16 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     {" "}
                     Service Details Left
                   </Link>
-                </li>
-                <li>
+                </li> */}
+                {/* <li>
                   <Link
                     href="/serviceright"
                     className="font-ks font-16 weight-500 color"
                   >
                     Service Details Right
                   </Link>
-                </li>
-                <li>
+                </li> */}
+                {/* <li>
                   <Link
                     href="/servicemiddle"
                     className="font-ks font-16 weight-500 color"
@@ -243,8 +239,8 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     {" "}
                     Single Service
                   </Link>
-                </li>
-              </ul> */}
+                </li> */}
+              </ul>
             </li>
             <li className="has-sub hash-has-sub">
               {/* <span
@@ -257,12 +253,12 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <em />
               </span> */}
-              <Link
+              {/* <Link
                 href="/servicev2"
                 className="font-ks font-16 weight-500 color"
               >
                 Product{" "}
-              </Link>
+              </Link> */}
               {/* <ul
                 className="sub-menu"
                 style={{ display: `${isActive.key == 3 ? "block" : "none"}` }}
@@ -362,6 +358,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   </Link>
                 </li> */}
               </ul>
+            </li>
+            <li className="has-sub hash-has-sub">
+              <Link href="/about" className="font-ks font-18 weight-600 color">
+                About
+              </Link>
             </li>
             <li className="has-sub hash-has-sub">
               {/* <span

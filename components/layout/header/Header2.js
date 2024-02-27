@@ -59,7 +59,7 @@ export default function Header2({
                     <ul style={{marginLeft:"-202px"}}>
                       <li className="mega-dropdawn font-outfit font-18 weight-500 color-1" >
                         <Link
-                          href="/index2"
+                          href="/"
                           style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
@@ -594,7 +594,7 @@ export default function Header2({
                                
                                 </Link>
 
-                                <p style={{color:"black", marginLeft:"20px", width:"250px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
+                                <p style={{color:"#787777", marginLeft:"20px", width:"250px"}}>AI based Solution for concurrent, retrospective, prospective.</p>
                               </li>
                            
                             </ul>
@@ -619,7 +619,7 @@ export default function Header2({
                                 >
                                 Sedate AI
                                 </Link>
-                                <p style={{color:"black", marginLeft:"20px", width:"250px"}}>AI based solution for anesthesia centred extraction.</p>
+                                <p style={{color:"#787777", marginLeft:"20px", width:"250px"}}>AI based solution for anesthesia centred extraction.</p>
 
                               </li>
                             </ul>
@@ -887,6 +887,29 @@ export default function Header2({
                   </div>
                   <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
                     <div className="all-3-btn theme-btn1">
+
+
+                    <div
+                  className="theme-btn4  d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <div    onClick={() => {
+                      openEventScdule();
+                    }}>
+                  <Link
+                 href=""
+                    className="theme-btn5 font-outfit font-16  weight-700 "
+                  >
+                     Schedule a Demo{" "}
+                    <span>
+                      <i className="fa-solid fa-arrow-right-long" />
+                    </span>
+                  </Link>
+                  </div>
+                
+                </div>
+
                       {/* <div className="theme-btn-2">
                         <img
                           src="/assets/images/icons/phone2.svg"
@@ -903,7 +926,7 @@ export default function Header2({
                         </Link>
                       </div> */}
                
-                      <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
+                      {/* <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
                         <div
                           onClick={() => {
                             openEventScdule();
@@ -916,7 +939,7 @@ export default function Header2({
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
                         </div>
-                      </div>
+                      </div> */}
                       {/* <div
                   className="theme-btn4 margin-t32 d-inline-block margn-left"
                   data-aos="fade-up"

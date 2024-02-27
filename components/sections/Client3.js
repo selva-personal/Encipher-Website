@@ -5,7 +5,7 @@ export default function Client3() {
     <>
       <div className="client2-scetion-area section-padding5">
         <div className="container">
-          <div className="row align-items-center">
+          <div className="row align-items-center " style={{marginBottom:'85px'}}>
             <div
               className="col-lg-6"
               data-aos="fade-left"
@@ -62,9 +62,9 @@ export default function Client3() {
               data-aos="fade-up"
               data-aos-duration={1200}
             >
-              <div className="theme-btn4  d-inline-block margin-left service-center">
+              <div className=" d-inline-block margin-left service-center" style={{marginTop:'5px'}}>
                 <Link
-                  href="/casestudy1"
+                  href="/solution"
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
                 >
                    Discover Our Solutions{" "}

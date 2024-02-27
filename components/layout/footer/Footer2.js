@@ -147,7 +147,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/contact2"
+                              href="/about"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                              Our Vision

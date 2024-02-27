@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function Service2() {
   return (
     <>
-      <div className="service2-section-areas section-padding8">
+      <div className="service2-section-areas section-padding8 pt-5 pb-5">
         <img
           src="/assets/images/icons2/line2.png"
           alt=""
@@ -42,7 +42,7 @@ export default function Service2() {
                     alt=""
                   />
                 </div>
-                <Link href="/servicev2">
+                <Link href="/product">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                     Cogent AI
                   </h1>
@@ -76,7 +76,7 @@ export default function Service2() {
                     alt=""
                   />
                 </div>
-                <Link href="/servicev2">
+                <Link href="/product2">
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                     Sedate AI
                   </h1>
@@ -207,7 +207,7 @@ export default function Service2() {
               </div>
             </div>
           </div> */}
-          <div className="row">
+          {/* <div className="row">
             <div
               className="col-lg-12 text-center"
               data-aos="fade-up"
@@ -225,7 +225,7 @@ export default function Service2() {
                 </Link>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
         <img
           src="/assets/images/icons2/halfcircle.png"

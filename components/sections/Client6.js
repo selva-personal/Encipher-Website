@@ -47,7 +47,7 @@ export default function Client6() {
                     >
                       <h1
                         className=" weight-600 lineh-40  color font-outfit"
-                        style={{ marginLeft: "20px", color:"black" }}
+                        style={{ marginLeft: "20px", color:"black" ,fontSize:'44px'}}
                       >
                         M.E.A.T. Validation
                       </h1>

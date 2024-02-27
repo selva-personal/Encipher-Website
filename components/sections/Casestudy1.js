@@ -5,12 +5,12 @@ export default function Casestudy1() {
     <>
    
       <div className="case-study-scetion-area section-padding8">
-        <img
+        {/* <img
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-5 aniamtion-key-1"
-        />
-        <div className="container">
+        /> */}
+        <div className="container mb-5" >
           <div className="row">
             <div
               className="col-lg-12"
@@ -128,12 +128,31 @@ export default function Casestudy1() {
               </div>
             </div>
           </div>
+            <div className="row">
+            <div
+              className="col-lg-12 text-center"
+              data-aos="fade-up"
+              data-aos-duration={1200}
+            >
+              <div className="theme-btn4  d-inline-block margin-left service-center">
+                <Link
+                  href="/blogs"
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                >
+                  View More{" "}
+                  <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                </Link>
+              </div>
+            </div>
+          </div>
         </div>
-        <img
+        {/* <img
           src="/assets/images/icons2/line4.png"
           alt=""
           className="elementor-11"
-        />
+        /> */}
       </div>
     </>
   );

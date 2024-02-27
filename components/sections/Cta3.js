@@ -71,7 +71,7 @@ export default function Cta3() {
                   <div className="input1-area">
                     <input type="email" placeholder="Email Address" value={inputValue.email} id="email" name="email"  onChange={handleChange} />
                   </div>
-                  <div className="theme5-btn">
+                  <div className="theme5-btn" style={{display:'flex',height:'58px'}}>
                     <button 
                       className="font-16 weight-700 lineh-16 color font-outfit"
                     >

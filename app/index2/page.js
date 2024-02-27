@@ -25,9 +25,10 @@ export default function Home() {
                 <About2 />
                 <Service2 />
                 {/* <Company1 /> */}
-                <Counter1 />
+                
                 {/* <Client2 /> */}
  <Client3/>
+ <Counter1 />
                 <Client6/>
                 <Casestudy1 />
                 {/* <Pricing1 /> */}

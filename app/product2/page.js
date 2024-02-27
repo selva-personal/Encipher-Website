@@ -1093,7 +1093,7 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
-                      <div
+                      {/* <div
                         className="contact-padding margin-t"
                         data-aos="fade-right"
                         data-aos-duration={1200}
@@ -1113,8 +1113,28 @@ export default function Home() {
                             </p>
                           </div>
                         </div>
-                      </div>
-                      <div
+                      </div> */}
+                        <div className="contact-padding margin-t">
+                          <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
+                            <div className="clock-area">
+                              <img
+                                src="assets/images/icons/phone4.svg"
+                                alt=""
+                              />
+                            </div>
+                            <div className="contact-location">
+                              <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                                Call or text
+                              </h1>
+                              <p className="font-ks font-16 lineh-26 color weight-400 ">
+                                <a className="color">
+                                +1 (302) 956-4566
+                                </a>
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      {/* <div
                         className="contact-padding margin-t"
                         data-aos="fade-right"
                         data-aos-duration={1400}
@@ -1137,7 +1157,30 @@ export default function Home() {
                             </p>
                           </div>
                         </div>
-                      </div>
+                      </div> */}
+                         <div className="contact-padding margin-t ">
+                          <div className="contact2-auhtor-section contacrtblogbg">
+                            <div className="clock-area">
+                              <img
+                                src="assets/images/icons/email3.svg"
+                                alt=""
+                              />
+                            </div>
+                            <div className="contact-location">
+                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                                Email us today
+                              </h1>
+                              <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
+                                <a
+                                  
+                                  className="color-17"
+                                >
+                                  contact@encipherhealth.com
+                                </a>
+                              </p>
+                            </div>
+                          </div>
+                        </div>
                     </div>
                   </div>
                 </div>

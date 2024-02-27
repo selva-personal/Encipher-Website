@@ -213,7 +213,7 @@ export default function Home() {
                                 Call or text
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <a href="tel:123-456-7890" className="color">
+                                <a className="color">
                                 +1 (302) 956-4566
                                 </a>
                               </p>
@@ -234,7 +234,7 @@ export default function Home() {
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
                                 <a
-                                  href="*"
+                                  
                                   className="color-17"
                                 >
                                   contact@encipherhealth.com

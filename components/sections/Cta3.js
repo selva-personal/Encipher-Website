@@ -5,13 +5,14 @@ import { subscribePost } from "../../app/ApiService/apiservice";
 import Toaster from "../toaster/page";
 
 export default function Cta3() {
-
   const [inputValue, setInputValue] = useState({
-    email:"",
+    email: "",
   });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  const [toasterMessage, setToasterMessage] = useState("Subscribed Sucessfully");
+  const [toasterMessage, setToasterMessage] = useState(
+    "Subscribed Sucessfully"
+  );
   const [btnTitle, setBtnTitle] = useState("Subscribe");
 
   const handleChange = async (e) => {
@@ -20,26 +21,26 @@ export default function Cta3() {
     setInputValue({ ...inputValue, [key]: value });
   };
 
-  const formSubmit = async(event) =>{
-    setBtnTitle("Loading...")
+  const formSubmit = async (event) => {
+    setBtnTitle("Loading...");
     const form = event.currentTarget;
     event.preventDefault();
-    var result  = await subscribePost(inputValue);
-    if(result?.status == 200){
+    var result = await subscribePost(inputValue);
+    if (result?.status == 200) {
       setInputValue({
-        email:"",
+        email: "",
       });
-      setBtnTitle("Subscribe")
-      setToasterOpen(true)
+      setBtnTitle("Subscribe");
+      setToasterOpen(true);
       setToasterCondition("SUCCESS");
       setToasterMessage("Subscribed Sucessfully");
-    }else{
-      setBtnTitle("Subscribe")
-      setToasterOpen(true)
+    } else {
+      setBtnTitle("Subscribe");
+      setToasterOpen(true);
       setToasterCondition("FAILURE");
       setToasterMessage("Subscribed Failed");
     }
-  }
+  };
 
   return (
     <>
@@ -53,10 +54,12 @@ export default function Cta3() {
             >
               <div className="cta2-textarea">
                 <h1 className="font-outfit font-44 lineh-52 color weight-600 margin-b">
-                Don't Miss Out on Important News and Insights
+                  Don't Miss Out on Important News and Insights
                 </h1>
                 <p className="font-outfit font-16 lineh-26 weight-400 color">
-                Unlock the future of healthcare coding with our AI-driven Risk Adjustment Solutions. Let us simplify your ICD-10 and HCC coding challenges!
+                  Unlock the future of healthcare coding with our AI-driven Risk
+                  Adjustment Solutions. Let us simplify your ICD-10 and HCC
+                  coding challenges!
                 </p>
               </div>
             </div>
@@ -69,12 +72,20 @@ export default function Cta3() {
               <div className="cta2-from-area">
                 <form onSubmit={formSubmit}>
                   <div className="input1-area">
-                    <input type="email" placeholder="Email Address" value={inputValue.email} id="email" name="email"  onChange={handleChange} />
+                    <input
+                      type="email"
+                      placeholder="Email Address"
+                      value={inputValue.email}
+                      id="email"
+                      name="email"
+                      onChange={handleChange}
+                    />
                   </div>
-                  <div className="theme5-btn" style={{display:'flex',height:'58px'}}>
-                    <button 
-                      className="font-16 weight-700 lineh-16 color font-outfit"
-                    >
+                  <div
+                    className="theme5-btn"
+                    style={{ display: "flex", height: "58px" }}
+                  >
+                    <button className="font-16 weight-700 lineh-16 color font-outfit">
                       {btnTitle}
                       <span className="ml-10">
                         <i className="fa-solid fa-arrow-right-long" />
@@ -93,7 +104,6 @@ export default function Cta3() {
         />
       </div>
       {/* <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/> */}
-
     </>
   );
 }

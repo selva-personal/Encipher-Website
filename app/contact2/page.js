@@ -184,7 +184,7 @@ export default function Home() {
                               <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                                 Contact us
                               </h1>
-                              <p>US Address</p>
+                              <p>USA Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
                                 1007 N Orange St. 4th Floor Ste. 1382
                                 Wilmington,

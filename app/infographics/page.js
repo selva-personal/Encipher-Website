@@ -53,7 +53,7 @@ export default function Home() {
                       Target interventions, allocate resources efficiently, and stay compliant.
                       </p>
                       <Link
-                        href="/casemiddle"
+                        href="/infographics1"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -84,7 +84,7 @@ export default function Home() {
                       Embrace AI to safeguard your future.
                       </p>
                       <Link
-                        href="/casemiddle1"
+                        href="/infographics2"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -115,7 +115,7 @@ export default function Home() {
                       Leverage AI-assisted coding for precision and efficiency.
                       </p>
                       <Link
-                        href="/casemiddle2"
+                        href="/infographics3"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -146,7 +146,7 @@ export default function Home() {
                       Boost compliance, mitigate risks, and elevate healthcare precision. 
                       </p>
                       <Link
-                        href="/casemiddle3"
+                        href="/infographics4"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -177,7 +177,7 @@ export default function Home() {
                       Here's a solution framework for each of these areas.
                       </p>
                       <Link
-                        href="/casemiddle4"
+                        href="/infographics5"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -208,7 +208,7 @@ export default function Home() {
                       This critical process significantly enhances risk adjustment methodologies, ultimately leading to increased payment accuracy.
                       </p>
                       <Link
-                        href="/casemiddle5"
+                        href="/infographics6"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}

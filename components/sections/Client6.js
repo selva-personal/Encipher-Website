@@ -38,7 +38,7 @@ export default function Client6() {
                   data-aos="zoom-in"
                   data-aos-easing="linear"
                   data-aos-duration={1000}
-                  style={{paddingTop:"80px"}}
+                  // style={{paddingTop:"80px"}}
                 >
                   <div className="works9-boxarea margin-b30">
                     <div
@@ -47,7 +47,7 @@ export default function Client6() {
                     >
                       <h1
                         className=" weight-600 lineh-40  color font-outfit"
-                        style={{ marginLeft: "20px", color:"black" ,fontSize:'44px'}}
+                        style={{ marginLeft: "-21px", color:"black" ,fontSize:'32px'}}
                       >
                         M.E.A.T. Validation
                       </h1>

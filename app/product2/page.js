@@ -82,10 +82,7 @@ export default function Home() {
         img="/"
       >
         <div>
-          <div
-            className="about-section-area section-padding14 "
-            style={{ marginBottom: "191px" }}
-          >
+          <div className="about-section-area section-padding14 section-area-mobile">
             <div className="container">
               <div className="row align-items-center">
                 <div
@@ -124,17 +121,14 @@ export default function Home() {
                   data-aos="fade-left"
                   data-aos-duration={1000}
                 >
-                  <div
-                    className="about-pages-area"
-                    style={{ marginLeft: "60px" }}
-                  >
+                  <div className="about-pages-area about-pages2-area">
                     <div className="about-textarea">
                       <div
                         className="theme-btn2 margin-t32 margin-b10"
                         data-aos="fade-left"
                         data-aos-duration={1200}
                       >
-                        <div>
+                        <div style={{ width: "100%" }}>
                           <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
                             Sedate AI
                           </div>
@@ -199,7 +193,11 @@ export default function Home() {
                     className="font-outfit font-16 lineh-26 weight-400 color-21 margin-b"
                     style={{ color: "gray" }}
                   >
-                 Secure channels bolster data protection. Efficient tracking streamlines oversight. Holistic overview fosters proactive management. Harnessing the power of technology to safeguard data and optimize operations in a rapidly evolving digital landscape
+                    Secure channels bolster data protection. Efficient tracking
+                    streamlines oversight. Holistic overview fosters proactive
+                    management. Harnessing the power of technology to safeguard
+                    data and optimize operations in a rapidly evolving digital
+                    landscape
                   </p>
                   {/* <p className="font-outfit font-16 lineh-26 weight-400 color-21">
                     Our dedicated team of experienced to immigration experts is
@@ -220,15 +218,17 @@ export default function Home() {
                         data-aos="zoom-in"
                         data-aos-duration={800}
                       >
-                        <div className="immigrationarea">
+                        <div className="immigrationarea immigrationarea2">
                           <div
                             className="font-16 font-outfit lineh-16 weight-600 color ts"
                             style={{ color: "black" }}
                           >
-                            <span className="ts">
+                            <div  style={{display:"flex", flexDirection:"row"}}>
+                         <div>   <span className="ts">
                               <i className="fa-solid fa-check" />
-                            </span>
-                            Efficiency reduces file processing time.
+                            </span></div>
+                           <div> Efficiency reduces file processing time.</div>
+                            </div>
                           </div>
                         </div>
                       </div>
@@ -237,15 +237,18 @@ export default function Home() {
                         data-aos="zoom-in"
                         data-aos-duration={1000}
                       >
-                        <div className="immigrationarea">
+                        <div className="immigrationarea immigrationarea2">
                           <div
                             className="font-16 font-outfit lineh-16 weight-600 color ts"
                             style={{ color: "black" }}
                           >
-                            <span className="ts">
+                         <div  style={{display:"flex", flexDirection:"row"}}> 
+                          <div>
+                          <span className="ts">
                               <i className="fa-solid fa-check" />
                             </span>
-                            Secure channels fortify data protection.
+                          </div>
+                          <div> Secure channels fortify data protection.</div></div>
                           </div>
                         </div>
                       </div>
@@ -254,15 +257,17 @@ export default function Home() {
                         data-aos="zoom-in"
                         data-aos-duration={1200}
                       >
-                        <div className="immigrationarea">
+                        <div className="immigrationarea immigrationarea2">
                           <div
                             className="font-16 font-outfit lineh-16 weight-600 color ts"
                             style={{ color: "black" }}
                           >
-                            <span className="ts">
+                          <div  style={{display:"flex", flexDirection:"row"}}>
+                          <div> <span className="ts">
                               <i className="fa-solid fa-check" />
-                            </span>
-                            Efficient tracking streamlines file oversight.
+                            </span></div>
+                          <div>  Efficient tracking streamlines file oversight.</div>
+                          </div>
                           </div>
                         </div>
                       </div>
@@ -271,15 +276,22 @@ export default function Home() {
                         data-aos="zoom-in"
                         data-aos-duration={1400}
                       >
-                        <div className="immigrationarea">
+                        <div className="immigrationarea immigrationarea2">
                           <div
                             className="font-16 font-outfit lineh-16 weight-600 color ts"
                             style={{ color: "black" }}
                           >
-                            <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span>
-                            Holistic overview fosters proactive management.
+                            <div style={{display:"flex", flexDirection:"row"}}>
+                              <div>
+                                <span className="ts">
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                              </div>
+                              <div>
+                                {" "}
+                                Holistic overview fosters proactive management{" "}
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
@@ -299,7 +311,7 @@ export default function Home() {
             <div className="container">
               <div className="row">
                 <div
-                  className="col-lg-3 col-md-6"
+                  className="col-lg-3 col-md-6 horizintal-view"
                   data-aos="fade-up"
                   data-aos-duration={800}
                 >
@@ -317,7 +329,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div
-                  className="col-lg-3 col-md-6"
+                  className="col-lg-3 col-md-6 horizintal-view"
                   data-aos="fade-up"
                   data-aos-duration={1000}
                 >
@@ -333,7 +345,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div
-                  className="col-lg-3 col-md-6"
+                  className="col-lg-3 col-md-6 horizintal-view"
                   data-aos="fade-up"
                   data-aos-duration={1200}
                 >
@@ -348,7 +360,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div
-                  className="col-lg-3 col-md-6"
+                  className="col-lg-3 col-md-6 horizintal-view"
                   data-aos="fade-up"
                   data-aos-duration={1400}
                 >
@@ -1015,6 +1027,7 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
+
                       <div className="col-lg-6">
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
@@ -1043,6 +1056,61 @@ export default function Home() {
                                 Tamil Nadu- 600100
                               </p>
                             </div>
+
+                    </div>
+                    <div className="col-lg-6">
+                      <div
+                        className="contact-padding"
+                        data-aos="fade-right"
+                        data-aos-duration={1000}
+                      >
+                        <div className="contact2-auhtor-section margin-b20">
+                          <div className="clock-area">
+                            <img src="/assets/images/icons/clock1.svg" alt="" />
+                          </div>
+                          <div className="contact-location">
+                            <h1 className="font-20 f lineh-24 color-17 weight-500 margin-b">
+                              Mailing Address
+                            </h1>
+                            <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">
+                              USA Address
+                            </p>
+                            <p className="font-outfit font-16 lineh-26 color-17 weight-400 margin-b15 ">
+                              1007 N Orange St. 4th Floor Ste. 1382
+                              <br /> Wilmington, New Castle, DE- 19801
+                              {/* 8708 Technology Forest Pl Suite 125 -G, The <br />{" "}
+                          Woodlands, TX 77381 */}
+                            </p>
+                            <p className="font-17 font-outfit lineh-24 color-17 weight-600 ">
+                              India Address
+                            </p>
+                            <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
+                              Flat No: 4, Vallalar Street, Pallikaranai,
+                              Chennai,
+                              <br /> Tamil Nadu- 600100
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      {/* <div
+                        className="contact-padding margin-t"
+                        data-aos="fade-right"
+                        data-aos-duration={1200}
+                      >
+                        <div className="contact2-auhtor-section contact-phonr-bg">
+                          <div className="clock-area">
+                            <img src="/assets/images/icons/phone4.svg" alt="" />
+                          </div>
+                          <div className="contact-location">
+                            <h1 className="font-20 font-outfit lineh-24 color weight-600 margin-b">
+                              Call or text
+                            </h1>
+                            <p className="font-outfit font-16 lineh-26 color weight-400 ">
+                              <Link href="*" className="color">
+                                +1 (302) 956-4566
+                              </Link>
+                            </p>
+
                           </div>
                         </div>
                         <div className="contact-padding margin-t">
@@ -1065,7 +1133,32 @@ export default function Home() {
                             </div>
                           </div>
                         </div>
+
                         <div className="contact-padding margin-t ">
+
+                      {/* <div
+                        className="contact-padding margin-t"
+                        data-aos="fade-right"
+                        data-aos-duration={1400}
+                      >
+                        <div className="contact2-auhtor-section">
+                          <div className="clock-area">
+                            <img src="/assets/images/icons/email3.svg" alt="" />
+                          </div>
+                          <div className="contact-location">
+                            <h1 className="font-20 font-outfit lineh-24 color-17 weight-600 margin-b">
+                              Email us today
+                            </h1>
+                            <p className="font-outfit font-16 lineh-26 color-17 weight-400 ">
+                              <Link href="*" className="color-17">
+                                contact@encipherhealth.com
+                              </Link>
+                            </p>
+                          </div>
+                        </div>
+                      </div> */}
+                         <div className="contact-padding margin-t ">
+
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
                               <img

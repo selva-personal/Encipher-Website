@@ -4,9 +4,9 @@ export default function Home() {
   return (
     <>
       <Layout
-      headerStyle={2}
-      footerStyle={2}
-        breadcrumbTitle="HCC risk adjustment coding services"
+       headerStyle={2}
+       footerStyle={2}
+        breadcrumbTitle="Key Features of HCCcoding"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -15,20 +15,17 @@ export default function Home() {
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
-                    HCC codes are instrumental in accurately categorising health
-                    statuses by leveraging diagnostic codes found in medical
-                    records. This critical process significantly enhances risk
-                    adjustment methodologies, ultimately leading to increased
-                    payment accuracy. For healthcare providers and payers,
-                    mastering HCC coding is essential for optimising
-                    reimbursement strategies and ensuring that payment reflects
-                    the true complexity and severity of patients’ health
-                    conditions.
+                    Unveil the power of HCC coding! Accurate risk stratification
+                    for patient populations. Capture comprehensive health data
+                    for optimal reimbursement. Leverage AI-assisted coding for
+                    precision and efficiency. Ensure compliance with evolving
+                    healthcare regulations. Transform your coding strategy with
+                    HCC excellence!
                   </p>{" "}
-                  <div className="serviceauthior-area p-0 ">
+                  <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/Services1Copy.png"
+                      src="/assets/images/sectionImage1/Featuresofhcc.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
@@ -36,26 +33,31 @@ export default function Home() {
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      HCC codes play a pivotal role in precisely categorizing
-                      health statuses by utilizing diagnostic codes extracted
-                      from medical records. This crucial procedure greatly
-                      improves risk adjustment methodologies, resulting in
-                      heightened payment accuracy. For healthcare providers and
-                      payers alike, mastering HCC coding is indispensable for
-                      optimizing reimbursement strategies.
+                      Discover the transformative potential of HCC coding!
+                      Implement precise risk stratification techniques to
+                      effectively gauge patient populations' healthcare needs.
+                      Capture comprehensive health data to maximize
+                      reimbursement opportunities while ensuring accuracy and
+                      compliance. Embrace AI-assisted coding to streamline
+                      processes, enhancing precision and efficiency in
+                      documentation. Stay abreast of evolving healthcare
+                      regulations to maintain compliance standards.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      It ensures that payments align with the genuine complexity
-                      and severity of patients' health conditions. By
-                      proficiently navigating HCC coding, stakeholders can
-                      maximize financial returns while also fostering a more
-                      precise understanding of patient health profiles,
-                      ultimately leading to enhanced quality of care and
-                      resource allocation within the healthcare ecosystem.
+                      Elevate your coding strategy to excellence with HCC
+                      methodologies, unlocking new avenues for optimizing
+                      patient care and financial stability. By harnessing the
+                      power of HCC coding, healthcare providers can achieve
+                      greater accuracy, efficiency, and compliance, ultimately
+                      fostering improved outcomes for both patients and
+                      organizations alike.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags: hcc codes, precision code, RAF score, risk
-                      adjustment, error scrutiny, billing, hcc audits
+                      Tags: HCCcoding, risk stratification, healthdata,
+                      reimbursement, compliance, AIcoding, efficiency,
+                      healthcare regulations, coding strategy, patientcare,
+                      financial stability, accuracy, transformative healthcare,
+                      healthtech
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

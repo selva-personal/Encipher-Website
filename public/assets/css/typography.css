@@ -1364,6 +1364,7 @@ background-color: #ffffff;
     display: none !important;
 }
 .clinet-desktop{
+    margin-top: -60px;
     display: block !important;
 }
 @media only screen and (max-width: 425px) {
@@ -1377,6 +1378,7 @@ background-color: #ffffff;
     }
     .clinet-mobile{
         display: block !important;
+        margin-top: -70px; 
     }
     .testimonial-autor-area {
         text-align: center;

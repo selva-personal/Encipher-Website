@@ -25,7 +25,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/Featuresofhcc.png"
+                      src="/assets/images/sectionImage1/Features.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
@@ -57,7 +57,7 @@ export default function Home() {
                       reimbursement, compliance, AIcoding, efficiency,
                       healthcare regulations, coding strategy, patientcare,
                       financial stability, accuracy, transformative healthcare,
-                      healthtech
+                      healthtech.
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

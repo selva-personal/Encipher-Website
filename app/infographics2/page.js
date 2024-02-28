@@ -24,7 +24,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 serviceauthior-area34 ">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                   <img
-                      src="/assets/images/sectionImage1/HowaiHelpsinRiskmanagement1.png"
+                      src="/assets/images/sectionImage1/HowaiHelpsinRiskmanagement5.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
@@ -50,7 +50,7 @@ export default function Home() {
                       against emerging challenges.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags : Risk management, Coding accuracy, data integration
+                      Tags: Risk management, Coding accuracy, data integration
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

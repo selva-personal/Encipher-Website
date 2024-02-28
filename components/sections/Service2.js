@@ -42,11 +42,11 @@ export default function Service2() {
                     alt=""
                   />
                 </div>
-                <Link href="/product">
+                <div >
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                     Cogent AI
                   </h1>
-                </Link>
+                </div>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                   Cogent AI, a ProviderAssist designed for concurrent assessment
                   of clinical documentation within Electronic Health Record
@@ -76,11 +76,11 @@ export default function Service2() {
                     alt=""
                   />
                 </div>
-                <Link href="/product2">
+                <div >
                   <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                     Sedate AI
                   </h1>
-                </Link>
+                </div>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                   Sedate AI, swiftly identifies crucial components including the
                   Anesthesia Procedure, Diagnosis, Postoperative Pain

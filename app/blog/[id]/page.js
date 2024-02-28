@@ -42,28 +42,27 @@ export default function BlogDetails() {
                             src="/assets/images/sectionimg/alex1.png"
                             alt=""
                           /> */}
-                          <Link href="#" className="color-29">
+                          <div className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29">
                               {blogPost.author}
                             </p>
-                          </Link>
+                          </div>
                         </div>
                         <div className="alex">
                           <img src="/assets/images/icons/daterane.png" alt="" />
-                          <Link
-                            href="#"
+                          <div
                             className="font-16 lineh-16 font-ks weight-600 color-29"
                           >
                             05 Jun 2023
-                          </Link>
+                          </div>
                         </div>
                         <div className="alex">
                           <img src="/assets/images/icons/tag1.png" alt="" />
-                          <Link href="#" className="color-29">
+                          <div className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29">
                               Healthcare
                             </p>
-                          </Link>
+                          </div>
                         </div>
                         <div className="alex alex1" >
                           <img src="/assets/images/icons/cmnt1.svg" alt="" />

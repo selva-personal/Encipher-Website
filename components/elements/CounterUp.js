@@ -20,12 +20,14 @@ export default function CounterUp({ count }) {
     useEffect(() => {
         window.addEventListener('scroll', handleScroll)
         return () => {
+            window.addEventListener('scroll', handleScroll)
             window.removeEventListener('scroll', handleScroll)
         }
+        // window.addEventListener('scroll', handleScroll)
     }, [])
     return (
         <>
-            <span className="counter">{inViewport && <Counter end={count} duration={10} />}</span>
+            <span className="counter">{inViewport && <Counter end={count} duration={20} />}</span>
         </>
     )
 }

@@ -58,8 +58,8 @@ export default function Home() {
                       and enhance patient care outcomes.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags: solutions, healthcare, data integration, coding
-                      accuracy, risk identification, predictive analysis
+                      Tags: Solutions, healthcare, data integration, coding
+                      accuracy, risk identification, predictive analysis.
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

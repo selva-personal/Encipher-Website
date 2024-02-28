@@ -52,15 +52,15 @@ export default function Service2() {
                   of clinical documentation within Electronic Health Record
                   (EHR) systems in real-time.
                 </p>
-                {/* <Link
-                  href="/servicemiddle"
+                <Link
+                  href="/product"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
                   LEARN MORE{" "}
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link> */}
+                </Link>
               </div>
             </div>
             <div
@@ -86,15 +86,15 @@ export default function Service2() {
                   Anesthesia Procedure, Diagnosis, Postoperative Pain
                   Blocks, and other relevant Anesthesia-related codes.
                 </p>
-                {/* <Link
-                  href="/servicemiddle"
+                <Link
+                  href="/product2"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
                   LEARN MORE{" "}
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link> */}
+                </Link>
               </div>
             </div>
 

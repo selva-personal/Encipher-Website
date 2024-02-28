@@ -951,8 +951,13 @@ img.growth1 {
 }
 .team11-textarea {
     width: 100%;
-    left: 0;
+    left: 0 !important;
 }
+.team_md{
+    width: 100%;
+    left: 0 !important;
+}
+.te
 .service11-boxtext {
     left: 3px;
 }
@@ -1007,6 +1012,10 @@ img.growth1 {
    
 }
 @media screen and (min-width:425px) and (max-width:767px) {
+    .team_md{
+    width: 100%;
+    left: 0 !important;
+}
     .section-padding5{
         padding: 50px 0 50px;
     }
@@ -2499,8 +2508,8 @@ a.cta5btn5 {
 }
 
 .team11-textarea {
-    left: 0;
-    width: 100%;
+    left: 0 !important;
+    width: 100% !important;
 }
 
 .testimonial11-header h1 {
@@ -2630,6 +2639,9 @@ button.themebtn14 {
 
 
 @media screen and (max-width:424px) {
+    .userfull{
+        justify-content: left !important;
+    }
     .section-padding5{
         padding: 50px 0 50px;
     }
@@ -4193,8 +4205,8 @@ ul.pagination {
 }
 
 .team11-textarea {
-    left: 0;
-    width: 100%;
+    left: 0 !important;
+    width: 100% !important;
 }
 
 .testimonial11-header h1 {

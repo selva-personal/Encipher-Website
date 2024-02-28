@@ -41,7 +41,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/casemiddle" className="color-17">
+                      <Link href="/infographics1" className="color-17">
                         Key Benefits of Risk Adjustment
                       </Link>
                     </h1>
@@ -72,7 +72,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/casemiddle1" className="color-17">
+                      <Link href="/infographics2" className="color-17">
                       How AI helps in Risk Management
                       </Link>
                     </h1>
@@ -103,7 +103,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/casemiddle2" className="color-17">
+                      <Link href="/infographics3" className="color-17">
                       Key Features of HCC
                       </Link>
                     </h1>
@@ -134,7 +134,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/casemiddle3" className="color-17">
+                      <Link href="/infographics4" className="color-17">
                       MEAT Validation
                       </Link>
                     </h1>
@@ -165,7 +165,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/casemiddle4" className="color-17">
+                      <Link href="/infographics5" className="color-17">
                       Solution of Encipherhealth
                       </Link>
                     </h1>
@@ -196,7 +196,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/casemiddle5" className="color-17">
+                      <Link href="/infographics6" className="color-17">
                       HCC risk adjustment coding services
                       </Link> 
                     </h1>

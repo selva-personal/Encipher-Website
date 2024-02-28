@@ -35,7 +35,7 @@ export default function Casestudy1() {
                 </div>
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                    <Link href="/casemiddle" className="color-17">
+                    <Link href="/blog/1" className="color-17">
                       AI Advancements in Revenue Cycle Management
                     </Link>
                   </h1>
@@ -68,7 +68,7 @@ export default function Casestudy1() {
                 </div>
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                    <Link href="/casemiddle" className="color-17">
+                    <Link href="/blog/2" className="color-17">
                       ICD-10: What Medical Coders Need to Know
                     </Link>
                   </h1>
@@ -82,7 +82,7 @@ export default function Casestudy1() {
                       classification.
                     </p>
                     <Link
-                      href="/blog2"
+                      href="/blog/2"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -101,7 +101,7 @@ export default function Casestudy1() {
                 </div>
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                    <Link href="/casemiddle" className="color-17">
+                    <Link href="/blog/3" className="color-17">
                       How ENCIPHER AI Ensures Healthcare Law Compliance
                     </Link>
                   </h1>

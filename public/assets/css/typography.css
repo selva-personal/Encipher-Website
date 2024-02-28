@@ -1322,10 +1322,11 @@ background-color: #ffffff;
         
     text-align: start;
     margin-bottom: 20px;
-    width: 50%;
+    width: 87%;
     line-height: 3rem;
     font-weight: 600;
-    font-size: 2rem;
+    font-size: 2.5rem;
+    margin-top: 107px;
 
 }
 .second-head{
@@ -1393,16 +1394,17 @@ background-color: #ffffff;
         text-align: start;
         margin-bottom: 30px;
         width: 100%;
-        line-height: 1.5rem;
+        line-height: 2.5rem;
         font-weight: 500;
-        font-size: 1.2rem;
+        font-size: 1.7rem;
+        margin-top: 88px;
         
     }
     .second-head{
        
             text-align: start;
             margin-bottom: 25px;
-            font-size: 15px;
+            font-size: 17px;
             width: 100%;
         
     }

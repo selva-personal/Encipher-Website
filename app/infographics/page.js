@@ -7,17 +7,14 @@ export default function Home() {
   return (
     <>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
-        
-
         <div className="case-study-scetion-area section-padding8">
           {/* <img
             src="/assets/images/elementor/elementor8.png"
             alt=""
             className="elementor-5 aniamtion-key-1"
           /> */}
-          <div className="container " style={{marginBottom:"36px"}} >
+          <div className="container " style={{ marginBottom: "36px" }}>
             <div className="row">
-              
               <div
                 className="col-lg-12"
                 data-aos="fade-down"
@@ -37,20 +34,27 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/info1.png" alt="" style={{height:"390px", borderRadius:"5px"}}/>
+                    <img
+                      src="/assets/images/sectionImage1/info1.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/infographics1" className="color-17">
+                      <div className="color-17">
                         Key Benefits of Risk Adjustment
-                      </Link>
+                      </div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    Optimise healthcare with Risk Adjustment! Boost financial stability, ensure accurate reimbursement, and enhance patient care{" "}
+                      Optimise healthcare with Risk Adjustment! Boost financial
+                      stability, ensure accurate reimbursement, and enhance
+                      patient care{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Target interventions, allocate resources efficiently, and stay compliant.
+                        Target interventions, allocate resources efficiently,
+                        and stay compliant.
                       </p>
                       <Link
                         href="/infographics1"
@@ -68,20 +72,25 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/info2.png" alt="" style={{height:"390px", borderRadius:"5px"}} />
+                    <img
+                      src="/assets/images/sectionImage1/info2.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/infographics2" className="color-17">
-                      How AI helps in Risk Management
-                      </Link>
+                      <div className="color-17">
+                        How AI helps in Risk Management
+                      </div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    Revolutionise risk management with AI!  Harness predictive analytics for proactive threat identification.{" "}
+                      Revolutionise risk management with AI! Harness predictive
+                      analytics for proactive threat identification.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Embrace AI to safeguard your future.
+                        Embrace AI to safeguard your future.
                       </p>
                       <Link
                         href="/infographics2"
@@ -99,20 +108,27 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/info3.png" alt=""  style={{height:"390px", borderRadius:"5px"}}/>
+                    <img
+                      src="/assets/images/sectionImage1/info3.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/infographics3" className="color-17">
-                      Key Features of HCC
-                      </Link>
+                      <div className="color-17">
+                        Key Features of HCC
+                      </div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    Unveil the power of HCC coding! Accurate risk stratification for patient populations. Capture comprehensive health data for optimal reimbursement.{" "}
+                      Unveil the power of HCC coding! Accurate risk
+                      stratification for patient populations. Capture
+                      comprehensive health data for optimal reimbursement.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Leverage AI-assisted coding for precision and efficiency.
+                        Leverage AI-assisted coding for precision and
+                        efficiency.
                       </p>
                       <Link
                         href="/infographics3"
@@ -130,20 +146,27 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/info4.png" alt="" style={{height:"390px", borderRadius:"5px"}} />
+                    <img
+                      src="/assets/images/sectionImage1/info4.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/infographics4" className="color-17">
-                      MEAT Validation
-                      </Link>
+                      <div className="color-17">
+                        MEAT Validation
+                      </div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    MEAT Validation Unleashed! Scrutinize the clinical indicators - Monitor, Evaluate, Assess, Treat.Transform your validation process with MEAT excellence!.{" "}
+                      MEAT Validation Unleashed! Scrutinize the clinical
+                      indicators - Monitor, Evaluate, Assess, Treat.Transform
+                      your validation process with MEAT excellence!.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Boost compliance, mitigate risks, and elevate healthcare precision. 
+                        Boost compliance, mitigate risks, and elevate healthcare
+                        precision.
                       </p>
                       <Link
                         href="/infographics4"
@@ -161,20 +184,26 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/info5.png" alt="" style={{height:"390px", borderRadius:"5px"}} />
+                    <img
+                      src="/assets/images/sectionImage1/info5.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/infographics5" className="color-17">
-                      Solution of Encipherhealth
-                      </Link>
+                      <div className="color-17">
+                        Solution of Encipherhealth
+                      </div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    Addressing the challenges related to data integration, aggregation, risk identification, coding accuracy, predictive analytics, and documentation improvements{" "}
+                      Addressing the challenges related to data integration,
+                      aggregation, risk identification, coding accuracy,
+                      predictive analytics, and documentation improvements{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Here's a solution framework for each of these areas.
+                        Here's a solution framework for each of these areas.
                       </p>
                       <Link
                         href="/infographics5"
@@ -192,20 +221,28 @@ export default function Home() {
               <div className="col-lg-4">
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
-                    <img src="/assets/images/sectionImage1/info6.png" alt="" style={{height:"390px", borderRadius:"5px"}}/>
+                    <img
+                      src="/assets/images/sectionImage1/info6.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <Link href="/infographics6" className="color-17">
-                      HCC risk adjustment coding services
-                      </Link> 
+                      <div className="color-17">
+                        HCC risk adjustment coding services
+                      </div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    HCC codes are instrumental in accurately categorising health statuses by leveraging diagnostic codes found in medical records.{" "}
+                      HCC codes are instrumental in accurately categorising
+                      health statuses by leveraging diagnostic codes found in
+                      medical records.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      This critical process significantly enhances risk adjustment methodologies, ultimately leading to increased payment accuracy.
+                        This critical process significantly enhances risk
+                        adjustment methodologies, ultimately leading to
+                        increased payment accuracy.
                       </p>
                       <Link
                         href="/infographics6"
@@ -228,7 +265,7 @@ export default function Home() {
             className="elementor-11"
           /> */}
         </div>
-        <Cta3/>
+        <Cta3 />
 
         {/* <div className="blogleft-section-area section-padding5">
           <div className="container">

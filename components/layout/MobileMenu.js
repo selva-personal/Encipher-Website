@@ -191,7 +191,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <em />
               </span>
-              <Link href="/casestudy1" className="font-ks font-16 weight-500 color">
+              <Link href="/solution" className="font-ks font-16 weight-500 color">
                 Solution{" "}
               </Link>
               <ul

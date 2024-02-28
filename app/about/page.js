@@ -194,11 +194,17 @@ export default function Home() {
                         Identify risks promptly
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17">
+                       <div  style={{display:"flex"}}>
+                       <div>
                         <span>
                           <img src="/assets/images/icons/check1.png" alt="" />
                         </span>
-                        Revolutionize care delivery for optimal health outcomes
-                      </li>
+                        </div>
+                       
+<div> Revolutionize care delivery for optimal health outcomes</div>   
+                        
+                        </div>               
+    </li>
                     </ul>
                     {/* <Link
                       href="/servicev1"

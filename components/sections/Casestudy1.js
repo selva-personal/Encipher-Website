@@ -35,9 +35,9 @@ export default function Casestudy1() {
                 </div>
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                    <Link href="/blog/1" className="color-17">
+                    <div className="color-17">
                       AI Advancements in Revenue Cycle Management
-                    </Link>
+                    </div>
                   </h1>
                   <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                     AI integration transforms healthcare, driving efficiency and
@@ -68,9 +68,9 @@ export default function Casestudy1() {
                 </div>
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                    <Link href="/blog/2" className="color-17">
+                    <div className="color-17">
                       ICD-10: What Medical Coders Need to Know
-                    </Link>
+                    </div>
                   </h1>
                   <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                     WHO introduced ICD-10, replacing ICD-9 for classification
@@ -101,9 +101,9 @@ export default function Casestudy1() {
                 </div>
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                    <Link href="/blog/3" className="color-17">
+                    <div className="color-17">
                       How ENCIPHER AI Ensures Healthcare Law Compliance
-                    </Link>
+                    </div>
                   </h1>
                   <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                     Tech transfer, compliance vital for modern healthcare's

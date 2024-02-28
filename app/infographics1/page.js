@@ -26,7 +26,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/KeyBenefitsof1.png"
+                      src="/assets/images/sectionImage1/KeyBenefitsofriskadjustment6.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
@@ -54,7 +54,7 @@ export default function Home() {
                       patients and providers alike.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags : risk adjustment, HCC, Risk Adjustment Factor
+                      Tags: Risk adjustment, HCC, Risk Adjustment Factor
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

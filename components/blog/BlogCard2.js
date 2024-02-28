@@ -11,18 +11,17 @@ export default function BlogCard2({ item }) {
           <div className="blog1-padding">
             <div className="blog1-text">
               <img src="/assets/images/icons/vector1.png" alt="" />
-              <Link href={`/blog/${item.id}`} className="color-29">
+              <div className="color-29">
                 <p className="font-ks font-16 weight-600 color-29 lineh-26">
                   {item.date}
                 </p>
-              </Link>
+              </div>
             </div>
-            <Link
-              href={`/blog/${item.id}`}
+            <div
               className="font-lora font-20 lineh-30 weight-600 color-29 margin-b d-inline-block link-hover"
             >
               {item.title}{" "}
-            </Link>
+            </div>
             <p className="font-16 font-ks lineh-26 weight-500 color-26 margin-b">
            {item.category}
             </p>

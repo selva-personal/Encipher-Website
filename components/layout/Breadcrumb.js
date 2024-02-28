@@ -33,21 +33,21 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                     className="about-pages-area breadcrub-page-one main-content-area2"
                     
                   >
-                    <div className="about-textarea  main-content-area" >
+                    <div className="about-textarea font-outfit  main-content-area" >
                       <h3
-                      className="top-head"
+                      className="top-head font-outfit"
                        
                       >
                         Optimize Efficiency and Reduce Costs with AI-Driven
                         Coding and Auditing Solutions
                       </h3>
                       <p
-                      className="second-head"
+                      className="second-head font-outfit"
                       >
                         Elevate your retrospective, prospective, and concurrent
                         risk adjustment accuracy, efficiency, and significance
                         with AI-powered solutions that ensure consistent
-                        results. reduction in Laborious work load
+                        results.
                       </p>
                       <div style={{ display: "flex" }}>
                       <div style={{ display: "flex" }}>
@@ -57,7 +57,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
          data-aos="fade-up"
          data-aos-duration={1200}
        > 
-        <div  > 
+        <div style={{marginTop:"30px"}} > 
              <Link
             href="/contact2"
                className=" font-outfit font-16  weight-700 theme-btn57"
@@ -92,15 +92,15 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                   className="about-pages-area breadcrub-page-one main-content-area2"
                   
                 >
-                  <div className="about-textarea  main-content-area" >
+                  <div className="about-textarea font-outfit  main-content-area" >
                     <h3
-                    className="top-head"
+                    className="top-head font-outfit"
                      
                     >
                 Seamless Electronic Medical Data Aggregation 
                     </h3>
                     <p
-                    className="second-head"
+                    className="second-head font-outfit"
                     >
                       Efficiently gather the data your organization needs with flexible data acquisition services from EHRs, designed to suit your organization and healthcare partners.
                     </p>
@@ -111,7 +111,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
               data-aos="fade-up"
               data-aos-duration={1200}
             > 
-             <div  > 
+             <div  style={{marginTop:"30px"}}> 
                   <Link
                  href="/contact2"
                     className=" font-outfit font-16  weight-700 theme-btn57"

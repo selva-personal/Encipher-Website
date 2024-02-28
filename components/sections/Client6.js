@@ -3,11 +3,11 @@ import Link from "next/link";
 export default function Client6() {
   return (
     <>
-      <div className="client10-section-area section-padding8">
+      <div className="client10-section-area ">
         <div className="container">
           
           <div
-            className="blog-11-section-area section-padding8 margin-b30"
+            className="blog-11-section-area  margin-b30"
            
           >
             <div className="column align-items-center">
@@ -39,6 +39,7 @@ export default function Client6() {
                   data-aos-easing="linear"
                   data-aos-duration={1000}
                   // style={{paddingTop:"80px"}}
+                  style={{display:"flex", alignItems:"center"}}
                 >
                   <div className="works9-boxarea margin-b30">
                     <div

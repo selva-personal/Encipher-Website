@@ -264,11 +264,11 @@ export default function BlogDetails() {
                             </p>
                           </div>
 
-                          <div style={{  display: "inline-block" }}>
+                          <div  >
                          
 
                             <div
-                              className="font-ks font-16 lineh-16 weight-500 color-29 "
+                              className="font-ks font-16 lineh-16 weight-500 color-29 flex-direction-column"
 
                               style={{paddingLeft:"7px"}}
                               // style={{
@@ -276,13 +276,13 @@ export default function BlogDetails() {
                               //   marginLeft: "-30px",
                               // }}
                             >
-                              {blogPost.tag1}&nbsp;
-                              {blogPost.tag2}&nbsp;
-                              {blogPost.tag3}&nbsp;
-                              {blogPost.tag4}&nbsp;
-                              {blogPost.tag5}&nbsp;
-                              {blogPost.tag6}&nbsp;
-                              {blogPost.tag7}&nbsp;
+                              <div style={{marginBottom:"4px"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                             <div style={{marginBottom:"4px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                             <div style={{marginBottom:"4px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                           <div style={{marginBottom:"4px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                            <div style={{marginBottom:"4px"}}>  {blogPost.tag5}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                             <div style={{marginBottom:"4px"}}> {blogPost.tag6}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                              <div style={{marginBottom:"4px"}}>{blogPost.tag7}&nbsp;&nbsp;&nbsp;&nbsp;</div>
                             </div>
 
                             {/* <span

@@ -1360,12 +1360,29 @@ background-color: #ffffff;
   display: flex;
     
 }
+.clinet-mobile{
+    display: none !important;
+}
+.clinet-desktop{
+    display: block !important;
+}
 @media only screen and (max-width: 425px) {
 .section-padding8 {
     padding: 0px 0 0px;
 }
 }
 @media only screen and (max-width: 900px) {
+    .clinet-desktop{
+        display: none !important;
+    }
+    .clinet-mobile{
+        display: block !important;
+    }
+    .testimonial-autor-area {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+    }
     .breadcrub-page-one{
         margin-left: 0px;
     }
@@ -1434,3 +1451,31 @@ background-color: #ffffff;
    
 }
 
+.swiper-wrapper{
+    text-align: center;
+    align-items: center;
+    display: flex;
+}
+.testimonial-autor-area {
+    background: transparent !important;
+}
+.testomoniaBtn{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+.testomoniaPrvBtn{
+    background: #c5bebe;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.clinet_logo{
+    width: 60%;
+}
+
+/* .swiper-slide.testimonial-autor-area {
+    width: 35% !important;
+} */

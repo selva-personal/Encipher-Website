@@ -123,7 +123,7 @@ export default function Testimonial2() {
                             </div>
                         </div>
                     </div>
-                    <div className="row desktop">
+                    <div className="row clinet-desktop">
                      {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
                      </div> */}
@@ -163,7 +163,7 @@ export default function Testimonial2() {
                      </div> */}
                       
                     </div>
-                    <div className="row mobile">
+                    <div className="row clinet-mobile">
                      {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
                      </div> */}

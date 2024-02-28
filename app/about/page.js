@@ -412,12 +412,98 @@ export default function Home() {
                 </div>
               </div>
               <div className="row">
-                <div className="col-lg-4 margin-b30 col-md-6">
-                  <div className="project-item-two">
-                    <div className="project-thumb-two">
+              <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1000} data-aos-easing="linear">
+                            <div className="team11-parent-boxarea team12-boxarea">
+                                <div className="team11-boxarea" style={{display:'flex',justifyContent:'center',flexDirection:'column',alignItems:'center'}}>
+                                    <div className="team11imges" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                                        <img src="/assets/images/icons1/image-028.jpg" alt="" />
+                                    </div>
+                                    <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                                        <ul>
+                                            <li><Link href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
+                                            <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div className="team11-textarea">
+                                    <div className="teamsname">
+                                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"> Prem Kumar </p>
+                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">Chairman/Co-Founder</p>
+                                    </div>
+                                    {/* <div className="shareicon">
+                                        <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>
+                                    </div> */}
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1200} data-aos-easing="linear">
+                            <div className="team11-parent-boxarea team12-boxarea">
+                                <div className="team11-boxarea" >
+                                    <div className="team11imges" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                                        <img src="/assets/images/icons1/image-027.jpg" alt="" style={{width:'86.7%',height:'476px'}}/>
+                                    </div>
+                                    <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                                        <ul>
+                                            <li><Link href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
+                                            <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div className="team11-textarea " style={{position:'absolute',width:'381px',left:'4%'}}>
+                                    <div className="teamsname">
+                                        <p  className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">Sanjeeth Jayabalan</p>
+                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">CEO/Co-Founder</p>
+                                    </div>
+                                    {/* <div className="shareicon">
+                                        <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>
+                                    </div> */}
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1400} data-aos-easing="linear">
+                            <div className="team11-parent-boxarea team12-boxarea">
+                                <div className="team11-boxarea">
+                                    <div className="team11imges"style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                                        <img src="/assets/images/icons1/IMG20240221185947.jpg" alt="" />
+                                    </div>
+                                    <div className="team11-social-links">
+                                        <ul>
+                                            <li><Link href="https://www.linkedin.com/in/mike-lazar-191165270/"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
+                                            <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div className="team11-textarea ">
+                                    <div className="teamsname">
+                                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">Mike Lazar</p>
+                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">COO/Co-Founder</p>
+                                    </div>
+                                    {/* <div className="shareicon">
+                                        <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>
+                                    </div> */}
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+{/* 
+                        <div className="col-lg-4 margin-b30 col-md-6">
+                  <div className="project-item-two" style={{display:'flex',justifyContent:'center',flexDirection:'column',alignItems:'center'}}>
+                    <div className="project-thumb-two" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                       <img  src="/assets/images/icons1/image-028.jpg" alt="" />
                     </div>
-                    <div className="project-content-two">
+                    <div className="project-content-two" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                      <div>
+
+                      </div>
                       <ul>
                       <li>
                       <a href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
@@ -426,7 +512,7 @@ export default function Home() {
                           <i className="fa-brands fa-linkedin" />
                         </a>
                       </li>
-                        {/* <li>
+                        <li>
                           <Link href="#">
                             <i className="fa-brands fa-x-twitter" />
                           </Link>
@@ -445,7 +531,7 @@ export default function Home() {
                           <Link href="#">
                             <i className="fa-brands fa-linkedin" />
                           </Link>
-                        </li> */}
+                        </li>
                       </ul>
                     </div>
                     <div className="team-pera text-center margin-t">
@@ -461,11 +547,11 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="col-lg-4 margin-b30 col-md-6">
-                  <div className="project-item-two">
-                    <div className="project-thumb-two">
-                      <img  src="/assets/images/icons1/image-027.jpg" alt="" />
+                  <div className="project-item-two" style={{display:'flex',justifyContent:'center',flexDirection:'column',alignItems:'center'}}>
+                    <div className="project-thumb-two" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
+                      <img  src="/assets/images/icons1/image-027.jpg" alt=""  style={{width:'90%',height:'362px'}}/>
                     </div>
-                    <div className="project-content-two">
+                    <div className="project-content-two" style={{display:'flex',justifyContent:'center',alignItems:'center',width:'62%'}}>
                       <ul>
                       <li>
                       <a
@@ -476,7 +562,7 @@ export default function Home() {
                           <i className="fa-brands fa-linkedin" />
                         </a>
                       </li>
-                        {/* <li>
+                        <li>
                           <Link href="#">
                             <i className="fa-brands fa-x-twitter" />
                           </Link>
@@ -495,7 +581,7 @@ export default function Home() {
                           <Link href="#">
                             <i className="fa-brands fa-linkedin" />
                           </Link>
-                        </li> */}
+                        </li>
                       </ul>
                     </div>
                     <div className="team-pera text-center margin-t">
@@ -511,11 +597,11 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="col-lg-4 margin-b30 col-md-6">
-                  <div className="project-item-two">
-                    <div className="project-thumb-two">
+                  <div className="project-item-two"  style={{display:'flex',justifyContent:'center',flexDirection:'column',alignItems:'center'}}>
+                    <div className="project-thumb-two" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                       <img src="/assets/images/icons1/IMG20240221185947.jpg" alt="" />
                     </div>
-                    <div className="project-content-two">
+                    <div className="project-content-two" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                       <ul>
                       <li>
                       <a href="https://www.linkedin.com/in/mike-lazar-191165270/"
@@ -525,7 +611,7 @@ export default function Home() {
                         </a>
                           
                       </li>
-                        {/* <li>
+                        <li>
                           <Link href="#">
                             <i className="fa-brands fa-x-twitter" />
                           </Link>
@@ -544,7 +630,7 @@ export default function Home() {
                           <Link href="#">
                             <i className="fa-brands fa-linkedin" />
                           </Link>
-                        </li> */}
+                        </li>
                       </ul>
                     </div>
                     <div className="team-pera text-center margin-t">
@@ -558,7 +644,7 @@ export default function Home() {
                       </p>
                     </div>
                   </div>
-                </div>
+                </div> */}
                 {/* <div className="col-lg-3 margin-b30 col-md-6">
                   <div className="project-item-two">
                     <div className="project-thumb-two">

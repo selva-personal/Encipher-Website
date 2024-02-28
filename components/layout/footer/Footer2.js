@@ -8,8 +8,8 @@ export default function Footer2() {
           <div className="row">
             <div className="col-lg-12">
               <div className="footer-all-padding section-padding5">
-                <div className="row">
-                  <div className="col-lg-3 col-md-6">
+                <div className="row" >
+                  <div className="col-lg-3 col-md-6" >
                     <div className="footer-logo2">
                       <div style={{ width: "47%" }}>
                         <img
@@ -68,53 +68,8 @@ export default function Footer2() {
                       </div>
                     </div>
                   </div>
-                  {/* <div className="col-lg-3 col-md-6">
-                    <div className="our-service-area">
-                      <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
-                        Our services
-                      </h1>
-                      <div className="servicefooter-list">
-                        <ul>
-                          <li>
-                            <Link
-                              href="/servicev2"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block "
-                            >
-                              Precision HCC code detection
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/servicev2"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                            
-                              Diligence in RAF Score
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/servicev2"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                             
-                              Error Scrutiny
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/servicev2"
-                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                            >
-                              Proactive Health Assessment
-                            </Link>
-                          </li>
-                       
-                        </ul>
-                      </div>
-                    </div>
-                  </div> */}
-                  <div className="col-lg-2 col-md-6" style={{marginLeft:"544px"}}>
+                
+                  <div className="col-lg-2 col-md-6 userfull" style={{width:'50%',display:'flex',justifyContent:'center' }}>
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Useful Links
@@ -246,6 +201,52 @@ export default function Footer2() {
                     </div>
                   </div>
 
+  {/* <div className="col-lg-3 col-md-6">
+                    <div className="our-service-area">
+                      <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
+                        Our services
+                      </h1>
+                      <div className="servicefooter-list">
+                        <ul>
+                          <li>
+                            <Link
+                              href="/servicev2"
+                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block "
+                            >
+                              Precision HCC code detection
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/servicev2"
+                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
+                            >
+                            
+                              Diligence in RAF Score
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/servicev2"
+                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
+                            >
+                             
+                              Error Scrutiny
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/servicev2"
+                              className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
+                            >
+                              Proactive Health Assessment
+                            </Link>
+                          </li>
+                       
+                        </ul>
+                      </div>
+                    </div>
+                  </div> */}
                   {/* <div className="col-lg-3 col-md-6">
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">

@@ -942,6 +942,7 @@ a.theme-btn5 {
   overflow: hidden;
   border:1px solid #860dcc;
   /* border: 1px solid #1A237E; */
+  /* box-shadow: 0px 0px 16px 0px #888888 */
 }
 
 a.theme-btn5 span {
@@ -5796,6 +5797,7 @@ img.elementors14 {
   padding: 32px 20px;
   position: relative;
   z-index: 2;
+  box-shadow: 0px 0px 16px 0px #888888;
 }
 
 .service-8-boxarea::after {
@@ -5836,7 +5838,7 @@ img.elementors14 {
 }
 
 .service-8-icons {
-  background: #FCF2D0;
+  background: #e4dde9;
   height: 80px;
   display: block;
   width: 80px;
@@ -5853,12 +5855,12 @@ a.home8learn span svg {
 }
 
 .service-8-boxarea:hover .service-8-icons {
-  background: rgba(255, 255, 255, 0.20);
+  background: #fff;
   transition: all .4s ease-in-out;
 }
 
 .service-8-boxarea:hover .service-8-icons img {
-  filter: brightness(0) invert(1);
+  /* filter: brightness(0) invert(1); */
 }
 
 .service-8-boxarea:hover a {
@@ -5869,7 +5871,7 @@ a.home8learn span svg {
 }
 
 .service-8-boxarea:hover p {
-  color: rgba(255, 255, 255, 0.70);
+  color: rgba(255, 255, 255, 1);
   transition: all .4s ease-in-out;
 }
 
@@ -10787,7 +10789,9 @@ button.theme-get-tex:hover::after {
   position: relative;
   padding-left: 60px;
 }
-
+.service_color{
+color: black !important;
+}
 .clock-area {
   position: absolute;
 }
@@ -11009,24 +11013,51 @@ a.contact3.contactboredrbtn {
 }
 
 button.contcat5 {
-  justify-content: right;
-  border-radius: 2px;
-  background:     linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);;
-  padding: 18px 22px;
-  border: none;
-  display: inline-block;
+  border-radius: 30px;
+  /* background: #1A237E; */
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
+  color: #ffff;
+  padding: 14px 20px;
+  text-transform: uppercase;
   transition: all .4s ease-in-out;
-  border-radius: 40px;
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  border:1px solid #860dcc;
 }
 
 button.contcat5 span svg {
   transform: rotate(-50deg);
 }
+button.contcat5::after {
+  position: absolute;
+  content: "";
+  height: 100%;
+  width: 0;
+  background: #fff;
+  top: 0;
+  left: 0;
+  z-index: -2;
+  transition: all .4s ease-in-out;
+  color: #000;
+  border-radius: 4px;
+}
+
+button.contcat5:hover::after {
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  transition: all .4S ease-in-out;
+  box-shadow: 0px 2px 48px 0px rgba(35, 34, 34, 0.09);
+  color: #000;
+
+}
 
 button.contcat5:hover {
-  background: #fff;
+  color: #1A237E;
   color: #000;
-  transition: all .4s ease-in-out;
+  /* transition: all .4s ease-in-out; */
 }
 
 .contact5-btn5 {
@@ -13293,8 +13324,8 @@ img.elementors81 {
   opacity: 0;
   transform: scale(.8);
   visibility: hidden;
-  width: 100%;
-  height: 80%;
+  width: 65%;
+  height: 67%;
 }
 
 .team-pera h1 a:hover {
@@ -13302,8 +13333,8 @@ img.elementors81 {
 }
 
 .project-thumb-two img {
-  width: 100%;
-  height: 537px;
+  width: 65%;
+  /* height: 537px; */
   object-fit: cover;
 }
 
@@ -13439,7 +13470,7 @@ img.elementors81 {
 }
 
 .team11imges img {
-  width: 100%;
+  width: 86%;
   height: 100%;
   object-fit: cover;
   border-radius: 5px;
@@ -13493,7 +13524,7 @@ img.elementors81 {
   border-radius: 50%;
   font-size: 24px;
   color: #071A1C;
-  margin-bottom: 14px;
+  margin-bottom: 48px;
   transition: all .4s ease-in-out;
 }
 
@@ -13508,6 +13539,11 @@ img.elementors81 {
   transition: all .4s ease-in-out;
   color: #fff;
 }
+@media screen and (min-width:425px)  {
+  .team_md{
+  width: 100%;
+  left: 0 !important;
+}}
 
 .team11-textarea {
   position: absolute;

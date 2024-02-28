@@ -21,7 +21,7 @@ export default function Home() {
                         </div>
                     </div>
                     <div className="row">
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}  style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
@@ -33,10 +33,10 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
-                            <div className="service-8-boxarea text-center margin-b30">
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}} >
+                            <div className="service-8-boxarea text-center margin-b30" >
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/tax-consulting2.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/exporticon2.ico" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">RADV Audits</Link> */}
                                 <p className="font-ks font-16 weight-500 colorhp1 lineh-26 margin-b24 ts">RADV Audits (For Payers to maintain compliance subjected to CMS submission) both Medicare and commercial payers
@@ -44,7 +44,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting3.png" alt="" className="ts" />
@@ -55,7 +55,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
@@ -65,7 +65,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
@@ -75,7 +75,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
@@ -85,7 +85,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
@@ -95,7 +95,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting3.png" alt="" className="ts" />
@@ -105,7 +105,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
@@ -115,7 +115,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
@@ -125,7 +125,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
@@ -135,7 +135,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting2.png" alt="" className="ts" />
@@ -145,7 +145,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
@@ -155,7 +155,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />

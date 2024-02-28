@@ -1354,6 +1354,12 @@ background-color: #ffffff;
 .section-area-mobile{
     margin-bottom: 191px;
 }
+.flex-direction-column{
+   width: 100%;
+   padding-left: 7px;
+  display: flex;
+    
+}
 @media only screen and (max-width: 425px) {
 .section-padding8 {
     padding: 0px 0 0px;
@@ -1419,6 +1425,11 @@ background-color: #ffffff;
     }
     .section-area-mobile{
         margin-bottom: 0px !important;
+    }
+    .flex-direction-column{
+        display: flex;
+        flex-direction: column;
+        
     }
    
 }

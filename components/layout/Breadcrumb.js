@@ -97,16 +97,12 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                     className="top-head"
                      
                     >
-                      Optimize Efficiency and Reduce Costs with AI-Driven
-                      Coding and Auditing 
+                Seamless Electronic Medical Data Aggregation 
                     </h3>
                     <p
                     className="second-head"
                     >
-                      Elevate your retrospective, prospective, and concurrent
-                      risk adjustment accuracy, efficiency, and significance
-                      with AI-powered solutions that ensure consistent
-                      results. reduction in Laborious work load
+                      Efficiently gather the data your organization needs with flexible data acquisition services from EHRs, designed to suit your organization and healthcare partners.
                     </p>
                     <div style={{ display: "flex" }}>
                       

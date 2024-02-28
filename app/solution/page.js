@@ -57,7 +57,7 @@ export default function Home() {
                     Acquire essential data swiftly with adaptable EHR data
                     services, tailored to your organization and healthcare
                     partners' needs for seamless collaboration and efficient
-                    operations
+                    operations.
                   </p>
                   <div className="accordian-area">
                     <div
@@ -881,7 +881,7 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
-                      <div
+                      {/* <div
                         className="accordion-item"
                         data-aos="fade-right"
                         data-aos-duration={1000}
@@ -925,7 +925,7 @@ export default function Home() {
                             </p>
                           </div>
                         </div>
-                      </div>
+                      </div> */}
                       {/* <div
                         className="accordion-item"
                         data-aos="fade-right"

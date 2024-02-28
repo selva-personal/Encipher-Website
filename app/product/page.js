@@ -518,7 +518,7 @@ export default function Home() {
         <div>
         <div>
           <div className="contcatinner2-scetio-area section-padding5">
-            <div className="container">
+            <div className="container margin-b40">
               <div className="row">
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">

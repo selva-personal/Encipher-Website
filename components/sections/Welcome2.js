@@ -12,9 +12,13 @@ export default function Welcome2() {
                 data-aos="fade-right"
                 data-aos-duration={1000}
               >
-                <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b24 d-inline-block">
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b24 d-inline-block">
                   Maximize Your Potential with Expert Consultation
-                </span>
+                </span> */}
+                <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
+                   
+                   Maximize Your Potential with Expert Consultation
+                    </span>
                 <h1 className="font-outfit font-56 weight-600 lineh-64 color-17 margin-b18">
                   Empower Revenue Growth With <span className="succes">AI</span>
                   <br /> Enabled Medical Coding Assistance

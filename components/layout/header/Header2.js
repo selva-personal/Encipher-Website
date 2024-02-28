@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
 import { usePathname } from 'next/navigation'
@@ -35,7 +35,7 @@ export default function Header2({
                     
                   <ul>
                     <li>
-                    <Link href="/">
+                    <Link href="/" >
                       <div style={{width:"47%", marginLeft:"5px"}}>
                       <img
                       // width={140}
@@ -55,12 +55,12 @@ export default function Header2({
                     </li>
                   </ul>
                   </div>
-                  <div className="main-menu-ex homepage5 mainmenuex">
+                  <div className="main-menu-ex homepage5 mainmenuex ">
                     <ul style={{marginLeft:"-202px"}}>
-                      <li className="mega-dropdawn font-outfit font-18 weight-500 color-1" >
-                        <Link
-                          href="/"
-                          style={{ color: scroll || color ? "black" : "white" }}
+                      <li >
+                        <Link className={ `mega-dropdawn font-outfit font-18 weight-500 hov ${ pathname === "/index2" || pathname === "/" ? ' havlink' : ''} `} 
+                          href="/" 
+                          // style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
                           {/* <i className="fa-solid fa-angle-down" /> */}
@@ -561,15 +561,20 @@ export default function Header2({
                         </ul> */}
                       </li>
                       <li>
-                        <Link
+                      <Link
                           href="/solution"
-                          className="font-ks font-16 weight-500 color-1"
+                          className={`font-ks font-16 weight-500 color-1 hov ${ pathname === "/product" || pathname === "/product2"  ? ' havlink' : ''}`}
                         >
                           Solutions{" "}
-                          <span>
+                          <span style={{
+                            position:'absolute',
+                            top:'16px',
+                            left:'94px',fontSize:'15px'
+
+                          }}>
                             <i className="fa-solid fa-angle-down" />
                           </span>
-                        </Link>
+                          </Link>
                         <ul className="dropdown-padding">
                           <li>
                             <Link
@@ -585,7 +590,7 @@ export default function Header2({
                             <ul>
                               <li>
                                 <Link
-                                  href="/product"
+                                  href="/product"  
                                   className="font-ks font-16 weight-500 color"
                                 >
                                 
@@ -600,8 +605,7 @@ export default function Header2({
                             </ul>
                           </li>
                           <li>
-                            <Link
-                              href="/about"
+                            <a
                               className="font-ks font-16 weight-500 color"
                             >
                               {" "}
@@ -609,12 +613,12 @@ export default function Header2({
                               <span>
                                 <i className="fa-solid fa-angle-right" />
                               </span>
-                            </Link>
+                            </a>
                             <ul>
                             
                               <li>
                                 <Link
-                                  href="/product2"
+                                  href="/product2"  
                                   className="font-ks font-16 weight-500 color"
                                 >
                                 Sedate AI
@@ -709,21 +713,25 @@ export default function Header2({
                       </li>
                     
                       <li>
-                        <Link
-                          href="#"
-                          className="font-outfit font-18 weight-500 color-1"
-                          style={{ color: scroll || color ? "black" : "white" }}
+                        <a
+                          className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/blogs" ||pathname === "/casestudy" ||  pathname === "/infographics" ||pathname === "/blog/1" ||pathname === "/blog/2"||pathname === "/blog/3" ||pathname === "/blog/4" ||pathname === "/blog/5" ||pathname === "/blog/6"? ' havlink' : ''}`}
+                          // style={{ color: scroll || color ? "black" : "white" }}
                         >
                           {" "}
                           Resources{" "}
-                          <span>
+                          <span style={{
+                            position:'absolute',
+                            top:'16px',
+                            left:'102px',fontSize:'15px'
+
+                          }}> 
                             <i className="fa-solid fa-angle-down" />
                           </span>
-                        </Link>
+                        </a>
                         <ul>
                           <li>
                             <Link
-                              href="/blogs"
+                              href="/blogs"  
                               className="font-outfit font-16 weight-500 color"
                             >
                               Our Blog
@@ -750,7 +758,7 @@ export default function Header2({
                           </li>
                           <li>
                             <Link
-                              href="/casestudy"
+                              href="/casestudy" 
                               className="font-outfit font-16 weight-500 color"
                             >
                               Case Study{" "}
@@ -785,7 +793,7 @@ export default function Header2({
                           </li>
                           <li>
                             <Link
-                              href="/infographics"
+                              href="/infographics"  
                               className="font-outfit font-16 weight-500 color"
                             >
                               Infographics{" "}
@@ -823,17 +831,17 @@ export default function Header2({
                       <li>
                         <Link
                           href="/about"
-                          className="font-outfit font-18 weight-500 color-1"
-                          style={{ color: scroll || color ? "black" : "white" }}
+                          className={`font-outfit font-18 weight-500 hov color-1 ${  pathname === "/about" ? ' havlink' : ''}`}
+                          // style={{ color: scroll || color ? "black" : "white" }}
                         >
                           About Us
                         </Link>
                       </li>
                       <li>
                         <Link
-                          href="/contact2"
-                          className="font-outfit font-18 weight-500 color-1"
-                          style={{ color: scroll || color ? "black" : "white" }}
+                          href="/contact2"  
+                          className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/contact2" ? ' havlink' : ''}`}
+                          // style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Contact {" "}
                           <span>
@@ -899,12 +907,12 @@ export default function Header2({
                     }}>
                   <Link
                  href=""
-                    className="theme-btn5 font-outfit font-16  weight-700 "
+                    className="theme-btn5 font-outfit   weight-700  " style={{fontSize:'14px'}}
                   >
                      Schedule a Demo{" "}
-                    <span>
+                    {/* <span>
                       <i className="fa-solid fa-arrow-right-long" />
-                    </span>
+                    </span> */}
                   </Link>
                   </div>
                 

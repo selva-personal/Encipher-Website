@@ -22,24 +22,29 @@ export default function Cta3() {
   };
 
   const formSubmit = async (event) => {
-    setBtnTitle("Loading...");
-    const form = event.currentTarget;
+    
+    
     event.preventDefault();
-    var result = await subscribePost(inputValue);
-    if (result?.status == 200) {
-      setInputValue({
-        email: "",
-      });
-      setBtnTitle("Subscribe");
-      setToasterOpen(true);
-      setToasterCondition("SUCCESS");
-      setToasterMessage("Subscribed Sucessfully");
-    } else {
-      setBtnTitle("Subscribe");
-      setToasterOpen(true);
-      setToasterCondition("FAILURE");
-      setToasterMessage("Subscribed Failed");
+    if(inputValue.email!=""){
+      const form = event.currentTarget;
+      setBtnTitle("Loading...");
+      var result = await subscribePost(inputValue);
+      if (result?.status == 200) {
+        setInputValue({
+          email: "",
+        });
+        setBtnTitle("Subscribe");
+        setToasterOpen(true);
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Subscribed Sucessfully");
+      } else {
+        setBtnTitle("Subscribe");
+        setToasterOpen(true);
+        setToasterCondition("FAILURE");
+        setToasterMessage("Subscribed Failed");
+      }
     }
+
   };
 
   return (

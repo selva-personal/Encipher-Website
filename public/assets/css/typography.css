@@ -947,7 +947,7 @@ textarea::placeholder {}
 }
 
 .section-padding8 {
-    padding: 100px 0 70px;
+    padding:100px 0 70px;
 }
 
 
@@ -1246,10 +1246,18 @@ button.ant-btn {
     border-radius: 20px;
     height: 99px;
 }
-.main-menu-ex li a {
-    color: #000 !important;
-}
-
+/* .main-menu-ex li a {
+    color: #000 ;
+} */
+.havlink{
+ 
+    /* transition: all .4s ease-in;  */
+    /* border-bottom:2px #0F0A07 solid; */
+    /* width: 10px; */
+    color:#1A237E !important ;
+       /* transform: scale(1.1); 
+       transition: all 0.4s ease-in-out; */
+   }
 
 
 .cta2-from-area form {
@@ -1356,18 +1364,18 @@ background-color: #ffffff;
     margin-bottom: 191px;
 }
 .flex-direction-column{
-   width: 100%;
-   padding-left: 7px;
-  display: flex;
-    
-}
-.clinet-mobile{
-    display: none !important;
-}
-.clinet-desktop{
-    margin-top: -60px !important;
-    display: block !important;
-}
+    width: 100%;
+    padding-left: 7px;
+   display: flex;
+     
+ }
+ .clinet-mobile{
+     display: none !important;
+ }
+ .clinet-desktop{
+     margin-top: -60px !important;
+     display: block !important;
+ }
 @media only screen and (max-width: 425px) {
 .section-padding8 {
     padding: 0px 0 0px;
@@ -1447,37 +1455,36 @@ background-color: #ffffff;
     .section-area-mobile{
         margin-bottom: 0px !important;
     }
-    .flex-direction-column{
-        display: flex;
-        flex-direction: column;
-        
-    }
-   
+}
+.flex-direction-column{
+    display: flex;
+    flex-direction: column;
+    
 }
 
 .swiper-wrapper{
-    text-align: center;
-    align-items: center;
-    display: flex;
+text-align: center;
+align-items: center;
+display: flex;
 }
 .testimonial-autor-area {
-    background: transparent !important;
+background: transparent !important;
 }
 .testomoniaBtn{
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    display: flex;
+align-items: center;
+text-align: center;
+justify-content: center;
+display: flex;
 }
 
 .testomoniaPrvBtn{
-    background: #c5bebe;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
+background: #c5bebe;
+width: 50px;
+height: 50px;
+border-radius: 50%;
 }
 .clinet_logo{
-    width: 60%;
+width: 60%;
 }
 
 /* .swiper-slide.testimonial-autor-area {

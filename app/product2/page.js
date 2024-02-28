@@ -168,7 +168,258 @@ export default function Home() {
             </div>
           </div>
 
+
+
+
           <div className="servicebenefites11-section-area section1-padding5 ">
+            <div className="container">
+              <div className="row align-items-center">
+                <div
+                  className="col-lg-5"
+                  data-aos="fade-left"
+                  data-aos-duration={800}
+                  data-aos-easing="linear"
+                >
+                  <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
+                   
+                    Benefits
+                  </span>
+                  <h1
+                    className="font-outfit font-40 lineh-52 weight-600 color text-capitalize margin-b20"
+                    data-aos="fade-right"
+                    data-aos-duration={1000}
+                    data-aos-easing="linear"
+                    style={{color:"black"}}
+                  >
+                    Utilizing Technology for Efficient HCC Inspection
+                  </h1>
+                  <p className="font-outfit font-16 lineh-26 weight-400 color-21 margin-b" style={{color:"gray"}}>
+                   Efficient HCC code inspection. AI, OCR, and NLP simplify chart validation, reducing complexity and time spent. Access a searchable database for past inspections. Automate chart validation for precision.
+
+                  </p>
+                  {/* <p className="font-outfit font-16 lineh-26 weight-400 color-21">
+                    Our dedicated team of experienced to immigration experts is
+                    here to guide in so you through every step of the process.
+                  </p>
+                  <Link
+                    href="/servicemiddle"
+                    className="font-outfit font-16 lineh-16 weight-700 color themebtn11 d-inline-block margin-t32"
+                  >
+                    Immigration Guidance
+                  </Link> */}
+                </div>
+                <div className="col-lg-7">
+                  <div className="immigritation-listarea">
+                    <div className="column">
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={800}
+                      >
+                        <div className="immigrationarea immigrationarea2">
+                          <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+<div style={{display:"flex",flexDirection:"row"}}>
+
+                         <div>   <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span></div>
+                       <div>     Minimize the time span of HCC code inspection in the
+                            patient’s chart.</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={1000}
+                      >
+                        <div className="immigrationarea immigrationarea2">
+                        <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+
+<div style={{display:"flex",flexDirection:"row"}}>
+                          <div>  <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span></div>
+                          <div>  Tackle coding complexities with precision, leveraging OCR, AI,ML, and NLP.</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={1200}
+                      >
+                        <div className="immigrationarea immigrationarea2">
+                        <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          > <div style={{display:"flex",flexDirection:"row"}}>
+                          
+                          <div>  <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span></div>
+                           <div> Provides a searchable database of all past inspections.</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="col-lg-6"
+                        data-aos="zoom-in"
+                        data-aos-duration={1400}
+                      >
+                        <div className="immigrationarea immigrationarea2">
+                          
+                        <div
+                            className="font-16 font-outfit lineh-16 weight-600 color ts"
+                            style={{color:"black"}}
+                          >
+                          <div style={{display:"flex",flexDirection:"row"}}>
+                        <div>  <span className="ts">
+                              <i className="fa-solid fa-check" />
+                            </span></div>
+                          <div>  Provides an automated platform for the coders to validate the patient’s charts.</div>
+                          </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <img
+              src="/assets/images/elementor/elementor77.png"
+              alt=""
+              className="elementors77"
+            />
+          </div>
+
+
+
+
+
+
+
+
+
+
+          {/* <div className="works11-section-area section-padding8">
+                <div className="container">
+                    <div className="row">
+                        <div className="col-lg-6 m-auto">
+                            <div className="work11-header text-center margin-b60">
+                            <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
+                   
+                   Benefits
+                 </span>
+                                <span className="font-outfit font-16 lineh-16 weight-600 color-h12 aroplan3 d-inline-block margin-b24"><img src="/assets/images/icons/aroplanicons3.svg" alt="" />Our Work Progress</span>
+                                <h1 className="font-outfit font-40 lineh-52 weight-600 colorhp11 text-capitalize">  Why Choose Sedate AI</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="row">
+                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
+                            <div className="work-iimigrationarea workimmigration text-center">
+                                <div className="work-iconarea">
+                                    <img src="/assets/images/icons/workicon1.svg" alt="" />
+                                </div>
+                                <div className="work-border keyframe5">
+                                </div>
+                                <div className="points">
+                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">1</h1>
+                                </div>
+                                <div className="work-textarea">
+                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Complete
+                                        Online From</Link>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">Our team of experienced
+                                    Efficiency reduces file processing time</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1200} data-aos-easing="linear">
+                            <div className="work-iimigrationarea workimmigration text-center">
+                                <div className="work-iconarea">
+                                    <img src="/assets/images/icons/workicon1.svg" alt="" />
+                                </div>
+                                <div className="work-border keyframe5">
+                                </div>
+                                <div className="points">
+                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">2</h1>
+                                </div>
+                                <div className="work-textarea">
+                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Documents
+                                        Payment</Link>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> Secure channels fortify data protection</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1400} data-aos-easing="linear">
+                            <div className="work-iimigrationarea workimmigration text-center">
+                                <div className="work-iconarea">
+                                    <img src="/assets/images/icons/workicon1.svg" alt="" />
+                                </div>
+                                <div className="work-border keyframe5">
+                                </div>
+                                <div className="points">
+                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">3</h1>
+                                </div>
+                                <div className="work-textarea">
+                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Receive
+                                        Your Visa</Link>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">Efficient tracking streamlines file oversight</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
+                            <div className="work-iimigrationarea workimmigration text-center">
+                                <div className="work-iconarea">
+                                    <img src="/assets/images/icons/workicon1.svg" alt="" />
+                                </div>
+                                <div className="work-border keyframe5">
+                                </div>
+                                <div className="points">
+                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">1</h1>
+                                </div>
+                                <div className="work-textarea">
+                                    <img src="/assets/images/elementor/polygon2.png" alt="" className="plygon1 ts" />
+                                    <Link href="#" className="font-outfit font-24 lineh-30 weight-600 colorhp11 d-inline-block margin-b ts">Complete
+                                        Online From</Link>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> Holistic overview fosters proactive management</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <img src="/assets/images/elementor/elementor78.png" alt="" className="elementors78" />
+            </div>   */}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          {/* <div className="servicebenefites11-section-area section1-padding5 ">
             <div className="container">
               <div className="row align-items-center">
                 <div
@@ -199,7 +450,7 @@ export default function Home() {
                     data and optimize operations in a rapidly evolving digital
                     landscape
                   </p>
-                  {/* <p className="font-outfit font-16 lineh-26 weight-400 color-21">
+                  <p className="font-outfit font-16 lineh-26 weight-400 color-21">
                     Our dedicated team of experienced to immigration experts is
                     here to guide in so you through every step of the process.
                   </p>
@@ -208,7 +459,7 @@ export default function Home() {
                     className="font-outfit font-16 lineh-16 weight-700 color themebtn11 d-inline-block margin-t32"
                   >
                     Immigration Guidance
-                  </Link> */}
+                  </Link>
                 </div>
                 <div className="col-lg-7">
                   <div className="immigritation-listarea">
@@ -305,7 +556,7 @@ export default function Home() {
               alt=""
               className="elementors77"
             />
-          </div>
+          </div> */}
 
           <div className="counter3-area section-padding7  ">
             <div className="container">
@@ -382,18 +633,18 @@ export default function Home() {
           </div>
 
           <div className="case-study-scetion-area section-padding8 margin-b100">
-            <img
+            {/* <img
               src="/assets/images/icons2/halfcircle.png"
               alt=""
               className="elementor-5 aniamtion-key-1"
-            />
+            /> */}
             <div className="container">
               <div className="row">
                 <div
                   className="col-lg-12"
                   data-aos="fade-down"
                   data-aos-duration={800}
-                  style={{ marginTop: "150px" }}
+                  style={{ marginTop: "30px" }}
                 >
                   <div className="case-study-header text-center margin-b60">
                     {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
@@ -416,9 +667,9 @@ export default function Home() {
                     </div>
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                        <Link href="/casemiddle" className="color-17">
+                        <a className="color-17">
                           AI Advancements in Revenue Cycle Management
-                        </Link>
+                        </a>
                       </h1>
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                         AI integration transforms healthcare, driving efficiency
@@ -452,9 +703,9 @@ export default function Home() {
                     </div>
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                        <Link href="/casemiddle" className="color-17">
+                        <a className="color-17">
                           ICD-10: What Medical Coders Need to Know
-                        </Link>
+                        </a>
                       </h1>
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                         WHO introduced ICD-10, replacing ICD-9 for
@@ -488,9 +739,9 @@ export default function Home() {
                     </div>
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                        <Link href="/casemiddle" className="color-17">
+                        <a className="color-17">
                           How ENCIPHER AI Ensures Healthcare Law Compliance
-                        </Link>
+                        </a>
                       </h1>
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                         Tech transfer, compliance vital for modern healthcare's
@@ -516,16 +767,40 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <img
+            {/* <img
               src="/assets/images/icons2/line4.png"
               alt=""
               className="elementor-11"
-            />
+            /> */}
           </div>
           <div>
           <div>
-          <div className="contcatinner2-scetio-area section-padding5">
-            <div className="container">
+          <div
+            className="contact2-section-area section-padding5"
+           
+          >
+            <img
+              src="/assets/images/icons2/halfcircle.png"
+              alt=""
+              className="elementor14 aniamtion-key-1"
+            />
+          <div className="container">
+          <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                >
+                  <div className="contact2-header text-center margin-b60">
+                    <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                      Contuct Us
+                    </span>
+                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      Get In Touch With Us Today
+                    </h1>
+                  </div>
+                </div>
+              </div>
               <div className="row">
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">
@@ -678,6 +953,11 @@ export default function Home() {
               </div>
              
             </div>
+            <img
+              src="/assets/images/icons2/line1(1).png"
+              className="elementor13"
+              alt=""
+            />
           </div>
           {/*===== CONTACT  END=======*/}
           {/*===== FAQ STARTS=======*/}

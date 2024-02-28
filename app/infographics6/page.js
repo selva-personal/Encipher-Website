@@ -4,9 +4,9 @@ export default function Home() {
   return (
     <>
       <Layout
-       headerStyle={2}
-       footerStyle={2}
-        breadcrumbTitle="Solution of Encipherhealth"
+      headerStyle={2}
+      footerStyle={2}
+        breadcrumbTitle="HCC risk adjustment coding services"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -15,17 +15,20 @@ export default function Home() {
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
-                    Addressing the challenges related to data integration,
-                    aggregation, risk identification, coding accuracy,
-                    predictive analytics, and documentation improvements in
-                    healthcare requires a comprehensive approach involving
-                    technology, processes, and people. Here's a solution
-                    framework for each of these areas:
+                    HCC codes are instrumental in accurately categorising health
+                    statuses by leveraging diagnostic codes found in medical
+                    records. This critical process significantly enhances risk
+                    adjustment methodologies, ultimately leading to increased
+                    payment accuracy. For healthcare providers and payers,
+                    mastering HCC coding is essential for optimising
+                    reimbursement strategies and ensuring that payment reflects
+                    the true complexity and severity of patients’ health
+                    conditions.
                   </p>{" "}
-                  <div className="serviceauthior-area p-0 ">
+                  <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/Encipherhealth2.png"
+                      src="/assets/images/sectionImage1/Services1Copy.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
@@ -33,33 +36,26 @@ export default function Home() {
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Addressing the multifaceted challenges of data
-                      integration, aggregation, risk identification, coding
-                      accuracy, predictive analytics, and documentation
-                      improvements in healthcare necessitates a holistic
-                      strategy that integrates technology, processes, and
-                      people.
+                      HCC codes play a pivotal role in precisely categorizing
+                      health statuses by utilizing diagnostic codes extracted
+                      from medical records. This crucial procedure greatly
+                      improves risk adjustment methodologies, resulting in
+                      heightened payment accuracy. For healthcare providers and
+                      payers alike, mastering HCC coding is indispensable for
+                      optimizing reimbursement strategies.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Each area demands a tailored solution framework: for data
-                      integration, implement interoperable systems and
-                      standardized protocols; aggregation requires robust
-                      platforms consolidating varied data sources; risk
-                      identification benefits from advanced algorithms and
-                      machine learning models; coding accuracy improves with
-                      AI-powered coding assistants and continuous training;
-                      predictive analytics leverages predictive modeling tools;
-                      while documentation enhancements involve intuitive systems
-                      with error checks and real-time feedback.
-                    </p>{" "}
-                    <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      By embracing this comprehensive approach, healthcare
-                      organizations can overcome obstacles, drive efficiency,
-                      and enhance patient care outcomes.
+                      It ensures that payments align with the genuine complexity
+                      and severity of patients' health conditions. By
+                      proficiently navigating HCC coding, stakeholders can
+                      maximize financial returns while also fostering a more
+                      precise understanding of patient health profiles,
+                      ultimately leading to enhanced quality of care and
+                      resource allocation within the healthcare ecosystem.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags: solutions, healthcare, data integration, coding
-                      accuracy, risk identification, predictive analysis
+                      Tags: hcc codes, precision code, RAF score, risk
+                      adjustment, error scrutiny, billing, hcc audits
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

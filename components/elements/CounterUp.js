@@ -25,7 +25,7 @@ export default function CounterUp({ count }) {
     }, [])
     return (
         <>
-            <span className="counter">{inViewport && <Counter end={count} duration={20} />}</span>
+            <span className="counter">{inViewport && <Counter end={count} duration={10} />}</span>
         </>
     )
 }

@@ -3,30 +3,26 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <Layout
-        headerStyle={2}
-        footerStyle={2}
-        breadcrumbTitle="Key Benefits of Risk Adjustment"
-      >
+      <Layout headerStyle={2}
+        footerStyle={2} breadcrumbTitle="MEAT Criteria">
         <div>
           <div className="serviceleft-section-area section-padding5">
             <div className="container">
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 "> 
-                    Optimise healthcare with Risk Adjustment! Boost financial
-                    stability, ensure accurate reimbursement, and enhance
-                    patient care. Target interventions, allocate resources
-                    efficiently, and stay compliant. Embrace data-driven
-                    decisions for precision. Transform your healthcare model
-                    with efficiency, accuracy, and patient-centric care.
-                  </p>
-                  {" "}
-                  <div className="serviceauthior-area p-0 margin-b20">
-                    <div style={{width:"100%", height:"100%"}}>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
+                    MEAT Validation Unleashed! Ensure Maximum Validity:
+                    Scrutinize the clinical indicators - Monitor, Evaluate,
+                    Assess, Treat. Validate critical data for accurate
+                    documentation and coding. Boost compliance, mitigate risks,
+                    and elevate healthcare precision. Transform your validation
+                    process with MEAT excellence!
+                  </p>{" "}
+                  <div className="serviceauthior-area p-0 serviceauthior-area34">
+                  <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/KeyBenefitsof.png"
+                      src="/assets/images/sectionImage1/MEATCriteria.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
@@ -34,27 +30,27 @@ export default function Home() {
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Enhance healthcare efficacy through Risk Adjustment
-                      methodologies! Elevate financial stability, ensuring
-                      precise reimbursement and improved patient care.
-                      Strategically target interventions, optimizing resource
-                      allocation and ensuring compliance. Embrace data-driven
-                      strategies for precise decision-making, transforming your
-                      healthcare paradigm with efficiency, accuracy, and
-                      patient-centric focus. Unlock the potential to streamline
-                      operations, minimize financial risks, and prioritize
-                      patient well-being.
+                      Unlock the potential of MEAT Validation! Ensure maximum
+                      validity by meticulously scrutinizing clinical indicators
+                      through Monitoring, Evaluating, Assessing, and Treating.
+                      Validate critical data to uphold accuracy in documentation
+                      and coding, bolstering compliance and mitigating risks in
+                      healthcare operations. Elevate precision by transforming
+                      your validation process with MEAT excellence. By adhering
+                      to MEAT principles, healthcare providers can optimize
+                      validation practices, enhancing patient care quality and
+                      financial stability.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Implementing Risk Adjustment not only secures financial
-                      health but also empowers healthcare providers to deliver
-                      personalized care, ultimately fostering healthier
-                      communities. Embrace this transformative approach to
-                      healthcare management, driving positive outcomes for both
-                      patients and providers alike.
+                      Embrace this comprehensive approach to validation to drive
+                      efficiency and compliance, ultimately fostering improved
+                      outcomes for both patients and healthcare organizations.
+                      MEAT Validation is the cornerstone of precision and
+                      excellence in healthcare documentation and coding.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags : risk adjustment, HCC, Risk Adjustment Factor
+                      Tags: MEAT, HCC coding, meat criteria, clinical
+                      validation, clinical indicators
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

@@ -4,9 +4,9 @@ export default function Home() {
   return (
     <>
       <Layout
-       headerStyle={2}
-       footerStyle={2}
-        breadcrumbTitle="Key Features of HCCcoding"
+   headerStyle={2}
+   footerStyle={2}
+        breadcrumbTitle="How AI helps in Risk Management"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -15,49 +15,42 @@ export default function Home() {
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
-                    Unveil the power of HCC coding! Accurate risk stratification
-                    for patient populations. Capture comprehensive health data
-                    for optimal reimbursement. Leverage AI-assisted coding for
-                    precision and efficiency. Ensure compliance with evolving
-                    healthcare regulations. Transform your coding strategy with
-                    HCC excellence!
+                    Transform risk management with AI! Harness predictive
+                    analytics for proactive threat identification. Enhance
+                    decision-making through real-time insights. Improve
+                    efficiency and accuracy in risk assessment. Embrace AI to
+                    safeguard your future.
                   </p>{" "}
-                  <div className="serviceauthior-area p-0 ">
+                  <div className="serviceauthior-area p-0 serviceauthior-area34 ">
                   <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img
-                      src="/assets/images/sectionImage1/Featuresofhcc.png"
+                  <img
+                      src="/assets/images/sectionImage1/HowaiHelpsinRiskmanagement1.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
-                    </div>
+                  </div>
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Discover the transformative potential of HCC coding!
-                      Implement precise risk stratification techniques to
-                      effectively gauge patient populations' healthcare needs.
-                      Capture comprehensive health data to maximize
-                      reimbursement opportunities while ensuring accuracy and
-                      compliance. Embrace AI-assisted coding to streamline
-                      processes, enhancing precision and efficiency in
-                      documentation. Stay abreast of evolving healthcare
-                      regulations to maintain compliance standards.
+                      Revolutionize risk management with AI! Employ predictive
+                      analytics for proactive threat detection, enabling swift
+                      response to potential risks. Leverage real-time insights
+                      to enhance decision-making, ensuring agile adaptation to
+                      evolving scenarios. Boost efficiency and accuracy in risk
+                      assessment, mitigating vulnerabilities effectively.
+                      Embrace AI as your strategic ally in safeguarding your
+                      organization's future. By harnessing the power of
+                      artificial intelligence, you can stay ahead of threats,
+                      optimize operations, and maintain resilience in the face
+                      of uncertainty.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Elevate your coding strategy to excellence with HCC
-                      methodologies, unlocking new avenues for optimizing
-                      patient care and financial stability. By harnessing the
-                      power of HCC coding, healthcare providers can achieve
-                      greater accuracy, efficiency, and compliance, ultimately
-                      fostering improved outcomes for both patients and
-                      organizations alike.
+                      Embrace this transformative technology to elevate your
+                      risk management capabilities and fortify your organization
+                      against emerging challenges.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags: HCCcoding, risk stratification, healthdata,
-                      reimbursement, compliance, AIcoding, efficiency,
-                      healthcare regulations, coding strategy, patientcare,
-                      financial stability, accuracy, transformative healthcare,
-                      healthtech
+                      Tags : Risk management, Coding accuracy, data integration
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

@@ -420,7 +420,7 @@ export default function Home() {
                                     </div>
                                     <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                                         <ul>
-                                            <li><Link href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            <li><Link href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"     target="blanlk"><i className="fa-brands fa-linkedin" /></Link></li>
                                             {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
@@ -446,7 +446,7 @@ export default function Home() {
                                     </div>
                                     <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                                         <ul>
-                                            <li><Link href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            <li><Link href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"    target="blanlk"><i className="fa-brands fa-linkedin" /></Link></li>
                                             {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
@@ -472,7 +472,7 @@ export default function Home() {
                                     </div>
                                     <div className="team11-social-links">
                                         <ul>
-                                            <li><Link href="https://www.linkedin.com/in/mike-lazar-191165270/"><i className="fa-brands fa-linkedin" /></Link></li>
+                                            <li><Link href="https://www.linkedin.com/in/mike-lazar-191165270/"    target="blanlk"><i className="fa-brands fa-linkedin" /></Link></li>
                                             {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}

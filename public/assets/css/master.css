@@ -453,6 +453,21 @@ ul.theme-mega-menu li.mega-menu {
   padding: 10px 15px;
 }
 
+
+.main-menu-ex li a.hov:hover{
+  color:#1A237E !important;
+    transform: scale(1.1); 
+    transition: all 0.4s ease-in-out;
+}
+.havlink{
+ 
+ /* transition: all .4s ease-in;  */
+ /* border-bottom:2px #0F0A07 solid; */
+ color:#1A237E !important;
+    transform: scale(1.1); 
+    transition: all 0.4s ease-in-out;
+}
+
 .main-menu-ex li {
   position: relative;
   z-index: 9;
@@ -713,6 +728,10 @@ ul.theme-mega-menu li.mega-menu {
 ul.mega-dropdawn-ul.backgroudnone {
   background: none;
 }
+/* ul.mega-dropdawn-ul.backgroudnone:hover {
+  background: blue;
+} */
+
 
 .main-menu-ex.homepage11 .theme-btn11 {
   background: #22BFCA;
@@ -4816,7 +4835,7 @@ span.about10span {
 
 span.aropaln2 {
   border-radius: 2px;
-  background: #ebcffc;
+  background: #9FA7F9;
   padding: 10px 16px;
   border-radius: 4px;
 }
@@ -5916,7 +5935,8 @@ img.elementors14 {
 }
 
 .service-8-icons {
-  background: #e4dde9;
+  /* background: #e4dde9; */
+  background: #1A237E;
   height: 80px;
   display: block;
   width: 80px;
@@ -5938,7 +5958,8 @@ a.home8learn span svg {
 }
 
 .service-8-boxarea:hover .service-8-icons img {
-  /* filter: brightness(0) invert(1); */
+  /* filter: brightness(1) invert(0); */
+  filter: brightness(0) invert(1);
 }
 
 .service-8-boxarea:hover a {
@@ -6650,11 +6671,11 @@ a.thmbtn12::after {
 }
 
 .workimmigration .work-iconarea {
-  background: #49357F;
+  background: #1A237E;
 }
 
 .work-iimigrationarea.workimmigration:hover .work-textarea {
-  background: #49357F;
+  background: #1A237E;
 }
 
 .servicepreview-icon {
@@ -7414,7 +7435,7 @@ img.elementors78 {
 }
 
 .work-border {
-  left: 37%;
+  left: 32%;
   top: -10px;
 }
 
@@ -7444,7 +7465,7 @@ h1.point {
 img.plygon1 {
   position: absolute;
   top: -36px;
-  left: 36%;
+  left: 32%;
   filter: brightness(0) invert(1);
   transition: all .4s ease-in-out;
 }

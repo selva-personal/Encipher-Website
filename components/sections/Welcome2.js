@@ -15,7 +15,7 @@ export default function Welcome2() {
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b24 d-inline-block">
                   Maximize Your Potential with Expert Consultation
                 </span> */}
-                <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
+                <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
                    
                    Maximize Your Potential with Expert Consultation
                     </span>

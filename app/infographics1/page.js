@@ -4,9 +4,9 @@ export default function Home() {
   return (
     <>
       <Layout
-   headerStyle={2}
-   footerStyle={2}
-        breadcrumbTitle="How AI helps in Risk Management"
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle="Key Benefits of Risk Adjustment"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -14,43 +14,47 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
-                    Transform risk management with AI! Harness predictive
-                    analytics for proactive threat identification. Enhance
-                    decision-making through real-time insights. Improve
-                    efficiency and accuracy in risk assessment. Embrace AI to
-                    safeguard your future.
-                  </p>{" "}
-                  <div className="serviceauthior-area p-0 ">
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 "> 
+                    Optimise healthcare with Risk Adjustment! Boost financial
+                    stability, ensure accurate reimbursement, and enhance
+                    patient care. Target interventions, allocate resources
+                    efficiently, and stay compliant. Embrace data-driven
+                    decisions for precision. Transform your healthcare model
+                    with efficiency, accuracy, and patient-centric care.
+                  </p>
+                  {" "}
+                  <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
-                  <img
-                      src="/assets/images/sectionImage1/HowaiHelpsinRiskmanagement1.png"
+                    <img
+                      src="/assets/images/sectionImage1/KeyBenefitsof1.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />
-                  </div>
+                    </div>
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Revolutionize risk management with AI! Employ predictive
-                      analytics for proactive threat detection, enabling swift
-                      response to potential risks. Leverage real-time insights
-                      to enhance decision-making, ensuring agile adaptation to
-                      evolving scenarios. Boost efficiency and accuracy in risk
-                      assessment, mitigating vulnerabilities effectively.
-                      Embrace AI as your strategic ally in safeguarding your
-                      organization's future. By harnessing the power of
-                      artificial intelligence, you can stay ahead of threats,
-                      optimize operations, and maintain resilience in the face
-                      of uncertainty.
+                      Enhance healthcare efficacy through Risk Adjustment
+                      methodologies! Elevate financial stability, ensuring
+                      precise reimbursement and improved patient care.
+                      Strategically target interventions, optimizing resource
+                      allocation and ensuring compliance. Embrace data-driven
+                      strategies for precise decision-making, transforming your
+                      healthcare paradigm with efficiency, accuracy, and
+                      patient-centric focus. Unlock the potential to streamline
+                      operations, minimize financial risks, and prioritize
+                      patient well-being.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Embrace this transformative technology to elevate your
-                      risk management capabilities and fortify your organization
-                      against emerging challenges.
+                      Implementing Risk Adjustment not only secures financial
+                      health but also empowers healthcare providers to deliver
+                      personalized care, ultimately fostering healthier
+                      communities. Embrace this transformative approach to
+                      healthcare management, driving positive outcomes for both
+                      patients and providers alike.
                     </p>{" "}
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags : Risk management, Coding accuracy, data integration
+                      Tags : risk adjustment, HCC, Risk Adjustment Factor
                     </p>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">

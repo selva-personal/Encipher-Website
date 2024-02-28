@@ -26,27 +26,23 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                     padding: "0 20px", 
                   }}
                 >
-                  <div
-                    className="about-pages-area"
-                    style={{ marginLeft: "60px" }}
+                    {pathname == "/product"  ? ( 
+                    
+                    
+                    <div
+                    className="about-pages-area breadcrub-page-one main-content-area2"
+                    
                   >
-                    <div className="about-textarea">
-                      <p
-                        style={{
-                          textAlign: "start",
-                          marginBottom: "20px",
-                          fontSize: "20px",
-                        }}
+                    <div className="about-textarea  main-content-area" >
+                      <h3
+                      className="top-head"
+                       
                       >
                         Optimize Efficiency and Reduce Costs with AI-Driven
                         Coding and Auditing Solutions
-                      </p>
+                      </h3>
                       <p
-                        style={{
-                          textAlign: "start",
-                          marginBottom: "20px",
-                          fontSize: "15px",
-                        }}
+                      className="second-head"
                       >
                         Elevate your retrospective, prospective, and concurrent
                         risk adjustment accuracy, efficiency, and significance
@@ -54,22 +50,98 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         results. reduction in Laborious work load
                       </p>
                       <div style={{ display: "flex" }}>
-                        <a
-                          href="contact2"
-                          style={{
-                            textAlign: "start",
-                            textDecoration: "none",
-                            color: "inherit",
-                          }}
-                        >
-                          <Button>
-                            <b>Talk to an expert</b>
-     
-                          </Button>
-                        </a>
+                      <div style={{ display: "flex" }}>
+                      
+                      <div
+         className="col-lg-12 text-start"
+         data-aos="fade-up"
+         data-aos-duration={1200}
+       > 
+        <div  > 
+             <Link
+            href="/contact2"
+               className=" font-outfit font-16  weight-700 theme-btn57"
+             >
+                TALK TO AN EXPERT{" "}
+               <span>
+                 <i className="fa-solid fa-arrow-right-long" />
+               </span>
+             </Link>
+             </div>
+         {/* <div className=" d-inline-block margin-left service-center" style={{marginTop:'-40px'}}>
+           <Link
+             href="/contact2"
+             className="theme-btn54 font-outfit font-16  weight-700 margin-t32"
+           >
+              Talk to an expert{" "}
+            
+           </Link>
+         </div> */}
+       </div>
+               
+               </div>
                       </div>
                     </div>
                   </div>
+                  
+                  )
+                  
+                  : 
+                  
+                  <div
+                  className="about-pages-area breadcrub-page-one main-content-area2"
+                  
+                >
+                  <div className="about-textarea  main-content-area" >
+                    <h3
+                    className="top-head"
+                     
+                    >
+                      Optimize Efficiency and Reduce Costs with AI-Driven
+                      Coding and Auditing 
+                    </h3>
+                    <p
+                    className="second-head"
+                    >
+                      Elevate your retrospective, prospective, and concurrent
+                      risk adjustment accuracy, efficiency, and significance
+                      with AI-powered solutions that ensure consistent
+                      results. reduction in Laborious work load
+                    </p>
+                    <div style={{ display: "flex" }}>
+                      
+                           <div
+              className="col-lg-12 text-start"
+              data-aos="fade-up"
+              data-aos-duration={1200}
+            > 
+             <div  > 
+                  <Link
+                 href="/contact2"
+                    className=" font-outfit font-16  weight-700 theme-btn57"
+                  >
+                     TALK TO AN EXPERT{" "}
+                    <span>
+                      <i className="fa-solid fa-arrow-right-long" />
+                    </span>
+                  </Link>
+                  </div>
+              {/* <div className=" d-inline-block margin-left service-center" style={{marginTop:'-40px'}}>
+                <Link
+                  href="/contact2"
+                  className="theme-btn54 font-outfit font-16  weight-700 margin-t32"
+                >
+                   Talk to an expert{" "}
+                 
+                </Link>
+              </div> */}
+            </div>
+                    
+                    </div>
+                  </div>
+                </div>
+                    }
+                 
                 </div>
               ) : null}
               {/* <p className="font-20 weight-500 font-ks lineh-20 color"><Link href="/" className="color">Home</Link><span><i className="fa-solid fa-angle-right" /></span>{breadcrumbTitle}</p> */}

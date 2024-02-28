@@ -30,7 +30,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
           <div className="col-12">
             <div className="mobile-header-elements">
               <div className="mobile-logo">
-                <Link href="/index2">
+                <Link href="/">
                     <div style={{width:"45%"}}>
                   <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
                   </div>
@@ -318,7 +318,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <li>
                   <Link
-                    href="/blog3"
+                    href="/blogs"
                     className="font-ks font-16 weight-500 color-1"
                   >
                     Our Blog
@@ -326,7 +326,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </li>
                 <li>
                   <Link
-                    href="/blogmiddle"
+                    href="/casestudy"
                     className="font-ks font-16 weight-500 color"
                   >
                     Case Study
@@ -334,7 +334,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </li>
                 <li>
                   <Link
-                    href="/blogleft"
+                    href="/infographics"
                     className="font-ks font-16 weight-500 color"
                   >
                    Infographics
@@ -375,7 +375,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <em />
               </span> */}
-              <Link href="/contact2" className="font-ks font-16 weight-00 color">
+              <Link href="/contact2" className="font-ks font-18 weight-600 color">
                 Contact Us
               </Link>
               {/* <ul
@@ -434,7 +434,71 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             
               Schedule a Demo
               </div>
+            
             <div className="single-footer single-footer-menu single-footer4">
+              
+            <div className="single-footer single-footer-menu single-footer4">
+                  <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
+                  Useful Links
+                  </h3>
+                  <div className="contact-info-single">
+                    {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                    <div className="contact-info-text">
+                      <Link
+                      href='/solution'
+                        className="font-ks font-16 lineh-26 weight-500 color-21"
+                      >
+                      Solutions
+                      </Link>
+                    </div>
+                    
+                  </div>
+                   <div className="contact-info-single">
+                    {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                    <div className="contact-info-text">
+                      <Link
+                      href='/product'
+                        className="font-ks font-16 lineh-26 weight-500 color-21"
+                      >
+                      Cogent AI
+                      </Link>
+                    </div>
+                    
+                  </div>
+                  <div className="contact-info-single">
+                    {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                    <div className="contact-info-text">
+                      <Link
+                      href='/product2'
+                        className="font-ks font-16 lineh-26 weight-500 color-21"
+                      >
+                      Sedate AI
+                      </Link>
+                    </div>
+                    
+                  </div>
+                  <div className="contact-info-single">
+                    {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                    <div className="contact-info-text">
+                      <Link
+                      href='/contact2'
+                        className="font-ks font-16 lineh-26 weight-500 color-21"
+                      >
+                    Our Vision
+                      </Link>
+                    </div>
+                    
+                  </div>
+                </div>
+
               <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
                 Contact Info
               </h3>
@@ -444,12 +508,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     <img src="/assets/images/icons/phone5.svg" alt="" />
                   </div>
                   <div className="contact-info-text">
-                    <Link
-                      href="/tel:+3(924)4596512"
+                    <div
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       +1 (302) 956-4566
-                    </Link>
+                    </div>
                   </div>
                 </div>
                 <div className="contact-info-single">
@@ -457,30 +520,28 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     <img src="/assets/images/icons/email4.svg" alt="" />
                   </div>
                   <div className="contact-info-text">
-                    <Link
-                      href="/mailto:info@example.com"
+                    <div
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       contact@encipherhealth.com
-                    </Link>
+                    </div>
                   </div>
                 </div>
                 <div className="single-footer single-footer-menu single-footer4">
                   <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
-                  Us Address
+                  USA Address
                   </h3>
                   <div className="contact-info-single">
                     <div className="contact-info-icon">
                       <img src="/assets/images/icons/location2.png" alt="" />
                     </div>
                     <div className="contact-info-text">
-                      <Link
-                        href="/mailto:info@example.com"
+                      <div
                         className="font-ks font-16 lineh-26 weight-500 color-21"
                       >
                       1007 N Orange St. 4th Floor<br /> Ste. 1382
-                                 Wilmington, New Castle, DE - 19801
-                      </Link>
+                                 Wilmington, New Castle, DE- 19801
+                      </div>
                     </div>
                     
                   </div>
@@ -494,13 +555,12 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                       <img src="/assets/images/icons/location2.png" alt="" />
                     </div>
                     <div className="contact-info-text">
-                      <Link
-                        href="/mailto:info@example.com"
+                      <div
                         className="font-ks font-16 lineh-26 weight-500 color-21"
                       >
-                        Flat No:4, Vallalar Street Pallikaranai, chennai{" "}
-                                <br /> Tamil Nadu - 600100
-                      </Link>
+                        Flat No: 4, Vallalar Street Pallikaranai, Chennai,{" "}
+                                <br /> Tamil Nadu- 600100
+                      </div>
                     </div>
                     
                   </div>
@@ -512,10 +572,10 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   <div className="social social4-menu social4">
                     <ul>
                       <li>
-                        <Link
+                        <a
                           data-bs-toggle="tooltip"
                           title="Linked in"
-                          href="#"
+                          href="https://www.facebook.com/profile.php?id=61555319109778"
                         >
                           <svg
                             className="svg-inline--fa fa-facebook"
@@ -534,13 +594,13 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                             ></path>
                           </svg>
                           {/* <i class="fa-brands fa-facebook"></i> Font Awesome fontawesome.com */}
-                        </Link>
+                        </a>
                       </li>
                       <li>
-                        <Link
+                        <a
                           data-bs-toggle="tooltip"
                           title="Facebook"
-                          href="#"
+                          href="https://www.linkedin.com/company/encipher-health-private-limited/?viewAsMember=true"
                         >
                           <svg
                             className="svg-inline--fa fa-linkedin-in"
@@ -559,9 +619,9 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                             ></path>
                           </svg>
                           {/* <i class="fa-brands fa-linkedin-in"></i> Font Awesome fontawesome.com */}
-                        </Link>
+                        </a>
                       </li>
-                      <li>
+                      {/* <li>
                         <Link
                           data-bs-toggle="tooltip"
                           title="Instagram"
@@ -583,11 +643,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                               d="M549.7 124.1c-6.281-23.65-24.79-42.28-48.28-48.6C458.8 64 288 64 288 64S117.2 64 74.63 75.49c-23.5 6.322-42 24.95-48.28 48.6-11.41 42.87-11.41 132.3-11.41 132.3s0 89.44 11.41 132.3c6.281 23.65 24.79 41.5 48.28 47.82C117.2 448 288 448 288 448s170.8 0 213.4-11.49c23.5-6.321 42-24.17 48.28-47.82 11.41-42.87 11.41-132.3 11.41-132.3s0-89.44-11.41-132.3zm-317.5 213.5V175.2l142.7 81.21-142.7 81.2z"
                             ></path>
                           </svg>
-                          {/* <i class="fa-brands fa-youtube"></i> Font Awesome fontawesome.com */}
+                          <i class="fa-brands fa-youtube"></i> Font Awesome fontawesome.com
                         </Link>
-                      </li>
+                      </li> */}
                       <li>
-                        <Link data-bs-toggle="tooltip" title="TikTok" href="#">
+                        <a data-bs-toggle="tooltip" title="TikTok" href="https://www.instagram.com/encipher_health/">
                           <svg
                             className="svg-inline--fa fa-twitter"
                             aria-hidden="true"
@@ -607,7 +667,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                           {/* <i class="fa-brands fa-x-twitter"></i>
 
                       Font Awesome fontawesome.com */}
-                        </Link>
+                        </a>
                       </li>
                     </ul>
                   </div>

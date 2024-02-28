@@ -256,39 +256,34 @@ export default function BlogDetails() {
                                             </div> */}
                       {/* <div className="border30 borderpadding" /> */}
                       <div className="postsocial-area">
-                        <div style={{ display: "flex", width: "100%" }}>
-                          <div style={{ width: "10%" }}>
+                        <div style={{ display: "flex", flexDirection:"row", }}>
+                          <div >
                             {" "}
-                            <p className="font-ks fon-16 lineh-16 weight-600 color-29">
-                              Post Tags:
+                            <p className="font-ks fon-16 lineh-16 weight-600 color-29" >
+                               Tags:
                             </p>
                           </div>
 
-                          <div style={{ width: "90%", display: "flex" }}>
-                            {/* <li>
-                              <p className="font-ks fon-16 lineh-16 weight-600 color-29"
-                              // style={{}}
-                              >
+                          <div style={{  display: "inline-block" }}>
+                         
 
-                                Post Tags:
-                              </p>
-                            </li> */}
-
-                            <span
+                            <div
                               className="font-ks font-16 lineh-16 weight-500 color-29 "
-                              style={{
-                                marginRight: "10px",
-                                marginLeft: "-30px",
-                              }}
+
+                              style={{paddingLeft:"7px"}}
+                              // style={{
+                              //   marginRight: "10px",
+                              //   marginLeft: "-30px",
+                              // }}
                             >
-                              {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;
-                              {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;
-                              {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;
-                              {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;
-                              {blogPost.tag5}&nbsp;&nbsp;&nbsp;&nbsp;
-                              {blogPost.tag6}&nbsp;&nbsp;&nbsp;&nbsp;
-                              {blogPost.tag7}&nbsp;&nbsp;&nbsp;&nbsp;
-                            </span>
+                              {blogPost.tag1}&nbsp;
+                              {blogPost.tag2}&nbsp;
+                              {blogPost.tag3}&nbsp;
+                              {blogPost.tag4}&nbsp;
+                              {blogPost.tag5}&nbsp;
+                              {blogPost.tag6}&nbsp;
+                              {blogPost.tag7}&nbsp;
+                            </div>
 
                             {/* <span
                                 className="font-ks font-16 lineh-16 weight-500 color-29"

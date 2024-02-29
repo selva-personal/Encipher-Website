@@ -61,7 +61,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">HEDIS Reporting</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">HEDIS Reporting</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts " style={{margin:'47px 0'}}>HEDIS Reporting</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -71,7 +71,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Predictive Risk Analysis</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Predictive Risk Analysis</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0'}}>Predictive Risk Analysis</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -81,7 +81,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Remote Patient Monitoring</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Remote Patient Monitoring</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0 '}}>Remote Patient Monitoring</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -91,7 +91,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts"> Chronic Care Management</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Chronic Care Management</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0 '}}>Chronic Care Management</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -101,7 +101,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting3.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Interventional Radiology</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Interventional Radiology</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0 '}}>Interventional Radiology</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -111,7 +111,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">MIPS</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">MIPS</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0 '}}>MIPS</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -121,7 +121,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Increasing Physician Revenue through CDI implementation</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 ts">Increasing Physician Revenue through CDI implementation</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 ts" style={{margin:'34.5px 0 '}}   >Increasing Physician Revenue through CDI implementation</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -131,7 +131,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Closure of care gaps through AI/ML tools</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Closure of care gaps through AI/ML tools</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0 '}}>Closure of care gaps through AI/ML tools</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -141,7 +141,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting2.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Clinical Annotations of medical records</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Clinical Annotations of medical records</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts" style={{margin:'47px 0'}}>Clinical Annotations of medical records</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -151,7 +151,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">AR Analysis </Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 ts">AR Analysis (Decreasing the age of existing billing up to {'>'}75%)</p>
+                                <p className="font-ks font-16 weight-500 colorhp12 lineh-26 ts" style={{margin:'34.5px 0'}}>AR Analysis (Decreasing the age of existing billing up to {'>'}75%)</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
@@ -161,7 +161,7 @@ export default function Home() {
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Denial Management</Link> */}
-                                <p className="font-ks font-16 weight-500 colorhp1 lineh-26 margin-b24 ts">Denial Management</p>
+                                <p className="font-ks font-16 weight-500 colorhp1 lineh-26 margin-b24 ts" style={{margin:'47px 0'}}>Denial Management</p>
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>

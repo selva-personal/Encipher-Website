@@ -25,7 +25,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 serviceauthior-area34 ">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/Encipherhealth2.png"
+                      src="/assets/images/sectionImage1/infographics55.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />

@@ -717,7 +717,7 @@ export default function Home() {
                           classification.
                         </p>
                         <Link
-                          href="/blog2"
+                          href="/blog/2"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}

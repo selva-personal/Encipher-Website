@@ -254,7 +254,7 @@ export default function BlogDetails() {
                                                 </div>
                                             </div> */}
                       {/* <div className="border30 borderpadding" /> */}
-                      <div className="postsocial-area">
+                      <div className="postsocial-area" style={{marginBottom:"35px"}}>
                         <div style={{ display: "flex", flexDirection:"row", }}>
                           <div >
                             {" "}
@@ -269,19 +269,19 @@ export default function BlogDetails() {
                             <div
                               className="font-ks font-16 lineh-16 weight-500 color-29 flex-direction-column"
 
-                              style={{paddingLeft:"7px"}}
+                              
                               // style={{
                               //   marginRight: "10px",
                               //   marginLeft: "-30px",
                               // }}
                             >
-                              <div style={{marginBottom:"4px"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                             <div style={{marginBottom:"4px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                             <div style={{marginBottom:"4px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                           <div style={{marginBottom:"4px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                            <div style={{marginBottom:"4px"}}>  {blogPost.tag5}&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                             <div style={{marginBottom:"4px"}}> {blogPost.tag6}&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                              <div style={{marginBottom:"4px"}}>{blogPost.tag7}&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                              <div style={{marginBottom:"10px"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                             <div style={{marginBottom:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                             <div style={{marginBottom:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                           <div style={{marginBottom:"10px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                            <div style={{marginBottom:"10px"}}>  {blogPost.tag5}&nbsp;&nbsp; &nbsp;&nbsp;</div>
+                             {/* <div style={{marginBottom:"10px"}}> {blogPost.tag6}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div>
+                              <div style={{marginBottom:"10px"}}>{blogPost.tag7}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div> */}
                             </div>
 
                             {/* <span
@@ -356,9 +356,9 @@ export default function BlogDetails() {
                           </ul>
                         </div> */}
                       </div>
-                      <div className="boredr30 borderpadding1" />
+                      {/* <div className="boredr30 borderpadding1" /> */}
 
-                     <div id="blog_details">
+                     <div id="blog_details" style={{marginBottom:"35px"}}>
                      <h1 className="font-24 weight-600 color-29 font-lora ">
                         Blog Comments (2)
                       </h1>
@@ -372,24 +372,24 @@ export default function BlogDetails() {
                               />
                             </div>
                             <div className="reply-text">
-                              <Link href="#" className="color-29">
+                              <a className="color-29">
                                 <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
                                   Matthew Larson
                                 </h1>
-                              </Link>
-                              <Link href="#" className="color-30">
+                              </a>
+                              <a className="color-30">
                                 <p className="font-ks font-16 lineh-26 weight-500 color-30">
                                   08 February 2024
                                 </p>
-                              </Link>
+                              </a>
                             </div>
                           </div>
-                          <Link href="#" className="color-30">
+                          <a  className="color-30">
                             <span className="font-ks font-16 weight-600 color-29 lineh-20">
                               <i className="fa-solid fa-reply" />
                               Reply
                             </span>
-                          </Link>
+                          </a>
                         </div>
                         <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
                           This article effectively highlights how AI is
@@ -411,22 +411,24 @@ export default function BlogDetails() {
                               />
                             </div>
                             <div className="reply-text">
-                              <Link href="#" className="color-29">
+                              <a className="color-29">
                                 <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
                                   Sergio Daugherty
                                 </h1>
-                              </Link>
-                              <Link href="#" className="color-30">
+                              </a>
+                              <a  className="color-30">
                                 <p className="font-ks font-16 lineh-26 weight-500 color-30">
                                   12 February 2023
                                 </p>
-                              </Link>
+                              </a>
                             </div>
                           </div>
-                          <span className="font-ks font-16 weight-600 color-29 lineh-20">
-                            <i className="fa-solid fa-reply" />
-                            Reply
-                          </span>
+                          <div  className="color-30">
+                            <span className="font-ks font-16 weight-600 color-29 lineh-20">
+                              <i className="fa-solid fa-reply" />
+                              Reply
+                            </span>
+                          </div>
                         </div>
                         <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
                           This article adeptly showcases AI's transformative
@@ -439,7 +441,7 @@ export default function BlogDetails() {
                         </p>
                       </div>
                      </div>
-                      <div className="blogontact-section-area">
+                      {/* <div className="blogontact-section-area">
                         <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                           Leave a Reply
                         </h1>
@@ -511,7 +513,7 @@ export default function BlogDetails() {
                 </Link>
               </div>
                         </div>
-                      </div>
+                      </div> */}
                     </div>
                   </div>
                 </div>

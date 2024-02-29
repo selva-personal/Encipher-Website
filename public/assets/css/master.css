@@ -4121,7 +4121,7 @@ img.elementor-9 {
 }
 
 .welcomeabout-area {
-  padding: 140px 0 100px;
+  padding: 190px 0 100px;
 }
 
 .welcomeaboiut2 p span {
@@ -10126,8 +10126,8 @@ img.w-100.innerimg {
 }
 
 .boredr30.borderpadding1 {
-  margin-top: 40px;
-  margin-bottom: 60px;
+  margin-top: 0px;
+  margin-bottom: 10px;
 }
 
 .repl-boxarea {
@@ -10157,7 +10157,7 @@ img.w-100.innerimg {
 }
 
 .replyfleex-area span {
-  cursor: pointer;
+  /* cursor: pointer; */
 }
 
 .blogontact-section-area {

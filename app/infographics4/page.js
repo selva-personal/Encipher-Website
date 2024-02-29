@@ -22,7 +22,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img
-                      src="/assets/images/sectionImage1/MEATCriteria.png"
+                      src="/assets/images/sectionImage1/infographics44.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />

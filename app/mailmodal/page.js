@@ -27,6 +27,8 @@ href="/mailmodal"
   </Button>
 </Link>
       <Modal  open={isModalOpen}
+  footer={null}
+
       
       
     //   onOk={handleOk} onCancel={handleCancel}
@@ -63,8 +65,24 @@ href="/mailmodal"
 
     </div>
 </div>
+<div style={{  border: "1px solid #1D2940",
+  opacity: "0.2",
+  marginTop: "29px",
+  marginBottom: "10px",
+  width: "100%",
+}} />
+<div className={styles.thirdpara}><p>Schedule your own meeting with calendy for freee</p></div>
+<div className={styles.fourpara}><p>Eliminate the back-and-fourth emails for finding time</p></div>
+<div className={styles.mainbutton}>
+  <div className={styles.googlebutton}><Button>SignUp with Google</Button></div>
+  <div className={styles.micrsoftbutton}><Button>SignUp with Microsoft</Button></div>
+</div>
+<div style={{display:"flex", justifyContent:"center", marginTop:"10px"}}><p>SignUp with work mail</p></div>
            </div>
         </div>
+   
+
+     
       </Modal>
     </>
   );

@@ -1016,6 +1016,10 @@ img.growth1 {
     width: 100%;
     left: 0 !important;
 }
+.immigrationarea2 {
+    /* margin-bottom: 16px; */
+    width: 400px  !important;
+}
     .section-padding5{
         padding: 50px 0 50px;
     }
@@ -4196,7 +4200,7 @@ ul.pagination {
 }
 
 .work-border {
-    left: 35%;
+    left: 34.5%;
 }
 
 .team11-header h1 {
@@ -4337,6 +4341,10 @@ button.themebtn14 {
     .service11-boxtext {
         width: 100%;
         left: 0;
+    }
+    .immigrationarea2 {
+        /* margin-bottom: 16px; */
+        width: 297px !important;
     }
     
     .service-vectorarea {
@@ -4580,7 +4588,7 @@ button.themebtn14 {
     }
     
     .work-border {
-        left: 103px;
+        left: 92px;
     }
 }
 

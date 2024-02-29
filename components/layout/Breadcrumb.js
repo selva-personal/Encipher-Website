@@ -11,7 +11,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
         <div className="row" >
           <div className="col-lg-12">
             <div className="welcomeaboiut2 text-center">
-              <h1 className="font-outfit font-60 lineh-64 weight-500 color margin-b24">
+              <h1 className="font-outfit font-60 lineh-64 weight-500 color breadcrum-tittle" >
                 {breadcrumbTitle}
               </h1>
 
@@ -57,7 +57,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
          data-aos="fade-up"
          data-aos-duration={1200}
        > 
-        <div style={{marginTop:"30px"}} > 
+        <div  > 
              <Link
             href="/contact2"
                className=" font-outfit font-16  weight-700 theme-btn57"

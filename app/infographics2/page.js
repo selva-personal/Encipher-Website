@@ -24,7 +24,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 serviceauthior-area34 ">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                   <img
-                      src="/assets/images/sectionImage1/HowaiHelpsinRiskmanagement5.png"
+                      src="/assets/images/sectionImage1/infographics22.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />

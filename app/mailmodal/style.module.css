@@ -1,9 +1,9 @@
 .mainContent{
 
   width: 100%;
-  height: 100vh;
+  height: auto;
   padding: 74px;
-  border: 1px solid red;
+  /* border: 1px solid red; */
   font-family: var(--outfit-font-family);
  
 }
@@ -42,14 +42,26 @@ margin: 30px;
   font-size: 23px;
   line-height: 26px;
 }
-.fonticons{
-  
-.material-symbols-outlined {
-  font-variation-settings:
-  'FILL' 0,
-  'wght' 400,
-  'GRAD' 0,
-  'opsz' 24
+.thirdpara{
+  color: black;
+  font-size: 16px;
 }
+.fourpara{
+  color: grey;
+  font-size: 14px;
+}
+.mainbutton{
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+.googlebutton{
+  width: 50%;
+  margin-top: 20px;
+}
+.micrsoftbutton{
+  width: 50%;
+  margin-top: 20px;
+
 
 }

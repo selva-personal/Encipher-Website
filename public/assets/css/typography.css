@@ -1367,6 +1367,7 @@ background-color: #ffffff;
     width: 100%;
     padding-left: 7px;
    display: flex;
+   flex-direction: row;
      
  }
  .clinet-mobile{
@@ -1400,12 +1401,12 @@ background-color: #ffffff;
     .top-head{
         
         text-align: start;
-        margin-bottom: 30px;
+        margin-bottom: 20px;
         width: 100%;
         line-height: 2.5rem;
         font-weight: 500;
         font-size: 1.7rem;
-        margin-top: 88px;
+        margin-top: 60px;
         
     }
     .second-head{
@@ -1455,12 +1456,13 @@ background-color: #ffffff;
     .section-area-mobile{
         margin-bottom: 0px !important;
     }
+    .flex-direction-column{
+        display: flex;
+        flex-direction: column;
+        
+    }
 }
-.flex-direction-column{
-    display: flex;
-    flex-direction: column;
-    
-}
+
 
 .swiper-wrapper{
 text-align: center;

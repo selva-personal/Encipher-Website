@@ -56,7 +56,7 @@ export default function Header2({
                   </ul>
                   </div>
                   <div className="main-menu-ex homepage5 mainmenuex ">
-                    <ul style={{marginLeft:"-202px"}}>
+                    <ul style={{marginLeft:"-304px"}}>
                       <li >
                         <Link className={ `mega-dropdawn font-outfit font-18 weight-500 hov ${ pathname === "/index2" || pathname === "/" ? ' havlink' : ''} `} 
                           href="/" 
@@ -564,7 +564,9 @@ export default function Header2({
                       <Link
                           href="/solution"
                           className={`font-ks font-16 weight-500 color-1 hov ${ pathname === "/product" || pathname === "/product2"  ? ' havlink' : ''}`}
+                        style={{marginRight:"10px"}}
                         >
+
                           Solutions{" "}
                           <span style={{
                             position:'absolute',
@@ -833,6 +835,7 @@ export default function Header2({
                           href="/about"
                           className={`font-outfit font-18 weight-500 hov color-1 ${  pathname === "/about" ? ' havlink' : ''}`}
                           // style={{ color: scroll || color ? "black" : "white" }}
+                         
                         >
                           About Us
                         </Link>
@@ -842,6 +845,7 @@ export default function Header2({
                           href="/contact2"  
                           className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/contact2" ? ' havlink' : ''}`}
                           // style={{ color: scroll || color ? "black" : "white" }}
+                          style={{marginLeft:"-10px"}}
                         >
                           Contact {" "}
                           <span>
@@ -902,7 +906,10 @@ export default function Header2({
                   data-aos="fade-up"
                   data-aos-duration={1200}
                 >
-                  <div    onClick={() => {
+                  <div  
+                  style={{display:"flex", alignItems:"center"}}
+                  
+                  onClick={() => {
                       openEventScdule();
                     }}>
                   <Link

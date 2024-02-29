@@ -31,8 +31,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             <div className="mobile-header-elements">
               <div className="mobile-logo">
                 <Link href="/">
-                    <div style={{width:"45%"}}>
-                  <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
+                  <div style={{ width: "45%" }}>
+                    <img
+                      src="/assets/images/icons1/Untitleddesign5.png"
+                      alt=""
+                    />
                   </div>
                 </Link>
               </div>
@@ -40,7 +43,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 className="mobile-nav-icon dots-menu"
                 onClick={handleMobileMenu}
               >
-                <i className="fa-solid fa-bars" style={{color:"black"}} />
+                <i className="fa-solid fa-bars" style={{ color: "black" }} />
               </div>
             </div>
           </div>
@@ -52,13 +55,13 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
         <div className="logoicons-area">
           <div className="logos">
             <Link href="/index2">
-          <div style={{width:"45%"}}>
-            <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
-            </div>
+              <div style={{ width: "45%" }}>
+                <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
+              </div>
             </Link>
           </div>
           <div className="menu-close" onClick={handleMobileMenu}>
-            <i className="fa-solid fa-xmark" style={{color:"white"}}  />
+            <i className="fa-solid fa-xmark" style={{ color: "white" }} />
           </div>
         </div>
         <div className="mobile-nav">
@@ -179,21 +182,63 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </li>
               </ul> */}
             </li>
-           
+
             <li className="has-sub hash-has-sub">
-              <span
+              <div style={{ display: "flex", justifyContent: "space-between" }}>
+                <div>
+                  <Link
+                    href="/solution"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Solution{" "}
+                  </Link>
+                </div>
+                {/* <div style={{color:"white"}}  
+        
+        
+        className={
+                  isActive.key == 2
+                    ? "submenu-button submenu-opened"
+                    : "submenu-button"
+                }  onClick={() => {
+              console.log("click")
+              handleToggle(2)}}>
+                
+                +
+                
+                </div> */}
+                <div
+                  style={{ color: "white" }}
+                  className="submenu-button"
+                  onClick={() => {
+                    console.log("click");
+                    handleToggle(2);
+                  }}
+                >
+                  {isActive.key === 2 && (
+                    <span style={{ fontSize: "30px" }}>-</span>
+                  )}
+                  {isActive.key !== 2 && (
+                    <span style={{ fontSize: "30px" }}>+</span>
+                  )}
+                </div>
+              </div>
+
+              {/* <div  onClick={() => {
+              console.log("click")
+              handleToggle(2)}}>
+             <span
                 className={
                   isActive.key == 2
                     ? "submenu-button submenu-opened"
                     : "submenu-button"
                 }
-                onClick={() => handleToggle(2)}
+               
               >
                 <em />
               </span>
-              <Link href="/solution" className="font-ks font-16 weight-500 color">
-                Solution{" "}
-              </Link>
+             </div> */}
+
               <ul
                 className="sub-menu"
                 style={{ display: `${isActive.key == 2 ? "block" : "none"}` }}
@@ -211,7 +256,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     href="/product2"
                     className="font-ks font-16 weight-500 color"
                   >
-                   Sedate AI
+                    Sedate AI
                   </Link>
                 </li>
                 {/* <li>
@@ -298,7 +343,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               </ul> */}
             </li>
             <li className="has-sub hash-has-sub">
-              <span
+              {/* <span
                 className={
                   isActive.key == 4
                     ? "submenu-button submenu-opened"
@@ -311,7 +356,54 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               <Link href="#" className="font-ks font-16 weight-500 color">
                 {" "}
                 Resources{" "}
-              </Link>
+              </Link> */}
+              <div style={{ display: "flex", justifyContent: "space-between" }}>
+                <div>
+                  <div
+                    style={{
+                      fontSize: "18px",
+                      lineHeight: "24px",
+                      color: "#fff",
+                      padding: "10px 0",
+                      display: "block",
+                    }}
+                    href=""
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Resources{" "}
+                  </div>
+                  
+                </div>
+                {/* <div style={{color:"white"}}  
+        
+        
+        className={
+                  isActive.key == 2
+                    ? "submenu-button submenu-opened"
+                    : "submenu-button"
+                }  onClick={() => {
+              console.log("click")
+              handleToggle(2)}}>
+                
+                +
+                
+                </div> */}
+                <div
+                  style={{ color: "white" }}
+                  className="submenu-button"
+                  onClick={() => {
+                    console.log("click");
+                    handleToggle(4);
+                  }}
+                >
+                  {isActive.key === 4 && (
+                    <span style={{ fontSize: "30px" }}>-</span>
+                  )}
+                  {isActive.key !== 4 && (
+                    <span style={{ fontSize: "30px" }}>+</span>
+                  )}
+                </div>
+              </div>
               <ul
                 className="sub-menu"
                 style={{ display: `${isActive.key == 4 ? "block" : "none"}` }}
@@ -337,7 +429,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     href="/infographics"
                     className="font-ks font-16 weight-500 color"
                   >
-                   Infographics
+                    Infographics
                   </Link>
                 </li>
                 {/* <li>
@@ -375,7 +467,10 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <em />
               </span> */}
-              <Link href="/contact2" className="font-ks font-18 weight-600 color">
+              <Link
+                href="/contact2"
+                className="font-ks font-18 weight-600 color"
+              >
                 Contact Us
               </Link>
               {/* <ul
@@ -426,78 +521,73 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             </li>
           </ul>
           <div className="allmobilesection">
-          <div
-                          onClick={() => {
-                            openEventScdule();
-                          }}
-              className="font-ks font-18 lineh-18 weight-700 color mobilemenubtn">
-            
+            <div
+              onClick={() => {
+                openEventScdule();
+              }}
+              className="font-ks font-18 lineh-18 weight-700 color mobilemenubtn"
+            >
               Schedule a Demo
-              </div>
-            
+            </div>
+
             <div className="single-footer single-footer-menu single-footer4">
-              
-            <div className="single-footer single-footer-menu single-footer4">
-                  <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
+              <div className="single-footer single-footer-menu single-footer4">
+                <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
                   Useful Links
-                  </h3>
-                  <div className="contact-info-single">
-                    {/* <div className="contact-info-icon">
+                </h3>
+                <div className="contact-info-single">
+                  {/* <div className="contact-info-icon">
                       <img src="/assets/images/icons/location2.png" alt="" />
                     </div> */}
-                    <div className="contact-info-text">
-                      <Link
-                      href='/solution'
-                        className="font-ks font-16 lineh-26 weight-500 color-21"
-                      >
+                  <div className="contact-info-text">
+                    <Link
+                      href="/solution"
+                      className="font-ks font-16 lineh-26 weight-500 color-21"
+                    >
                       Solutions
-                      </Link>
-                    </div>
-                    
-                  </div>
-                   <div className="contact-info-single">
-                    {/* <div className="contact-info-icon">
-                      <img src="/assets/images/icons/location2.png" alt="" />
-                    </div> */}
-                    <div className="contact-info-text">
-                      <Link
-                      href='/product'
-                        className="font-ks font-16 lineh-26 weight-500 color-21"
-                      >
-                      Cogent AI
-                      </Link>
-                    </div>
-                    
-                  </div>
-                  <div className="contact-info-single">
-                    {/* <div className="contact-info-icon">
-                      <img src="/assets/images/icons/location2.png" alt="" />
-                    </div> */}
-                    <div className="contact-info-text">
-                      <Link
-                      href='/product2'
-                        className="font-ks font-16 lineh-26 weight-500 color-21"
-                      >
-                      Sedate AI
-                      </Link>
-                    </div>
-                    
-                  </div>
-                  <div className="contact-info-single">
-                    {/* <div className="contact-info-icon">
-                      <img src="/assets/images/icons/location2.png" alt="" />
-                    </div> */}
-                    <div className="contact-info-text">
-                      <Link
-                      href='/contact2'
-                        className="font-ks font-16 lineh-26 weight-500 color-21"
-                      >
-                    Our Vision
-                      </Link>
-                    </div>
-                    
+                    </Link>
                   </div>
                 </div>
+                <div className="contact-info-single">
+                  {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                  <div className="contact-info-text">
+                    <Link
+                      href="/product"
+                      className="font-ks font-16 lineh-26 weight-500 color-21"
+                    >
+                      Cogent AI
+                    </Link>
+                  </div>
+                </div>
+                <div className="contact-info-single">
+                  {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                  <div className="contact-info-text">
+                    <Link
+                      href="/product2"
+                      className="font-ks font-16 lineh-26 weight-500 color-21"
+                    >
+                      Sedate AI
+                    </Link>
+                  </div>
+                </div>
+                <div className="contact-info-single">
+                  {/* <div className="contact-info-icon">
+                      <img src="/assets/images/icons/location2.png" alt="" />
+                    </div> */}
+                  <div className="contact-info-text">
+                    <Link
+                      href="/contact2"
+                      className="font-ks font-16 lineh-26 weight-500 color-21"
+                    >
+                      Our Vision
+                    </Link>
+                  </div>
+                </div>
+              </div>
 
               <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
                 Contact Info
@@ -508,9 +598,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     <img src="/assets/images/icons/phone5.svg" alt="" />
                   </div>
                   <div className="contact-info-text">
-                    <div
-                      className="font-ks font-16 lineh-26 weight-500 color-21"
-                    >
+                    <div className="font-ks font-16 lineh-26 weight-500 color-21">
                       +1 (302) 956-4566
                     </div>
                   </div>
@@ -520,30 +608,25 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     <img src="/assets/images/icons/email4.svg" alt="" />
                   </div>
                   <div className="contact-info-text">
-                    <div
-                      className="font-ks font-16 lineh-26 weight-500 color-21"
-                    >
+                    <div className="font-ks font-16 lineh-26 weight-500 color-21">
                       contact@encipherhealth.com
                     </div>
                   </div>
                 </div>
                 <div className="single-footer single-footer-menu single-footer4">
                   <h3 className="font-ks font-24 lineh-24 weight-600 color margin-b margin-t24">
-                  USA Address
+                    USA Address
                   </h3>
                   <div className="contact-info-single">
                     <div className="contact-info-icon">
                       <img src="/assets/images/icons/location2.png" alt="" />
                     </div>
                     <div className="contact-info-text">
-                      <div
-                        className="font-ks font-16 lineh-26 weight-500 color-21"
-                      >
-                      1007 N Orange St. 4th Floor<br /> Ste. 1382
-                                 Wilmington, New Castle, DE- 19801
+                      <div className="font-ks font-16 lineh-26 weight-500 color-21">
+                        1007 N Orange St. 4th Floor
+                        <br /> Ste. 1382 Wilmington, New Castle, DE- 19801
                       </div>
                     </div>
-                    
                   </div>
                 </div>
                 <div className="single-footer single-footer-menu single-footer4">
@@ -555,14 +638,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                       <img src="/assets/images/icons/location2.png" alt="" />
                     </div>
                     <div className="contact-info-text">
-                      <div
-                        className="font-ks font-16 lineh-26 weight-500 color-21"
-                      >
+                      <div className="font-ks font-16 lineh-26 weight-500 color-21">
                         Flat No: 4, Vallalar Street Pallikaranai, Chennai,{" "}
-                                <br /> Tamil Nadu- 600100
+                        <br /> Tamil Nadu- 600100
                       </div>
                     </div>
-                    
                   </div>
                 </div>
                 <div className="single-footer single-footer-menu single-footer4">
@@ -647,7 +727,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                         </Link>
                       </li> */}
                       <li>
-                        <a data-bs-toggle="tooltip" title="TikTok" href="https://www.instagram.com/encipher_health/">
+                        <a
+                          data-bs-toggle="tooltip"
+                          title="TikTok"
+                          href="https://www.instagram.com/encipher_health/"
+                        >
                           <svg
                             className="svg-inline--fa fa-twitter"
                             aria-hidden="true"

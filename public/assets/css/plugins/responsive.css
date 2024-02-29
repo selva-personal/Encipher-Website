@@ -4441,7 +4441,7 @@ button.themebtn14 {
     }
     
     .single-portfolio.singlecase .portfolio-textarea {
-        left: 0;
+        left: 0px !important;
         bottom: 0;
         width: 100%;
         padding: 25px;

@@ -19,7 +19,8 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={95} /> <span>%</span>
+                    {/* <CounterUp count={95} />  */}
+                    <span>95%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
                     Accuracy
@@ -35,8 +36,8 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={10} />
-                    <span>X</span>
+                    {/* <CounterUp count={10} /> */}
+                    <span>10X</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
                     Faster
@@ -52,8 +53,8 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={300} />
-                    <span>%</span>
+                    {/* <CounterUp count={300} /> */}
+                    <span>300%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
                     Increase in the productivity
@@ -70,8 +71,8 @@ export default function Counter1() {
               <div className="countre2-boxarea text-center">
                 <div className="counter-box">
                   <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
-                    <CounterUp count={70} />
-                    <span>%</span>
+                    {/* <CounterUp count={70} /> */}
+                    <span>70%</span>
                   </h1>
                   <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
                     More gaps and care revealed

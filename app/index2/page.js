@@ -10,6 +10,9 @@ import Client2 from "@/components/sections/Client2"
 import Contact2 from "@/components/sections/Contact2"
 import Counter1 from "@/components/sections/Counter1"
 import Cta3 from "@/components/sections/Cta3"
+import Events from "@/components/sections/events"
+import Certificate from "@/components/sections/Certificate"
+
 // import Pricing1 from "@/components/sections/Pricing1"
 import Service2 from "@/components/sections/Service2"
 import Testimonial2 from "@/components/sections/Testimonial2"
@@ -30,6 +33,7 @@ export default function Home() {
  <Client3/>
  <Counter1 />
                 <Client6/>
+                <Certificate/>
                 <Casestudy1 />
                 {/* <Pricing1 /> */}
                 <Testimonial2 />
@@ -37,6 +41,7 @@ export default function Home() {
                 {/* <Blog2 /> */}
                 {/* <Contact2 /> */}
                 <Cta3 />
+                {/* <Events /> */}
             </Layout>
         </>
     )

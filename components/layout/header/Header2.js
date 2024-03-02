@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
-import { usePathname } from 'next/navigation'
+import { usePathname } from 'next/navigation';
+
 
 export default function Header2({
   scroll,
@@ -11,9 +12,13 @@ export default function Header2({
   img
 }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const router = usePathname()
 
   const openEventScdule = () => {
     setIsModalOpen(true);
+    // window.open("https://calendly.com/encipherhealth/schedule-demo?month=2024-03", "_blank")
+    // router.push("ScheduleEvents")
+    
   };
 
   console.log(scroll, "scroll");

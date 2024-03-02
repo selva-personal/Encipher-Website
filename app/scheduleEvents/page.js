@@ -9,6 +9,8 @@ import styles from "./style.module.css";
 import "react-datepicker/dist/react-datepicker.css";
 import { eventSchedulePost } from "../ApiService/apiservice";
 import  Toaster  from "../../components/toaster/page";
+import { useCalendlyEventListener, InlineWidget } from "react-calendly";
+
 
 
 const { TextArea } = Input;
@@ -78,6 +80,9 @@ const ScheduleEvents = ({ open, setOpen }) => {
 
   return (
     <>
+    {/* <div>
+    <InlineWidget url='https://calendly.com/ajith-ga4' />
+      </div> */}
       <Modal
         open={open}
         centered

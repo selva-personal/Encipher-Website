@@ -100,7 +100,7 @@ export default function Home() {
                             />
                           </div>
                           <div>
-                            <p className="font-outfit font-22 lineh-38 weight-500 events-heading">
+                            <p className="font-outfit font-22 lineheight_38 weight-500 events-heading">
                               HIMSS24
                             </p>
                             <p className="font-18 font-outfit color-events-address weight-500">
@@ -119,7 +119,7 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <p className="font-outfit font-22 lineh-38 weight-500 color-21 events-heading">
+                              <p className="font-outfit font-22 lineheight_38 weight-500 color-21 events-heading">
                                 RISE National 2024
                               </p>
                               <p className="font-18 font-outfit color-events-address weight-500">

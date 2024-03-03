@@ -21,8 +21,8 @@ export default function Casestudy1() {
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  View Our Blogs
+                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17" style={{marginTop:"76px"}}>
+                  View Our Blogs 
                 </h1>
               </div>
             </div>
@@ -134,7 +134,7 @@ export default function Casestudy1() {
               data-aos="fade-up"
               data-aos-duration={1200}
             >
-              <div className="theme-btn4  d-inline-block margin-left service-center">
+              <div className="theme-btn4  d-inline-block margin-left service-center" style={{marginBottom:"61px"}}>
                 <Link
                   href="/blogs"
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"

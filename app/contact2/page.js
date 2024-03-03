@@ -103,7 +103,7 @@ export default function Home() {
                             <p className="font-outfit font-22 lineh-38 weight-500 events-heading">
                               HIMSS24
                             </p>
-                            <p className="font-18 color-events-address weight-500">
+                            <p className="font-18 font-outfit color-events-address weight-500">
                               Booth#686, March 11 – 15, 2024 &nbsp;{" "}
                               <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                           </div>
@@ -122,7 +122,7 @@ export default function Home() {
                               <p className="font-outfit font-22 lineh-38 weight-500 color-21 events-heading">
                                 RISE National 2024
                               </p>
-                              <p className="font-18 color-events-address weight-500">
+                              <p className="font-18 font-outfit color-events-address weight-500">
                                 March 17 – 19, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                             </div>
                           </div>

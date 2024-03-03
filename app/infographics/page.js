@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
-        <div className="case-study-scetion-area section-padding8">
+        <div className="case-study-scetion-area section-padding8" style={{padding:'34px 0 22px'}}>
           {/* <img
             src="/assets/images/elementor/elementor8.png"
             alt=""

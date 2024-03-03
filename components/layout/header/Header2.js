@@ -31,12 +31,12 @@ export default function Header2({
               <div className="col-12">
                 {/* <div className="header-elements"> */}
                 <div className={ pathname == "/index2" || pathname == "/" ? "header-elements header-index-2" : "header-elements"}>
-                  <div className="site-logo main-menu-ex homepage5 mainmenuex" style={{width:"32%"}}>
+                  <div className="site-logo main-menu-ex homepage5 mainmenuex" style={{}}>
                     
-                  <ul>
+                  <ul >
                     <li>
                     <Link href="/" >
-                      <div style={{width:"47%", marginLeft:"5px"}}>
+                      <div style={{width:"163px"}}>
                       <img
                       // width={140}
                       // height={55}
@@ -56,10 +56,11 @@ export default function Header2({
                   </ul>
                   </div>
                   <div className="main-menu-ex homepage5 mainmenuex ">
-                    <ul style={{marginLeft:"-304px"}}>
+                    <ul style={{display:'flex',flexDirection:'row'}}>
                       <li >
                         <Link className={ `mega-dropdawn font-outfit font-18 weight-500 hov ${ pathname === "/index2" || pathname === "/" ? ' havlink' : ''} `} 
                           href="/" 
+                          style={{}}
                           // style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
@@ -564,15 +565,15 @@ export default function Header2({
                       <Link
                           href="/solution"
                           className={`font-ks font-16 weight-500 color-1 hov ${ pathname === "/product" || pathname === "/product2"  ? ' havlink' : ''}`}
-                        style={{marginRight:"10px"}}
+                        style={{}}
                         >
 
                           Solutions{" "}
                           <span style={{
-                            position:'absolute',
-                            top:'16px',
-                            left:'94px',fontSize:'15px'
-
+                            // position:'absolute',
+                            // top:'16px',
+                            // left:'94px',fontSize:'15px'
+                            fontSize:'13px'
                           }}>
                             <i className="fa-solid fa-angle-down" />
                           </span>
@@ -634,7 +635,7 @@ export default function Header2({
                       </li>
                     
                      
-                      <li>
+                      {/* <li> */}
                         {/* <Link
                           href="/product"
                           className="font-outfit font-18 weight-500 color-1"
@@ -712,20 +713,21 @@ export default function Header2({
                             </ul>
                           </li>
                         </ul> */}
-                      </li>
+                      {/* </li> */}
                     
                       <li>
                         <a
                           className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/blogs" ||pathname === "/casestudy" ||  pathname === "/infographics" ||pathname === "/blog/1" ||pathname === "/blog/2"||pathname === "/blog/3" ||pathname === "/blog/4" ||pathname === "/blog/5" ||pathname === "/blog/6"? ' havlink' : ''}`}
                           // style={{ color: scroll || color ? "black" : "white" }}
+                          style={{}}
                         >
                           {" "}
                           Resources{" "}
                           <span style={{
-                            position:'absolute',
-                            top:'16px',
-                            left:'102px',fontSize:'15px'
-
+                            // position:'absolute',
+                            // top:'16px',
+                            // left:'102px',fontSize:'15px'
+                            fontSize:'13px'
                           }}> 
                             <i className="fa-solid fa-angle-down" />
                           </span>
@@ -830,10 +832,12 @@ export default function Header2({
                           </li>
                         </ul>
                       </li>
+                      {/* <li></li> */}
                       <li>
                         <Link
                           href="/about"
                           className={`font-outfit font-18 weight-500 hov color-1 ${  pathname === "/about" ? ' havlink' : ''}`}
+                          style={{}}
                           // style={{ color: scroll || color ? "black" : "white" }}
                          
                         >
@@ -845,7 +849,7 @@ export default function Header2({
                           href="/contact2"  
                           className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/contact2" ? ' havlink' : ''}`}
                           // style={{ color: scroll || color ? "black" : "white" }}
-                          style={{marginLeft:"-10px"}}
+                          style={{}}
                         >
                           Contact {" "}
                           <span>

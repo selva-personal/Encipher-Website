@@ -4,14 +4,14 @@ export default function Footer2() {
   return (
     <>
       <div className="footer2-section-area">
-        <div className="container">
+        <div className="col-11 m-auto">
           <div className="row">
             <div className="col-lg-12">
               <div className="footer-all-padding section-padding5">
                 <div className="row" >
-                  <div className="col-lg-3 col-md-6" >
+                  <div className="col-lg-3 col-md-6" style={{}}>
                     <div className="footer-logo2">
-                      <div style={{ width: "47%" }}>
+                      <div style={{ width: "141px" }}>
                         <img
                           // width={140}
                           // height={55}
@@ -114,7 +114,7 @@ export default function Footer2() {
                     </div>
                   </div>
                   <div className="col-lg-2 col-md-6" >
-                    <div className="our-service-area" style={{width:"230px"}}>
+                    <div className="our-service-area" style={{width:"266px"}}>
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Contact Us
                       </h1>
@@ -137,7 +137,7 @@ export default function Footer2() {
                           <li style={{marginBottom:"36px"}}>
                             <div className="email4 margin-t margin-b10">
                               <img
-                               style={{marginTop:"-67px"}}
+                               style={{marginTop:"-48px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
@@ -145,12 +145,12 @@ export default function Footer2() {
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
                                 style={{ marginLeft: "18px" }}
                               >
-                                1007 N Orange St. 4th Floor Ste. 1382
-                                <br /> Wilmington, New Castle, DE- 19801
+                                1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
+                                <br />  New Castle, DE- 19801
                               </div>
                             </div>
                           </li>
-                          <li>
+                          {/* <li>
                             <div className="email4 margin-t">
                               <img
                                 style={{marginTop:"-67px"}}
@@ -165,11 +165,11 @@ export default function Footer2() {
                                TN- 600100
                               </div>
                             </div>
-                          </li>
+                          </li> */}
                           <li>
                             <div className="email4 margin-t">
                               <img
-                                style={{marginTop:"-67px"}}
+                                style={{marginTop:"-48px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
                               />
@@ -177,7 +177,7 @@ export default function Footer2() {
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
                                 style={{ marginLeft: "18px", marginTop:"-7px" }}
                               >
-                                No 11, Ground Floor, Rajiv Gandhi Salai (OMR), Thoraipakkam, Chennai<br/>
+                                No 11, Tech Tower, Ground Floor,<br></br> OMR, Thoraipakkam, <br/>Chennai
                                TN- 600097
                               </div>
                             </div>

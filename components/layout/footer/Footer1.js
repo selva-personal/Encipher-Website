@@ -167,9 +167,9 @@ export default function Footer1() {
                               type="submit"
                             >
                               Submit Now{" "}
-                              <span>
+                              {/* <span>
                                 <i className="fa-solid fa-arrow-right" />
-                              </span>
+                              </span> */}
                             </button>
                           </div>
                         </form>

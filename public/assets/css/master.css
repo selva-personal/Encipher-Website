@@ -1746,7 +1746,7 @@ img.elementor-2 {
 }
 
 .welcome2-section-area {
-  padding: 200px 0 120px;
+  padding: 200px 0 86px;
 }
 
 span.maximum {
@@ -4115,19 +4115,22 @@ img.elementor-9 {
 .welcomeabout-area {
   /* background-color: #002147; */
   background-image: url('/assets/images/background2/solution page1.png');
-   background-repeat: no-repeat;
-
+   background-repeat: round;
+   /* height: 500px; */
 }
 .welcomeabout-area1 {
-  /* background-color: #002147; */
-  background-image: url('/assets/images/background2/bgcogent510.png');
-   background-repeat: no-repeat;
-   height: 500px;
+  background-color: #002147;
+  /* background-image: url('/assets/images/background2/cogent ai banner 3.png'); */
+   background-repeat: round;
+   /* height: 500px; */
 
 }
 
 .welcomeabout-area {
   padding: 190px 0 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .welcomeaboiut2 p span {
@@ -5895,22 +5898,25 @@ img.elementors14 {
 }
 
 .service-8-boxarea {
-  border-radius: 4px;
+  border-radius: 22px;
   background: #FFF;
   padding: 32px 20px;
   position: relative;
   z-index: 2;
+  transition: all .4s ease-in-out;
   box-shadow: 0px 0px 16px 0px #888888;
 }
 .service-8-boxarea:hover {
-  transform: translateY(-5px);
+  background: linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%);
+  border-radius: 22px;
+  transform: translateY(-10px);
   transition: all .4s ease-in-out;
 }
 
-.service-8-boxarea::after {
+.service-8-boxare::after {
   position: absolute;
   content: "";
-  border-radius: 4px;
+  border-radius: 22px 0px 0px 22px;
   background: #091693;
   top: 0;
   left: 0;
@@ -5920,10 +5926,11 @@ img.elementors14 {
   z-index: -1;
 }
 
-.service-8-boxarea::before {
+.service-8-boxare::before {
   position: absolute;
   content: "";
-  border-radius: 0 4px 4px 0;
+  /* border-radius: 0 4px 4px 0; */
+  border-radius: 22px 0px 0px 22px;
   background: #091693;
   bottom: 0;
   right: 0;
@@ -5933,15 +5940,18 @@ img.elementors14 {
   z-index: -1;
 }
 
-.service-8-boxarea:hover::after {
+/* .service-8-boxarea:hover::after {
+  border-radius: 22px 0px 0px 22px;
   transition: all .4s ease-in-out;
   width: 50%;
   border-radius: 4px 0 0 4px;
-}
+  border-radius: 22px;
+} */
 
-.service-8-boxarea:hover::before {
+.service-8-boxare:hover::before {
+  border-radius: 22px 22px 22px 22px;
   transition: all .4s ease-in-out;
-  width: 50%;
+  width: 100%;
 }
 
 .service-8-icons {
@@ -6683,13 +6693,45 @@ a.thmbtn12::after {
 
 .workimmigration .work-iconarea {
   background: #1A237E;
+  box-shadow: 0px 0px 9px 4px #888888;
+}
+
+.work-iimigrationarea.backhav1:hover .work-textarea {
+  background: linear-gradient(90deg,#068a9f   0%, #C4E5EA 100%);
+  /* background: #D3EBEF;   */
+    color: #000 !important;
+}
+.work-iimigrationarea.backhav2:hover .work-textarea {
+  background: linear-gradient(90deg, rgba(134, 13, 204) 0%,  #CF9EEB 100%);
+  /* background: #DBB6F0;   */
+    color: #000 !important;
+}
+.work-iimigrationarea.backhav3:hover .work-textarea {
+  background: linear-gradient(90deg, #360182 0%, #AF99CD 100%);
+  /* background: #9B80C1;   */
+    color: #000 !important;
+}
+.work-iimigrationarea.backhav4:hover .work-textarea {
+  background: linear-gradient(90deg, rgba(39, 54, 255) 0%, #939BFF 100%);
+  /* background: #BEC3FF;   */
+    color: #000 !important;
+}
+.imghover:hover{
+  border-radius: 22px;
+  /* box-shadow: 0px 0px 16px 0px #888888; */
+  height: 100% !important;
+  width: 100% !important;
+  transform: translateY(-10px);
+  transition: all .4s ease-in-out;
+}
+.hoverbenifi{
+  font: weight 600px;;
+}
+.imghover{
+  border-radius: 22px;
   box-shadow: 0px 0px 16px 0px #888888;
+  transition: all .4s ease-in-out;
 }
-
-.work-iimigrationarea.workimmigration:hover .work-textarea {
-  background: #1A237E;
-}
-
 .servicepreview-icon {
   background: #007DE7;
   height: 80px;
@@ -7439,7 +7481,8 @@ img.elementors78 {
 }
 
 .work-border {
-  border: 1px dashed #DFE1E1;
+  /* border: 1px dashed #DFE1E1; */
+  border: none;
   height: 110px;
   width: 110px;
   border-radius: 50%;
@@ -7449,6 +7492,7 @@ img.elementors78 {
 .work-border {
   left: 32%;
   top: -10px;
+  border: none;
 }
 
 h1.point {
@@ -7463,24 +7507,33 @@ h1.point {
   bottom: 0;
   left: 46%;
   top: 90%;
+  box-shadow: 0px 4px 9px 2px #888888;
 }
 
 .work-textarea {
-  border-radius: 4px;
+  border-radius: 22px;
   background: #FFF;
   position: relative;
   padding: 32px 24px;
   margin-top: 80px;
   transition: all .3s ease-in-out;
+
+  box-shadow: 6px 11px 14px -8px #888888;
+  /* box-shadow: 6px 6px 16px -3px #888888; */
+  display: flex;
+  align-items: center;
 }
 
 img.plygon1 {
+  width: 115px;
+  height: 43px;
   position: absolute;
-  top: -36px;
+  top: -41.2px;
   left: 32%;
   filter: brightness(0) invert(1);
   transition: all .3s ease-in-out;
 }
+
 
 h1.point {
   top: 80px;
@@ -7504,6 +7557,7 @@ h1.point {
 .work-iimigrationarea:hover .work-textarea p {
   color: #fff;
   transition: all .4s ease-in-out;
+  font-weight: bold !important;
 }
 
 .work-iimigrationarea:hover .plygon1 {
@@ -7512,7 +7566,7 @@ h1.point {
 }
 
 .work-iimigrationarea:hover .work-textarea {
-  transform: translateY(-5px);
+  transform: translateY(-10px);
   transition: all .4s ease-in-out;
 }
 
@@ -7641,12 +7695,13 @@ img.elementor-3 {
 
 /* homepage-2 counter */
 .counter3-area {
-  background: #0C161D;
+  /* background: #0C161D; */
 }
 
 .teamconnection-area {
   display: flex;
   align-items: center;
+  margin-bottom: 20px;
 }
 
 .teamconnection-text {
@@ -8758,7 +8813,7 @@ a.pricingbtn10 img {
 
 /*----=========== TESTIMONIAL AREA CSS----============*/
 .testimonial-section-area {
-  background-image: url(../images/background/ourservice-bacground.png);
+  /* background-image: url(../images/background/ourservice-bacground.png); */
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -8829,16 +8884,17 @@ a.pricingbtn10 img {
 
 /* homepage-2 testimonial */
 .testimonial2-scetion-area {
-  background-image: url(../images/background/casestudy-bacground.png);
+  /* background-image: url(../images/background/casestudy-bacground.png); */
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
+  margin-bottom: 45px;
 }
 
 .testimonial-autor-area {
   border-radius: 4px;
   background: #FFF;
-  padding: 24px;
+  /* padding: 24px; */
 }
 
 .owl-carousel .owl-item .qutio1 img {
@@ -10190,7 +10246,26 @@ img.w-100.innerimg {
   outline: none;
 }
 
+.bloginput select {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 2px;
+  background: #FFF;
+  padding: 20px 16px;
+  margin-top: 20px;
+  outline: none;
+}
 .bloginput input::placeholder {
+  color: var(--main-text-color, #1D2940);
+  font-family: 'Kumbh Sans', sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 16px;
+  opacity: 0.7;
+}
+.bloginput select::placeholder {
   color: var(--main-text-color, #1D2940);
   font-family: 'Kumbh Sans', sans-serif;
   font-size: 16px;
@@ -10609,8 +10684,8 @@ img.elementors15 {
 }
 
 .blogsection-divided:hover .blog-divided1 img {
-  transform: scale(1.1);
-  transition: all .4s ease-in-out;
+  /* transform: scale(1.1); */
+  /* transition: all .4s ease-in-out; */
 }
 
 .blog-divided1 {
@@ -12231,7 +12306,7 @@ img.elementors67 {
 
 /*----=========== CASE STUDY AREA CSS----============*/
 .case-study-scetion-area {
-  /* background-image: url(../images/background2/background3.png); */
+  background-image: url(../images/background2/background3.png);
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;

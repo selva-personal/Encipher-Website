@@ -1469,7 +1469,7 @@ text-align: center;
 align-items: center;
 display: flex;
 justify-content: center;
-padding-left: 103px;
+padding-left: 103px !important;
 }
 .testimonial-autor-area {
 background: transparent !important;

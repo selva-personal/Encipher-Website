@@ -1494,3 +1494,131 @@ width: 60%;
 /* .swiper-slide.testimonial-autor-area {
     width: 35% !important;
 } */
+.events-container{
+    background-color: #F3F3F3;
+}
+.events-container2{
+    background-color: #30345C;
+}
+.subscribeForm{
+    width: 70%;
+    float: right;
+    position: relative;
+    top: 50px;
+}
+.events-2{
+    margin-top: 20px;
+}
+.color-events-address{
+    color: #262626;
+}
+.events-header{
+    margin-left: 10px;
+}
+.events-visit{
+    color: #acadcc;
+}
+img.certificate_iso_imge{
+width: 160px;
+}
+.certificate-box {
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.certificate-box:hover {
+    background: #d2d3df !important;
+}
+.certified_head{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 30px;
+
+}
+.events_dot_logo{
+    width: 30px;
+    margin-right: 10px;
+    margin-top: 7px;
+}
+.events_container{
+    background-color: #F3F3F3;
+    padding: 80px;
+
+    /* padding: 20px 50px 20px 50px; */
+}
+.sub_container{
+    background-color: #1a237e;
+    padding: 80px;
+    /* padding: 20px 50px 0 50px; */
+}
+.events-title{
+    color: #30345C;
+}
+.events_main_container{
+}
+.events-heading{
+    color: #6667AB;
+}
+.events_container_contact{
+    margin-top: -50px;
+    margin-bottom: 20px;
+}
+.events_container_2{
+    background-color: #F3F3F3;
+    padding: 20px 20px 30px 30px;
+}
+.justify-content-center{
+    justify-content: center;
+}
+.events_1{
+    border-right:2px solid #b5aeae;
+}
+.form-align-cta{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 70px;
+}
+.form-align-cta form{
+    border-radius: 30px !important;
+    border: 1px solid #fff !important;
+    padding: 16px;
+    width: 65%;
+}
+.hypen-color-events{
+    color:purple;;
+}
+.events_dot_logo2{
+    width: 30px;
+    margin-right: 10px;
+    margin-top: 7px;
+}
+
+@media only screen and (max-width: 900px) {
+    .sub_container {
+        padding: 50px !important;
+    }
+    .form-align-cta {
+        top: 10px;
+    }
+    .form-align-cta form {
+        width: 100%;
+    }
+    .events_container{
+        padding: 50px !important;
+    }
+    .events_1{
+        border: none;
+    }
+    .events_2{
+        margin-top: 10px;
+    }
+    .events_container_2 {
+        padding: 10px;
+    }
+    .events_dot_logo2{
+        width: 40px;
+    }
+    
+    
+
+}

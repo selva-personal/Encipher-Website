@@ -68,7 +68,103 @@ export default function Cta3() {
 
   return (
     <>
-      <div className="cta2-section-area section-padding7">
+      <div className="events_main_container">
+        {/* <div className="container"> */}
+          <div className="row">
+          <div className="col-lg-6 events_container"
+                 data-aos="fade-right"
+                 data-aos-duration={1000}
+                >
+                  <div className="cta5-auhtor6-area">
+                    <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title">
+                    Find us at the next conference
+                    </h1>
+                   <div className="d-flex">
+                    <div className="events_dot_logo">
+                    <img src="/assets/images/events/favorite.png" alt="" />
+
+                    </div>
+                   <div>
+                   <p className="font-outfit font-22 lineh-38 weight-500 events-heading">
+                    HIMSS24
+                    </p>
+                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    Non-exhibiting visit
+                    </p> */}
+                    <p className="font-18 color-events-address weight-500">Booth#686, March 11 – 15, 2024 &nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                   </div>
+                   </div>
+                  </div>
+                  <div className="cta5-auhtor6-area events-2">
+                  <div className="d-flex">
+                    <div className="events_dot_logo">
+                    <img src="/assets/images/events/favorite.png" alt="" />
+
+                    </div>
+                   <div>
+                    <p className="font-outfit font-22 lineh-38 weight-500 color-21 events-heading">
+                    RISE National 2024 
+                    </p>
+                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    Non-exhibiting visit
+                    </p> */}
+                    <p className="font-18 color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                  </div>
+                  </div>
+                   </div>
+                </div>
+            <div
+              className="col-lg-6 sub_container"
+              data-aos="fade-right"
+              data-aos-duration={1000}
+            >
+              <div className="cta2-textarea">
+                <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b">
+                  Don't Miss Out on Important News and Insights
+                </h1>
+                <p className="font-outfit font-16 lineh-26 weight-400 color">
+                  Unlock the future of healthcare coding with our AI-driven Risk
+                  Adjustment Solutions. Let us simplify your ICD-10 and HCC
+                  coding challenges!
+                </p>
+              </div>
+              <div className="cta2-from-area form-align-cta">
+                <form onSubmit={formSubmit}>
+                  <div className="input1-area">
+                    <input
+                      type="email"
+                      placeholder="Email Address"
+                      value={inputValue.email}
+                      id="email"
+                      name="email"
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div
+                    className="theme5-btn"
+                    style={{ display: "flex", height: "58px" }}
+                  >
+                    <button className="font-16 weight-700 lineh-16 color font-outfit">
+                      {btnTitle}
+                      <span className="ml-10">
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+              
+            </div>
+           
+          </div>
+        {/* </div> */}
+        <img
+          src="/assets/images/elementor/elementor13.png"
+          alt=""
+          className="elementor-13"
+        />
+      </div>
+      {/* <div className="cta2-section-area section-padding7">
         <div className="container">
           <div className="row align-items-center">
             <div
@@ -129,7 +225,7 @@ export default function Cta3() {
           alt=""
           className="elementor-13"
         />
-      </div>
+      </div> */}
       {/* <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/> */}
     </>
   );

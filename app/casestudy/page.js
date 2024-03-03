@@ -2,6 +2,9 @@ import VideoPopup from "@/components/elements/VideoPopup";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
+import Tables1 from "../table/page";
+import Tables2 from "../table2/page";
+import { InfoCircleOutlined } from "@ant-design/icons";
 export default function Home() {
   return (
     <>
@@ -54,14 +57,12 @@ export default function Home() {
                         </Link>
                       </div>
                     </div> */}
-                    <h1 className="font-outfit font-30 lineh-50 weight-600 color-29 margin-b20">
-                      Precision Coding Challenge: EHR Manual Input and Revenue
-                      Optimization.
+                  
+                    <h1 className="font-ks fotn-10 weight-500 lineh-40 color-30 margin-b20"  style={{ color: "black" }}>
+                      Case Study: Precision Coding Challenge - EHR Manual Input
+                      and Revenue Optimization
                     </h1>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  ">
-                      Outline: Transforming Healthcare Revenue with Automated
-                      Coding Accuracy
-                    </p>
+
                     <p className="font-ks fotn-16 weight-500 lineh-26 color-17  ">
                       Customer: US Healthcare Providers & Medical Coders
                     </p>
@@ -74,298 +75,106 @@ export default function Home() {
                     <p className="font-ks fotn-16 weight-500 lineh-26 color-17 margin-b20 ">
                       Author: Santhosh Gopynadhan
                     </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
-                      A healthcare provider was grappling with manual coding
-                      challenges within Electronic Health Record (EHR) clinical
-                      notes, resulting in inaccurate Risk Adjustment Factor
-                      (RAF) scores. This affected the provider's ability to
-                      optimize revenue and deliver precise patient risk
-                      assessments.
-                    </p>
-                    <h3 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
-                      Previous Scenario:
-                    </h3>
-                    <ul
-                      className="font-outfit font-16  color-17 margin-b20 "
-                      style={{ marginLeft: "30px" }}
-                    >
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "disc" }}
-                      >
-                        Chronic Congestive Heart Failure (ICD-10: I50.22):
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            RAF Score: 85
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            HCC Weight: 0.323
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "disc" }}
-                      >
-                        Diabetes Mellitus Type 2 without Complications (ICD-10:
-                        E11.9):
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            RAF Score: 19
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            HCC Weight: 0.104
-                          </li>
-                        </ol>
-                      </li>
-                    </ul>
-                    <h2 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
-                      InAccurate Risk Adjustment Factor:
-                    </h2>
-                    <ul
-                      className="font-outfit font-16  color-17 margin-b20 "
-                      style={{ marginLeft: "30px" }}
-                    >
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        //   style={{ listStyleType: "disc" }}
-                      >
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Calculated RAF Score: 0.427
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Annual Revenue: $4,852
-                          </li>
-                        </ol>
-                      </li>
-                    </ul>
-                    <h4 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
-                      Solution: Implementing Automated Coding Accuracy
-                    </h4>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17">
-                      (Intelligence-Powered Discovery and Reconciliation)
-                    </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
-                      To address this challenge, the healthcare providers were
-                      given an automated coding solution to enhance accuracy and
-                      streamline the coding process.
-                    </p>
-                    <h3 className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20" style={{color:"black"}}>
-                      Key Benefits of the Solution:
-                    </h3>
-                    <ul
-                      className="font-outfit font-16  color-17 margin-b20 "
-                      style={{ marginLeft: "30px" }}
-                    >
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
-                      >
-                        <h4 className="font-outfit font-16  color-17">
-                          Precision in Diagnostic Coding:
-                        </h4>
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Automated coding ensures precise mapping of ICD-10
-                            codes, improving the accuracy of RAF scores.
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
-                      >
-                        <h4 className="font-outfit font-16  color-17">
-                          Efficiency Gains
-                        </h4>
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            The automated system significantly reduces the time
-                            and effort required for manual coding, enhancing
-                            overall operational efficiency.
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
-                      >
-                        <h4 className="font-outfit font-16  color-17">
-                          Revenue Optimization:
-                        </h4>
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            By eliminating inaccuracies, the provider can now
-                            achieve a more reliable Risk Adjustment Factor,
-                            leading to improved revenue generation.
-                          </li>
-                        </ol>
-                      </li>
-                    </ul>
-                    <h3 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
-                      Results:
-                    </h3>
-                    <ul
-                      className="font-outfit font-16  color-17 margin-b20 "
-                      style={{ marginLeft: "30px" }}
-                    >
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
-                      >
-                        (In)Accurate Risk Adjustment Factor:
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Improved RAF Score: The automated system ensures a
-                            more accurate RAF Score, reflecting the true risk
-                            profile of patients.
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
-                      >
-                        Annual Revenue Transformation:
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Transformed Annual Revenue: The provider now
-                            experiences a substantial increase in annual
-                            revenue, unlocking the true potential of accurate
-                            risk assessments.
-                          </li>
-                        </ol>
-                      </li>
-                    </ul>
 
-                    <h2 className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
-                      After implementing AI tool
+                    <h2
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30 margin-b20 "
+                      style={{ color: "black" }}
+                    >
+                      Challenges: Manual Coding Inaccuracy and Revenue
+                      Optimization
                     </h2>
-                    <h3 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20 " style={{color:"black"}}>
-                      Current Scenario:
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17 margin-b20 ">
+                      A healthcare provider faced challenges in manual coding
+                      within Electr onic Health Record (EHR) clinical notes,
+                      leading to inaccurate Risk Adjustment Factor (RAF) scores.
+                      This hindered revenue optimization and precise patient
+                      risk assessments.
+                    </p>
+                    <h3
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Former circumstances:
                     </h3>
-                    <ul
-                      className="font-outfit font-16  color-17 margin-b20 "
-                      style={{ marginLeft: "30px" }}
+                    <div style={{ marginBottom: "20px" }}>
+                      <Tables1 />
+                    </div>
+
+                    <h5
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
                     >
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "disc" }}
-                      >
-                        Chronic Congestive Heart Failure (ICD-10: I50.22):
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            RAF Score: 85
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            HCC Weight: 0.323
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "disc" }}
-                      >
-                        Diabetes Mellitus Type 2 with Diabetic Nephropathy
-                        (ICD-10: E11.21):
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            RAF Score: 18
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            HCC Weight: 0.3184
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "disc" }}
-                      >
-                        Morbid Obesity (ICD-10: E66.01):
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            RAF Score: 22
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            HCC Weight: 0.273
-                          </li>
-                        </ol>
-                      </li>
-                      <li
-                        className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "disc" }}
-                      >
-                        Cirrhosis of the Liver; Unspecific (ICD-10: K74.60):
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            RAF Score: 28
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "decimal" }}
-                          >
-                            HCC Weight: 0.390
-                          </li>
-                        </ol>
-                      </li>
-                    </ul>
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
-                      Accurate Risk Adjustment Factor:
+                      Inaccurate Risk Adjustment Factor
+                    </h5>
+                    <h5
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Calculated RAF Score:{" "}
+                      <span style={{ color: "red" }}> $0.427</span>
+                    </h5>
+                    <h5
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b30"
+                      style={{ color: "black" }}
+                    >
+                      Annual Revenue:
+                      <span style={{ color: "red" }}> $2305.8</span>
+                    </h5>
+                    <h2
+                      className="font-ks fotn-10 weight-500 lineh-40 color-30 "
+                      style={{ color: "black" }}
+                    >
+                      Solution: Automated Coding Accuracy Implementation
+                    </h2>
+                    <h2
+                      className="font-ks fotn-10 weight-500 lineh-40 color-30  margin-b30"
+                      style={{ color: "black" }}
+                    >
+                      An automated coding solution was deployed to improve
+                      accuracy and streamline the coding process.
+                    </h2>
+                    <h3
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                    Present circumstances: Introducing COGENT AI
+                    </h3>
+                   
+
+                    <div style={{ marginBottom: "20px" }}>
+                      <Tables2 />
+                    </div>
+
+                    <h5
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Accurate Risk Adjustment Factor
+                    </h5>
+                    <h5
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Annual Revenue:
+                      <span style={{ color: "green" }}> $13186.56</span>
+                    </h5>
+                    <h5
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Calculated RAF Score:{" "}
+                      <span style={{ color: "green" }}>$1.776</span>
+                    </h5>
+                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17 margin-b20">
+                      <span><InfoCircleOutlined /></span> The data in the table above illustrates the HCC weight,
+                      as well as the RAF, which was determined using guidelines
+                      derived from 66% of V24 and 34% of V28.
+                    </p>
+                    <h2
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Key Benefits:
                     </h2>
                     <ul
                       className="font-outfit font-16  color-17 margin-b20 "
@@ -373,25 +182,32 @@ export default function Home() {
                     >
                       <li
                         className="font-outfit font-16  color-17 "
-                        //   style={{ listStyleType: "disc" }}
+                        style={{ listStyleType: "disc" }}
                       >
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Calculated RAF Score: 1.304
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Annual Revenue: $14,819
-                          </li>
-                        </ol>
+                        Precision in Diagnostic Coding: Automated coding ensures
+                        accurate ICD-10 code mapping, enhancing RAF score
+                        accuracy.
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Efficiency Gains: Significant reduction in manual coding
+                        time and effort, improving operational efficiency.
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Revenue Optimization: Accurate RAF scores lead to
+                        improved revenue generation.
                       </li>
                     </ul>
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
+                  
+                    <h2
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
                       Net Impact:
                     </h2>
                     <ul
@@ -400,108 +216,88 @@ export default function Home() {
                     >
                       <li
                         className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
+                        style={{ listStyleType: "disc" }}
                       >
                         Real-Time Risk Adjustment
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Accurate ICD-10/HCC
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            M.E.A.T Compliance
-                          </li>
-                        </ol>
                       </li>
                       <li
                         className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Accurate ICD-10/HCC Mapping
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        M.E.A.T Compliance
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
                       >
                         Coder Assist
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Increases Coder Productivity 3X+
-                          </li>
-                        </ol>
                       </li>
                       <li
                         className="font-outfit font-16  color-17 "
-                        style={{ listStyleType: "decimal" }}
+                        style={{ listStyleType: "disc" }}
+                      >
+                        3X+ Increase in Coder Productivity
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
                       >
                         Provider Revenue Impact
-                        <ol>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Eliminates Provider Abrasion
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Less than 10 minutes per member per year to close
-                            gaps EHR
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Agnostic In-App Concurrent to Patient Encounter
-                          </li>
-                          <li
-                            className="font-outfit font-16  color-17 "
-                            style={{ listStyleType: "disc" }}
-                          >
-                            Net Risk Adjustment Factor = ~$10K per Patient
-                          </li>
-                        </ol>
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Elimination of Provider Abrasion
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Less than 10 Minutes per Member per Year to Close Gaps
+                        in EHR
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Agnostic In-App Concurrent to Patient Encounter
+                      </li>
+                      <li
+                        className="font-outfit font-16  color-17 "
+                        style={{ listStyleType: "disc" }}
+                      >
+                        Net Risk Adjustment Factor ~$10K per Patient
                       </li>
                     </ul>
-                    {/* <img
-                      src="/assets/images/icons1/EncipherHealth Overview 1_page-0007.png"
-                      alt=""
-                      className="w-100 innerimg margin-b20" 
-                    /> */}
-                    <h2 className="font-ks fotn-16 weight-500 lineh-26 color-30 margin-b20" style={{color:"black"}}>
-                      Conclusion:
+
+              
+
+                    <h2
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      style={{ color: "black" }}
+                    >
+                      Conclusion
                     </h2>
+
                     <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
-                      The implementation of real-time risk adjustment, featuring
-                      accurate ICD-10/HCC mapping, M.E.A.T. compliance, and
-                      coder assist, has proven to be transformative for
-                      healthcare providers. The substantial increase in coder
-                      productivity, a threefold improvement, underscores the
-                      efficiency gains achieved through this solution. Moreover,
-                      the positive impact on provider revenue and the
-                      elimination of provider abrasion demonstrate the system's
-                      comprehensive success.
-                    </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17  margin-b20">
-                      The remarkable efficiency of closing gaps in patient
-                      records in less than 10 minutes per member per year
-                      signifies a shift towards streamlined and patient-centric
-                      healthcare operations. The EHR agnosticism and in-app
-                      concurrent functionality, ensuring real-time adjustments
-                      during patient encounters, showcase the adaptability and
-                      integration capabilities of this innovative solution.
-                    </p>
-                    <p className="font-ks fotn-16 weight-500 lineh-26 color-17 margin-b20">
-                      In a healthcare landscape where precision, compliance, and
-                      efficiency are paramount, this real-time risk adjustment
-                      solution emerges as a beacon of success, empowering
-                      providers to navigate the complexities of coding,
-                      compliance, and revenue management with unprecedented
+                      The implementation of real-time risk adjustment, accurate
+                      ICD-10/HCC mapping, M.E.A.T. compliance, and coder assist
+                      has transformed healthcare providers. The remarkable
+                      efficiency in closing gaps in patient records in less than
+                      10 minutes per member per year signifies a shift towards
+                      streamlined and patient-centric healthcare operations.
+                      This innovative solution empowers providers to manage
+                      coding, compliance, and revenue with unprecedented
                       effectiveness.
                     </p>
+                  
 
                     <div className="border30" />
 

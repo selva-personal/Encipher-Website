@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About US">
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
           {/*===== ABOUT STARTS=======*/}
           {/* <div className="about3-section-area section-padding5">

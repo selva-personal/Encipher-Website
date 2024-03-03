@@ -1,6 +1,21 @@
+"use client"
+import { useClient } from 'next/client';
 import Link from "next/link";
+import { useEffect, useState } from 'react';
+
 
 export default function Client6() {
+  const [gifSrc, setGifSrc] = useState("/assets/images/meat/M 2.gif");
+
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setGifSrc('/assets/images/meat/M.png');
+    }, 5000); // Change the GIF after 5 seconds (5000 milliseconds)
+
+    // Clear the timer on unmount to avoid memory leaks
+    return () => clearTimeout(timer);
+  }, []);
   return (
     <>
       <div className="client10-section-area ">
@@ -32,8 +47,68 @@ export default function Client6() {
               </div>
             </div>
             <div className="container">
+            <div className="row" style={{marginTop:'42px',marginBottom:'36px'}}>
+            <div
+              className="col-lg-12"
+              data-aos="fade-down"
+              data-aos-duration={800}
+              style={{marginTop:"30px"}}
+            >
+              <div className="case-study-header text-center ">
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+               MEAT Validation
+                </h1>
+              </div>
+            </div>
+          </div>
+          {/* <div className="row">
+            <div
+              className="col-lg-12"
+              data-aos="fade-down"
+              data-aos-duration={800}
+              style={{}}
+            >
+              <div className="case-study-header text-center " >
+             
+                <p className="font-outfit  lineh-52 color-17" 
+                style={{
+                  fontSize:'20px'
+                }}>
+               Encipherhealth performs a retrospective examination of clinical notes, diagnostic imagery, and specialist reports associated with every patient interaction.
+                </p>
+              </div>
+            </div>
+          </div> */}
+          <div className="row">
+            <div
+              className="col-lg-12"
+              data-aos="fade-down"
+              data-aos-duration={800}
+              style={{}}
+            >
+              <div className="case-study-header text-center margin-b60" style={{marginBottom:'30px'}}>
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+               <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+               Encipherhealth validates the M.E.A.T. criteria and detects
+                      Clinical Documentation Improvement (CDI) prospects in
+                      accordance with CMS guidelines. This entire procedure is
+                      accomplished in less than 5 minutes daily, simplifying a
+                      traditionally outsourced and time-intensive undertaking.
+                  {/* We believe that informed clients make
+                  better financial decisions. As <br /> part of our service,
+                  we'll provide educational resources and <br /> workshops to
+                  help you enhance your financial knowledge. */}
+                </p>
+              </div>
+            </div>
+          </div>
               <div className="row">
-                <div
+                {/* <div
                   className="col-lg-6 col-md-6"
                   data-aos="zoom-in"
                   data-aos-easing="linear"
@@ -77,23 +152,24 @@ export default function Client6() {
                    
                     </p>
                   </div>
-                </div>
+                </div> */}
 
                 <div
                   className="col-lg-6"
                   data-aos="fade-left"
                   data-aos-duration={1000}
+                  style={{display:'flex',justifyContent:'center',alignItems:'center',width:'100%'}}
                 >
                   <div className="blogsection-divided">
                     <div className="row align-items-center">
                       <div className="col-lg-12 col-md-12">
-                        <div className="blog-divided1 margin-b20">
+                        <div className="blog-divided1 margin-b20" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                         
                           <img
-                            src="/assets/images/meat/meatgif.gif"
+                            src={gifSrc}
                             alt=""
-                            className=" w-100 h-100"
-                            style={{padding:"36px"}}
+                            className="  h-100"
+                            style={{width:'96%'}}
                           />
                         
                         </div>

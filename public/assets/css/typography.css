@@ -1324,25 +1324,25 @@ background-color: #ffffff;
     background: transparent !important; 
 }
 .breadcrub-page-one{
-    margin-left: 67px;
+    /* margin-left: 67px; */
 }
 .top-head{
         
-    text-align: start;
+    text-align: center;
     margin-bottom: 20px;
-    width: 87%;
+    width: 100%;
     line-height: 3rem;
     font-weight: 600;
     font-size: 2.5rem;
-    margin-top: 107px;
+    /* margin-top: 70px; */
 
 }
 .second-head{
     
-        text-align: start;
-        margin-bottom: 20px;
+        text-align: center;
+        /* margin-bottom: 20px; */
         font-size: 18px;
-        width:75%;
+        width:100%;
        color: gray;
     
 }
@@ -1351,7 +1351,7 @@ background-color: #ffffff;
 }
 .main-content-area2{
 
-    margin-left: 60px
+    /* margin-left: 60px */
 }
 /* .immigrationarea2 {
     margin-bottom: 16px;
@@ -1374,7 +1374,7 @@ background-color: #ffffff;
      display: none !important;
  }
  .clinet-desktop{
-     margin-top: -60px !important;
+     /* margin-top: -60px !important; */
      display: block !important;
  }
 @media only screen and (max-width: 425px) {
@@ -1400,19 +1400,19 @@ background-color: #ffffff;
     }
     .top-head{
         
-        text-align: start;
+        text-align: center;
         margin-bottom: 20px;
         width: 100%;
         line-height: 2rem;
         font-weight: 500;
         font-size: 1.7rem;
-        margin-top: 60px;
+        /* margin-top: 60px; */
         
     }
     .second-head{
        
-            text-align: start;
-            margin-bottom: 25px;
+            text-align: center;
+            margin-bottom: 0px !important;
             font-size: 17px;
             width: 100%;
         
@@ -1448,7 +1448,7 @@ background-color: #ffffff;
         width: 330px !important;
     }
     .horizintal-view{
-        margin: 10px;
+        /* margin: 10px; */
     }
     .about-pages2-area{
         margin-left: 10px;
@@ -1468,6 +1468,8 @@ background-color: #ffffff;
 text-align: center;
 align-items: center;
 display: flex;
+justify-content: center;
+padding-left: 103px;
 }
 .testimonial-autor-area {
 background: transparent !important;

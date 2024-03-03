@@ -499,7 +499,7 @@ export default function BlogDetails() {
                                 placeholder="Message"
                                 className="font-ks"
                               />
-                            </div>
+                            </div> 
                           </div>
                           <div className="theme-btn4  d-inline-block margin-left service-center">
                 <Link

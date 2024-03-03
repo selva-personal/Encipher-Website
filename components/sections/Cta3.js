@@ -8,6 +8,8 @@ export default function Cta3() {
   const [inputValue, setInputValue] = useState({
     email: "",
   });
+  const [error,setError]=useState(false)
+  const [errormsg,setErrormsg]=useState("")
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
@@ -16,6 +18,7 @@ export default function Cta3() {
   const [btnTitle, setBtnTitle] = useState("Subscribe");
 
   const handleChange = async (e) => {
+    setError(false)
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
@@ -26,23 +29,39 @@ export default function Cta3() {
     
     event.preventDefault();
     if(inputValue.email!=""){
-      const form = event.currentTarget;
-      setBtnTitle("Loading...");
-      var result = await subscribePost(inputValue);
-      if (result?.status == 200) {
-        setInputValue({
-          email: "",
-        });
-        setBtnTitle("Subscribe");
-        setToasterOpen(true);
-        setToasterCondition("SUCCESS");
-        setToasterMessage("Subscribed Sucessfully");
-      } else {
-        setBtnTitle("Subscribe");
-        setToasterOpen(true);
-        setToasterCondition("FAILURE");
-        setToasterMessage("Subscribed Failed");
+      var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
+      if(regex.test(inputValue.email))
+      {
+        
+        setError(false)
+        const form = event.currentTarget;
+        setBtnTitle("Loading...");
+        var result = await subscribePost(inputValue);
+        if (result?.status == 200) {
+          setInputValue({
+            email: "",
+          });
+          setBtnTitle("Subscribe");
+          setToasterOpen(true);
+          setToasterCondition("SUCCESS");
+          setToasterMessage("Subscribed Sucessfully");
+        } else {
+          setBtnTitle("Subscribe");
+          setToasterOpen(true);
+          setToasterCondition("FAILURE");
+          setToasterMessage("Subscribed Failed");
+        }
       }
+      else{
+        setErrormsg("Place enter the valid email address")
+        setError(true)
+      }
+     
+    }else{
+      console.log(inputValue.email)
+      setErrormsg("Place enter the email address")
+      setError(true)
+      
     }
 
   };
@@ -182,6 +201,7 @@ export default function Cta3() {
                       onChange={handleChange}
                     />
                   </div>
+
                   <div
                     className="theme5-btn"
                     style={{ display: "flex", height: "58px" }}
@@ -194,7 +214,9 @@ export default function Cta3() {
                     </button>
                   </div>
                 </form>
+                {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
               </div>
+              
             </div>
           </div>
         </div>

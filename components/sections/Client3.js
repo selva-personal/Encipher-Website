@@ -68,9 +68,9 @@ export default function Client3() {
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
                 >
                    Discover Our Solutions{" "}
-                  <span>
+                  {/* <span>
                     <i className="fa-solid fa-arrow-right-long" />
-                  </span>
+                  </span> */}
                 </Link>
               </div>
             </div>

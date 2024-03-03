@@ -569,7 +569,7 @@ export default function Header2({
                       <li>
                       <Link
                           href="/solution"
-                          className={`font-ks font-16 weight-500 color-1 hov ${ pathname === "/product" || pathname === "/product2"  ? ' havlink' : ''}`}
+                          className={`font-ks font-16 weight-500 color-1 hov ${pathname === "/solution" || pathname === "/product" || pathname === "/product2"  ? ' havlink' : ''}`}
                         style={{}}
                         >
 

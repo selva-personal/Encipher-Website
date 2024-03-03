@@ -72,7 +72,7 @@ export default function Cta3() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 color-events-address weight-500">Booth#686, March 11 – 15, 2024 &nbsp; <span>|</span>&nbsp; Orlando</p>
+                    <p className="font-18 color-events-address weight-500">Booth#686, March 11 – 15, 2024 &nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                    </div>
                    </div>
                   </div>
@@ -89,7 +89,7 @@ export default function Cta3() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span>|</span>&nbsp; Nashville</p>
+                    <p className="font-18 color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                   </div>
                   </div>
                    </div>
@@ -109,7 +109,7 @@ export default function Cta3() {
                   coding challenges!
                 </p>
               </div>
-              <div className="cta2-from-area subscribeForm">
+              <div className="cta2-from-area form-align-cta">
                 <form onSubmit={formSubmit}>
                   <div className="input1-area">
                     <input

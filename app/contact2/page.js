@@ -93,7 +93,7 @@ export default function Home() {
                     <div className="row">
                       <div className="col-lg-6 events_1">
                         <div className="d-flex justify-content-center">
-                          <div className="events_dot_logo">
+                          <div className="events_dot_logo2">
                             <img
                               src="/assets/images/events/favorite.png"
                               alt=""
@@ -105,13 +105,12 @@ export default function Home() {
                             </p>
                             <p className="font-18 color-events-address weight-500">
                               Booth#686, March 11 – 15, 2024 &nbsp;{" "}
-                              <span>|</span>&nbsp; Orlando
-                            </p>
+                              <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                           </div>
                         </div>
                       </div>
                       <div className="col-lg-6">
-                        <div className="cta5-auhtor6-area">
+                        <div className="cta5-auhtor6-aream events_2">
                           <div className="d-flex justify-content-center">
                             <div className="events_dot_logo">
                               <img
@@ -124,9 +123,7 @@ export default function Home() {
                                 RISE National 2024
                               </p>
                               <p className="font-18 color-events-address weight-500">
-                                March 17 – 19, 2024 &nbsp; <span>|</span>&nbsp;
-                                Nashville
-                              </p>
+                                March 17 – 19, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                             </div>
                           </div>
                         </div>

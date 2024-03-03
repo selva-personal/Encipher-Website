@@ -1570,3 +1570,53 @@ width: 160px;
 .events_1{
     border-right:2px solid #b5aeae;
 }
+.form-align-cta{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 70px;
+}
+.form-align-cta form{
+    border-radius: 30px !important;
+    border: 1px solid #fff !important;
+    padding: 16px;
+    width: 65%;
+}
+.hypen-color-events{
+    color:purple;;
+}
+.events_dot_logo2{
+    width: 30px;
+    margin-right: 10px;
+    margin-top: 7px;
+}
+
+@media only screen and (max-width: 900px) {
+    .sub_container {
+        padding: 50px !important;
+    }
+    .form-align-cta {
+        top: 10px;
+    }
+    .form-align-cta form {
+        width: 100%;
+    }
+    .events_container{
+        padding: 50px !important;
+    }
+    .events_1{
+        border: none;
+    }
+    .events_2{
+        margin-top: 10px;
+    }
+    .events_container_2 {
+        padding: 10px;
+    }
+    .events_dot_logo2{
+        width: 40px;
+    }
+    
+    
+
+}

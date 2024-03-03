@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
+import Certificate from "@/components/sections/Certificate"
 import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
 import Link from "next/link";
@@ -728,7 +729,7 @@ export default function Home() {
              
             </div>
           </div>
-
+          <Certificate/>
           <div className="case-study-scetion-area " style={{backgroundImage:'none'}}>
         {/* <img
           src="/assets/images/icons2/halfcircle.png"

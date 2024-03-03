@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
+import Certificate from "@/components/sections/Certificate"
 import Link from "next/link";
 import { sendMessagePost } from "../../app/ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
@@ -779,6 +780,7 @@ export default function Home() {
               </div>
             </div>
           </div>
+          <Certificate/>
 
 
 

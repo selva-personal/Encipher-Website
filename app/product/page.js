@@ -520,7 +520,7 @@ export default function Home() {
                                 <div className="work-textarea " style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
                                     
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'14px'}}> Minimize the time span of HCC code inspection in the
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'14px',marginBottom:'0px'}}> Minimize the time span of HCC code inspection in the
                             patient’s chartx</p>
                                 </div>
                             </div>
@@ -538,7 +538,7 @@ export default function Home() {
                                 <div className="work-textarea" style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 24.png" alt="" className="plygon1 ts" />
                                  
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px'}}> Tackle coding complexities with precision, leveraging OCR, AI, ML and NLP</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}> Tackle coding complexities with precision, leveraging OCR, AI, ML and NLP</p>
                                 </div>
                             </div>
                         </div>
@@ -555,7 +555,7 @@ export default function Home() {
                                 <div className="work-textarea" style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 21.png" alt="" className="plygon1 ts" />
                                    
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px'}}>  Provides an automated platform for the coders to validate the patient’s charts</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}>  Provides an automated platform for the coders to validate the patient’s charts</p>
                                 </div>
                             </div>
                         </div>
@@ -572,7 +572,7 @@ export default function Home() {
                                 <div className="work-textarea"  style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 22.png" alt="" className="plygon1 ts" />
                                 
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px'}}>Provides a searchable database of all past inspections</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}>Provides a searchable database of all past inspections</p>
                                 </div>
                             </div>
                         </div>

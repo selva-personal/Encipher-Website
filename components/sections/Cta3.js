@@ -80,7 +80,7 @@ export default function Cta3() {
                     Find us at the next conference
                     </h1>
                    <div className="d-flex">
-                    <div className="events_dot_logo">
+                    <div className="events_dot_logo2">
                     <img src="/assets/images/events/favorite.png" alt="" />
 
                     </div>

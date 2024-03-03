@@ -31,7 +31,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             <div className="mobile-header-elements">
               <div className="mobile-logo">
                 <Link href="/">
-                  <div style={{ width: "45%" }}>
+                  <div style={{ width: "129px" }}>
                     <img
                       src="/assets/images/icons1/Untitleddesign5.png"
                       alt=""
@@ -55,7 +55,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
         <div className="logoicons-area">
           <div className="logos">
             <Link href="/index2">
-              <div style={{ width: "45%" }}>
+              <div style={{ width: "129px" }}>
                 <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
               </div>
             </Link>
@@ -623,6 +623,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div>
                     <div className="contact-info-text">
                       <div className="font-ks font-16 lineh-26 weight-500 color-21">
+
                         1007 N Orange St. 4th Floor
                         <br /> Ste. 1382 Wilmington, New Castle, DE- 19801
                       </div>
@@ -639,8 +640,11 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div>
                     <div className="contact-info-text">
                       <div className="font-ks font-16 lineh-26 weight-500 color-21">
-                        Flat No: 4, Vallalar Street Pallikaranai, Chennai,{" "}
-                        <br /> Tamil Nadu- 600100
+          
+
+                              No 11, Tech Tower, Ground Floor,
+                              OMR, Thoraipakkam, Chennai {" "}
+                        <br />  TN- 600097
                       </div>
                     </div>
                   </div>

@@ -21,10 +21,10 @@ export default function Home() {
                         </div>
                     </div>
                     <div className="row">
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}  style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800}  style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
+                                    <img src="/assets/images/icons/services1.png" alt="" className="ts" />
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">Risk Adjustment Coding</Link> */}
                                 <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">Tax consultants can help
@@ -33,10 +33,10 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}} >
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}} >
                             <div className="service-8-boxarea text-center margin-b30" >
                                 <div className="service-8-icons ts">
-                                    <img src="/assets/images/icons/approach1.svg" alt="" className="ts" />
+                                    <img src="/assets/images/icons/plan12.svg" alt="" className="ts"  style={{width:'53%'}}/>
                                 </div>
                                 {/* <Link href="/servicemiddle" className="font-lora font-24 lineh-24 weight-600 color39 d-inline-block margin-b ts">RADV Audits</Link> */}
                                 <p className="font-ks font-16 weight-500 colorhp12 lineh-26 margin-b24 ts">RADV Audits (For Payers to maintain compliance subjected to CMS submission) both Medicare and commercial payers
@@ -44,7 +44,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/corporate-tax.svg" alt="" className="ts" />
@@ -55,7 +55,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
@@ -65,7 +65,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
@@ -75,7 +75,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
@@ -85,7 +85,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/taxconsulting1.png" alt="" className="ts" />
@@ -95,7 +95,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting3.png" alt="" className="ts" />
@@ -105,7 +105,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting4.png" alt="" className="ts" />
@@ -115,7 +115,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
@@ -125,7 +125,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting5.png" alt="" className="ts" />
@@ -135,7 +135,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting2.png" alt="" className="ts" />
@@ -145,7 +145,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
@@ -155,7 +155,7 @@ export default function Home() {
                                 {/* <Link href="/servicemiddle" className="font-16 font-ks weight-700 color-h8 lineh-16 home8learn ts">Learn More <span><i className="fa-solid fa-arrow-right" /></span></Link> */}
                             </div>
                         </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'65px'}}>
+                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-easing="linear" data-aos-duration={800} style={{marginBottom:'30px'}}>
                             <div className="service-8-boxarea text-center margin-b30">
                                 <div className="service-8-icons ts">
                                     <img src="/assets/images/icons/tax-consulting6.png" alt="" className="ts" />
@@ -169,6 +169,90 @@ export default function Home() {
                     </div>
                 </div>
             </div>
+
+
+            <div className="blogontact-section-area" style={{padding:'78px 414px 91px 414px'}}>
+                        <h1 className="font-24 weight-600 color-29 font-lora margin-b">
+                          Leave a Reply
+                        </h1>
+                        <p className="font-ks font-16 lineh-26 weight-500 color-30">
+                          Provide clear contact information, including phone
+                          number, email, and address.
+                        </p>
+                        <div className="row">
+                          <div className="col-lg-6">
+                            <div className="bloginput">
+                              <input type="text" placeholder="First Name" />
+                            </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="bloginput">
+                              <input
+                                type="text"
+                                placeholder="Last Name"
+                                className="font-ks"
+                              />
+                            </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="bloginput">
+                              <input
+                                type="email"
+                                placeholder="Email"
+                                className="font-ks"
+                              />
+                            </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="bloginput">
+                              <input
+                                type="number"
+                                placeholder="Phone"
+                                className="font-ks"
+                              />
+                            </div>
+                          </div>
+                          <div className="col-lg-12">
+                            <div className="bloginput">
+                              {/* <input
+                                type="text"
+                                placeholder="Subject"
+                                className="font-ks"
+                              /> */}
+                              <select
+            // value={""}
+            // placeholder="Subject"
+            className="font-ks"
+          >
+            <option value="" disabled selected hidden>Select feature</option>
+            <option value="option1_value">Option 1</option>
+            {/* Add more options as needed */}
+          </select>
+                            </div>
+                          </div>
+                          <div className="col-lg-12">
+                            <div className="bloginput">
+                              <textarea
+                                cols={30}
+                                rows={10}
+                                placeholder="Message"
+                                className="font-ks"
+                              />
+                            </div>
+                          </div>
+                          <div className="theme-btn4  d-inline-block margin-left service-center">
+                <Link
+                  href=""
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                >
+                   Submit{" "}
+                  {/* <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span> */}
+                </Link>
+              </div>
+                        </div>
+                      </div>
             
           {/*===== BLOGLEFT  END=======*/}
           {/*===== BLOGLEFT BLOG STARTS=======*/}

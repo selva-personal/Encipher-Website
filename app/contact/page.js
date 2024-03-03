@@ -160,9 +160,9 @@ export default function Home() {
 
                                   >
                                     {btnTitle}
-                                    <span className="ml-10">
+                                    {/* <span className="ml-10">
                                       <i className="fa-solid fa-arrow-right-long" />
-                                    </span>
+                                    </span> */}
                                   </button>
                                 </div>
                               </div>
@@ -192,10 +192,11 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                Flat No: 4, Vallalar Street, 
-                                Pallikaranai, Chennai,
+                              No 11, Tech Tower, Ground Floor,
+                              OMR, Thoraipakkam, 
                                 <br />
-                                Tamil Nadu- 600100
+                                Chennai
+                               TN- 600097
                               </p>
                             </div>
                           </div>

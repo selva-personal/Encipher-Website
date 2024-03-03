@@ -112,17 +112,17 @@ export default function Testimonial2() {
     return (
         <>
 
-            <div className="testimonial2-scetion-area section-padding5">
-                <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-5 aniamtion-key-1" />
+            <div className="testimonial2-scetion-area ">
+                {/* <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-5 aniamtion-key-1" /> */}
                 <div className="container">
-                    <div className="row">
+                    {/* <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
                             <div className="testimonial2-header text-center margin-b60">
                                 <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">Our
                                     Clients</span>
                             </div>
                         </div>
-                    </div>
+                    </div> */}
                     <div className="row clinet-desktop">
                      {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
@@ -130,28 +130,33 @@ export default function Testimonial2() {
                      <div className="col-lg-12" data-aos="fade-down" data-aos-duration={1200}>
                             <Swiper {...swiperOptions} className="testomonial2-carousel-area owl-carousel mySwiper row">
                           
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/3470healthcare.png" alt="" />
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                    <div className="qutio1  clinet_logo" style={{
+                                        width:'94px'}}>
+                                        <img src="/assets/images/clients/3470healthcare.png" alt="" style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
-                                    <div className="qutio1 margin-b clinet_logo">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                    <div className="qutio1 margin-b clinet_logo" style={{
+                                        width:'70px'}}>
                                         <img src="/assets/images/clients/alpine_pro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/clientlogo.png" alt="" />
+                                {/* <SwiperSlide className="testimonial-autor-area col-sm-12">
+                                    <div className="qutio1 margin-b clinet_logo" style={{
+                                        width:'158px'}}>
+                                        <img src="/assets/images/clients/clientlogo.png" alt=""  style={{width:'100%'}}/>
+                                    </div>                                 
+                                </SwiperSlide> */}
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                    <div className="qutio1 margin-b clinet_logo" style={{
+                                        width:'122px'}}>
+                                        <img src="/assets/images/clients/healthmedpro.png" alt=""  style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/Health_med.png" alt="" />
-                                    </div>                                 
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
-                                    <div className="qutio1 margin-b clinet_logo">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                    <div className="qutio1 margin-b clinet_logo" style={{
+                                        width:'70px'}}>
                                         <img src="/assets/images/clients/tbd.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>                             
@@ -170,27 +175,27 @@ export default function Testimonial2() {
                      <div className="col-lg-12" data-aos="fade-down" data-aos-duration={1200}>
                             <Swiper {...swiperOptionsMobile} className="testomonial2-carousel-area owl-carousel mySwiper row">
                           
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/3470healthcare.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/alpine_pro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/clientlogo.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/Health_med.png" alt="" />
+                                        <img src="/assets/images/clients/healthmedpro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12">
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/tbd.png" alt="" />
                                     </div>                                 
@@ -204,7 +209,7 @@ export default function Testimonial2() {
                       
                     </div>
                 </div>
-                <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" />
+                {/* <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" /> */}
             </div>
         </>
     )

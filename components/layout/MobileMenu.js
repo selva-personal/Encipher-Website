@@ -33,7 +33,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 <Link href="/">
                   <div style={{ width: "129px" }}>
                     <img
-                      src="/assets/images/icons1/Untitleddesign5.png"
+                      src="/assets/images/icons1/Untitled design 6.png"
                       alt=""
                     />
                   </div>
@@ -56,7 +56,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
           <div className="logos">
             <Link href="/index2">
               <div style={{ width: "129px" }}>
-                <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
+                <img src="/assets/images/icons1/Untitled design 6.png" alt="" />
               </div>
             </Link>
           </div>
@@ -642,8 +642,8 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                       <div className="font-ks font-16 lineh-26 weight-500 color-21">
           
 
-                              No 11, Tech Tower, Ground Floor,
-                              OMR, Thoraipakkam, Chennai {" "}
+                      No 11, Ground Floor, Tek Tower,
+                              OMR, Thoraipakkam, Chennai {" "},
                         <br />  TN- 600097
                       </div>
                     </div>

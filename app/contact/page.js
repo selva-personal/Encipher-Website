@@ -192,7 +192,7 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                              No 11, Tech Tower, Ground Floor,
+                              No 11, Ground Floor, Tek Tower,
                               OMR, Thoraipakkam, 
                                 <br />
                                 Chennai

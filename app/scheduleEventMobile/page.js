@@ -89,7 +89,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
               <div className={styles.logoheader}> 
                <div style={{width:"55%"}}>
                       <img
-                        src="/assets/images/icons1/Untitleddesign5.png"
+                        src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
                       />
               </div>
@@ -123,7 +123,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             </div>:null}
                <div style={{width:"59%",marginRight:"39px"}}>
                       <img
-                        src="/assets/images/icons1/Untitleddesign5.png"
+                        src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
                       />
               </div>
@@ -169,7 +169,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             </div>:null}
                <div style={{width:"55%",marginRight:"35px"}}>
                       <img
-                        src="/assets/images/icons1/Untitleddesign5.png"
+                        src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
                       />
               </div>

@@ -6,17 +6,17 @@ export default function Footer2() {
       <div className="footer2-section-area">
         <div className="col-11 m-auto">
           <div className="row">
-            <div className="col-lg-12">
-              <div className="footer-all-padding section-padding5">
+            <div className="col-lg-12" style={{marginTop:'27px'}}>
+              <div className="footer-all-padding section-padding5 container">
                 <div className="row" >
-                  <div className="col-lg-3 col-md-6" style={{}}>
+                  <div className=" col-md-6" style={{width:'48p%'}}>
                     <div className="footer-logo2">
                       <div style={{ width: "141px" }}>
                         <img
                           // width={140}
                           // height={55}
 
-                          src="/assets/images/icons1/Untitleddesign5.png"
+                          src="/assets/images/icons1/Untitled design 6.png "
                           alt=""
                         />
                       </div>
@@ -29,7 +29,7 @@ export default function Footer2() {
                         contact details. */}
                       </p>
                       <div className="social2-links">
-                        <ul>
+                        <ul style={{width:'143px' , display:'flex',justifyContent:'space-between'}}>
                           <li>
                             {/* <Link href="#">
                               <i className="fa-brands fa-facebook-f" />
@@ -69,7 +69,7 @@ export default function Footer2() {
                     </div>
                   </div>
                 
-                  <div className="col-lg-2 col-md-6 userfull" style={{width:'50%',display:'flex',justifyContent:'center' }}>
+                  <div className=" col-md-6 userfull" style={{width:'29%', }}>
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Useful Links
@@ -177,7 +177,7 @@ export default function Footer2() {
                                 className="font-16 lineh-24 color-21 weight-400 font-outfit"
                                 style={{ marginLeft: "18px", marginTop:"-7px" }}
                               >
-                                No 11, Tech Tower, Ground Floor,<br></br> OMR, Thoraipakkam, <br/>Chennai
+                               No 11, Ground Floor, Tek Tower, <br></br> OMR, Thoraipakkam, <br/>Chennai, 
                                TN- 600097
                               </div>
                             </div>

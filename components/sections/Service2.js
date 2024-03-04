@@ -12,7 +12,7 @@ export default function Service2() {
           className="elementoe5"
         />
         <div className="container">
-          <div className="row">
+          <div className="row" style={{display:'flex',justifyContent:'center'}}>
             <div
               className="col-lg-12"
               data-aos="fade-down"

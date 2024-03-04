@@ -9,51 +9,111 @@ import { sendMessagePost } from "../../app/ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";
 export default function Home() {
+  // const [inputValue, setInputValue] = useState({
+  //   first_name: "",
+  //   last_name: "",
+  //   email: "",
+  //   phone_number: "",
+  //   message: "",
+  // });
+  // const [toasterOpen, setToasterOpen] = useState(false);
+  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  // const [toasterMessage, setToasterMessage] = useState(
+  //   "Send message Sucessfully"
+  // );
+  // const [btnTitle, setBtnTitle] = useState("Submit");
+
+  // const handleChange = async (e) => {
+  //   const key = e.target.name;
+  //   const value = e.target.value;
+  //   setInputValue({ ...inputValue, [key]: value });
+  // };
+
+  // const formSubmit = async () => {
+  //   if (inputValue.email != "") {
+  //     setBtnTitle("Loading...");
+  //     var result = await sendMessagePost(inputValue);
+  //     if (result?.status == 200) {
+  //       setInputValue({
+  //         first_name: "",
+  //         last_name: "",
+  //         email: "",
+  //         phone_number: "",
+  //         message: "",
+  //       });
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("SUCCESS");
+  //       setToasterMessage("Send Message Sucessfully");
+  //     } else {
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("FAILURE");
+  //       setToasterMessage("Send Message Failed");
+  //     }
+  //   }
+  // };
   const [inputValue, setInputValue] = useState({
-    first_name: "",
-    last_name: "",
     email: "",
-    phone_number: "",
-    message: "",
   });
+  const [error,setError]=useState(false)
+  const [errormsg,setErrormsg]=useState("")
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
-    "Send message Sucessfully"
+    "Subscribed Sucessfully"
   );
-  const [btnTitle, setBtnTitle] = useState("Submit");
+  const [btnTitle, setBtnTitle] = useState("Subscribe");
 
   const handleChange = async (e) => {
+    setError(false)
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
   };
 
-  const formSubmit = async () => {
-    if (inputValue.email != "") {
-      setBtnTitle("Loading...");
-      var result = await sendMessagePost(inputValue);
-      if (result?.status == 200) {
-        setInputValue({
-          first_name: "",
-          last_name: "",
-          email: "",
-          phone_number: "",
-          message: "",
-        });
-        setBtnTitle("Submit");
-        setToasterOpen(true);
-        setToasterCondition("SUCCESS");
-        setToasterMessage("Send Message Sucessfully");
-      } else {
-        setBtnTitle("Submit");
-        setToasterOpen(true);
-        setToasterCondition("FAILURE");
-        setToasterMessage("Send Message Failed");
+  const formSubmit = async (event) => {
+    
+    console.log(inputValue)
+    event.preventDefault();
+    if(inputValue.email!=""){
+     
+      var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
+      if(regex.test(inputValue.email))
+      {
+        
+        setError(false)
+        const form = event.currentTarget;
+        setBtnTitle("Loading...");
+        var result = await subscribePost(inputValue);
+        if (result?.status == 200) {
+          setInputValue({
+            email: "",
+          });
+          setBtnTitle("Subscribe");
+          setToasterOpen(true);
+          setToasterCondition("SUCCESS");
+          setToasterMessage("Subscribed Sucessfully");
+        } else {
+          setBtnTitle("Subscribe");
+          setToasterOpen(true);
+          setToasterCondition("FAILURE");
+          setToasterMessage("Subscribed Failed");
+        }
       }
+      else{
+        setErrormsg("Place enter the valid email address")
+        setError(true)
+      }
+     
+    }else{
+      console.log(inputValue.email)
+      setErrormsg("Place enter the email address")
+      setError(true)
+      
     }
-  };
 
+  };
   useEffect(() => {}, []);
 
   const [isActive, setIsActive] = useState({
@@ -73,6 +133,8 @@ export default function Home() {
       });
     }
   };
+ 
+
 
   return (
     <>
@@ -466,7 +528,7 @@ export default function Home() {
             />
           </div> */}
 
-<div className="works11-section-area section-padding8" style={{paddingTop:'70px 0 70px'}}>
+<div className="works11-section-area " style={{padding:'70px 0 70px'}}>
                 <div className="container">
                     <div className="row">
                     <div
@@ -475,7 +537,7 @@ export default function Home() {
               data-aos-duration={800}
               style={{}}
             >
-              <div className="case-study-header text-center margin-b60">
+              <div className="case-study-header text-center margin-b60" style={{marginBottom:'23px'}}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
@@ -493,7 +555,7 @@ export default function Home() {
               data-aos-duration={800}
               style={{}}
             >
-              <div className="case-study-header text-center margin-b60" style={{marginBottom:'61px'}}>
+              <div className="case-study-header text-center " style={{marginBottom:'61px'}}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
@@ -605,7 +667,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Explore the Cogent AI Attributes
+                How does Cogent AI functions
                 </h1>
               </div>
             </div>
@@ -649,7 +711,7 @@ export default function Home() {
                       </p>
                     </div> */}
                      <img
-                            src="/assets/images/meat/cogent1.gif"
+                            src="/assets/images/meat/cogent11.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -672,7 +734,7 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                            src="/assets/images/meat/cogent2.gif"
+                            src="/assets/images/meat/cogent22.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -694,7 +756,7 @@ export default function Home() {
                       </p>
                     </div> */}
                      <img
-                            src="/assets/images/meat/cogent3.gif"
+                            src="/assets/images/meat/cogent33.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -718,7 +780,7 @@ export default function Home() {
                       </p>
                     </div> */}
                      <img
-                            src="/assets/images/meat/cogent4.gif"
+                            src="/assets/images/meat/cogent44.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -742,7 +804,7 @@ export default function Home() {
               className="col-lg-12"
               data-aos="fade-down"
               data-aos-duration={800}
-              style={{marginTop:"30px"}}
+              style={{marginTop:"70px"}}
             >
               <div className="case-study-header text-center margin-b60">
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
@@ -754,7 +816,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="row">
+          <div className="row" style={{marginBottom:'60px'}}>
             <div className="col-lg-4">
               <div className="single-portfolio singlecase">
                 <div className="portfolio-images singleportfolio">
@@ -1268,9 +1330,9 @@ export default function Home() {
 
           <div>
         <div>
-          <div className="contcatinner2-scetio-area section-padding5">
+          {/* <div className="contcatinner2-scetio-area section-padding5">
            
-          </div>
+          </div> */}
           {/*===== CONTACT  END=======*/}
           {/*===== FAQ STARTS=======*/}
           {/* <div className="faq-section-area section-padding5">
@@ -1438,7 +1500,7 @@ export default function Home() {
 
           <div
             className="contact2-section-area section-padding5"
-           
+          
           >
             <img
               src="/assets/images/icons2/halfcircle.png"
@@ -1557,10 +1619,10 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                              No 11, Tech Tower, Ground Floor,
+                              No 11, Ground Floor, Tek Tower,
                               OMR, Thoraipakkam, 
                                 <br />
-                                Chennai
+                                Chennai,
                                TN- 600097
                               </p>
                             </div>
@@ -1718,7 +1780,105 @@ export default function Home() {
               className="elementors73"
             />
           </div> */}
-          <Cta3 />
+          {/* <Cta3 background="none" /> */}
+          <div className="events_main_container  case-study-scetion-area " style={{ display:'flex' ,justifyContent:'center',backgroundImage:'none'}}>
+        {/* <div className="container"> */}
+          <div className="row container" style={{padding:'10px 0px', display:'flex' ,justifyContent:'center'}}>
+          <div className="col-lg-6 events_container"
+                 data-aos="fade-right"
+                 data-aos-duration={1000}
+                >
+                  <div className="cta5-auhtor6-area">
+                    <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title">
+                    Find us at the next conference
+                    </h1>
+                   <div className="d-flex">
+                    <div className="events_dot_logo">
+                    <img src="/assets/images/events/favorite.png" alt="" />
+
+                    </div>
+                   <div>
+                   <p className="font-outfit font-22 lineh-38 weight-500 events-heading">
+                    HIMSS24
+                    </p>
+                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    Non-exhibiting visit
+                    </p> */}
+                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11 – 15, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                   </div>
+                   </div>
+                  </div>
+                  <div className="cta5-auhtor6-area events-2">
+                  <div className="d-flex">
+                    <div className="events_dot_logo">
+                    <img src="/assets/images/events/favorite.png" alt="" />
+
+                    </div>
+                   <div>
+                    <p className="font-outfit font-22 lineh-38 weight-500 color-21 events-heading">
+                    RISE National 2024 
+                    </p>
+                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    Non-exhibiting visit
+                    </p> */}
+                    <p className="font-18 font-outfit color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                  </div>
+                  </div>
+                   </div>
+                </div>
+            <div
+              className="col-lg-6 sub_container"
+              data-aos="fade-right"
+              data-aos-duration={1000}
+              style={{display:'flex',flexDirection:'column',alignItems:'center'}}
+            >
+              <div className="cta2-textarea">
+                <h1 className="font-outfit font-26  color weight-600 margin-b" style={{textAlign:'center',lineHeight:'36px'}}>
+                  Don't Miss Out on Important News and Insights
+                </h1>
+                <p className="font-outfit font-16 lineh-26 weight-400 color"  style={{textAlign:'center'}}>
+                  Unlock the future of healthcare coding with our AI-driven Risk
+                  Adjustment Solutions. Let us simplify your ICD-10 and HCC
+                  coding challenges!
+                </p>
+              </div>
+              <div className="cta2-from-area form-align-cta" style={{display:'flex',flexDirection:'column'}}>
+                <form onSubmit={formSubmit}>
+                  <div className="input1-area">
+                    <input
+                      type="email"
+                      placeholder="Email Address"
+                      value={inputValue.email}
+                      id="email"
+                      name="email"
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div
+                    className="theme5-btn"
+                    style={{ display: "flex", height: "49px" }}
+                  >
+                    <button className="font-16 weight-700 lineh-16 color font-outfit">
+                      {btnTitle}
+                      <span className="ml-10">
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </button>
+                  </div>
+                </form>
+                {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
+              </div>
+              
+            </div>
+           
+          </div>
+        {/* </div> */}
+        <img
+          src="/assets/images/elementor/elementor13.png"
+          alt=""
+          className="elementor-13"
+        />
+      </div>
         </div>
       </Layout>
       <Toaster

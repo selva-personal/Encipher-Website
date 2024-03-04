@@ -20,7 +20,7 @@ import Welcome2 from "@/components/sections/Welcome2"
 import Client6 from "@/components/sections/Client6"
 import Client3 from "@/components/sections/Client3"
 export default function Home() {
-
+const background="url(/_next/static/media/background3.af0d7641.png)"
     return (
         <>
             <Layout headerStyle={2} footerStyle={2} color="black">
@@ -40,7 +40,7 @@ export default function Home() {
                 
                 {/* <Blog2 /> */}
                 {/* <Contact2 /> */}
-                <Cta3 />
+                <Cta3 background="url(/_next/static/media/background3.af0d7641.png)"/>
                 {/* <Events /> */}
             </Layout>
         </>

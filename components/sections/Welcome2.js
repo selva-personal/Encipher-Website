@@ -36,9 +36,9 @@ export default function Welcome2() {
                     className="theme-btn5 font-outfit font-16  weight-700 "
                   >
                     Get Start{" "}
-                    <span>
+                    {/* <span>
                       <i className="fa-solid fa-arrow-right-long" />
-                    </span>
+                    </span> */}
                   </Link>
                 </div>
               </div>

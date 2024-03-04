@@ -366,7 +366,7 @@ export default function Home() {
                 data-aos="fade-left"
                 data-aos-duration={1000}
               >
-                <div className="client4-img1">
+                <div className="client4-img1" style={{height:'100%'}}>
                   <img
                     src="/assets/images/sectionImage1/asian-microbiologists-wrapped-up-discussion 1.png"
                     alt=""

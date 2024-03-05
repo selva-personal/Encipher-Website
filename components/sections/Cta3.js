@@ -135,8 +135,10 @@ export default function Cta3() {
                 <form onSubmit={formSubmit}>
                   <div className="input1-area">
                     <input
+                    required
                       type="email"
                       placeholder="Email Address"
+                     
                       value={inputValue.email}
                       id="email"
                       name="email"
@@ -145,9 +147,9 @@ export default function Cta3() {
                   </div>
                   <div
                     className="theme5-btn"
-                    style={{ display: "flex", height: "49px" }}
+                    style={{ display: "flex", height: "46px" }}
                   >
-                    <button className="font-16 weight-700 lineh-16 color font-outfit">
+                    <button className="font-16 weight-700 lineh-16 color font-outfit" >
                       {btnTitle}
                       <span className="ml-10">
                         <i className="fa-solid fa-arrow-right-long" />
@@ -155,7 +157,7 @@ export default function Cta3() {
                     </button>
                   </div>
                 </form>
-                {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
+                {/* {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""} */}
               </div>
               
             </div>

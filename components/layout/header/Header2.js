@@ -639,7 +639,17 @@ export default function Header2({
                         </ul>
                       </li>
                     
-                     
+                      <li>
+                        <Link
+                          href="/services"
+                          className={`font-outfit font-18 weight-500 hov color-1 ${  pathname === "/services" ? ' havlink' : ''}`}
+                          style={{}}
+                          // style={{ color: scroll || color ? "black" : "white" }}
+                         
+                        >
+                          Services
+                        </Link>
+                      </li>
                       {/* <li> */}
                         {/* <Link
                           href="/product"
@@ -837,6 +847,7 @@ export default function Header2({
                           </li>
                         </ul>
                       </li>
+                      
                       {/* <li></li> */}
                       <li>
                         <Link

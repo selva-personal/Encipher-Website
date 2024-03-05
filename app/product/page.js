@@ -4,18 +4,19 @@ import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate"
 import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
+import {subscribePost}from "../ApiService/apiservice"
 import Link from "next/link";
 import { sendMessagePost } from "../../app/ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";
 export default function Home() {
-  // const [inputValue, setInputValue] = useState({
-  //   first_name: "",
-  //   last_name: "",
-  //   email: "",
-  //   phone_number: "",
-  //   message: "",
-  // });
+  const [inputValue, setInputValue] = useState({
+    first_name: "",
+    last_name: "",
+    email: "",
+    phone_number: "",
+    message: "",
+  });
   // const [toasterOpen, setToasterOpen] = useState(false);
   // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   // const [toasterMessage, setToasterMessage] = useState(
@@ -53,63 +54,142 @@ export default function Home() {
   //     }
   //   }
   // };
-  const [inputValue, setInputValue] = useState({
+  const [inputValuesub, setInputValuesub] = useState({
     email: "",
   });
-  const [error,setError]=useState(false)
+  const [errors, setErrors] = useState({
+    first_name: '',
+    last_name: '',
+    phone_number: '',
+    email: '',
+    message: '',
+  });
+  const [errorsub,setErrorsub]=useState(false)
   const [errormsg,setErrormsg]=useState("")
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
     "Subscribed Sucessfully"
   );
-  const [btnTitle, setBtnTitle] = useState("Subscribe");
+  const [btnTitle, setBtnTitle] = useState("submit");
+    const [btnsub,setBtnSub]=useState("Subscribe")
+  const handleChangesub = async (e) => {
+    setErrorsub(false)
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValuesub({ ...inputValuesub, [key]: value });
+  };
 
   const handleChange = async (e) => {
-    setError(false)
+
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
+    setErrors({
+      ...errors,
+      [key]: value ? '' : `*${key.replace('_', ' ')} is required`});
   };
 
-  const formSubmit = async (event) => {
+
+  const formSubmit = async () => {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+    // if (selectedItems === null || selectedItems.length === 0) {
+    //   formValid = false;
+    //   setSuberror(true);
+    // }
+    Object.keys(inputValue).forEach((key) => {
+      if (!inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+      }
     
-    console.log(inputValue)
+    });
+    // Object.keys(inputValue).forEach((key) => {
+    //   if (!inputValue[key]) {
+    //     formValid = false;
+    //     newErrors[key] = `*${key.replace('_', ' ')} is required`;
+    //   }
+    
+    // });
+
+
+
+    if (formValid) {
+      setBtnTitle("Loading...");
+      var result = await sendMessagePost(inputValue);
+      if (result?.status == 200) {
+        setInputValue({
+          first_name: "",
+          last_name: "",
+          email: "",
+          phone_number: "",
+          message: "",
+         
+        });
+        // setSelectedItems([]); 
+        
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Send Message Sucessfully");
+      } else {
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("FAILURE");
+        setToasterMessage("Send Message Failed");
+      }
+    }
+    setBtnTitle("Submit");
+    setErrors(newErrors)
+  };
+
+
+
+
+  const formSubmitsub = async (event) => {
+    
+    // console.log(inputValue)
     event.preventDefault();
-    if(inputValue.email!=""){
+    if(inputValuesub.email!=""){
      
       var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-      if(regex.test(inputValue.email))
+      if(regex.test(inputValuesub.email))
       {
         
-        setError(false)
-        const form = event.currentTarget;
-        setBtnTitle("Loading...");
-        var result = await subscribePost(inputValue);
+        setErrorsub(false)
+        // const form = event.currentTarget;
+        setBtnSub("Loading...");
+        var result = await subscribePost(inputValuesub);
         if (result?.status == 200) {
-          setInputValue({
+          setInputValuesub({
             email: "",
           });
-          setBtnTitle("Subscribe");
+          setBtnSub("Subscribe");
+          setBtnTitle("Submit");
           setToasterOpen(true);
           setToasterCondition("SUCCESS");
           setToasterMessage("Subscribed Sucessfully");
         } else {
-          setBtnTitle("Subscribe");
+          setBtnSub("Subscribe");
+          setBtnTitle("Submit");
           setToasterOpen(true);
           setToasterCondition("FAILURE");
           setToasterMessage("Subscribed Failed");
         }
       }
       else{
+        setBtnSub("Subscribe");
         setErrormsg("Place enter the valid email address")
-        setError(true)
+        setErrorsub(true)
       }
      
     }else{
-      console.log(inputValue.email)
+      // console.log(inputValue.email)
+      setBtnSub("Subscribe");
       setErrormsg("Place enter the email address")
-      setError(true)
+      setErrorsub(true)
       
     }
 
@@ -528,7 +608,7 @@ export default function Home() {
             />
           </div> */}
 
-<div className="works11-section-area " style={{padding:'70px 0 70px'}}>
+<div className="works11-section-area " style={{padding:'70px 0px'}}>
                 <div className="container">
                     <div className="row">
                     <div
@@ -584,7 +664,7 @@ export default function Home() {
                                     <img src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
                                     
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'14px',marginBottom:'0px'}}> Minimize the time span of HCC code inspection in the
-                            patient’s chartx</p>
+                            patient’s charts</p>
                                 </div>
                             </div>
                         </div>
@@ -653,7 +733,7 @@ export default function Home() {
         
          
 
-          <div className="counter3-area section-padding7  " style={{paddingTop:'70px 0 70px'}}>
+          <div className="counter3-area section-padding7  " style={{paddingTop:'70px 0px'}}>
             <div className="container">
             <div className="row">
             <div
@@ -662,13 +742,34 @@ export default function Home() {
               data-aos-duration={800}
               style={{}}
             >
-              <div className="case-study-header text-center " style={{marginBottom:'60px'}}>
+              <div className="case-study-header text-center " style={{marginBottom:'23px'}}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                 How does Cogent AI functions
                 </h1>
+              </div>
+            </div>
+          </div>
+          <div className="row">
+            <div
+              className="col-lg-12"
+              data-aos="fade-down"
+              data-aos-duration={800}
+              style={{}}
+            >
+              <div className="case-study-header text-center " style={{marginBottom:'61px'}}>
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                <p className="font-outfit  lineh-52 color-17" 
+                style={{
+                  fontSize:'20px'
+                }}>
+                <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> Pioneering healthcare services through the implementation of advanced data collection methodologies to accurately diagnose patients, customize care interventions, and adjust risk factors, thus ensuring the provision of personalized and effective treatment solutions.</p>
+
+                </p>
               </div>
             </div>
           </div>
@@ -1489,8 +1590,8 @@ export default function Home() {
         </div>
 
           <div
-            className="contact2-section-area section-padding5"
-          
+            className="contact2-section-area "
+          style={{paddingTop:'70px'}}
           >
             <img
               src="/assets/images/icons2/halfcircle.png"
@@ -1515,9 +1616,9 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="row">
+              <div className="row" >
                 <div className="col-lg-12">
-                  <div className="contact2-all-contact contact2inner">
+                  <div className="contact2-all-contact contact2inner" style={{marginBottom:'60px'}}>
                     <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
@@ -1533,21 +1634,25 @@ export default function Home() {
                             <div className="col-lg-6">
                           <div className="first-input">
                             <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
+                            <span style={{color:"red"}}  className="error">{errors.first_name}</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
                           </div>
+                          <span style={{color:"red"}}  className="error">{errors.last_name}</span>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.phone_number}</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
+                            <input type="email" placeholder="Email Address" id="email" name="email"  required value={inputValue.email}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.email}</span>
                           </div>
                         </div>
                       
@@ -1562,6 +1667,7 @@ export default function Home() {
                               placeholder="Message"
                               onChange={handleChange}
                             />
+                            <span style={{color:"red"}}  className="error">{errors.message}</span>
                           </div>
                         </div>
                               <div className="col-lg-12">
@@ -1833,30 +1939,31 @@ export default function Home() {
                 </p>
               </div>
               <div className="cta2-from-area form-align-cta" style={{display:'flex',flexDirection:'column'}}>
-                <form onSubmit={formSubmit}>
+                <form onSubmit={formSubmitsub}>
                   <div className="input1-area">
                     <input
                       type="email"
                       placeholder="Email Address"
-                      value={inputValue.email}
+                      required
+                      value={inputValuesub.email}
                       id="email"
                       name="email"
-                      onChange={handleChange}
+                      onChange={handleChangesub}
                     />
                   </div>
                   <div
-                    className="theme5-btn"
-                    style={{ display: "flex", height: "49px" }}
+                    className="theme5-btn btn-size"
+                    style={{ display: "flex", height: "47px" }}
                   >
                     <button className="font-16 weight-700 lineh-16 color font-outfit">
-                      {btnTitle}
+                      {btnsub}
                       <span className="ml-10">
                         <i className="fa-solid fa-arrow-right-long" />
                       </span>
                     </button>
                   </div>
                 </form>
-                {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
+                {errorsub===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
               </div>
               
             </div>

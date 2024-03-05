@@ -47,6 +47,7 @@ FOOTER AREA CSS
 ===========================
 
 /*----===========PRELOADER AREA CSS----============*/
+
 #pre-load {
   background:white;
   bottom: 0;
@@ -201,6 +202,14 @@ FOOTER AREA CSS
   transform: translateY(15px);
   -webkit-transition: all 200ms linear;
   transition: all 200ms linear;
+}
+:where(.css-dev-only-do-not-override-1drr2mu).ant-select-multiple .ant-select-selection-overflow {
+  position: relative;
+  display: flex;
+  flex: auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+  padding: 16px;
 }
 
 .progress-wrap.active-progress {
@@ -455,7 +464,8 @@ ul.theme-mega-menu li.mega-menu {
 
 
 .main-menu-ex li a.hov:hover{
-  color:#1A237E !important;
+  /* color:#1A237E !important; */
+  color: #860dcc !important ;
     transform: scale(1.1); 
     transition: all 0.4s ease-in-out;
 }
@@ -10271,6 +10281,7 @@ img.w-100.innerimg {
   background: var(--gray-color, #EFF7FF);
   margin-top: 60px;
   padding: 24px;
+  margin-bottom: 86px;;
 }
 
 .bloginput input {
@@ -12896,7 +12907,7 @@ a.hovertext:hover {
      z-index: 2;
      overflow: hidden;
      border: 1px solid #860dcc;
-     width: 188px;
+     width: 172px;
 }
 .theme5-btn button::after{
   position: absolute;
@@ -12940,7 +12951,7 @@ a.hovertext:hover {
   border: none;
   outline: none;
   color: #fff;
-  font-size: 18px;
+  font-size: 15px;
   font-family: 'Outfit', sans-serif;
   width: 60%;
 }

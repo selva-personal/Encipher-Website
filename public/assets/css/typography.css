@@ -1388,7 +1388,7 @@ background-color: #ffffff;
     }
     .clinet-mobile{
         display: block !important;
-        margin-top: -70px !important; 
+        /* margin-top: -70px !important;  */
     }
     .testimonial-autor-area {
         text-align: center;

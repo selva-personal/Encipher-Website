@@ -405,6 +405,7 @@ export default function Home() {
                     <input
                       type="email"
                       placeholder="Email Address"
+                      required
                       value={inputValue.email}
                       id="email"
                       name="email"
@@ -413,7 +414,7 @@ export default function Home() {
                   </div>
                   <div
                     className="theme5-btn"
-                    style={{ display: "flex", height: "49px" }}
+                    style={{ display: "flex", height: "46px" }}
                   >
                     <button className="font-16 weight-700 lineh-16 color font-outfit">
                       {btnTitle}

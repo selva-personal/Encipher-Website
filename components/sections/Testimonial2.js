@@ -138,7 +138,7 @@ export default function Testimonial2() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo" style={{
-                                        width:'70px'}}>
+                                        width:'82px'}}>
                                         <img src="/assets/images/clients/alpine_pro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
@@ -150,7 +150,7 @@ export default function Testimonial2() {
                                 </SwiperSlide> */}
                                 <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
                                     <div className="qutio1 margin-b clinet_logo" style={{
-                                        width:'122px'}}>
+                                        width:'122px',marginTop:'14px'}}>
                                         <img src="/assets/images/clients/healthmedpro.png" alt=""  style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide>

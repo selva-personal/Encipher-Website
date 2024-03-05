@@ -22,7 +22,7 @@ export default function Casestudy1() {
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17" style={{marginTop:"76px"}}>
+                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17" style={{marginTop:"70px"}}>
                   View Our Blogs 
                 </h1>
               </div>
@@ -142,9 +142,9 @@ export default function Casestudy1() {
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
                 >
                   View More{" "}
-                  <span>
+                  {/* <span>
                     <i className="fa-solid fa-arrow-right-long" />
-                  </span>
+                  </span> */}
                 </Link>
               </div>
             </div>

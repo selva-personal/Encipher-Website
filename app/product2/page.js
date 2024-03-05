@@ -6,16 +6,99 @@ import Service13 from "@/components/sections/Service13";
 import Certificate from "@/components/sections/Certificate"
 import Link from "next/link";
 import { sendMessagePost } from "../../app/ApiService/apiservice";
+import {subscribePost}from "../ApiService/apiservice"
 import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";
 export default function Home() {
+ 
   // const [inputValue, setInputValue] = useState({
-  //   first_name: "",
-  //   last_name: "",
   //   email: "",
-  //   phone_number: "",
-  //   message: "",
   // });
+  // const [error,setError]=useState(false)
+  // const [errormsg,setErrormsg]=useState("")
+  // const [toasterOpen, setToasterOpen] = useState(false);
+  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  // const [toasterMessage, setToasterMessage] = useState(
+  //   "Subscribed Sucessfully"
+  // );
+  // const [btnTitle, setBtnTitle] = useState("Subscribe");
+
+  // const handleChange = async (e) => {
+  //   setError(false)
+  //   const key = e.target.name;
+  //   const value = e.target.value;
+  //   setInputValue({ ...inputValue, [key]: value });
+  // };
+
+  // const formSubmit = async (event) => {
+    
+  //   console.log(inputValue)
+  //   event.preventDefault();
+  //   if(inputValue.email!=""){
+     
+  //     var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
+  //     if(regex.test(inputValue.email))
+  //     {
+        
+  //       setError(false)
+  //       const form = event.currentTarget;
+  //       setBtnTitle("Loading...");
+  //       var result = await subscribePost(inputValue);
+  //       if (result?.status == 200) {
+  //         setInputValue({
+  //           email: "",
+  //         });
+  //         setBtnTitle("Subscribe");
+  //         setToasterOpen(true);
+  //         setToasterCondition("SUCCESS");
+  //         setToasterMessage("Subscribed Sucessfully");
+  //       } else {
+  //         setBtnTitle("Subscribe");
+  //         setToasterOpen(true);
+  //         setToasterCondition("FAILURE");
+  //         setToasterMessage("Subscribed Failed");
+  //       }
+  //     }
+  //     else{
+  //       setErrormsg("Place enter the valid email address")
+  //       setError(true)
+  //     }
+     
+  //   }else{
+  //     console.log(inputValue.email)
+  //     setErrormsg("Place enter the email address")
+  //     setError(true)
+      
+  //   }
+
+  // };
+
+  // useEffect(() => {}, []);
+
+  // const [isActive, setIsActive] = useState({
+  //   status: false,
+  //   key: "",
+  // });
+
+  // const handleClick = (key) => {
+  //   if (isActive.key === key) {
+  //     setIsActive({
+  //       status: false,
+  //     });
+  //   } else {
+  //     setIsActive({
+  //       status: true,
+  //       key,
+  //     });
+  //   }
+  // };
+  const [inputValue, setInputValue] = useState({
+    first_name: "",
+    last_name: "",
+    email: "",
+    phone_number: "",
+    message: "",
+  });
   // const [toasterOpen, setToasterOpen] = useState(false);
   // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   // const [toasterMessage, setToasterMessage] = useState(
@@ -53,68 +136,145 @@ export default function Home() {
   //     }
   //   }
   // };
-  const [inputValue, setInputValue] = useState({
+  const [inputValuesub, setInputValuesub] = useState({
     email: "",
   });
-  const [error,setError]=useState(false)
+  const [errors, setErrors] = useState({
+    first_name: '',
+    last_name: '',
+    phone_number: '',
+    email: '',
+    message: '',
+  });
+  const [errorsub,setErrorsub]=useState(false)
   const [errormsg,setErrormsg]=useState("")
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
     "Subscribed Sucessfully"
   );
-  const [btnTitle, setBtnTitle] = useState("Subscribe");
+  const [btnTitle, setBtnTitle] = useState("submit");
+    const [btnsub,setBtnSub]=useState("Subscribe")
+  const handleChangesub = async (e) => {
+    setErrorsub(false)
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValuesub({ ...inputValuesub, [key]: value });
+  };
 
   const handleChange = async (e) => {
-    setError(false)
+
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
+    setErrors({
+      ...errors,
+      [key]: value ? '' : `*${key.replace('_', ' ')} is required`});
   };
 
-  const formSubmit = async (event) => {
+
+  const formSubmit = async () => {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+    // if (selectedItems === null || selectedItems.length === 0) {
+    //   formValid = false;
+    //   setSuberror(true);
+    // }
+    Object.keys(inputValue).forEach((key) => {
+      if (!inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+      }
+    
+    });
+    // Object.keys(inputValue).forEach((key) => {
+    //   if (!inputValue[key]) {
+    //     formValid = false;
+    //     newErrors[key] = `*${key.replace('_', ' ')} is required`;
+    //   }
+    
+    // });
+
+
+
+    if (formValid) {
+      setBtnTitle("Loading...");
+      var result = await sendMessagePost(inputValue);
+      if (result?.status == 200) {
+        setInputValue({
+          first_name: "",
+          last_name: "",
+          email: "",
+          phone_number: "",
+          message: "",
+         
+        });
+        // setSelectedItems([]); 
+        
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Send Message Sucessfully");
+      } else {
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("FAILURE");
+        setToasterMessage("Send Message Failed");
+      }
+    }
+    setBtnTitle("Submit");
+    setErrors(newErrors)
+  };
+
+
+
+
+  const formSubmitsub = async (event) => {
     
     console.log(inputValue)
     event.preventDefault();
-    if(inputValue.email!=""){
+    if(inputValuesub.email!=""){
      
       var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-      if(regex.test(inputValue.email))
+      if(regex.test(inputValuesub.email))
       {
         
-        setError(false)
-        const form = event.currentTarget;
-        setBtnTitle("Loading...");
-        var result = await subscribePost(inputValue);
+        setErrorsub(false)
+        // const form = event.currentTarget;
+        setBtnSub("Loading...");
+        var result = await subscribePost(inputValuesub);
         if (result?.status == 200) {
-          setInputValue({
+          setInputValuesub({
             email: "",
           });
-          setBtnTitle("Subscribe");
+          setBtnSub("Subscribe");
+          setBtnTitle("Submit");
           setToasterOpen(true);
           setToasterCondition("SUCCESS");
           setToasterMessage("Subscribed Sucessfully");
         } else {
-          setBtnTitle("Subscribe");
+          setBtnSub("Subscribe");
+          setBtnTitle("Submit");
           setToasterOpen(true);
           setToasterCondition("FAILURE");
           setToasterMessage("Subscribed Failed");
         }
       }
       else{
+        setBtnSub("Subscribe");
         setErrormsg("Place enter the valid email address")
-        setError(true)
+        setErrorsub(true)
       }
      
     }else{
-      console.log(inputValue.email)
+      // console.log(inputValue.email)
       setErrormsg("Place enter the email address")
-      setError(true)
+      setErrorsub(true)
       
     }
 
   };
-
   useEffect(() => {}, []);
 
   const [isActive, setIsActive] = useState({
@@ -134,7 +294,7 @@ export default function Home() {
       });
     }
   };
-
+ 
   return (
     <>
       <Layout
@@ -240,7 +400,7 @@ export default function Home() {
 
 
           
-          <div className="works11-section-area section-padding8" style={{paddingTop:'70px 0 70px'}}>
+          <div className="works11-section-area " style={{padding:'70px 0px'}}>
                 <div className="container">
                     <div className="row">
                     <div
@@ -717,7 +877,7 @@ export default function Home() {
             />
           </div> */}
 
-<div className="counter3-area section-padding7  ">
+<div className="counter3-area section-padding7  " style={{padding:'70px 0px'} }>
             <div className="container">
             <div className="row">
             <div
@@ -726,19 +886,39 @@ export default function Home() {
               data-aos-duration={800}
               style={{}}
             >
-              <div className="case-study-header text-center" style={{marginBottom:'60px'}}>  
+              <div className="case-study-header text-center" style={{marginBottom:'23px'}}>  
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                How does Cogent AI functions
+                How does Sedate AI functions
                 </h1>
               </div>
              
             </div>
           </div>
 
-         
+          <div className="row">
+            <div
+              className="col-lg-12"
+              data-aos="fade-down"
+              data-aos-duration={800}
+              style={{}}
+            >
+              <div className="case-study-header text-center " style={{marginBottom:'61px'}}>
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                <p className="font-outfit  lineh-52 color-17" 
+                style={{
+                  fontSize:'20px'
+                }}>
+                <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> Boost efficiency in medical coding through precise ASA code determination, proficient component identification, adherence to customizable rules, and seamless integration of functionalities, all aimed at enhancing overall operational effectiveness and streamlining coding processes for better outcomes.</p>
+
+                </p>
+              </div>
+            </div>
+          </div>
 
 
 
@@ -857,7 +1037,7 @@ export default function Home() {
                   className="col-lg-12"
                   data-aos="fade-down"
                   data-aos-duration={800}
-                  style={{ marginTop: "10px" }}
+                  style={{ marginTop:"70px" }}
                 >
                   <div className="case-study-header text-center margin-b60">
                     {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
@@ -990,10 +1170,9 @@ export default function Home() {
 
 
           <div>
-          <div>
           <div
-            className="contact2-section-area section-padding5"
-           
+            className="contact2-section-area "
+          style={{paddingTop:'70px'}}
           >
             <img
               src="/assets/images/icons2/halfcircle.png"
@@ -1008,18 +1187,19 @@ export default function Home() {
                   data-aos-duration={800}
                 >
                   <div className="contact2-header text-center margin-b60">
-                    <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                      Contuct Us
-                    </span>
+                  <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
+                  Contuct Us
+                 </span>
+                   
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      Get In Touch With Us Today
+                    Get In Touch With Us Today
                     </h1>
                   </div>
                 </div>
               </div>
-              <div className="row">
+              <div className="row" >
                 <div className="col-lg-12">
-                  <div className="contact2-all-contact contact2inner">
+                  <div className="contact2-all-contact contact2inner" style={{marginBottom:'60px'}}>
                     <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
@@ -1035,21 +1215,25 @@ export default function Home() {
                             <div className="col-lg-6">
                           <div className="first-input">
                             <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
+                            <span style={{color:"red"}}  className="error">{errors.first_name}</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
                           </div>
+                          <span style={{color:"red"}}  className="error">{errors.last_name}</span>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.phone_number}</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
-                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
+                            <input type="email" placeholder="Email Address" id="email" name="email"  required value={inputValue.email}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.email}</span>
                           </div>
                         </div>
                       
@@ -1064,6 +1248,7 @@ export default function Home() {
                               placeholder="Message"
                               onChange={handleChange}
                             />
+                            <span style={{color:"red"}}  className="error">{errors.message}</span>
                           </div>
                         </div>
                               <div className="col-lg-12">
@@ -1176,169 +1361,6 @@ export default function Home() {
               alt=""
             />
           </div>
-          {/*===== CONTACT  END=======*/}
-          {/*===== FAQ STARTS=======*/}
-          {/* <div className="faq-section-area section-padding5">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-7 m-auto">
-                                    <div className="faq-textarea margin-b60">
-                                        <h1 className="font-lora font-48 lineh-52 color-29 weight-600 margin-b">Frequently Asked Questions</h1>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="accordian-area accourbutton">
-                                        <div className="accordion accordian4" id="accordionExample">
-                                            <div className="row">
-                                                <div className="col-lg-6">
-                                                    <div className="accordion-item bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(1)}>
-                                                            <button className={isActive.key == 1 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                                                What types of consulting services do you offer?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseOne" className={isActive.key == 1 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-22 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div className="accordion-item bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(2)}>
-                                                            <button className={isActive.key == 2 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                                                How does your consulting process work?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseTwo" className={isActive.key == 2 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div className="accordion-item bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(3)}>
-                                                            <button className={isActive.key == 3 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                                                What industries do you specialize in?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseThree" className={isActive.key == 3 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div className="accordion-item m-0 bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(4)}>
-                                                            <button className={isActive.key == 4 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                                                What sets your consulting firm apart from others?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseFour" className={isActive.key == 4 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="accordian-area accourbutton">
-                                                        <div className="accordion accordian4">
-                                                            <div className="accordion-item bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(5)}>
-                                                                    <button className={isActive.key == 5 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
-                                                                        What can I expect during an initial consultation?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseFive" className={isActive.key == 5 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-22 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div className="accordion-item bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(6)}>
-                                                                    <button className={isActive.key == 6 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                                                                        What is the first step in your consulting ?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseSix" className={isActive.key == 6 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div className="accordion-item bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(7)}>
-                                                                    <button className={isActive.key == 7 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
-                                                                        Consulting services help with crisis management?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseSeven" className={isActive.key == 7 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div className="accordion-item m-0 bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(8)}>
-                                                                    <button className={isActive.key == 8 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
-                                                                        Data and analytics play your consulting approach?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseEight" className={isActive.key == 8 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
-                    </div> */}
-          {/*===== FAQ END=======*/}
-          {/*===== CTA STARST=======*/}
-          {/* <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Get expert Law advice on criminal strategies</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make better Law decisions. As part of our service, we'll provide educational resources and workshops to help.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">
-                                            Get Law Advice
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
-                                        <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">
-                                            Contact Us
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div> */}
-        </div>
           </div>
 
           {/* <Service13/> */}
@@ -2304,30 +2326,31 @@ export default function Home() {
                 </p>
               </div>
               <div className="cta2-from-area form-align-cta" style={{display:'flex',flexDirection:'column'}}>
-                <form onSubmit={formSubmit}>
+                <form onSubmit={formSubmitsub}>
                   <div className="input1-area">
                     <input
                       type="email"
                       placeholder="Email Address"
-                      value={inputValue.email}
+                      required
+                      value={inputValuesub.email}
                       id="email"
                       name="email"
-                      onChange={handleChange}
+                      onChange={handleChangesub}
                     />
                   </div>
                   <div
                     className="theme5-btn"
-                    style={{ display: "flex", height: "49px" }}
+                    style={{ display: "flex", height: "47px" }}
                   >
                     <button className="font-16 weight-700 lineh-16 color font-outfit">
-                      {btnTitle}
+                      {btnsub}
                       <span className="ml-10">
                         <i className="fa-solid fa-arrow-right-long" />
                       </span>
                     </button>
                   </div>
                 </form>
-                {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
+                {errorsub===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
               </div>
               
             </div>

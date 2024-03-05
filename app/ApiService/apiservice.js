@@ -46,6 +46,45 @@ export const eventSchedulePost = async (data) => {
       });
     }
   };
+
+  export const leaveaReplay = async (data) => {
+    try {
+      const response = await axios.post(
+        `${API_ENDPOINT}/leaveareply`,
+        data,
+      );
+      Swal.fire({
+        icon: "success",
+        title: "Subscribed Sucessfully!",
+      });
+      return response;
+    } catch (err) {
+      Swal.fire({
+        icon: "error",
+        title: "Subscribed failed!",
+      });
+    }
+  };
+
+
+  export const servicemassage = async (data,service) => {
+    try {
+      const response = await axios.post(
+        `${API_ENDPOINT}/leaveareplytwo`,
+        { ...data, services: service },
+      );
+      Swal.fire({
+        icon: "success",
+        title: "Subscribed Sucessfully!",
+      });
+      return response;
+    } catch (err) {
+      Swal.fire({
+        icon: "error",
+        title: "Subscribed failed!",
+      });
+    }
+  };
  
 
 

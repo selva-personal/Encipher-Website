@@ -60,9 +60,33 @@ Description:
 }
 
 }
+@media screen and (min-width:992px) and (max-width:1198px){
+    .single-portfolio.singlecase .portfolio-textarea {
+        left: 11px;
+        width: 270px;
+        height: 150px;
+    }
+    .single-portfolio.singlecase:hover .portfolio-textarea {
+        height: 326px;
+        transition: all .4s ease-in-out;
+    }
+}
+@media screen and (min-width:1200px) and (max-width:1397px){
+    .single-portfolio.singlecase .portfolio-textarea {
+        left: 11px;
+        width: 331px;
+        height: 200px;
+    }
+    .single-portfolio.singlecase .portfolio-textarea {
+        padding: 19px;
+    }
+}
 
 
 @media screen and (min-width:992px) and (max-width:1200px){
+    .btn-size{
+        height: 47px !important;
+    }
     .form-align-cta form {
         border-radius: 30px !important;
         border: 1px solid #fff !important;
@@ -88,8 +112,9 @@ Description:
         z-index: 2;
         overflow: hidden;
         border: 1px solid #860dcc;
-        width: 117px;
+        width: 117px !important;
         font-size: 11px !important;
+        height: 46px !important;
     }
     img.plygon1 {
         width: 115px;
@@ -141,6 +166,24 @@ Description:
     
 }
 @media screen and (min-width:768px) and (max-width:991px) {
+    .theme5-btn button {
+        /* border-radius: 4px; */
+        border-radius: 30px;
+        background: #fff;
+        /* background: linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%); */
+        color: #1A237E;
+        /* padding: 14px 20px; */
+        text-transform: uppercase;
+        transition: all .4s ease-in-out;
+        display: inline-block;
+        position: relative;
+        z-index: 2;
+        overflow: hidden;
+        border: 1px solid #860dcc;
+        width: 117px !important;
+        font-size: 11px !important;
+        height: 46px !important;
+    }
     img.plygon1 {
         width: 115px;
         height: 43px;
@@ -891,7 +934,7 @@ body,html{
     transition: all .4s ease-in-out;
     width: 550px;
     left: 11%;
-    top: 400px;
+    /* top: 400px; */
 }
 
 .single-portfolio.singlecase .portfolio-textarea {
@@ -1107,9 +1150,34 @@ img.growth1 {
    
 }
 @media screen and (min-width:425px) and (max-width:767px) {
+.portfolio-textarea {
+    /* position: none; */
+    left: 45px !important;
+    width: 78% !important;
+}
+}
+@media screen and (min-width:425px) and (max-width:767px) {
     .team_md{
     width: 100%;
     left: 0 !important;
+}
+.theme5-btn button {
+    /* border-radius: 4px; */
+    border-radius: 30px;
+    background: #fff;
+    /* background: linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%); */
+    color: #1A237E;
+    /* padding: 14px 20px; */
+    text-transform: uppercase;
+    transition: all .4s ease-in-out;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    border: 1px solid #860dcc;
+    width: 117px !important;
+    font-size: 11px !important;
+    height: 46px !important ;
 }
 .immigrationarea2 {
     /* margin-bottom: 16px; */
@@ -2485,10 +2553,10 @@ body,html{
 a.cta5btn5 {
     margin-top: 20px;
 }
-.portfolio-textarea {
-    left: 45px;
+/* .portfolio-textarea {
+    left: 45px !important;
     width: 340px;
-}
+} */
 .experiance-area {
     position: inherit;
 }
@@ -2770,6 +2838,7 @@ button.themebtn14 {
         transition: all .3s ease-in-out;
     }
 } */
+
 
 @media screen and (max-width:424px) {
    

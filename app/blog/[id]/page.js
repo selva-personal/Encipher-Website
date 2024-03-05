@@ -1,6 +1,9 @@
 "use client";
+// import {leaveaReplay} from "../ApiService/apiservice";
+import {leaveaReplay} from "../../ApiService/apiservice"
 import Layout from "@/components/layout/Layout";
 import VideoPopup from "@/components/elements/VideoPopup";
+
 import data from "@/util/blog.json";
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -11,6 +14,49 @@ export default function BlogDetails() {
   let Router = useParams();
   const [blogPost, setBlogPost] = useState(null);
   const id = Router.id;
+
+
+  const [inputValue, setInputValue] = useState({
+    firstName:"",
+    lastName:"",
+    email:"",
+    phone:"",
+    subjectBody:""
+  });
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+  const [btnTitle, setBtnTitle] = useState("Submit");
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+  };
+  const formSubmit=async()=>{
+    if(inputValue.email !="" ){
+      setBtnTitle("Loading...")
+      var result  = await leaveaReplay(inputValue);
+      if(result?.status == 200){
+        setInputValue({
+          firstName:"",
+          lastName:"",
+          email:"",
+          phone:"",
+          subjectBody:"",
+          message:""
+        });
+        setBtnTitle("Submit")
+        setToasterOpen(true)
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Send Message Sucessfully");
+      }else{
+        setBtnTitle("Submit")
+        setToasterOpen(true)
+        setToasterCondition("FAILURE");
+        setToasterMessage("Send Message Failed");
+      }
+    }
+  }
 
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
@@ -441,7 +487,7 @@ export default function BlogDetails() {
                         </p>
                       </div>
                      </div>
-                      {/* <div className="blogontact-section-area">
+                      <div className="blogontact-section-area">
                         <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                           Leave a Reply
                         </h1>
@@ -452,7 +498,7 @@ export default function BlogDetails() {
                         <div className="row">
                           <div className="col-lg-6">
                             <div className="bloginput">
-                              <input type="text" placeholder="First Name" />
+                              <input type="text" placeholder="First Name"  value={inputValue.firstName}  id="firstName" name="firstName"  onChange={handleChange}/>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -461,6 +507,7 @@ export default function BlogDetails() {
                                 type="text"
                                 placeholder="Last Name"
                                 className="font-ks"
+                                id="lastName" name="lastName" value={inputValue.lastName}  onChange={handleChange}
                               />
                             </div>
                           </div>
@@ -470,6 +517,7 @@ export default function BlogDetails() {
                                 type="email"
                                 placeholder="Email"
                                 className="font-ks"
+                                id="email" name="email" value={inputValue.email}  onChange={handleChange}
                               />
                             </div>
                           </div>
@@ -479,6 +527,7 @@ export default function BlogDetails() {
                                 type="number"
                                 placeholder="Phone"
                                 className="font-ks"
+                                id="phone" name="phone" value={inputValue.phone}  onChange={handleChange} 
                               />
                             </div>
                           </div>
@@ -488,32 +537,53 @@ export default function BlogDetails() {
                                 type="text"
                                 placeholder="Subject"
                                 className="font-ks"
+                                id="subjectBody" name="subjectBody" value={inputValue.subjectBody}  onChange={handleChange}
                               />
                             </div>
                           </div>
                           <div className="col-lg-12">
                             <div className="bloginput">
                               <textarea
-                                cols={30}
-                                rows={10}
-                                placeholder="Message"
+                                                           value={inputValue.message}
+                                                           cols={30}
+                                                           rows={10}
+                                                           id="message"
+                                                           name="message"
+                                                           placeholder="Message"
+                                                           onChange={handleChange}
                                 className="font-ks"
                               />
                             </div> 
                           </div>
-                          <div className="theme-btn4  d-inline-block margin-left service-center">
-                <Link
-                  href=""
-                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                          {/* <div className="theme-btn4  d-inline-block margin-left service-center">
+                <a
+                  
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"onClick={() => formSubmit()}
                 >
                    Submit{" "}
                   <span>
                     <i className="fa-solid fa-arrow-right-long" />
                   </span>
-                </Link>
-              </div>
+                </a>
+              </div> */}
+               <div className="col-lg-12">
+                          <div
+                            className="theme-btn4 margin-t32 margn-left"
+                            data-aos="fade-left"
+                            data-aos-duration={1200}
+                          >
+                            <button   onClick={() => formSubmit()}                       
+                              className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
+                            >
+                             {btnTitle}
+                              {/* <span className="ml-10">
+                                <i className="fa-solid fa-arrow-right-long" />
+                              </span> */}
+                            </button>
+                          </div>
                         </div>
-                      </div> */}
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>

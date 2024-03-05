@@ -58,7 +58,7 @@ export default function Contact2() {
 
   return (
     <>
-      <div className="contact2-section-area section-padding5">
+      <div className="contact2-section-area " style={{padding:'70px 0px'}}>
         <img
           src="/assets/images/elementor/elementor8.png"
           alt=""
@@ -86,7 +86,7 @@ export default function Contact2() {
             data-aos="fade-right"
             data-aos-duration={1000}
           >
-            <div className="contact2-all-contact">
+            <div className="contact2-all-contact" style={{marginBottom:'60px'}}>
               <div className="row align-items-center">
                 <div className="col-lg-6">
                   <div className="contact2-maincontact">

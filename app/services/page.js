@@ -1,10 +1,17 @@
 "use client";
 import { useEffect, useState } from "react";
+import { Select } from 'antd';
+import {servicemassage } from '../ApiService/apiservice'
 import VideoPopup from "@/components/elements/VideoPopup";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
+const OPTIONS = ["MIPS","AR Analysis","HEDIS Reporting","Remote Patient Monitoring","Chronic Care Management","Interventional Radiology","Predictive Risk Analysis","Multi-Specialty Coding","Denial Management","Clinical Annotations of medical records","Closure of care gaps through AI/ML tools","Increasing Physician Revenue through CDI implementation","Risk Adjustment Coding: For Physicians","RADV Audits both Medicare and commercial payers"];
 export default function Home() {
+  const [selectedItems, setSelectedItems] = useState([]);
+
+  // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
+
   const [inputValue, setInputValue] = useState({
     first_name: "",
     last_name: "",
@@ -12,23 +19,53 @@ export default function Home() {
     phone_number: "",
     message: "",
   });
+  const [errors, setErrors] = useState({
+    first_name: '',
+    last_name: '',
+    phone_number: '',
+    email: '',
+    message: '',
+  });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
     "Send message Sucessfully"
   );
+  const [suberror,setSuberror]=useState(false)
   const [btnTitle, setBtnTitle] = useState("Submit");
-
+  const handilservice = (selectedItems) => {
+    setSuberror(false);
+    setSelectedItems(selectedItems); // Update selectedItems state
+  }
   const handleChange = async (e) => {
+
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
+    setErrors({
+      ...errors,
+      [key]: value ? '' : `*${key.replace('_', ' ')} is required`});
   };
-
   const formSubmit = async () => {
-    if (inputValue.email != "") {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+    if (selectedItems === null || selectedItems.length === 0) {
+      formValid = false;
+      setSuberror(true);
+    }
+    Object.keys(inputValue).forEach((key) => {
+      if (!inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+      }
+    
+    });
+
+
+    if (formValid) {
       setBtnTitle("Loading...");
-      var result = await sendMessagePost(inputValue);
+      var result = await servicemassage(inputValue,selectedItems);
       if (result?.status == 200) {
         setInputValue({
           first_name: "",
@@ -36,7 +73,10 @@ export default function Home() {
           email: "",
           phone_number: "",
           message: "",
+         
         });
+        setSelectedItems([]); 
+        
         setBtnTitle("Submit");
         setToasterOpen(true);
         setToasterCondition("SUCCESS");
@@ -48,6 +88,7 @@ export default function Home() {
         setToasterMessage("Send Message Failed");
       }
     }
+    setErrors(newErrors)
   };
 
   useEffect(() => {}, []);
@@ -93,12 +134,10 @@ export default function Home() {
             className="elementor-5 aniamtion-key-1"
           /> */}
           <div className="container " style={{ marginBottom: "36px" }}>
-            
-            <div className="row">
-              <div className="col-lg-4" 
-                data-aos="fade-right"
+          <div className="row">
+              <div className="col-lg-4" data-aos="fade-up"
                 data-aos-duration={800}>
-                <div className="single-portfolio singlecase" >
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
                   <div className="portfolio-images singleportfolio">
                     <img
                       src="/assets/images/sectionImage1/service1.png"
@@ -108,136 +147,20 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17" >
-                        Key Benefits of Risk Adjustment
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      MIPS
                       </div>
                     </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Optimise healthcare with Risk Adjustment! Boost financial
-                      stability, ensure accurate reimbursement, and enhance
-                      patient care{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Target interventions, allocate resources efficiently,
-                        and stay compliant.
-                      </p>
-                      <Link
-                        href="/infographics1"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4"  data-aos="fade-down"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info2.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        How AI helps in Risk Management
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Revolutionise risk management with AI! Harness predictive
-                      analytics for proactive threat identification.{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Embrace AI to safeguard your future.
-                      </p>
-                      <Link
-                        href="/infographics2"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4"  data-aos="fade-left"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info3.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        Key Features of HCC
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Unveil the power of HCC coding! Accurate risk
-                      stratification for patient populations. Capture
-                      comprehensive health data for optimal reimbursement.{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Leverage AI-assisted coding for precision and
-                        efficiency.
-                      </p>
-                      <Link
-                        href="/infographics3"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info4.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        MEAT Validation
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                       MEAT Validation Unleashed! Scrutinize the clinical
                       indicators - Monitor, Evaluate, Assess, Treat.Transform
                       your validation process with MEAT excellence!.{" "}
-                    </p>
+                    </p> */}
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Boost compliance, mitigate risks, and elevate healthcare
-                        precision.
+                      MIPS adjusts Medicare payments based on provider performance, encouraging quality improvement and aligning payment with value.
                       </p>
-                      <Link
+                      {/* <Link
                         href="/infographics4"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
@@ -245,77 +168,37 @@ export default function Home() {
                         <span>
                           <i className="fa-solid fa-arrow-right-long" />
                         </span>
-                      </Link>
+                      </Link> */}
                     </div>
                   </div>
                 </div>
               </div>
               <div className="col-lg-4" data-aos="fade-up"
                 data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
                   <div className="portfolio-images singleportfolio">
                     <img
-                      src="/assets/images/sectionImage1/info5.png"
+                      src="/assets/images/sectionImage1/service2.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        Solution of Encipherhealth
+                      <div className="color-17" style={{textAlign:'center'}}>{``}
+                      AR Analysis 
                       </div>
                     </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Addressing the challenges related to data integration,
-                      aggregation, risk identification, coding accuracy,
-                      predictive analytics, and documentation improvements{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Here's a solution framework for each of these areas.
-                      </p>
-                      <Link
-                        href="/infographics5"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info6.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        HCC risk adjustment coding services
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                       HCC codes are instrumental in accurately categorising
                       health statuses by leveraging diagnostic codes found in
                       medical records.{" "}
-                    </p>
+                    </p> */}
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        This critical process significantly enhances risk
-                        adjustment methodologies, ultimately leading to
-                        increased payment accuracy.
+                      AR analysis optimizes cash flow, reduces balances, and ensures timely payments, enhancing financial performance and operational efficiency.
                       </p>
-                      <Link
+                      {/* <Link
                         href="/infographics6"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
@@ -323,41 +206,424 @@ export default function Home() {
                         <span>
                           <i className="fa-solid fa-arrow-right-long" />
                         </span>
-                      </Link>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4" data-aos="fade-up"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/services3.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      HEDIS Reporting
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      MEAT Validation Unleashed! Scrutinize the clinical
+                      indicators - Monitor, Evaluate, Assess, Treat.Transform
+                      your validation process with MEAT excellence!.{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      HEDIS Reporting assesses healthcare quality, measuring services and outcomes, enhancing care delivery, and patient results.
+                      </p>
+                      {/* <Link
+                        href="/infographics4"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4" data-aos="fade-up"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service4.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Remote Patient Monitoring
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      HCC codes are instrumental in accurately categorising
+                      health statuses by leveraging diagnostic codes found in
+                      medical records.{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                          Remote Patient Monitoring (RPM) tech lets providers track patients' health outside clinics, enhancing care and reducing in-person visits.
+                      </p>
+                      {/* <Link
+                        href="/infographics6"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4" 
+                data-aos="fade-right"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service5.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Chronic Care Management
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Optimise healthcare with Risk Adjustment! Boost financial
+                      stability, ensure accurate reimbursement, and enhance
+                      patient care{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Chronic Care Management (CCM) coordinates care, creates plans, and manages medications to improve outcomes for chronic patients.
+
+                      </p>
+                      {/* <Link
+                        href="/infographics1"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4"  data-aos="fade-left"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service6.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Interventional Radiology
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Unveil the power of HCC coding! Accurate risk
+                      stratification for patient populations. Capture
+                      comprehensive health data for optimal reimbursement.{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Interventional Radiology (IR) uses imaging to perform minimally invasive procedures, treating diseases across body systems.
+                      </p>
+                      {/* <Link
+                        href="/infographics3"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="col-lg-4" data-aos="fade-up"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service7.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Predictive Risk Analysis
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Addressing the challenges related to data integration,
+                      aggregation, risk identification, coding accuracy,
+                      predictive analytics, and documentation improvements{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Predictive Risk Analysis uses data to forecast future events, helping organizations mitigate risks and make informed decisions.
+                      </p>
+                      {/* <Link
+                        href="/infographics5"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4"  data-aos="fade-left"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}> 
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service8.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Multi-Specialty Coding 
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Unveil the power of HCC coding! Accurate risk
+                      stratification for patient populations. Capture
+                      comprehensive health data for optimal reimbursement.{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Multi-Specialty Coding ensures accurate assignment of medical codes for various medical services across different specialties, including E/M, General Surgery, and more.
+                      </p>
+                      {/* <Link
+                        href="/infographics3"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4"  data-aos="fade-down"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service9.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Denial Management
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Revolutionise risk management with AI! Harness predictive
+                      analytics for proactive threat identification.{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Denial management addresses claim denials, identifying causes, implementing actions, and monitoring performance to prevent future denials, optimizing revenue.
+                      </p>
+                      {/* <Link
+                        href="/infographics2"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4"  data-aos="fade-down"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service10.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Clinical Annotations of medical records
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Revolutionise risk management with AI! Harness predictive
+                      analytics for proactive threat identification.{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Clinical annotations in medical records provide context, clarify information, and help healthcare professionals understand patients' conditions and treatments.
+                      </p>
+                      {/* <Link
+                        href="/infographics2"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+             
+              
+              <div className="col-lg-4" data-aos="fade-up"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service11.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Closure of care gaps through AI/ML tools
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Addressing the challenges related to data integration,
+                      aggregation, risk identification, coding accuracy,
+                      predictive analytics, and documentation improvements{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      AI/ML tools identify and address care gaps, using patient data to predict and suggest interventions, improving outcomes.
+                      </p>
+                      {/* <Link
+                        href="/infographics5"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-4" 
+                data-aos="fade-right"
+                data-aos-duration={800}>
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
+                  <div className="portfolio-images singleportfolio">
+                    <img
+                      src="/assets/images/sectionImage1/service12.png"
+                      alt=""
+                      style={{ height: "390px", borderRadius: "5px" }}
+                    />
+                  </div>
+                  <div className="portfolio-textarea" style={{padding:'29px'}}>
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      Increasing Physician Revenue through CDI implementation
+                      </div>
+                    </h1>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      Optimise healthcare with Risk Adjustment! Boost financial
+                      stability, ensure accurate reimbursement, and enhance
+                      patient care{" "}
+                    </p> */}
+                    <div className="portfolio-visible-textarea margin-t">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      CDI implementation improves documentation, leading to higher reimbursement, reduced claim denials, and better quality scores.
+                      </p>
+                      {/* <Link
+                        href="/infographics1"
+                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                      >
+                        LEARN MORE{" "}
+                        <span>
+                          <i className="fa-solid fa-arrow-right-long" />
+                        </span>
+                      </Link> */}
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+         
             <div className="row">
               <div className="col-lg-4" 
                 data-aos="fade-right"
                 data-aos-duration={800}>
-                <div className="single-portfolio singlecase" >
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
                   <div className="portfolio-images singleportfolio">
                     <img
-                      src="/assets/images/sectionImage1/info1.png"
+                      src="/assets/images/sectionImage1/service13.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17" >
-                        Key Benefits of Risk Adjustment
+                      <div className="color-17"style={{textAlign:'center'}} >
+                      Risk Adjustment Coding: For Physicians
                       </div>
                     </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Optimise healthcare with Risk Adjustment! Boost financial
-                      stability, ensure accurate reimbursement, and enhance
-                      patient care{" "}
-                    </p>
+                    {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                   
+                    </p> */}
                     <div className="portfolio-visible-textarea margin-t">
+
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Target interventions, allocate resources efficiently,
-                        and stay compliant.
+                         Risk Adjustment Coding ensures accurate documentation for patient care, optimizing revenue and minimizing compliance risks.
                       </p>
-                      <Link
+                      {/* <Link
                         href="/infographics1"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
@@ -365,36 +631,36 @@ export default function Home() {
                         <span>
                           <i className="fa-solid fa-arrow-right-long" />
                         </span>
-                      </Link>
+                      </Link> */}
                     </div>
                   </div>
                 </div>
               </div>
               <div className="col-lg-4"  data-aos="fade-down"
                 data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
+                <div className="single-portfolio singlecase" style={{boxShadow:' 0px 4px 9px 2px #888888'}}>
                   <div className="portfolio-images singleportfolio">
                     <img
-                      src="/assets/images/sectionImage1/info2.png"
+                      src="/assets/images/sectionImage1/service14.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        How AI helps in Risk Management
+                      <div className="color-17" style={{textAlign:'center'}}>
+                      RADV Audits both Medicare and commercial payers
                       </div>
                     </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Revolutionise risk management with AI! Harness predictive
-                      analytics for proactive threat identification.{" "}
-                    </p>
+                      {/* <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                        Revolutionise risk management with AI! Harness predictive
+                        analytics for proactive threat identification.{" "}
+                      </p> */}
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Embrace AI to safeguard your future.
+                      RADV Audits ensure Medicare Advantage data accuracy, minimizing overpayment risk and ensuring compliance with CMS requirements.
                       </p>
-                      <Link
+                      {/* <Link
                         href="/infographics2"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
@@ -402,246 +668,17 @@ export default function Home() {
                         <span>
                           <i className="fa-solid fa-arrow-right-long" />
                         </span>
-                      </Link>
+                      </Link> */}
                     </div>
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4"  data-aos="fade-left"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info3.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        Key Features of HCC
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Unveil the power of HCC coding! Accurate risk
-                      stratification for patient populations. Capture
-                      comprehensive health data for optimal reimbursement.{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Leverage AI-assisted coding for precision and
-                        efficiency.
-                      </p>
-                      <Link
-                        href="/infographics3"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info4.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        MEAT Validation
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      MEAT Validation Unleashed! Scrutinize the clinical
-                      indicators - Monitor, Evaluate, Assess, Treat.Transform
-                      your validation process with MEAT excellence!.{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Boost compliance, mitigate risks, and elevate healthcare
-                        precision.
-                      </p>
-                      <Link
-                        href="/infographics4"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info5.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        Solution of Encipherhealth
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Addressing the challenges related to data integration,
-                      aggregation, risk identification, coding accuracy,
-                      predictive analytics, and documentation improvements{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Here's a solution framework for each of these areas.
-                      </p>
-                      <Link
-                        href="/infographics5"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info6.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        HCC risk adjustment coding services
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      HCC codes are instrumental in accurately categorising
-                      health statuses by leveraging diagnostic codes found in
-                      medical records.{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        This critical process significantly enhances risk
-                        adjustment methodologies, ultimately leading to
-                        increased payment accuracy.
-                      </p>
-                      <Link
-                        href="/infographics6"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              
             </div>
-             <div className="row">
-              <div className="col-lg-4" 
-                data-aos="fade-right"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase" >
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info1.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17" >
-                        Key Benefits of Risk Adjustment
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Optimise healthcare with Risk Adjustment! Boost financial
-                      stability, ensure accurate reimbursement, and enhance
-                      patient care{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Target interventions, allocate resources efficiently,
-                        and stay compliant.
-                      </p>
-                      <Link
-                        href="/infographics1"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-lg-4"  data-aos="fade-down"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase">
-                  <div className="portfolio-images singleportfolio">
-                    <img
-                      src="/assets/images/sectionImage1/info2.png"
-                      alt=""
-                      style={{ height: "390px", borderRadius: "5px" }}
-                    />
-                  </div>
-                  <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        How AI helps in Risk Management
-                      </div>
-                    </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Revolutionise risk management with AI! Harness predictive
-                      analytics for proactive threat identification.{" "}
-                    </p>
-                    <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Embrace AI to safeguard your future.
-                      </p>
-                      <Link
-                        href="/infographics2"
-                        className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                      >
-                        LEARN MORE{" "}
-                        <span>
-                          <i className="fa-solid fa-arrow-right-long" />
-                        </span>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
+           
+            <div className="row">
+             
+              
               {/* <div className="col-lg-4"  data-aos="fade-left"
                 data-aos-duration={800}>
                 <div className="single-portfolio singlecase">
@@ -973,7 +1010,7 @@ export default function Home() {
               className="elementor14 aniamtion-key-1"
             />
           <div className="container">
-          <div className="row">
+          {/* <div className="row">
                 <div
                   className="col-lg-12"
                   data-aos="fade-down"
@@ -989,7 +1026,7 @@ export default function Home() {
                     </h1>
                   </div>
                 </div>
-              </div>
+              </div> */}
               <div className="row">
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">
@@ -1008,21 +1045,55 @@ export default function Home() {
                             <div className="col-lg-6">
                           <div className="first-input">
                             <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
+                            <span style={{color:"red"}}  className="error">{errors.first_name}</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.last_name  }</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.phone_number}</span>
                           </div>
                         </div>
                         <div className="col-lg-6">
                           <div className="first-input">
                             <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
+                            <span style={{color:"red"}}  className="error">{errors.email}</span>
+                          </div>
+                        </div>
+                        <div className="col-lg-12">
+                          <div className="textarea" style={{marginTop:'25px'}}>
+                          <Select 
+                              mode="multiple"
+                              placeholder={(
+                                <div style={{ /* Add your custom placeholder styles here */
+                                    // fontStyle: 'italic',
+                                    color: '#727272',
+                                    // fontWeight:"600px",
+                                    fontSize:'15.6px',
+                                    // color: #727272;
+                                    // font-size: 15.6px;
+                                    paddingLeft: '7px'
+                                }}>
+                                    
+                                      Select Service
+                                </div>
+                            )}
+                                // placeholder="Inserted are removed"
+                                value={selectedItems}
+                                onChange={(selectedItems) => handilservice(selectedItems)}
+                                  style={{ width: '100%' }}
+                                options={OPTIONS.map((item) => ({
+                                value: item,
+                                label: item,
+                              }))}
+                              />
+                              {suberror===true? <span style={{color:"red"}}  className="error">*service is required</span>:""}
                           </div>
                         </div>
                       
@@ -1037,8 +1108,14 @@ export default function Home() {
                               placeholder="Message"
                               onChange={handleChange}
                             />
+                             <span style={{color:"red"}}  className="error">{errors.message}</span>
                           </div>
                         </div>
+                   
+
+
+
+
                               <div className="col-lg-12">
                                 <div className="contact5-btn5 margin-t32 text-left">
                                   <button
@@ -1277,7 +1354,7 @@ export default function Home() {
           </div> */}
           {/*===== BLOGLEFT BLOG END=======*/}
           {/*===== CTA STARST=======*/}
-          <Cta3 />
+          {/* <Cta3 /> */}
           {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"

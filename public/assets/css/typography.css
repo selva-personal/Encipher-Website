@@ -1465,11 +1465,11 @@ background-color: #ffffff;
 
 
 .swiper-wrapper{
-/* text-align: center; */
-/* align-items: center;
+text-align: center;
+align-items: center;
 display: flex;
-justify-content: center; */
-/* padding-left: 103px !important; */
+justify-content: center;
+padding-left: 103px !important;
 }
 .testimonial-autor-area {
 background: transparent !important;

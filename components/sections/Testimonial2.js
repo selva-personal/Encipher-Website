@@ -67,7 +67,7 @@ const swiperOptionsMobile = {
 
         disableOnInteraction: false,
     },
-    loop: true,
+    loop: false,
 
     // Navigation
     pagination: {
@@ -185,7 +185,7 @@ export default function Testimonial2() {
                                         <img src="/assets/images/clients/alpine_pro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px',}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/clientlogo.png" alt="" />
                                     </div>                                 

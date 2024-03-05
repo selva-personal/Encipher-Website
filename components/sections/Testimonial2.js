@@ -63,11 +63,11 @@ const swiperOptionsMobile = {
     spaceBetween: 30,
     autoplay: {
         // delay: 60000,
-        delay: 2500,
+        delay: 2000,
 
         disableOnInteraction: false,
     },
-    loop: true,
+    loop: false,
 
     // Navigation
     pagination: {
@@ -185,17 +185,17 @@ export default function Testimonial2() {
                                         <img src="/assets/images/clients/alpine_pro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px',}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/clientlogo.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area col-sm-12 clinet-mobile-logo" style={{width:'340.2px',marginTop:"90px"}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/healthmedpro.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area col-sm-12 clinet-mobile-logo" style={{width:'340.2px',marginTop:"90px"}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/tbd.png" alt="" />
                                     </div>                                 

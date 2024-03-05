@@ -1465,11 +1465,11 @@ background-color: #ffffff;
 
 
 .swiper-wrapper{
-text-align: center;
-align-items: center;
+/* text-align: center; */
+/* align-items: center;
 display: flex;
-justify-content: center;
-padding-left: 103px !important;
+justify-content: center; */
+/* padding-left: 103px !important; */
 }
 .testimonial-autor-area {
 background: transparent !important;
@@ -1621,7 +1621,30 @@ width: 160px;
     .events_dot_logo2{
         width: 40px;
     }
+    .toasterGrid_cust{
+        top: 15% !important;
+        width: 85% !important;
+    }
     
     
 
+}
+@media only screen and (min-width :1800 ) and (max-width: 3000px) {
+    .toasterGrid_cust{
+        top: 15% !important;
+        width:17% !important;
+    }
+    
+
+}
+.clinet-mobile-logo{
+    position: relative;
+    top: 125px;
+}
+.events_lottifile{
+    position: absolute;
+    top: 10%;
+    width: 80%;
+    left: 20%;
+    z-index: 99999;
 }

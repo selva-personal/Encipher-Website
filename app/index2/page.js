@@ -26,11 +26,12 @@ const background="url(/_next/static/media/background3.af0d7641.png)"
             <Layout headerStyle={2} footerStyle={2} color="black">
                 <Welcome2 />
                 <About2 />
-                <Service2 />
+              
                 {/* <Company1 /> */}
                 
                 {/* <Client2 /> */}
  <Client3/>
+ <Service2 />
  <Counter1 />
                 <Client6/>
                 <Certificate/>

@@ -12,6 +12,13 @@ export default function Home() {
     phone_number: "",
     message: "",
   });
+  const [errors, setErrors] = useState({
+    first_name: '',
+    last_name: '',
+    phone_number: '',
+    email: '',
+    message: '',
+  });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
@@ -19,36 +26,82 @@ export default function Home() {
   );
   const [btnTitle, setBtnTitle] = useState("Submit");
 
-  const handleChange = async (e) => {
-    const key = e.target.name;
-    const value = e.target.value;
-    setInputValue({ ...inputValue, [key]: value });
+ 
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setInputValue({
+      ...inputValue,
+      [name]: value,
+    });
+    setErrors({
+      ...errors,
+      [name]: value ? '' : `*${name.replace('_', ' ')} is required`,
+    });
   };
 
-  const formSubmit = async () => {
-    if (inputValue.email != "") {
-      setBtnTitle("Loading...");
-      var result = await sendMessagePost(inputValue);
-      if (result?.status == 200) {
-        setInputValue({
-          first_name: "",
-          last_name: "",
-          email: "",
-          phone_number: "",
-          message: "",
-        });
-        setToasterOpen(true);
-        setBtnTitle("Submit");
-        setToasterCondition("SUCCESS");
-        setToasterMessage("Send Message Sucessfully");
-      } else {
-        setBtnTitle("Submit");
-        setToasterOpen(true);
-        setToasterCondition("FAILURE");
-        setToasterMessage("Send Message Failed");
+  const formSubmit =  async() => {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+    Object.keys(inputValue).forEach((key) => {
+      if (!inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+      }
+    });
+
+    if (formValid) {
+      if (inputValue.email != "") {
+        setBtnTitle("Loading...");
+        var result = await sendMessagePost(inputValue);
+        if (result?.status == 200) {
+          setInputValue({
+            first_name: "",
+            last_name: "",
+            email: "",
+            phone_number: "",
+            message: "",
+          });
+          setToasterOpen(true);
+          setBtnTitle("Submit");
+          setToasterCondition("SUCCESS");
+          setToasterMessage("Send Message Sucessfully");
+        } else {
+          setBtnTitle("Submit");
+          setToasterOpen(true);
+          setToasterCondition("FAILURE");
+          setToasterMessage("Send Message Failed");
+        }
       }
     }
+
+    setErrors(newErrors);
   };
+
+  // const formSubmit = async () => {
+  //   if (inputValue.email != "") {
+  //     setBtnTitle("Loading...");
+  //     var result = await sendMessagePost(inputValue);
+  //     if (result?.status == 200) {
+  //       setInputValue({
+  //         first_name: "",
+  //         last_name: "",
+  //         email: "",
+  //         phone_number: "",
+  //         message: "",
+  //       });
+  //       setToasterOpen(true);
+  //       setBtnTitle("Submit");
+  //       setToasterCondition("SUCCESS");
+  //       setToasterMessage("Send Message Sucessfully");
+  //     } else {
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("FAILURE");
+  //       setToasterMessage("Send Message Failed");
+  //     }
+  //   }
+  // };
 
   useEffect(() => {}, []);
 
@@ -84,6 +137,8 @@ export default function Home() {
                     className="col-lg-12 events_container_2"
                     data-aos="fade-right"
                     data-aos-duration={1000}
+                //  style={{border:"1px solid #1a237e"}}
+                    
                   >
                     <div className="cta5-auhtor6-area">
                       <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title text-center">
@@ -155,6 +210,7 @@ export default function Home() {
                                     name="first_name"
                                     onChange={handleChange}
                                   />
+                                  <span style={{color:"red"}}  className="error">{errors.first_name}</span>
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -167,6 +223,7 @@ export default function Home() {
                                     value={inputValue.last_name}
                                     onChange={handleChange}
                                   />
+                                  <span style={{color:"red"}} className="error">{errors.last_name}</span>
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -179,6 +236,7 @@ export default function Home() {
                                     value={inputValue.phone_number}
                                     onChange={handleChange}
                                   />
+                                  <span style={{color:"red"}} className="error">{errors.phone_number}</span>
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -191,6 +249,7 @@ export default function Home() {
                                     value={inputValue.email}
                                     onChange={handleChange}
                                   />
+                                   <span style={{color:"red"}} className="error">{errors.email}</span>
                                 </div>
                               </div>
                               {/* <div className="col-lg-12">
@@ -224,6 +283,7 @@ export default function Home() {
                                     placeholder="Message"
                                     onChange={handleChange}
                                   />
+                                    <span style={{color:"red"}} className="error">{errors.message}</span>
                                 </div>
                               </div>
                               <div className="col-lg-12">

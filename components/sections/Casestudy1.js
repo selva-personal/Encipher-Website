@@ -10,13 +10,13 @@ export default function Casestudy1() {
           alt=""
           className="elementor-5 aniamtion-key-1"
         /> */}
-        <div className="container mb-5" >
+        <div className="container " >
           <div className="row">
             <div
               className="col-lg-12"
               data-aos="fade-down"
               data-aos-duration={800}
-              style={{marginTop:'50px'}}
+              style={{}}
             >
               <div className="case-study-header text-center margin-b60">
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
@@ -134,7 +134,7 @@ export default function Casestudy1() {
               className="col-lg-12 text-center"
               data-aos="fade-up"
               data-aos-duration={1200}
-              style={{marginBottom:'50px'}}
+              style={{}}
             >
               <div className="theme-btn4  d-inline-block margin-left service-center" style={{marginBottom:"61px"}}>
                 <Link

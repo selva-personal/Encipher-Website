@@ -25,23 +25,23 @@ export default function Header2({
   const pathname = usePathname();
   return (
     <>
-      <header className="header about-bg d-none d-lg-block">
+      <header className="header  about-bg d-none d-lg-block">
         <div
-          className={`header-area header ${scroll ? "sticky" : ""}`}
+          className={`header-area  header ${scroll ? "sticky" : ""}`}
           style={{ color: "white" }}
           id="header"
         >
-          <div className="col-11 m-auto">
+          <div className="col-11 hedmar  m-auto">
             <div className="row">
-              <div className="col-12">
+              <div className="col-12" style={{padding:'0px'}}>
                 {/* <div className="header-elements"> */}
                 <div className={ pathname == "/index2" || pathname == "/" ? "header-elements header-index-2" : "header-elements"}>
-                  <div className="site-logo main-menu-ex homepage5 mainmenuex" style={{}}>
+                  <div className="site-logo main-menu-ex homepage5 mainmenuex" >
                     
                   <ul >
                     <li>
-                    <Link href="/" >
-                      <div style={{width:"163px"}}>
+                    <Link href="/" style={{paddingLeft:'0px'}}>
+                      <div className="withlarg" style={{width:"163px"}}>
                       <img
                       // width={140}
                       // height={55}
@@ -65,7 +65,7 @@ export default function Header2({
                       <li >
                         <Link className={ `mega-dropdawn font-outfit font-18 weight-500 hov ${ pathname === "/index2" || pathname === "/" ? ' havlink' : ''} `} 
                           href="/" 
-                          style={{}}
+                          style={{paddingLeft:'0px'}}
                           // style={{ color: scroll || color ? "black" : "white" }}
                         >
                           Home 
@@ -583,8 +583,8 @@ export default function Header2({
                             <i className="fa-solid fa-angle-down" />
                           </span>
                           </Link>
-                        <ul className="dropdown-padding">
-                          <li>
+                        <ul className="dropdown-padding" style={{padding:'0px 0px'}} >
+                          <li >
                             <Link
                               href="#"
                               className="font-ks font-16 weight-500 color"
@@ -592,11 +592,11 @@ export default function Header2({
                               {" "}
                               Risk Adjustment{" "}
                               <span>
-                                <i className="fa-solid fa-angle-right" />
+                                <i className="fa-solid fa-angle-right" style={{marginRight:'10px'}}/>
                               </span>
                             </Link>
-                            <ul>
-                              <li>
+                            <ul style={{padding:'10px 0px'}}>
+                              <li  >
                                 <Link
                                   href="/product"  
                                   className="font-ks font-16 weight-500 color"
@@ -619,7 +619,7 @@ export default function Header2({
                               {" "}
                               Data Solution{" "}
                               <span>
-                                <i className="fa-solid fa-angle-right" />
+                                <i className="fa-solid fa-angle-right" style={{marginRight:'10px'}}/>
                               </span>
                             </a>
                             <ul>

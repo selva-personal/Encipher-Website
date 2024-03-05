@@ -463,7 +463,8 @@ ul.theme-mega-menu li.mega-menu {
  
  /* transition: all .4s ease-in;  */
  /* border-bottom:2px #0F0A07 solid; */
- color:#1A237E !important;
+ /* color:#1A237E !important; */
+ color: #860dcc !important;
     transform: scale(1.1); 
     transition: all 0.4s ease-in-out;
 }
@@ -532,7 +533,7 @@ ul.theme-mega-menu li.mega-menu {
   width: 250px;
   border-radius: 4px;
   box-shadow: rgb(0 0 0 / 20%) 0px 20px 30px;
-  padding: 10px;
+  /* padding: 10px; */
 }
 
 .main-menu-ex li li {
@@ -3869,12 +3870,19 @@ span.financila {
   margin-bottom: 30px;
 }
 
-.pera-background {
+.pera-background{
   border-radius: 1px;
   background: #E9EDF4;
   padding: 16px 24px;
   margin-bottom: 20px;
 }
+.pera-background12 {
+  border-radius: 1px;
+  background: #E9EDF4;
+  padding: 16px 24px;
+  margin-bottom: 20px;
+}
+
 
 .pera-background:hover p {
   color: #fff;
@@ -3890,6 +3898,7 @@ span.financila {
   width: 100%;
   transition: all .4s ease-in-out;
   z-index: -1;
+  color: white;
 }
 
 .pera-background {
@@ -3914,6 +3923,10 @@ span.financila {
   z-index: 1;
   width: 8px;
   transition: all .4s ease-in-out;
+  color: white;
+}
+.hoverparagraph::after{
+  color: white;
 }
 
 .about-2-textarea {
@@ -7456,7 +7469,7 @@ h1.title-head {
 }
 
 .works11-section-area {
-  background: #F6F6F6;
+  background: #F5F6FE;
   position: relative;
 }
 
@@ -7647,12 +7660,31 @@ img.elementor6 {
   background: #F5F6FE;
   padding: 80px 0;
 }
+.counterCenter{
+  text-align: left;
+}
+.counterCenter1{
+  text-align: left;
+ 
+
+}
 
 .countre2-boxarea {
   border-radius: 4px;
   background: #FFF;
   min-width: 270px;
   min-height: 169px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .4s ease-in-out;
+}
+.countre22-boxarea {
+  border-radius: 4px;
+  background: #FFF;
+  min-width: 270px;
+  min-height: 105px;
   text-align: center;
   display: flex;
   align-items: center;
@@ -8890,11 +8922,17 @@ a.pricingbtn10 img {
   position: relative;
   margin-bottom: 45px;
 }
-
+.alognflx{
+  display:flex;
+  justify-content: center;
+}
 .testimonial-autor-area {
   border-radius: 4px;
   background: #FFF;
   /* padding: 24px; */
+}
+.testimonial-autor-area1 {
+ /* width: 150px !important; */
 }
 
 .owl-carousel .owl-item .qutio1 img {
@@ -12850,7 +12888,7 @@ a.hovertext:hover {
      background: #fff;
      /* background: linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%); */
      color: #1A237E;
-     padding: 14px 20px;
+     /* padding: 14px 20px; */
      text-transform: uppercase;
      transition: all .4s ease-in-out;
      display: inline-block;
@@ -12858,6 +12896,7 @@ a.hovertext:hover {
      z-index: 2;
      overflow: hidden;
      border: 1px solid #860dcc;
+     width: 188px;
 }
 .theme5-btn button::after{
   position: absolute;
@@ -12923,7 +12962,7 @@ img.elementor-13 {
 .cta2-from-area form {
   border-radius: 4px;
   border: 1px solid #3A4290;
-  padding: 16px;
+  padding: 11px 11px !important;
   position: relative;
 }
 
@@ -13980,15 +14019,15 @@ img.elementors81 {
 
 .social2-links ul li a {
   background: #2B3241;
-  height: 40px;
-  width: 40px;
+  height: 36px;
+  width: 36px;
   display: inline-block;
   text-align: center;
   color: #fff;
-  line-height: 40px;
+  line-height: 38px;
   border-radius: 50%;
   transition: all .4s ease-in-out;
-  font-size: 18px;
+  font-size: 14px;
 }
 
 s .social2-links ul li {
@@ -15078,4 +15117,34 @@ button.ant-modal-close {
 .header-elements ul{
    margin-bottom: 0 !important;
    padding-left: 0 !important;
+}
+.fourCards{
+  display: flex;
+  width: 100%;
+  height: 150px;
+  font-family: var(--outfit-font-family);
+  
+}
+.firstCard{
+  width: 25%;
+  padding: 30px;
+}
+.firstCard1{
+  display: flex;
+  flex-direction:column;
+}
+.firstCard2{
+  display: flex;
+  flex-direction:row;
+
+}
+.firstCard3{
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.firstCard4{
+  color: gray;
+}
+.errorcontact{
+  color: red;
 }

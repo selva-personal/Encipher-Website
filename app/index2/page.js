@@ -24,18 +24,19 @@ import Client3 from "@/components/sections/Client3"
 import NotificationEvents from "@/components/toaster/page"
 
 export default function Home() {
-
+const background="url(/_next/static/media/background3.af0d7641.png)"
     return (
         <>
             <Layout headerStyle={2} footerStyle={2} color="black">
                 <NotificationEvents/>
                 <Welcome2 />
                 <About2 />
-                <Service2 />
+              
                 {/* <Company1 /> */}
                 
                 {/* <Client2 /> */}
  <Client3/>
+ <Service2 />
  <Counter1 />
                 <Client6/>
                 <Certificate/>
@@ -45,8 +46,8 @@ export default function Home() {
                 
                 {/* <Blog2 /> */}
                 {/* <Contact2 /> */}
-                <Cta3 />
                 {/* <Location/>  */}
+                <Cta3 background="url(/_next/static/media/background3.af0d7641.png)"/>
                 {/* <Events /> */}
             </Layout>
         </>

@@ -102,7 +102,7 @@ textarea::placeholder {}
 }
 
 .font-nunito {
-    font-family:var(--nunito-font-family);
+    font-family:var(--outfit-font-family);
 }
 
 .font-outfit {
@@ -1263,14 +1263,14 @@ button.ant-btn {
 .cta2-from-area form {
     border-radius: 30px !important;
     border: 1px solid #fff !important;
-    padding: 16px;
+    padding: 11px 11px;
     position: relative;
 }
 .theme5-btn button {
     border-radius: 30px !important;
     background: #FFF;
     border: none;
-    padding: 22px 22px !important;
+    /* padding: 22px 22px !important; */
     color: #1A237E;
     text-transform: uppercase;
 }
@@ -1469,10 +1469,12 @@ text-align: center;
 align-items: center;
 display: flex;
 justify-content: center;
-padding-left: 103px !important;
+/* padding-left: 103px !important; */
 }
 .testimonial-autor-area {
 background: transparent !important;
+display:flex;
+justify-content:center;
 }
 .testomoniaBtn{
 align-items: center;
@@ -1490,7 +1492,19 @@ border-radius: 50%;
 .clinet_logo{
 width: 60%;
 }
-
+.clinet_logo1{
+    width: 60%;
+    }
+    .clinet_logo2{
+        width: 60%;
+        }
+        .clinet_logo3{
+            width: 60%;
+            }
+            .clinet_logo4{
+                width: 60%;
+                }
+                                        
 /* .swiper-slide.testimonial-autor-area {
     width: 35% !important;
 } */
@@ -1540,7 +1554,7 @@ width: 160px;
     margin-top: 7px;
 }
 .events_container{
-    background-color: #F3F3F3;
+    /* background-color: #F3F3F3; */
     padding: 80px !important;
 
     /* padding: 20px 50px 20px 50px; */
@@ -1576,13 +1590,16 @@ width: 160px;
     display: flex;
     justify-content: center;
     position: relative;
-    top: 70px;
+    /* top: 70px; */
+    height: 49.5px;
+    margin-top: 45px;
 }
 .form-align-cta form{
     border-radius: 30px !important;
     border: 1px solid #fff !important;
     padding: 16px;
-    width: 65%;
+    /* width: 65%; */
+    width: 410px;
 }
 .hypen-color-events{
     color:purple;;

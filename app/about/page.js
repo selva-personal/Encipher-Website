@@ -446,9 +446,9 @@ export default function Home() {
                         </div>
                         <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1200} data-aos-easing="linear">
                             <div className="team11-parent-boxarea team12-boxarea">
-                                <div className="team11-boxarea" >
+                                <div className="team11-boxarea" style={{height:'473px'}}>
                                     <div className="team11imges" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <img src="/assets/images/icons1/image-027.jpg" alt="" style={{width:'86.7%',height:'476px'}}/>
+                                        <img src="/assets/images/icons1/IMG-20240301-WA0001-removebg-preview.png" alt="" style={{width:'88.7%',height:'476px'}}/>
                                     </div>
                                     <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                                         <ul>

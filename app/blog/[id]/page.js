@@ -53,7 +53,7 @@ export default function BlogDetails() {
                           <div
                             className="font-16 lineh-16 font-ks weight-600 color-29"
                           >
-                            05 Jun 2023
+                           {blogPost.date}
                           </div>
                         </div>
                         <div className="alex">
@@ -77,6 +77,7 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.paragraph}
                       </p>
+                    
                       <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
                         {blogPost.question1}
@@ -84,6 +85,11 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer1}
                       </p>
+                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        {" "}
+                        {blogPost.subHeading}
+                      </h2>
+                      
                       <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
                         {blogPost.question2}

@@ -9,49 +9,110 @@ import { sendMessagePost } from "../../app/ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";
 export default function Home() {
+  // const [inputValue, setInputValue] = useState({
+  //   first_name: "",
+  //   last_name: "",
+  //   email: "",
+  //   phone_number: "",
+  //   message: "",
+  // });
+  // const [toasterOpen, setToasterOpen] = useState(false);
+  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  // const [toasterMessage, setToasterMessage] = useState(
+  //   "Send message Sucessfully"
+  // );
+  // const [btnTitle, setBtnTitle] = useState("Submit");
+
+  // const handleChange = async (e) => {
+  //   const key = e.target.name;
+  //   const value = e.target.value;
+  //   setInputValue({ ...inputValue, [key]: value });
+  // };
+
+  // const formSubmit = async () => {
+  //   if (inputValue.email != "") {
+  //     setBtnTitle("Loading...");
+  //     var result = await sendMessagePost(inputValue);
+  //     if (result?.status == 200) {
+  //       setInputValue({
+  //         first_name: "",
+  //         last_name: "",
+  //         email: "",
+  //         phone_number: "",
+  //         message: "",
+  //       });
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("SUCCESS");
+  //       setToasterMessage("Send Message Sucessfully");
+  //     } else {
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("FAILURE");
+  //       setToasterMessage("Send Message Failed");
+  //     }
+  //   }
+  // };
   const [inputValue, setInputValue] = useState({
-    first_name: "",
-    last_name: "",
     email: "",
-    phone_number: "",
-    message: "",
   });
+  const [error,setError]=useState(false)
+  const [errormsg,setErrormsg]=useState("")
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
-    "Send message Sucessfully"
+    "Subscribed Sucessfully"
   );
-  const [btnTitle, setBtnTitle] = useState("Submit");
+  const [btnTitle, setBtnTitle] = useState("Subscribe");
 
   const handleChange = async (e) => {
+    setError(false)
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
   };
 
-  const formSubmit = async () => {
-    if (inputValue.email != "") {
-      setBtnTitle("Loading...");
-      var result = await sendMessagePost(inputValue);
-      if (result?.status == 200) {
-        setInputValue({
-          first_name: "",
-          last_name: "",
-          email: "",
-          phone_number: "",
-          message: "",
-        });
-        setBtnTitle("Submit");
-        setToasterOpen(true);
-        setToasterCondition("SUCCESS");
-        setToasterMessage("Send Message Sucessfully");
-      } else {
-        setBtnTitle("Submit");
-        setToasterOpen(true);
-        setToasterCondition("FAILURE");
-        setToasterMessage("Send Message Failed");
+  const formSubmit = async (event) => {
+    
+    console.log(inputValue)
+    event.preventDefault();
+    if(inputValue.email!=""){
+     
+      var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
+      if(regex.test(inputValue.email))
+      {
+        
+        setError(false)
+        const form = event.currentTarget;
+        setBtnTitle("Loading...");
+        var result = await subscribePost(inputValue);
+        if (result?.status == 200) {
+          setInputValue({
+            email: "",
+          });
+          setBtnTitle("Subscribe");
+          setToasterOpen(true);
+          setToasterCondition("SUCCESS");
+          setToasterMessage("Subscribed Sucessfully");
+        } else {
+          setBtnTitle("Subscribe");
+          setToasterOpen(true);
+          setToasterCondition("FAILURE");
+          setToasterMessage("Subscribed Failed");
+        }
       }
+      else{
+        setErrormsg("Place enter the valid email address")
+        setError(true)
+      }
+     
+    }else{
+      console.log(inputValue.email)
+      setErrormsg("Place enter the email address")
+      setError(true)
+      
     }
+
   };
 
   useEffect(() => {}, []);
@@ -670,7 +731,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Explore the Sedate AI Attributes
+                How does Cogent AI functions
                 </h1>
               </div>
              
@@ -701,7 +762,7 @@ export default function Home() {
                       </p>
                     </div> */}
                      <img
-                            src="/assets/images/meat/sedate1.gif"
+                            src="/assets/images/meat/sedate11.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -724,7 +785,7 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                            src="/assets/images/meat/sedate2.gif"
+                            src="/assets/images/meat/sedate22.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -746,7 +807,7 @@ export default function Home() {
                       </p>
                     </div> */}
                      <img
-                            src="/assets/images/meat/sedate3.gif"
+                            src="/assets/images/meat/sedate33.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -770,7 +831,7 @@ export default function Home() {
                       </p>
                     </div> */}
                      <img
-                            src="/assets/images/meat/sedate4.gif"
+                            src="/assets/images/meat/sedate44.gif"
                             alt=""
                             className="imghover w-100 h-100"
                             style={{}}
@@ -796,14 +857,14 @@ export default function Home() {
                   className="col-lg-12"
                   data-aos="fade-down"
                   data-aos-duration={800}
-                  style={{ marginTop: "30px" }}
+                  style={{ marginTop: "10px" }}
                 >
                   <div className="case-study-header text-center margin-b60">
                     {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      View Our Blogs
+                      View Our Related Blogs
                     </h1>
                   </div>
                 </div>
@@ -820,20 +881,16 @@ export default function Home() {
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                         <a className="color-17">
-                          AI Advancements in Revenue Cycle Management
+                        Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
                         </a>
                       </h1>
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        AI integration transforms healthcare, driving efficiency
-                        and precision.{" "}
-                      </p>
+                     
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          AI is significantly improving the accuracy and
-                          efficiency of this process.
+                        Artificial intelligence reshapes medical coding amidst evolving healthcare landscapes.
                         </p>
                         <Link
-                          href="/blog/1"
+                          href="/blog/4"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -859,10 +916,7 @@ export default function Home() {
                           ICD-10: What Medical Coders Need to Know
                         </a>
                       </h1>
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        WHO introduced ICD-10, replacing ICD-9 for
-                        classification needs.{" "}
-                      </p>
+                    
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                           Alphanumeric coding enhances specificity in medical
@@ -892,20 +946,16 @@ export default function Home() {
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                         <a className="color-17">
-                          How ENCIPHER AI Ensures Healthcare Law Compliance
+                        AI-Powered Precision: The Modern Approach to Medical Coding and Billing
                         </a>
                       </h1>
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Tech transfer, compliance vital for modern healthcare's
-                        integrity.{" "}
-                      </p>
+                     
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          At the heart of this transition is the location of the
-                          health index.
+                        Rapid healthcare evolution sees AI transforming medical coding and billing.
                         </p>
                         <Link
-                          href="/blog/3"
+                          href="/blog/6"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -1050,10 +1100,10 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                              No 11, Tech Tower, Ground Floor,
+                              No 11, Ground Floor, Tek Tower,
                               OMR, Thoraipakkam, 
                                 <br />
-                                Chennai
+                                Chennai,
                                TN- 600097
                               </p>
                             </div>
@@ -2180,7 +2230,107 @@ export default function Home() {
               className="elementors73"
             />
           </div> */}
-          <Cta3 />
+          {/* <Cta3 /> */}
+          <div className="events_main_container  case-study-scetion-area " style={{ display:'flex' ,justifyContent:'center',backgroundImage:'none'}}>
+        {/* <div className="container"> */}
+          <div className="row container" style={{padding:'10px 0px', display:'flex' ,justifyContent:'center'}}>
+          <div className="col-lg-6 events_container"
+                 data-aos="fade-right"
+                 data-aos-duration={1000}
+                //  style={{border:"1px solid #1a237e"}}
+
+                >
+                  <div className="cta5-auhtor6-area">
+                    <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title">
+                    Find us at the next conference
+                    </h1>
+                   <div className="d-flex">
+                    <div className="events_dot_logo">
+                    <img src="/assets/images/events/favorite.png" alt="" />
+
+                    </div>
+                   <div>
+                   <p className="font-outfit font-22 lineh-38 weight-500 events-heading">
+                    HIMSS24
+                    </p>
+                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    Non-exhibiting visit
+                    </p> */}
+                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11 – 15, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                   </div>
+                   </div>
+                  </div>
+                  <div className="cta5-auhtor6-area events-2">
+                  <div className="d-flex">
+                    <div className="events_dot_logo">
+                    <img src="/assets/images/events/favorite.png" alt="" />
+
+                    </div>
+                   <div>
+                    <p className="font-outfit font-22 lineh-38 weight-500 color-21 events-heading">
+                    RISE National 2024 
+                    </p>
+                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    Non-exhibiting visit
+                    </p> */}
+                    <p className="font-18 font-outfit color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                  </div>
+                  </div>
+                   </div>
+                </div>
+            <div
+              className="col-lg-6 sub_container"
+              data-aos="fade-right"
+              data-aos-duration={1000}
+              style={{display:'flex',flexDirection:'column',alignItems:'center'}}
+            >
+              <div className="cta2-textarea">
+                <h1 className="font-outfit font-26  color weight-600 margin-b" style={{textAlign:'center',lineHeight:'36px'}}>
+                  Don't Miss Out on Important News and Insights
+                </h1>
+                <p className="font-outfit font-16 lineh-26 weight-400 color"  style={{textAlign:'center'}}>
+                  Unlock the future of healthcare coding with our AI-driven Risk
+                  Adjustment Solutions. Let us simplify your ICD-10 and HCC
+                  coding challenges!
+                </p>
+              </div>
+              <div className="cta2-from-area form-align-cta" style={{display:'flex',flexDirection:'column'}}>
+                <form onSubmit={formSubmit}>
+                  <div className="input1-area">
+                    <input
+                      type="email"
+                      placeholder="Email Address"
+                      value={inputValue.email}
+                      id="email"
+                      name="email"
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div
+                    className="theme5-btn"
+                    style={{ display: "flex", height: "49px" }}
+                  >
+                    <button className="font-16 weight-700 lineh-16 color font-outfit">
+                      {btnTitle}
+                      <span className="ml-10">
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </button>
+                  </div>
+                </form>
+                {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""}
+              </div>
+              
+            </div>
+           
+          </div>
+        {/* </div> */}
+        <img
+          src="/assets/images/elementor/elementor13.png"
+          alt=""
+          className="elementor-13"
+        />
+      </div>
         </div>
       
       </Layout>

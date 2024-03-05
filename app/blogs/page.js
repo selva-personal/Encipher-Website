@@ -10,10 +10,10 @@ export default function Home() {
 
             <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Our Blogs">
                 <div>
-                    <div className="cloginner-3-sevtion-area section-padding5">
-                        <div className="container">
+                    <div className="cloginner-3-sevtion-area  " >
+                        <div className="container"  style={{marginTop:'80px',marginBottom:'80px'}}>
                             <div className="row">
-                                <BlogPost showItem={6} style={2} showPagination />
+                                <BlogPost showItem={9} style={2} showPagination />
                             </div>                                                      
                         </div>
                     </div>

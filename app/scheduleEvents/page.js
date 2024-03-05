@@ -105,7 +105,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             <div className={styles.detailsContainer}>
               <div className={styles.logoheader}>
                 <div style={{ width: "70%" }}>
-                  <img src="/assets/images/icons1/Untitleddesign5.png" alt="" />
+                  <img src="/assets/images/icons1/Untitled design 6.png" alt="" />
                 </div>
               </div>
             </div>

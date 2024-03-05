@@ -102,7 +102,7 @@ textarea::placeholder {}
 }
 
 .font-nunito {
-    font-family:var(--nunito-font-family);
+    font-family:var(--outfit-font-family);
 }
 
 .font-outfit {

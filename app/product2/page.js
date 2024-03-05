@@ -864,7 +864,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      View Our Blogs
+                      View Our Related Blogs
                     </h1>
                   </div>
                 </div>
@@ -881,20 +881,16 @@ export default function Home() {
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                         <a className="color-17">
-                          AI Advancements in Revenue Cycle Management
+                        Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
                         </a>
                       </h1>
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        AI integration transforms healthcare, driving efficiency
-                        and precision.{" "}
-                      </p>
+                     
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          AI is significantly improving the accuracy and
-                          efficiency of this process.
+                        Artificial intelligence reshapes medical coding amidst evolving healthcare landscapes.
                         </p>
                         <Link
-                          href="/blog/1"
+                          href="/blog/4"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -920,10 +916,7 @@ export default function Home() {
                           ICD-10: What Medical Coders Need to Know
                         </a>
                       </h1>
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        WHO introduced ICD-10, replacing ICD-9 for
-                        classification needs.{" "}
-                      </p>
+                    
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                           Alphanumeric coding enhances specificity in medical
@@ -953,20 +946,16 @@ export default function Home() {
                     <div className="portfolio-textarea">
                       <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                         <a className="color-17">
-                          How ENCIPHER AI Ensures Healthcare Law Compliance
+                        AI-Powered Precision: The Modern Approach to Medical Coding and Billing
                         </a>
                       </h1>
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Tech transfer, compliance vital for modern healthcare's
-                        integrity.{" "}
-                      </p>
+                     
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          At the heart of this transition is the location of the
-                          health index.
+                        Rapid healthcare evolution sees AI transforming medical coding and billing.
                         </p>
                         <Link
-                          href="/blog/3"
+                          href="/blog/6"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -2248,6 +2237,8 @@ export default function Home() {
           <div className="col-lg-6 events_container"
                  data-aos="fade-right"
                  data-aos-duration={1000}
+                //  style={{border:"1px solid #1a237e"}}
+
                 >
                   <div className="cta5-auhtor6-area">
                     <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title">

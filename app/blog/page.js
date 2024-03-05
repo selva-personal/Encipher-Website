@@ -5,7 +5,7 @@ export default function Blog() {
     return (
         <>
             <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="title">
-                <BlogPost showItem={6} style={1} showPagination />
+                <BlogPost showItem={9} style={1} showPagination />
             </Layout>
         </>
     )

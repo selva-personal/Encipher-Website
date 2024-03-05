@@ -3870,12 +3870,19 @@ span.financila {
   margin-bottom: 30px;
 }
 
-.pera-background {
+.pera-background{
   border-radius: 1px;
   background: #E9EDF4;
   padding: 16px 24px;
   margin-bottom: 20px;
 }
+.pera-background12 {
+  border-radius: 1px;
+  background: #E9EDF4;
+  padding: 16px 24px;
+  margin-bottom: 20px;
+}
+
 
 .pera-background:hover p {
   color: #fff;
@@ -3891,6 +3898,7 @@ span.financila {
   width: 100%;
   transition: all .4s ease-in-out;
   z-index: -1;
+  color: white;
 }
 
 .pera-background {
@@ -3915,6 +3923,10 @@ span.financila {
   z-index: 1;
   width: 8px;
   transition: all .4s ease-in-out;
+  color: white;
+}
+.hoverparagraph::after{
+  color: white;
 }
 
 .about-2-textarea {
@@ -7648,12 +7660,31 @@ img.elementor6 {
   background: #F5F6FE;
   padding: 80px 0;
 }
+.counterCenter{
+  text-align: left;
+}
+.counterCenter1{
+  text-align: left;
+ 
+
+}
 
 .countre2-boxarea {
   border-radius: 4px;
   background: #FFF;
   min-width: 270px;
   min-height: 169px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .4s ease-in-out;
+}
+.countre22-boxarea {
+  border-radius: 4px;
+  background: #FFF;
+  min-width: 270px;
+  min-height: 105px;
   text-align: center;
   display: flex;
   align-items: center;
@@ -15086,4 +15117,34 @@ button.ant-modal-close {
 .header-elements ul{
    margin-bottom: 0 !important;
    padding-left: 0 !important;
+}
+.fourCards{
+  display: flex;
+  width: 100%;
+  height: 150px;
+  font-family: var(--outfit-font-family);
+  
+}
+.firstCard{
+  width: 25%;
+  padding: 30px;
+}
+.firstCard1{
+  display: flex;
+  flex-direction:column;
+}
+.firstCard2{
+  display: flex;
+  flex-direction:row;
+
+}
+.firstCard3{
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.firstCard4{
+  color: gray;
+}
+.errorcontact{
+  color: red;
 }

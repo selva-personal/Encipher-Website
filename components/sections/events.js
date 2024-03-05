@@ -103,6 +103,7 @@ export default function Events() {
                 <div className="col-lg-5"
                  data-aos="fade-right"
                  data-aos-duration={1000}
+                //  style={{border:"1px solid #1a237e"}}
                 >
                   <div className="cta5-auhtor6-area">
                     <h1 className="font-outfit font-30 lineh-52 color weight-600 margin-b text-capitalize">

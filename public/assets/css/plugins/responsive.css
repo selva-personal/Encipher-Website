@@ -305,12 +305,37 @@ Description:
     .countre2-boxarea {
         margin-bottom: 30px;
     }
+    .countre22-boxarea {
+        margin-bottom: 30px;
+    }
+    .counterCenter1{
+        text-align: left;
+       margin-left: 41px;
+      
+      }
     .counter2-section-area {
         padding: 40px 10px;
     }
+    .counterCenter{
+        text-align: left;
+        margin-left: 41px;
+      }
     .countre2-boxarea {
         margin-bottom: 30px;
     }
+    .countre22-boxarea {
+        margin-bottom: 30px;
+    }
+    .counterCenter{
+        text-align: left;
+        margin-left: 41px;
+      }
+      .counterCenter1{
+        text-align: left;
+       margin-left: 41px;
+      
+      }
+    
     .works-text-area {
         padding: 0;
         margin-top: 30px;
@@ -1317,6 +1342,18 @@ img.growth1 {
     .countre2-boxarea {
         margin-bottom: 30px;
     }
+    .countre22-boxarea {
+        margin-bottom: 30px;
+    }
+    .counterCenter{
+        text-align: left;
+        margin-left: 41px;
+      }
+      .counterCenter1{
+        text-align: left;
+       margin-left: 41px;
+      
+      }
     .client-icon {
         position: relative;
     }
@@ -3233,6 +3270,18 @@ h1.clienth2 {
 .countre2-boxarea {
     margin-bottom: 30px;
 }
+.countre22-boxarea {
+    margin-bottom: 30px;
+}
+.counterCenter{
+    text-align: left;
+    margin-left: 41px;
+  }
+  .counterCenter1{
+    text-align: left;
+   margin-left: 41px;
+  
+  }
 .case-textarea {
     width: 260px;
 }
@@ -4468,6 +4517,8 @@ button.themebtn14 {
     line-height: 45px;
 }
 }
+
+
 @media screen and (min-width:320px) and (max-width:500px){
     .theme5-btn button {
         width: 120px !important;
@@ -4476,6 +4527,27 @@ button.themebtn14 {
     .theme5-btn button span {
         padding-left: 0px !important;
     }
+    .fourCards{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       
+        font-family: var(--outfit-font-family);
+        
+      }
+
+}
+@media screen and (min-width:320px) and (max-width:767px){
+    .fourCards{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+       
+        font-family: var(--outfit-font-family);
+        
+      }
 }
 
 @media screen and (max-width:320px) {

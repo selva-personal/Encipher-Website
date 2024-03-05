@@ -13,7 +13,7 @@ export default function Home() {
                     <div className="cloginner-3-sevtion-area  " >
                         <div className="container"  style={{marginTop:'80px',marginBottom:'80px'}}>
                             <div className="row">
-                                <BlogPost showItem={6} style={2} showPagination />
+                                <BlogPost showItem={9} style={2} showPagination />
                             </div>                                                      
                         </div>
                     </div>

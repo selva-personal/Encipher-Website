@@ -811,7 +811,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  View Our Blogs
+                  View Our Related Blogs
                 </h1>
               </div>
             </div>
@@ -825,20 +825,16 @@ export default function Home() {
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <a className="color-17">
-                      AI Advancements in Revenue Cycle Management
+                    Navigating the Benefits: Risk Adjustment Programs for Providers in Value-Based Healthcare
                     </a>
                   </h1>
-                  <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    AI integration transforms healthcare, driving efficiency and
-                    precision.{" "}
-                  </p>
+                
                   <div className="portfolio-visible-textarea margin-t">
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      AI is significantly improving the accuracy and efficiency
-                      of this process.
+                    Expanding value-based contracts with payers burdens clinical teams administratively.
                     </p>
                     <Link
-                      href="/blog/1"
+                      href="/blog/7"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -858,20 +854,16 @@ export default function Home() {
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <a className="color-17">
-                      ICD-10: What Medical Coders Need to Know
+                    Decoding Reimbursement: The Crucial Role of HCC Coding in Health Plans{" "}
                     </a>
                   </h1>
-                  <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    WHO introduced ICD-10, replacing ICD-9 for classification
-                    needs.{" "}
-                  </p>
+                  
                   <div className="portfolio-visible-textarea margin-t">
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      Alphanumeric coding enhances specificity in medical
-                      classification.
+                    The healthcare landscape is rapidly changing, and artificial intelligence (AI) is playing a crucial role.
                     </p>
                     <Link
-                      href="/blog/2"
+                      href="/blog/8"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -891,20 +883,18 @@ export default function Home() {
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <a className="color-17">
-                      How ENCIPHER AI Ensures Healthcare Law Compliance
+                    Elevating Healthcare: 8 AI Revolution in Prospective Risk Adjustment Strategies
                     </a>
                   </h1>
-                  <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    Tech transfer, compliance vital for modern healthcare's
-                    integrity.{" "}
-                  </p>
+              
                   <div className="portfolio-visible-textarea margin-t">
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      At the heart of this transition is the location of the
-                      health index.
+                    AI integration transforms healthcare, driving efficiency and precision.
+
+
                     </p>
                     <Link
-                      href="/blog/3"
+                      href="/blog/9"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}

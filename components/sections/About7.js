@@ -16,13 +16,13 @@ export default function About7() {
       const { View } = useLottie(options);
   return (
     <>
-      <div class="col-lg-6 col-md-6 col-sm-12 ">
+      {/* <div class="col-lg-6 col-md-6 col-sm-12 ">
               <div className="card-img-left justify-content-center row-cols-sm-1 "
                 data-aos='fade-down-right'>
              
                 {View}
               </div>
-            </div>
+            </div> */}
       <div className="about7-section-area section-padding5">
         <div className="container">
           <div className="row align-items-center">

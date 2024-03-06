@@ -26,13 +26,13 @@ export default function Home() {
 
                     <h1
                       className="font-ks fotn-10 weight-600 lineh-40 color-30 "
-                      style={{ color: "black", fontSize:"30px" }}
+                      style={{ color: "black", fontSize:"30px", marginBottom:"32px" }}
                     >
                       Precision Coding Challenge - EHR Manual Input
                       and Revenue Optimization
                     </h1>
 
-                    <div className="container ">
+                    <div className="container margin-b30 ">
                       <div className="row">
                         <div
                           className="col-lg-3 col-md-6"
@@ -68,7 +68,7 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/company.png"
                                   alt=""
-                                  // style={{marginRight:"3px"}}
+                                  style={{marginRight:"3px"}}
                                 />
                                 Company
                               </h1>
@@ -121,6 +121,7 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/Author.png"
                                   alt=""
+                                  style={{marginRight:"3px"}}
                                 />
                                 Author
                               </h1>
@@ -135,7 +136,7 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-                    <div className="about7-section-area ">
+                    <div className="about7-section-area  margin-b30">
                       <div className="container">
                         <div className="row align-items-start">
                           <div
@@ -144,14 +145,14 @@ export default function Home() {
                             data-aos-duration={1400}
                           >
                             <div>
-                              <h2
+                              <h3
                                 className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{color:"black"}}
                               >
                                 Challenges
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 A healthcare provider faced challenges in manual
                                 coding within Electr onic Health Record (EHR)
@@ -168,45 +169,45 @@ export default function Home() {
                             data-aos-duration={1400}
                           >
                             <div>
-                              <h2
-                                className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
+                              <h3
+                                className="font-lora font-20  lineh-52 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Title
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
                                 Manual Coding Inaccuracy and Revenue
                                 Optimization
                               </p>
-                              <h2
-                                className="font-lora  lineh-52 weight-500 color-h7 "
+                              <h3
+                                className="font-lora font-20  lineh-52 weight-500 color-h7 "
                                 style={{ color: "black" }}
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                               >
                                 Inaccurate Risk Adjustment Factor
-                              </h2>
-                              <h2
+                              </h3>
+                              <h3
                                 className="font-outfit font-20  lineh-52 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Calculated RAF Score:
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
                                 0.427
                               </p>
-                              <h2
+                              <h3
                                 className="font-outfit  font-20 lineh-52 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Annual Revenue:
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
                                 $2305.8
                               </p>
@@ -224,8 +225,8 @@ export default function Home() {
                     <div style={{ marginBottom: "20px" }}>
                       <Tables1 />
                     </div>
-                    <div className="about7-section-area ">
-                      <div className="container">
+                    <div className="about7-section-area  " style={{ marginBottom: "30px" }}>
+                      <div className="container  ">
                         <div className="row align-items-start">
                           <div
                             className="col-lg-6"
@@ -233,14 +234,14 @@ export default function Home() {
                             data-aos-duration={1400}
                           >
                             <div>
-                              <h2
+                              <h3
                                 className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{color:"black"}}
                               >
                                 Solutions
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                               An automated coding solution was deployed to improve
                       accuracy and streamline the coding process.
@@ -253,33 +254,33 @@ export default function Home() {
                             data-aos-duration={1400}
                           >
                             <div>
-                              <h2
-                                className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
+                              <h3
+                                className="font-lora font-20  lineh-52 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Title
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
                               Automated Coding Accuracy Implementation
                               </p>
-                              <h2
-                                className="font-lora  lineh-52 weight-500 color-h7 "
+                              <h3
+                                className="font-lora font-20  lineh-52 weight-500 color-h7 "
                                 style={{ color: "black" }}
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                               >
                                 Accurate Risk Adjustment Factor
-                              </h2>
-                              <h2
+                              </h3>
+                              <h3
                                 className="font-lora font-20  lineh-52 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Calculated RAF Score:
-                              </h2>
+                              </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
                               0.427
                               </p>
@@ -300,13 +301,13 @@ export default function Home() {
                       </div>
                     </div>
                     <h3
-                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20 "
                       style={{ color: "black" }}
                     >
                       Present circumstances: Introducing COGENT AI
                     </h3>
 
-                    <div style={{ marginBottom: "20px" }}>
+                    <div style={{ marginBottom: "30px" }}>
                       <Tables2 />
                     </div>
                     <div className="about2-section-area ">
@@ -327,6 +328,7 @@ export default function Home() {
                   className="pera-background12"
                   data-aos="fade-left"
                   data-aos-duration={1200}
+                  style={{borderLeft:"10px solid #2736FF"}}
                 >
                   <div className="font-ks fotn-16 weight-500 lineh-26 color-17 " style={{display:"flex"}}>
 
@@ -347,7 +349,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="about7-section-area ">
+      <div className="about7-section-area " style={{marginBottom:"30px"}}>
                       <div className="container">
                         <div className="row align-items-start">
                           <div

@@ -14,22 +14,21 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 "> 
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 ">
                     Optimise healthcare with Risk Adjustment! Boost financial
                     stability, ensure accurate reimbursement, and enhance
                     patient care. Target interventions, allocate resources
                     efficiently, and stay compliant. Embrace data-driven
                     decisions for precision. Transform your healthcare model
                     with efficiency, accuracy, and patient-centric care.
-                  </p>
-                  {" "}
+                  </p>{" "}
                   <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
-                  <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img
-                      src="/assets/images/sectionImage1/infographics11.png"
-                      alt=""
-                      style={{marginBottom:"20px"}}
-                    />
+                    <div style={{ display: "flex", justifyContent: "center" }}>
+                      <img
+                        src="/assets/images/sectionImage1/infographics11.png"
+                        alt=""
+                        style={{ marginBottom: "20px" }}
+                      />
                     </div>
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
@@ -53,9 +52,110 @@ export default function Home() {
                       healthcare management, driving positive outcomes for both
                       patients and providers alike.
                     </p>{" "}
-                    <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags: Risk adjustment, HCC, Risk Adjustment Factor
-                    </p>
+                    
+                    <div
+                      className="postsocial-area"
+                      style={{ marginBottom: "86px" }}
+                    >
+                      <div style={{ display: "flex", flexDirection: "row" }}>
+                        <div>
+                          {" "}
+                          <p className="font-ks fon-16 lineh-16 weight-600 color-30">
+                            Tags:
+                          </p>
+                        </div>
+
+                        <div>
+                          <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
+                            <div style={{ marginBottom: "10px" }}>
+                            Risk adjustment&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              HCC&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Risk Adjustment Factor&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                           
+                          </div>
+
+                          {/* <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                 
+                              </span>
+                          
+                         
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                  {blogPost.tag3}
+                              </span>
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                 {blogPost.tag4}
+                              </span>
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                 {blogPost.tag5}
+                              </span>
+                            
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                   {blogPost.tag6}
+                              </span>
+                         
+                           
+                              <span
+                                className="font-ks font-16 lineh-16 weight-500 color-29"
+                                style={{marginRight:"10px"}}
+                              >
+                                  {blogPost.tag7}
+                              </span>
+                        
+                          */}
+                        </div>
+                      </div>
+                      {/* <div className="share-area">
+                          <ul>
+                            <li>
+                              <p className="font-ks fon-16 lineh-16 weight-600 color-29">
+                                Social Share:
+                              </p>
+                            </li>
+                            <li>
+                              <Link href="#" className="color-29">
+                                <i className="fa-brands fa-x-twitter" />
+                              </Link>
+                            </li>
+                            <li>
+                              <Link href="#" className="color-29">
+                                <i className="fa-brands fa-facebook-f" />
+                              </Link>
+                            </li>
+                            <li>
+                              <Link href="#" className="color-29">
+                                <i className="fa-brands fa-instagram" />
+                              </Link>
+                            </li>
+                          </ul>
+                        </div> */}
+                    </div>
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                       Legal and Regulatory Considerations

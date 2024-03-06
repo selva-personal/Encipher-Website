@@ -1044,7 +1044,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      View Our Related Blogs
+                      Related Blogs
                     </h1>
                   </div>
                 </div>
@@ -1059,7 +1059,7 @@ export default function Home() {
                       />
                     </div>
                     <div className="portfolio-textarea">
-                      <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                         <a className="color-17">
                         Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
                         </a>
@@ -1091,7 +1091,7 @@ export default function Home() {
                       />
                     </div>
                     <div className="portfolio-textarea">
-                      <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                         <a className="color-17">
                           ICD-10: What Medical Coders Need to Know
                         </a>
@@ -1124,7 +1124,7 @@ export default function Home() {
                       />
                     </div>
                     <div className="portfolio-textarea">
-                      <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                      <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                         <a className="color-17">
                         AI-Powered Precision: The Modern Approach to Medical Coding and Billing
                         </a>

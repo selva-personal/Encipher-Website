@@ -1103,15 +1103,15 @@ export default function Home() {
                                     
                                       Select Service
                                 </div>
-                            )}
+                                    )}
                                 // placeholder="Inserted are removed"
                                 value={selectedItems}
                                 onChange={(selectedItems) => handilservice(selectedItems)}
-                                  style={{ width: '100%' }}
+                                  style={{ width: '100%',height:"60px" }}
                                 options={OPTIONS.map((item) => ({
                                 value: item,
                                 label: item,
-                              }))}
+                                   }))}
                               />
                               {suberror===true? <span style={{color:"red"}}  className="error">*service is required</span>:""}
                           </div>

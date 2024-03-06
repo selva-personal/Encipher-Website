@@ -37,6 +37,16 @@ body {
   a {
     color: #73685d;
   }
+  td:nth-child(3)
+  {
+    background-color: #6bbdcb;
+    color:white;
+  }
+  td:nth-child(4)
+  {
+    background-color: #b896e9;
+    color:white;
+  }
     
    @media all and (max-width: 768px) {
       

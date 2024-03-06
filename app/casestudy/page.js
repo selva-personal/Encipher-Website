@@ -45,10 +45,11 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/Customer.png"
                                   alt=""
+                                  style={{marginRight:"10px"}}
                                 />
-                                Customer
+                              Customer
                               </h1>
-                              <p className="font-outfit font-16 lineh-16 color-15 weight-400 counterCenter">
+                              <p className="font-outfit font-16 lineh-16 color-15 weight-400 counterCenter " >
                                 US Healthcare Providers & Medical Coders
                               </p>
                             </div>
@@ -68,7 +69,7 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/company.png"
                                   alt=""
-                                  style={{marginRight:"3px"}}
+                                  style={{marginRight:"10px"}}
                                 />
                                 Company
                               </h1>
@@ -95,6 +96,7 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/Industry.png"
                                   alt=""
+                                  style={{marginRight:"10px"}}
                                 />
                                 Industry
                               </h1>
@@ -121,7 +123,7 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/Author.png"
                                   alt=""
-                                  style={{marginRight:"3px"}}
+                                  style={{marginRight:"10px"}}
                                 />
                                 Author
                               </h1>
@@ -146,7 +148,7 @@ export default function Home() {
                           >
                             <div>
                               <h3
-                                className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
+                                className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{color:"black"}}
@@ -169,39 +171,38 @@ export default function Home() {
                             data-aos-duration={1400}
                           >
                             <div>
-                              <h3
-                                className="font-lora font-20  lineh-52 weight-500 color-h7 margin-b10"
+                            <h3
+                                className="font-lora  lineh-42 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
-                                style={{ color: "black" }}
+                                style={{color:"black"}}
                               >
-                                Title
+                              Title
                               </h3>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
+                              <p className="font-ks font-16 weight-500 color-hp lineh-20  "  >
                                 Manual Coding Inaccuracy and Revenue
                                 Optimization
                               </p>
                               <h3
-                                className="font-lora font-20  lineh-52 weight-500 color-h7 "
+                                className="font-lora font-20  lineh-42 weight-500 color-h7 "
                                 style={{ color: "black" }}
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                               
                               >
                                 Inaccurate Risk Adjustment Factor
                               </h3>
                               <h3
-                                className="font-outfit font-20  lineh-52 weight-500 color-h7 "
+                                className="font-outfit font-20  lineh-10 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Calculated RAF Score:
                               </h3>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
+                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b20 ">
                                 0.427
                               </p>
                               <h3
-                                className="font-outfit  font-20 lineh-52 weight-500 color-h7 "
+                                className="font-outfit  font-20 lineh-10 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
@@ -235,7 +236,7 @@ export default function Home() {
                           >
                             <div>
                               <h3
-                                className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
+                                className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{color:"black"}}
@@ -254,19 +255,20 @@ export default function Home() {
                             data-aos-duration={1400}
                           >
                             <div>
-                              <h3
-                                className="font-lora font-20  lineh-52 weight-500 color-h7 margin-b10"
+                            <h3
+                                className="font-lora  lineh-42 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
-                                style={{ color: "black" }}
+                                style={{color:"black"}}
                               >
-                                Title
+                              Title
                               </h3>
+                            
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
                               Automated Coding Accuracy Implementation
                               </p>
                               <h3
-                                className="font-lora font-20  lineh-52 weight-500 color-h7 "
+                                className="font-lora font-20  lineh-42 weight-500 color-h7 "
                                 style={{ color: "black" }}
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
@@ -274,18 +276,18 @@ export default function Home() {
                                 Accurate Risk Adjustment Factor
                               </h3>
                               <h3
-                                className="font-lora font-20  lineh-52 weight-500 color-h7 "
+                                className="font-lora font-20  lineh-10 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Calculated RAF Score:
                               </h3>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
+                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b20">
                               0.427
                               </p>
                               <h2
-                                className="font-lora font-20   lineh-52 weight-500 color-h7 "
+                                className="font-lora font-20   lineh-10 weight-500 color-h7 "
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
@@ -336,7 +338,7 @@ export default function Home() {
                         <InfoCircleOutlined />
                       </span>
                       </div>
-                      <div className="hoverparagraph"> The data in the table above illustrates the HCC weight, as
+                      <div className="hoverparagraph" style={{fontSize:"14px"}}> The data in the table above illustrates the HCC weight, as
                       well as the RAF, which was determined using guidelines
                       derived from 67% of V24 and 33% of V28.</div>
                      
@@ -357,15 +359,19 @@ export default function Home() {
                             data-aos="fade-left"
                             data-aos-duration={1400}
                           >
-                            <div>
-                              <h2
-                                className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
-                                style={{color:"black"}}
-                              >
-                                Net Impact:
-                              </h2>
+                            <div style={{marginRight:"10px"}}>
+                            <div
+                        className="theme-btn2 margin-t32 margin-b10"
+                        data-aos="fade-left"
+                        data-aos-duration={1200}
+                        
+                      >
+                        <div style={{width:"100%"}}>
+                          <div className="font-16 weight-500 lineh-26 color font-ks theme-get-tex">
+                      <div style={{marginLeft:"15px"}}>   Net Impact</div>
+                          </div>
+                        </div>
+                      </div>
                      
                     <ul
                       className="font-outfit font-16  color-15 margin-b20 "
@@ -440,15 +446,22 @@ export default function Home() {
                             data-aos="fade-left"
                             data-aos-duration={1400}
                           >
-                            <div>
-                              <h2
-                                className="font-lora  lineh-52 weight-500 color-h7 margin-b10"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
-                                style={{ color: "black" }}
-                              >
-                                    Key Benefits:
-                              </h2>
+                            <div style={{marginLeft:"10px"}}>
+                               <div
+                        className="theme-btn2 margin-t32 margin-b10"
+                        data-aos="fade-left"
+                        data-aos-duration={1200}
+                        
+                      >
+                        <div style={{width:"100%"}}>
+                         
+                          <div className="font-16 weight-500 lineh-26 color font-ks theme-get-tex">
+                          <div style={{marginLeft:"15px"}}>
+                          Key Benefits:
+                          </div>
+                          </div>
+                        </div>
+                      </div>
                      
                     <ul
                       className="font-outfit font-16  color-15 margin-b20 "

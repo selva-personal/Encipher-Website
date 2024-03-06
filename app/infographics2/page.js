@@ -49,9 +49,48 @@ export default function Home() {
                       risk management capabilities and fortify your organization
                       against emerging challenges.
                     </p>{" "}
-                    <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                      Tags: Risk management, Coding accuracy, data integration
-                    </p>
+                  
+
+                    <div
+                      className="postsocial-area"
+                      style={{ marginBottom: "86px" }}
+                    >
+                      <div style={{ display: "flex", flexDirection: "row" }}>
+                        <div>
+                          {" "}
+                          <p className="font-ks fon-16 lineh-16 weight-600 color-30">
+                            Tags:
+                          </p>
+                        </div>
+
+                        <div>
+                          <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
+                            <div style={{ marginBottom: "10px" }}>
+                            Risk adjustment&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Coding accuracy&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              data integration&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                           
+                          </div>
+
+                   
+                        </div>
+                      </div>
+                   
+                    </div>
+
+
+
+                    
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                       Legal and Regulatory Considerations

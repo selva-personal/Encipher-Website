@@ -912,7 +912,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  View Our Related Blogs
+                  Related Blogs
                 </h1>
               </div>
             </div>
@@ -924,9 +924,9 @@ export default function Home() {
                   <img src="/assets/images/sectionimg/case-img1.png" alt="" />
                 </div>
                 <div className="portfolio-textarea">
-                  <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                  <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                     <a className="color-17">
-                    Risk Adjustment Programs for Providers in Value-Based Healthcare
+                    Navigating the Benifits: Risk Adjustment Programs for Providers in Value-Based Healthcare
                     </a>
                   </h1>
                 
@@ -953,7 +953,7 @@ export default function Home() {
                   <img src="/assets/images/sectionimg/case-img2.png" alt="" />
                 </div>
                 <div className="portfolio-textarea">
-                  <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                  <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                     <a className="color-17">
                     Decoding Reimbursement: The Crucial Role of HCC Coding in Health Plans{" "}
                     </a>
@@ -982,7 +982,7 @@ export default function Home() {
                   <img src="/assets/images/sectionimg/case-img3.png" alt="" />
                 </div>
                 <div className="portfolio-textarea">
-                  <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                  <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}> 
                     <a className="color-17">
                     Elevating Healthcare: 8 AI Revolution in Prospective Risk Adjustment Strategies
                     </a>

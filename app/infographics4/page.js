@@ -3,8 +3,7 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
-      <Layout headerStyle={2}
-        footerStyle={2} breadcrumbTitle="MEAT Criteria">
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="MEAT Criteria">
         <div>
           <div className="serviceleft-section-area section-padding5">
             <div className="container">
@@ -20,12 +19,12 @@ export default function Home() {
                     process with MEAT excellence!
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
-                  <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img
-                      src="/assets/images/sectionImage1/infographics44.png"
-                      alt=""
-                      style={{marginBottom:"20px"}}
-                    />
+                    <div style={{ display: "flex", justifyContent: "center" }}>
+                      <img
+                        src="/assets/images/sectionImage1/infographics44.png"
+                        alt=""
+                        style={{ marginBottom: "20px" }}
+                      />
                     </div>
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
@@ -48,10 +47,59 @@ export default function Home() {
                       MEAT Validation is the cornerstone of precision and
                       excellence in healthcare documentation and coding.
                     </p>{" "}
-                    <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                    {/* <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
                       Tags: MEAT, HCC coding, meat criteria, clinical
                       validation, clinical indicators.
-                    </p>
+                    </p> */}
+                   
+                    <div
+                      className="postsocial-area"
+                      style={{ marginBottom: "86px" }}
+                    >
+                      <div style={{ display: "flex", flexDirection: "row" }}>
+                        <div>
+                          {" "}
+                          <p className="font-ks fon-16 lineh-16 weight-600 color-30">
+                            Tags:
+                          </p>
+                        </div>
+
+                        <div>
+                          <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
+                            <div style={{ marginBottom: "10px" }}>
+                            MEAT&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              HCC Coding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Meat Criteria&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Clinical Validation&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Clinical Indicators&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            
+                           
+                          </div>
+
+                   
+                        </div>
+                      </div>
+                   
+                    </div>
+
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                       Legal and Regulatory Considerations

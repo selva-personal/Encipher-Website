@@ -52,13 +52,64 @@ export default function Home() {
                       fostering improved outcomes for both patients and
                       organizations alike.
                     </p>{" "}
-                    <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                    {/* <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
                       Tags: HCCcoding, risk stratification, healthdata,
                       reimbursement, compliance, AIcoding, efficiency,
                       healthcare regulations, coding strategy, patientcare,
                       financial stability, accuracy, transformative healthcare,
                       healthtech.
-                    </p>
+                    </p> */}
+
+
+                    <div
+                      className="postsocial-area"
+                      style={{ marginBottom: "86px" }}
+                    >
+                      <div style={{ display: "flex", flexDirection: "row" }}>
+                        <div>
+                          {" "}
+                          <p className="font-ks fon-16 lineh-16 weight-600 color-30">
+                            Tags:
+                          </p>
+                        </div>
+
+                        <div>
+                          <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
+                            <div style={{ marginBottom: "10px" }}>
+                            HCCcoding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Risk stratification&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Healthdata&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Reimbursement&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            <div style={{ marginBottom: "10px" }}>
+                              {" "}
+                              Compliance&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              &nbsp;&nbsp;&nbsp;&nbsp;
+                            </div>
+                            
+                           
+                          </div>
+
+                   
+                        </div>
+                      </div>
+                   
+                    </div>
+
+
                     {/* <div className="border30" /> */}
                     {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                       Legal and Regulatory Considerations

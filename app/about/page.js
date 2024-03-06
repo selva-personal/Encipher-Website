@@ -488,7 +488,7 @@ export default function Home() {
                                 <div className="team11-textarea ">
                                     <div className="teamsname">
                                         <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">Mike Lazar</p>
-                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">COO/Co-Founder</p>
+                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">Co-Founder</p>
                                     </div>
                                     {/* <div className="shareicon">
                                         <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>

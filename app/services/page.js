@@ -6,6 +6,8 @@ import VideoPopup from "@/components/elements/VideoPopup";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
+import ScheduleEvents from "@/app/scheduleEvents/page";
+import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 const OPTIONS = ["MIPS","AR Analysis","HEDIS Reporting","Remote Patient Monitoring","Chronic Care Management","Interventional Radiology","Predictive Risk Analysis","Multi-Specialty Coding","Denial Management","Clinical Annotations of medical records","Closure of care gaps through AI/ML tools","Increasing Physician Revenue through CDI implementation","Risk Adjustment Coding: For Physicians","RADV Audits both Medicare and commercial payers"];
 export default function Home() {
   const [selectedItems, setSelectedItems] = useState([]);
@@ -110,6 +112,24 @@ export default function Home() {
       });
     }
   };
+
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
+
+  useEffect(() => {
+    const queryString = window.location.search;
+    const urlParams = new URLSearchParams(queryString);
+    const encodedParams = urlParams.get("params");
+    if (encodedParams == "scheduledemo") {
+      if (window.innerWidth < 1200) {
+        setIsModalOpenMobile(true);
+      } else {
+        setIsModalOpen(true);
+      }
+    }
+  }, []);
+
+  
   return (
     <>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
@@ -1408,6 +1428,12 @@ export default function Home() {
           </div> */}
         </div>
       </Layout>
+      
+      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
+      <ScheduleEventsMobile
+        open={isModalOpenMobile}
+        setOpen={setIsModalOpenMobile}
+      />
     </>
   );
 }

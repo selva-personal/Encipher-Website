@@ -97,7 +97,7 @@ export default function Home() {
               <div className="col-lg-4" 
                 data-aos="fade-right"
                 data-aos-duration={800}>
-                <div className="single-portfolio singlecase" >
+                <div className="single-portfolio singlecase " >
                   <div className="portfolio-images singleportfolio">
                     <img
                       src="/assets/images/sectionImage1/info1.png"
@@ -106,7 +106,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
                       <div className="color-17" >
                         Key Benefits of Risk Adjustment
                       </div>
@@ -145,7 +145,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
                       <div className="color-17">
                         How AI helps in Risk Management
                       </div>
@@ -187,7 +187,7 @@ export default function Home() {
                         Key Features of HCC
                       </div>
                     </h1>
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                    <p className="font-outfit weight-400 color-17 lineh-29 font-16">
                       Unveil the power of HCC coding! Accurate risk
                       stratification for patient populations. Capture
                       comprehensive health data for optimal reimbursement.{" "}
@@ -221,7 +221,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
                       <div className="color-17">
                         MEAT Validation
                       </div>
@@ -260,7 +260,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
                       <div className="color-17">
                         Solution of Encipherhealth
                       </div>
@@ -298,7 +298,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
                       <div className="color-17">
                         HCC risk adjustment coding services
                       </div>

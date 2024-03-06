@@ -9918,7 +9918,7 @@ a.learnmore3:hover {
 }
 
 .blog1-text img {
-  margin: 0 4px 0 0;
+  margin: 0px 4px 0 0 !important;
 }
 
 a.bloginnerhover:hover {

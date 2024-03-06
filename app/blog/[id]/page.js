@@ -329,7 +329,7 @@ export default function BlogDetails() {
                             >
                               <div style={{marginBottom:"10px"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
                              <div style={{marginBottom:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                             <div style={{marginBottom:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                             <div style={{marginBottom:"10px"}}> {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
                            <div style={{marginBottom:"10px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
                             <div style={{marginBottom:"10px"}}>  {blogPost.tag5}&nbsp;&nbsp; &nbsp;&nbsp;</div>
                              {/* <div style={{marginBottom:"10px"}}> {blogPost.tag6}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div>

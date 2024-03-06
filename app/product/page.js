@@ -926,7 +926,7 @@ export default function Home() {
                 <div className="portfolio-textarea">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <a className="color-17">
-                    Navigating the Benefits: Risk Adjustment Programs for Providers in Value-Based Healthcare
+                    Risk Adjustment Programs for Providers in Value-Based Healthcare
                     </a>
                   </h1>
                 

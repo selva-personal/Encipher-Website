@@ -203,14 +203,31 @@ FOOTER AREA CSS
   -webkit-transition: all 200ms linear;
   transition: all 200ms linear;
 }
-:where(.css-dev-only-do-not-override-1drr2mu).ant-select-multiple .ant-select-selection-overflow {
+/* :where(.css-dev-only-do-not-override-1drr2mu).ant-select-multiple .ant-select-selection-overflow {
   position: relative;
   display: flex;
   flex: auto;
   flex-wrap: wrap;
   max-width: 100%;
   padding: 16px;
+  
 }
+:where(.css-dev-only-do-not-override-1rqnfsa).ant-select-multiple .ant-select-selection-overflow {
+  position: relative;
+  display: flex;
+  flex: auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+  margin: 18px;
+} */
+/* :where(.css-1drr2mu).ant-modal-root .ant-modal-centered .ant-modal {
+  top: 0;
+  display: inline-block;
+  padding-bottom: 0;
+  text-align: start;
+  vertical-align: middle;
+  width: 674px !important;
+} */
 
 .progress-wrap.active-progress {
   opacity: 1;
@@ -5122,7 +5139,7 @@ span.tax-palnning {
 
 /* homepage-2 service */
 .service-haeder-text h1 {
-  padding: 0 320px;
+  padding: 0px;
 }
 
 .service2-section-areas {
@@ -6746,6 +6763,11 @@ a.thmbtn12::after {
   width: 100% !important;
   transform: translateY(-10px);
   transition: all .4s ease-in-out;
+}
+.space-between{
+  width: 154px !important;
+  display: flex !important;
+  justify-content: space-between !important; 
 }
 .hoverbenifi{
   font: weight 600px;;
@@ -12941,7 +12963,7 @@ a.hovertext:hover {
 }
 
 .theme5-btn button span {
-  padding-left: 9px;
+  padding-left: 0px;
 }
 .changecontact:hover{
   color: white;

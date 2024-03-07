@@ -653,7 +653,7 @@ export default function Home() {
                         <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
                             <div className="work-iimigrationarea workimmigration backhav1 text-center">
                                 <div className="work-iconarea " style={{background:"rgb(79 186 205)"}}>
-                                    <img src="/assets/images/icons/Clipboard.svg" alt="" />
+                                    <img src="/assets/images/icons/Clipboard.svg" alt=""  />
                                 </div>
                                 <div className="work-border keyframe5">
                                 </div>
@@ -663,7 +663,7 @@ export default function Home() {
                                 <div className="work-textarea " style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
                                     
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'14px',marginBottom:'0px'}}> Minimize the time span of HCC code inspection in the
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'15px',marginBottom:'0px'}}> Minimize the time span of HCC code inspection in the
                             patient’s charts</p>
                                 </div>
                             </div>
@@ -681,7 +681,7 @@ export default function Home() {
                                 <div className="work-textarea" style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 24.png" alt="" className="plygon1 ts" />
                                  
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}> Tackle coding complexities with precision, leveraging OCR, AI, ML and NLP</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}> Tackle coding complexities with precision, leveraging OCR, AI, ML and NLP</p>
                                 </div>
                             </div>
                         </div>
@@ -705,7 +705,7 @@ export default function Home() {
                         <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1400} data-aos-easing="linear">
                             <div className="work-iimigrationarea workimmigration backhav3 text-center">
                                 <div className="work-iconarea" style={{background:"#360182"}}>
-                                    <img src="/assets/images/icons/Vector.svg" alt="" />
+                                    <img src="/assets/images/icons/Vector.svg" alt="" style={{paddingLeft:'6px',paddingBottom:'6px',width:'58px'}}/>
                                 </div>
                                 <div className="work-border keyframe5">
                                 </div>
@@ -715,7 +715,7 @@ export default function Home() {
                                 <div className="work-textarea"  style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 22.png" alt="" className="plygon1 ts" />
                                 
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}>Provides a searchable database of all past inspections</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}>Provides a searchable database of all past inspections</p>
                                 </div>
                             </div>
                         </div>
@@ -1617,8 +1617,8 @@ export default function Home() {
                 </div>
               </div>
               <div className="row" >
-                <div className="col-lg-12">
-                  <div className="contact2-all-contact contact2inner" style={{marginBottom:'60px'}}>
+                <div className="col-lg-12" style={{marginBottom:'60px'}}>
+                  <div className="contact2-all-contact contact2inner" >
                     <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
@@ -1900,7 +1900,7 @@ export default function Home() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11 – 15, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                    </div>
                    </div>
                   </div>
@@ -1917,7 +1917,7 @@ export default function Home() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                    <p className="font-18 font-outfit color-events-address weight-500">March 17<sup>th</sup> – 19<sup>th</sup>, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                   </div>
                   </div>
                    </div>
@@ -1970,11 +1970,11 @@ export default function Home() {
            
           </div>
         {/* </div> */}
-        <img
+        {/* <img
           src="/assets/images/elementor/elementor13.png"
           alt=""
           className="elementor-13"
-        />
+        /> */}
       </div>
         </div>
       </Layout>

@@ -1187,8 +1187,8 @@ export default function Home() {
                 </div>
               </div>
               <div className="row" >
-                <div className="col-lg-12">
-                  <div className="contact2-all-contact contact2inner" style={{marginBottom:'60px'}}>
+                <div className="col-lg-12" style={{marginBottom:'60px'}}>
+                  <div className="contact2-all-contact contact2inner" >
                     <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
@@ -2278,7 +2278,7 @@ export default function Home() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11 – 15, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                    </div>
                    </div>
                   </div>
@@ -2295,7 +2295,7 @@ export default function Home() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                    <p className="font-18 font-outfit color-events-address weight-500">March 17<sup>th</sup> – 19<sup>th</sup>, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                   </div>
                   </div>
                    </div>
@@ -2348,11 +2348,11 @@ export default function Home() {
            
           </div>
         {/* </div> */}
-        <img
+        {/* <img
           src="/assets/images/elementor/elementor13.png"
           alt=""
           className="elementor-13"
-        />
+        /> */}
       </div>
         </div>
       

@@ -115,7 +115,7 @@ export default function Events() {
                     <p className="font-outfit font-20 lineh-30 weight-500 events-visit">
                     Non-exhibiting visit
                     </p>
-                    <p className="font-18">Booth # 686 – March 11 – 15, 2024 &nbsp; <span>|</span>&nbsp; Orlando</p>
+                    <p className="font-18">Booth # 686 – March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp; <span>|</span>&nbsp; Orlando</p>
                   </div>
                 </div>
                 <div className="col-lg-2" />
@@ -133,7 +133,7 @@ export default function Events() {
                     <p className="font-outfit font-20 lineh-30 weight-500 events-visit">
                     Non-exhibiting visit
                     </p>
-                    <p className="font-18">Booth # 686 – March 11 – 15, 2024 &nbsp; <span>|</span>&nbsp; Orlando</p>
+                    <p className="font-18">Booth # 686 – March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp; <span>|</span>&nbsp; Orlando</p>
                   </div>
                 </div>
               </div>

@@ -16,47 +16,140 @@ export default function BlogDetails() {
   const id = Router.id;
 
 
+ 
+
+  // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
+
   const [inputValue, setInputValue] = useState({
-    firstName:"",
-    lastName:"",
-    email:"",
-    phone:"",
+    firstName: "",
+    lastName: "",
+    email: "",
+    phone: "",
+    message: "",
+    subjectBody:""
+  });
+  const [errors, setErrors] = useState({
+    firstName: '',
+    lastName: '',
+    phone: '',
+    email: '',
+    message: '',
     subjectBody:""
   });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+  const [toasterMessage, setToasterMessage] = useState(
+    "Send message Sucessfully"
+  );
+  
   const [btnTitle, setBtnTitle] = useState("Submit");
+  
   const handleChange = async (e) => {
+
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
+    setErrors({
+      ...errors,
+      [key]: value ? '' : `*${key.replace('_', ' ')} is required`});
   };
-  const formSubmit=async()=>{
-    if(inputValue.email !="" ){
-      setBtnTitle("Loading...")
-      var result  = await leaveaReplay(inputValue);
-      if(result?.status == 200){
+  const formSubmit = async () => {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+   
+    Object.keys(inputValue).forEach((key) => {
+      if (!inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+      }
+    
+    });
+
+
+    if (formValid) {
+      setBtnTitle("Loading...");
+      var result = await leaveaReplay(inputValue);
+      if (result?.status == 200) {
         setInputValue({
-          firstName:"",
-          lastName:"",
-          email:"",
-          phone:"",
-          subjectBody:"",
-          message:""
+          firstName: "",
+          lastName: "",
+          email: "",
+          phone: "",
+          message: "",
+          subjectBody:""
         });
-        setBtnTitle("Submit")
-        setToasterOpen(true)
+        setSelectedItems([]); 
+        
+        setBtnTitle("Submit");
+        setToasterOpen(true);
         setToasterCondition("SUCCESS");
         setToasterMessage("Send Message Sucessfully");
-      }else{
-        setBtnTitle("Submit")
-        setToasterOpen(true)
+      } else {
+        setBtnTitle("Submit");
+        setToasterOpen(true);
         setToasterCondition("FAILURE");
         setToasterMessage("Send Message Failed");
       }
     }
-  }
+    setErrors(newErrors)
+  };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  // const [inputValue, setInputValue] = useState({
+  //   firstName:"",
+  //   lastName:"",
+  //   email:"",
+  //   phone:"",
+  //   subjectBody:""
+  // });
+  // const [toasterOpen, setToasterOpen] = useState(false);
+  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  // const [toasterMessage, setToasterMessage] = useState("Send message Sucessfully");
+  // const [btnTitle, setBtnTitle] = useState("Submit");
+  // const handleChange = async (e) => {
+  //   const key = e.target.name;
+  //   const value = e.target.value;
+  //   setInputValue({ ...inputValue, [key]: value });
+  // };
+  // const formSubmit=async()=>{
+  //   if(inputValue.email !="" ){
+  //     setBtnTitle("Loading...")
+  //     var result  = await leaveaReplay(inputValue);
+  //     if(result?.status == 200){
+  //       setInputValue({
+  //         firstName:"",
+  //         lastName:"",
+  //         email:"",
+  //         phone:"",
+  //         subjectBody:"",
+  //         message:""
+  //       });
+  //       setBtnTitle("Submit")
+  //       setToasterOpen(true)
+  //       setToasterCondition("SUCCESS");
+  //       setToasterMessage("Send Message Sucessfully");
+  //     }else{
+  //       setBtnTitle("Submit")
+  //       setToasterOpen(true)
+  //       setToasterCondition("FAILURE");
+  //       setToasterMessage("Send Message Failed");
+  //     }
+  //   }
+  // }
 
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
@@ -99,7 +192,7 @@ export default function BlogDetails() {
                           <div
                             className="font-16 lineh-16 font-ks weight-600 color-29"
                           >
-                           {blogPost.date}
+                            05 Jun 2023
                           </div>
                         </div>
                         <div className="alex">
@@ -123,7 +216,6 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.paragraph}
                       </p>
-                    
                       <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
                         {blogPost.question1}
@@ -131,11 +223,6 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer1}
                       </p>
-                      <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
-                        {" "}
-                        {blogPost.subHeading}
-                      </h2>
-                      
                       <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                         {" "}
                         {blogPost.question2}
@@ -505,6 +592,7 @@ export default function BlogDetails() {
                           <div className="col-lg-6">
                             <div className="bloginput">
                               <input type="text" placeholder="First Name"  value={inputValue.firstName}  id="firstName" name="firstName"  onChange={handleChange}/>
+                              <span style={{color:"red"}}  className="error">{errors.firstName}</span>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -515,6 +603,7 @@ export default function BlogDetails() {
                                 className="font-ks"
                                 id="lastName" name="lastName" value={inputValue.lastName}  onChange={handleChange}
                               />
+                              <span style={{color:"red"}}  className="error">{errors.lastName}</span>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -525,6 +614,7 @@ export default function BlogDetails() {
                                 className="font-ks"
                                 id="email" name="email" value={inputValue.email}  onChange={handleChange}
                               />
+                              <span style={{color:"red"}}  className="error">{errors.email}</span>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -535,6 +625,8 @@ export default function BlogDetails() {
                                 className="font-ks"
                                 id="phone" name="phone" value={inputValue.phone}  onChange={handleChange} 
                               />
+                              <span style={{color:"red"}}  className="error">{errors.phone}</span>
+
                             </div>
                           </div>
                           <div className="col-lg-12">
@@ -545,6 +637,8 @@ export default function BlogDetails() {
                                 className="font-ks"
                                 id="subjectBody" name="subjectBody" value={inputValue.subjectBody}  onChange={handleChange}
                               />
+                              <span style={{color:"red"}}  className="error">{errors.subjectBody}</span>
+
                             </div>
                           </div>
                           <div className="col-lg-12">
@@ -559,6 +653,7 @@ export default function BlogDetails() {
                                                            onChange={handleChange}
                                 className="font-ks"
                               />
+                              <span style={{color:"red"}}  className="error">{errors.message}</span>
                             </div> 
                           </div>
                           {/* <div className="theme-btn4  d-inline-block margin-left service-center">

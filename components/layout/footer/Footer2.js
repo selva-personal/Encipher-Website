@@ -11,7 +11,7 @@ export default function Footer2() {
                 <div className="row" >
                   <div className=" col-md-6" style={{width:'48p%'}}>
                     <div className="footer-logo2">
-                      <div style={{ width: "141px" }}>
+                      <div style={{ width: "163px" }}>
                         <img
                           // width={140}
                           // height={55}
@@ -29,7 +29,7 @@ export default function Footer2() {
                         contact details. */}
                       </p>
                       <div className="social2-links">
-                        <ul style={{width:'143px' , display:'flex',justifyContent:'space-between'}}>
+                        <ul className="space-between" >
                           <li>
                             {/* <Link href="#">
                               <i className="fa-brands fa-facebook-f" />

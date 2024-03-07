@@ -70,7 +70,7 @@ export default function Home() {
   return (
     <>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
-        <div className=" section-padding8" style={{padding:'34px 0 22px'}}>
+        <div className=" section-padding8" style={{padding:'34px 0 33px'}}>
           {/* <img
             src="/assets/images/elementor/elementor8.png"
             alt=""
@@ -336,7 +336,7 @@ export default function Home() {
           /> */}
         </div>
         {/* <Cta3 /> */}
-        <div className="events_main_container case-study-scetion-area  " style={{ display:'flex' ,justifyContent:'center'}}>
+        <div className="events_main_container  " style={{ display:'flex' ,justifyContent:'center',background:'#F5F6FE'}}>
         {/* <div className="container"> */}
           <div className="row container" style={{padding:'10px', display:'flex' ,justifyContent:'center'}}>
           <div className="col-lg-6 events_container"
@@ -361,7 +361,7 @@ export default function Home() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11 – 15, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                    </div>
                    </div>
                   </div>
@@ -378,7 +378,7 @@ export default function Home() {
                     {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
                     </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">March 17 – 19, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                    <p className="font-18 font-outfit color-events-address weight-500">March 17<sup>th</sup> – 19<sup>th</sup>, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                   </div>
                   </div>
                    </div>
@@ -431,11 +431,11 @@ export default function Home() {
            
           </div>
         {/* </div> */}
-        <img
+        {/* <img
           src="/assets/images/elementor/elementor13.png"
           alt=""
           className="elementor-13"
-        />
+        /> */}
       </div>
 
         {/* <div className="blogleft-section-area section-padding5">

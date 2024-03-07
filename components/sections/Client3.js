@@ -3,9 +3,14 @@ import Link from "next/link";
 export default function Client3() {
   return (
     <>
-      <div className="client2-scetion-area section-padding5">
+      <div className="client2-scetion-area service2-section-areas section-padding5">
+        <img
+          src="/assets/images/icons2/line2.png"
+          alt=""
+          className="elementoe5"
+        />
         <div className="container">
-          <div className="row align-items-center " style={{marginBottom:'85px'}}>
+          <div className="row align-items-center " style={{marginBottom:'25px'}}>
             <div
               className="col-lg-6"
               data-aos="fade-left"
@@ -65,7 +70,7 @@ export default function Client3() {
               <div className=" d-inline-block margin-left service-center" style={{marginTop:'5px'}}>
                 <Link
                   href="/solution"
-                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                  className="theme-btn5 font-outfit font-14  weight-700 margin-t32"
                 >
                    Discover Our Solutions{" "}
                   {/* <span>
@@ -152,6 +157,11 @@ export default function Client3() {
             </div>
           </div>
         </div>
+         <img
+          src="/assets/images/icons2/halfcircle.png"
+          alt=""
+          className="elementor-7 aniamtion-key-2"
+        />
       </div>
     </>
   );

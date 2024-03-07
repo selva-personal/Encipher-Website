@@ -33,7 +33,7 @@ export default function Welcome2() {
                 >
                   <Link
                     href="/contact2"
-                    className="theme-btn5 font-outfit font-16  weight-700 "
+                    className="theme-btn5 font-outfit font-14  weight-700 "
                   >
                     Get Start{" "}
                     {/* <span>

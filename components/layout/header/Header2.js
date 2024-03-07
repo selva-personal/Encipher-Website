@@ -40,7 +40,7 @@ export default function Header2({
                     
                   <ul >
                     <li>
-                    <Link href="/" style={{paddingLeft:'0px'}} onClick={window.reren}>
+                    <Link href="/" style={{paddingLeft:'0px'}} >
                       <div className="withlarg" style={{width:"163px"}}>
                       <img
                       // width={140}

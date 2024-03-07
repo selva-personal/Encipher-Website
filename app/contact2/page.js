@@ -129,7 +129,7 @@ export default function Home() {
         breadcrumbTitle="Get in touch with us! "
       >
         <div>
-          <div className="contcatinner2-scetio-area section-padding5">
+          <div className="contcatinner2-scetio-area " style={{padding:'135px 0px 90px'}}>
             <div className="container">
               <div className="row ">
                 <div className="events_container_contact">
@@ -159,7 +159,7 @@ export default function Home() {
                               HIMSS24
                             </p>
                             <p className="font-18 font-outfit color-events-address weight-500">
-                              Booth#686, March 11 – 15, 2024 &nbsp;{" "}
+                              Booth#686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp;{" "}
                               <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                           </div>
                         </div>
@@ -178,7 +178,7 @@ export default function Home() {
                                 RISE National 2024
                               </p>
                               <p className="font-18 font-outfit color-events-address weight-500">
-                                March 17 – 19, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                                March 17<sup>th</sup> – 19<sup>th</sup>, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
                             </div>
                           </div>
                         </div>

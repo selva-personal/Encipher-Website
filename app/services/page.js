@@ -117,17 +117,8 @@ export default function Home() {
         {/* <div className="secvice8-section-area section-padding8"> */}
                 {/* <img src="/assets/images/elementor/elementor51.png" alt="" className="elementors14" /> */}
                 {/* <div className="container"> */}
-                    <div className="row">
-                        <div className="col-lg-7 m-auto">
-                            <div className="servicve-8-header text-center margin-b60">
-                                {/* <span className=" about8 font-ks font-16 lineh-16 color39 weight-500 margin-b20 d-inline-block">Our
-                                    Services</span> */}
-                                {/* <h1 className="font-lora font-44 weight-600 lineh-52 color39 margin-b20">Expert Tax Consulting
-                                    Services</h1> */}
-                            </div>
-                        </div>
-                    </div>
-                    <div className=" section-padding8" style={{padding:'34px 0 22px'}}>
+                  
+                    <div className=" section-padding8" style={{padding:'95px 0px 39px'}}>
           {/* <img
             src="/assets/images/elementor/elementor8.png"
             alt=""
@@ -490,7 +481,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14" style={{lineHeight:'26px'}}>
                       <div className="color-17" style={{textAlign:'center'}}>
                       Clinical Annotations of medical records
                       </div>
@@ -529,7 +520,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="portfolio-textarea">
-                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
+                    <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14" style={{lineHeight:'26px'}}>
                       <div className="color-17" style={{textAlign:'center'}}>
                       Closure of care gaps through AI/ML tools
                       </div>
@@ -540,7 +531,7 @@ export default function Home() {
                       predictive analytics, and documentation improvements{" "}
                     </p> */}
                     <div className="portfolio-visible-textarea margin-t">
-                      <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                      <p className="font-outfit weight-400 color-17 lineh-26 font-16" style={{lineHeight:'26px'}}>
                       AI/ML tools identify and address care gaps, using patient data to predict and suggest interventions, improving outcomes.
                       </p>
                       {/* <Link
@@ -1028,7 +1019,7 @@ export default function Home() {
                 </div>
               </div> */}
               <div className="row">
-                <div className="col-lg-12">
+                <div className="col-lg-12" style={{marginBottom:'90px'}}>
                   <div className="contact2-all-contact contact2inner">
                     <div className="row align-items-center">
                       <div className="col-lg-6">

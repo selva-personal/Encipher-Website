@@ -5,12 +5,12 @@ import Link from "next/link";
 export default function Service2() {
   return (
     <>
-      <div className="service2-section-areas section-padding8 pt-5 pb-5">
-        <img
+      <div className="service2-section-areas section-padding8 pt-5 pb-5" style={{background:'none'}}>
+        {/* <img
           src="/assets/images/icons2/line2.png"
           alt=""
           className="elementoe5"
-        />
+        /> */}
         <div className="container">
           <div className="row" style={{display:'flex',justifyContent:'center'}}>
             <div
@@ -33,8 +33,9 @@ export default function Service2() {
               className="col-lg-6 col-md-8"
               data-aos="fade-down"
               data-aos-duration={1000}
+              
             >
-              <div className="service-after-before">
+              <div className="service-after-before" style={{ boxShadow: '0px 0px 16px 0px #888888'}}>
                 <div className="service2-icon">
                   <img
                     width={60}
@@ -68,7 +69,7 @@ export default function Service2() {
               data-aos="fade-down"
               data-aos-duration={1200}
             >
-              <div className="service-after-before">
+              <div className="service-after-before" style={{ boxShadow: '0px 0px 16px 0px #888888'}}>
                 <div className="service2-icon">
                   <img
                     width={60}
@@ -227,11 +228,11 @@ export default function Service2() {
             </div>
           </div> */}
         </div>
-        <img
+        {/* <img
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-7 aniamtion-key-2"
-        />
+        /> */}
       </div>
     </>
   );

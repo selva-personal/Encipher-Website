@@ -4,7 +4,7 @@ export default function Casestudy1() {
   return (
     <>
    
-      <div className="case-study-scetion-area ">
+      <div className="case-study-scetion-area " style={{ display:'flex' ,justifyContent:'center',background:'#F5F6FE'}}>
         {/* <img
           src="/assets/images/icons2/halfcircle.png"
           alt=""

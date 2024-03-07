@@ -474,7 +474,7 @@ export default function Home() {
                             <div className="team11-parent-boxarea team12-boxarea">
                                 <div className="team11-boxarea">
                                     <div className="team11imges"style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <img src="/assets/images/icons1/IMG20240221185947.jpg" alt="" />
+                                        <img src="/assets/images/icons1/raju sir.png" alt="" />
                                     </div>
                                     <div className="team11-social-links">
                                         <ul>

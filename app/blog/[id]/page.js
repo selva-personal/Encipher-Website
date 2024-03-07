@@ -3,7 +3,8 @@
 import {leaveaReplay} from "../../ApiService/apiservice"
 import Layout from "@/components/layout/Layout";
 import VideoPopup from "@/components/elements/VideoPopup";
-
+import Toaster from "@/components/toaster/page";
+// import Toaster from "../../components/toaster/page";
 import data from "@/util/blog.json";
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -31,7 +32,7 @@ export default function BlogDetails() {
   const [errors, setErrors] = useState({
     firstName: '',
     lastName: '',
-    phone: '',
+    
     email: '',
     message: '',
     subjectBody:""
@@ -59,7 +60,7 @@ export default function BlogDetails() {
 
    
     Object.keys(inputValue).forEach((key) => {
-      if (!inputValue[key]) {
+      if (key !== 'phone' && !inputValue[key]) {
         formValid = false;
         newErrors[key] = `*${key.replace('_', ' ')} is required`;
       }
@@ -79,12 +80,13 @@ export default function BlogDetails() {
           message: "",
           subjectBody:""
         });
-        setSelectedItems([]); 
+        // setSelectedItems([]); 
         
-        setBtnTitle("Submit");
+        
         setToasterOpen(true);
         setToasterCondition("SUCCESS");
         setToasterMessage("Send Message Sucessfully");
+        setBtnTitle("Submit");
       } else {
         setBtnTitle("Submit");
         setToasterOpen(true);
@@ -92,6 +94,7 @@ export default function BlogDetails() {
         setToasterMessage("Send Message Failed");
       }
     }
+    setBtnTitle("Submit");
     setErrors(newErrors)
   };
 
@@ -799,7 +802,14 @@ export default function BlogDetails() {
                         </div> */}
           </>
         </Layout>
+         
       )}
+       <Toaster
+          open={toasterOpen}
+          setOpen={setToasterOpen}
+          message={toasterMessage}
+          condition={toasterCondition}
+        />
     </>
   );
 }

@@ -39,13 +39,13 @@ body {
   }
   td:nth-child(3)
   {
-    background-color: #6bbdcb;
-    color:white;
+    /* background-color: #6bbdcb; */
+    color:#60aab7;
   }
   td:nth-child(4)
   {
-    background-color: #b896e9;
-    color:white;
+    /* background-color: #b896e9; */
+    color:#6b0aa3;
   }
     
    @media all and (max-width: 768px) {

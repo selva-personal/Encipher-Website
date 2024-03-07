@@ -12,7 +12,7 @@ export default function BlogCard2({ item }) {
             <div className="blog1-text">
               <img src="/assets/images/icons/vector1.png" alt="" />
               <div className="color-29">
-                <p className="font-ks font-16 weight-600 color-29 lineh-26">
+                <p className="font-ks font-16 weight-600 color-29 lineh-26 spaceChange">
                   {item.date}
                 </p>
               </div>

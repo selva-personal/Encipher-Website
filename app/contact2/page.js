@@ -289,7 +289,7 @@ export default function Home() {
                               <div className="col-lg-12">
                                 <div className="contact5-btn5 margin-t32 text-left">
                                   <button
-                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                    className="font-ks font-16 lineh-16 weight-700 color margin-t10 contcat5"
                                     type="submit"
                                     style={{
                                       background:

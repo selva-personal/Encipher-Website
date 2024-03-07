@@ -585,16 +585,16 @@ export default function Header2({
                           </Link>
                         <ul className="dropdown-padding" style={{padding:'0px 0px'}} >
                           <li >
-                            <Link
-                              href="#"
+                            <a
                               className="font-ks font-16 weight-500 color"
+                              style={{cursor:"pointer"}}
                             >
                               {" "}
                               Risk Adjustment{" "}
                               <span>
                                 <i className="fa-solid fa-angle-right" style={{marginRight:'10px'}}/>
                               </span>
-                            </Link>
+                            </a>
                             <ul style={{padding:'10px 0px'}}>
                               <li  >
                                 <Link
@@ -615,6 +615,7 @@ export default function Header2({
                           <li>
                             <a
                               className="font-ks font-16 weight-500 color"
+                              style={{cursor:"pointer"}}
                             >
                               {" "}
                               Data Solution{" "}

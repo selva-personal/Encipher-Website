@@ -65,7 +65,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
           </div>
         </div>
         <div className="mobile-nav">
-          <ul className="mobile-nav-list">
+          <ul className="mobile-nav-list mobile-nav-list2">
             <li className="has-sub hash-has-sub">
               {/* <span
                 className={
@@ -338,6 +338,70 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     className="font-ks font-16 weight-500 color"
                   >
                     Case Single{" "}
+                  </Link>
+                </li>
+              </ul> */}
+            </li>
+
+            <li className="has-sub hash-has-sub">
+              {/* <span
+                className={
+                  isActive.key == 5
+                    ? "submenu-button submenu-opened"
+                    : "submenu-button"
+                }
+                onClick={() => handleToggle(5)}
+              >
+                <em />
+              </span> */}
+              <Link
+                href="/services"
+                className="font-ks font-18 weight-600 color"
+              >
+                Services
+              </Link>
+              {/* <ul
+                className="sub-menu"
+                style={{ display: `${isActive.key == 5 ? "block" : "none"}` }}
+              >
+                <li>
+                  <Link
+                    href="/testimonials"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Testimonials{" "}
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/team"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Our Team
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/team-details"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Single Team
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/contact1"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Contact 1
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/contact2"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Contact 2
                   </Link>
                 </li>
               </ul> */}

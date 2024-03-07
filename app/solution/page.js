@@ -38,7 +38,7 @@ export default function Home() {
 
           
 
-        <div className="client3-section-area section-padding5 margin-b30">
+        <div className="client3-section-area section-padding5  section-padding55 margin-b30">
           <div className="container">
             <div className="row ">
               <div
@@ -357,6 +357,19 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
+                      <div
+                  className="theme-btn4 margin-t32 d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <Link
+                    href="/product2"
+                    className="theme-btn5 font-outfit font-14  weight-700 "
+                  >
+                    Learn More{" "}
+                   
+                  </Link>
+                </div>
                     </div>
                   </div>
                 </div>
@@ -378,9 +391,9 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="client3-section-area section-padding5 margin-b30">
+        <div className="client3-section-area section-padding5 " >
           <div className="container">
-            <div className="row align-items-center">
+            <div className="row align-items-center" style={{marginBottom:"86px"}}>
               <div
                 className="col-lg-6"
                 data-aos="fade-left"
@@ -546,6 +559,19 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
+                      <div
+                  className="theme-btn4 margin-t32 d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <Link
+                    href="/product"
+                    className="theme-btn5 font-outfit font-14  weight-700 "
+                  >
+                    Learn More{" "}
+                   
+                  </Link>
+                </div>
                       {/* <div
                         className="accordion-item"
                         data-aos="fade-right"

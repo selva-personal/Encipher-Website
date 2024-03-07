@@ -198,7 +198,7 @@ export default function BlogDetails() {
                         <div className="alex">
                           <img src="/assets/images/icons/tag1.png" alt="" />
                           <div className="color-29">
-                            <p className="font-ks font-16 lineh-24 weight-600 color-29">
+                            <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange ">
                               Healthcare
                             </p>
                           </div>
@@ -414,11 +414,11 @@ export default function BlogDetails() {
                               //   marginLeft: "-30px",
                               // }}
                             >
-                              <div style={{marginBottom:"10px"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                             <div style={{marginBottom:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                             <div style={{marginBottom:"10px"}}> {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                           <div style={{marginBottom:"10px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                            <div style={{marginBottom:"10px"}}>  {blogPost.tag5}&nbsp;&nbsp; &nbsp;&nbsp;</div>
+                              <div style={{marginBottom:"10px",borderRight:"2px solid gray"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp; </div>
+                             <div style={{marginBottom:"10px", borderRight:"2px solid gray", marginLeft:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; </div>
+                             <div style={{marginBottom:"10px", borderRight:"2px solid gray", marginLeft:"10px"}}> {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp; </div>
+                           <div style={{marginBottom:"10px",borderRight:"2px solid gray", marginLeft:"10px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp; </div>
+                            <div style={{marginBottom:"10px", marginLeft:"10px"}}>  {blogPost.tag5}&nbsp;&nbsp; &nbsp;&nbsp;</div>
                              {/* <div style={{marginBottom:"10px"}}> {blogPost.tag6}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div>
                               <div style={{marginBottom:"10px"}}>{blogPost.tag7}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div> */}
                             </div>

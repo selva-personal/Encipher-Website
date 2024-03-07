@@ -124,6 +124,9 @@ ul.mobile-nav-list {
     margin-bottom: 40px;
     margin-top: 30px;
 }
+.mobile-nav-list2{
+    padding-left: 0px !important;
+}
 
 
 li.has-children {

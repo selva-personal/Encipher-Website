@@ -69,7 +69,7 @@ export default function Footer2() {
                     </div>
                   </div>
                 
-                  <div className=" col-md-6 userfull" style={{width:'29%', }}>
+                  <div className=" col-md-6 userfull footeSpace" style={{width:'29%', }}>
                     <div className="our-service-area">
                       <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                         Useful Links

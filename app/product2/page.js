@@ -142,7 +142,7 @@ export default function Home() {
   const [errors, setErrors] = useState({
     first_name: '',
     last_name: '',
-    phone_number: '',
+    // phone_number: '',
     email: '',
     message: '',
   });
@@ -182,7 +182,7 @@ export default function Home() {
     //   setSuberror(true);
     // }
     Object.keys(inputValue).forEach((key) => {
-      if (!inputValue[key]) {
+      if (key !== 'phone_number' && !inputValue[key]) {
         formValid = false;
         newErrors[key] = `*${key.replace('_', ' ')} is required`;
       }
@@ -435,7 +435,7 @@ export default function Home() {
                 style={{
                   fontSize:'20px'
                 }}>
-                <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> <b   style={{display:'inline-block',marginRight:'3px'}}> Utilizing Technology for Efficient HCC Inspection:</b>Efficient HCC code inspection. AI, OCR, and NLP simplify chart validation, reducing complexity and time spent. Access a searchable database for past inspections. Automate chart validation for precision.</p>
+                <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> <b   style={{display:'inline-block',marginRight:'3px'}}> Utilizing Technology for Efficient HCC Inspection:</b>Maximizing efficiency and security in file management: Streamlined processing, fortified data protection, and proactive oversight create a holistic approach for effective management, reducing processing time and enhancing overall productivity.</p>
 
                 </p>
               </div>
@@ -1058,7 +1058,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                    <div className="portfolio-textarea">
+                    <div className="portfolio-textarea portfolio-textarea2">
                       <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                         <a className="color-17">
                         Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
@@ -1090,7 +1090,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                    <div className="portfolio-textarea">
+                    <div className="portfolio-textarea portfolio-textarea2">
                       <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                         <a className="color-17">
                           ICD-10: What Medical Coders Need to Know
@@ -1123,7 +1123,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                    <div className="portfolio-textarea">
+                    <div className="portfolio-textarea portfolio-textarea2">
                       <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                         <a className="color-17">
                         AI-Powered Precision: The Modern Approach to Medical Coding and Billing

@@ -34,7 +34,7 @@ export default function Casestudy1() {
                 <div className="portfolio-images singleportfolio">
                   <img src="/assets/images/sectionimg/case-img1.png" alt="" />
                 </div>
-                <div className="portfolio-textarea">
+                <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <div className="color-17">
                       AI Advancements in Revenue Cycle Management
@@ -67,7 +67,7 @@ export default function Casestudy1() {
                 <div className="portfolio-images singleportfolio">
                   <img src="/assets/images/sectionimg/case-img2.png" alt="" />
                 </div>
-                <div className="portfolio-textarea">
+                <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <div className="color-17">
                       ICD-10: What Medical Coders Need to Know
@@ -100,7 +100,7 @@ export default function Casestudy1() {
                 <div className="portfolio-images singleportfolio">
                   <img src="/assets/images/sectionimg/case-img3.png" alt="" />
                 </div>
-                <div className="portfolio-textarea">
+                <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
                     <div className="color-17">
                       How ENCIPHER AI Ensures Healthcare Law Compliance

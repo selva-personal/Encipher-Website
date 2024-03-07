@@ -40,7 +40,7 @@ export default function Header2({
                     
                   <ul >
                     <li>
-                    <Link href="/" style={{paddingLeft:'0px'}}>
+                    <Link href="/" style={{paddingLeft:'0px'}} onClick={window.reren}>
                       <div className="withlarg" style={{width:"163px"}}>
                       <img
                       // width={140}
@@ -640,7 +640,7 @@ export default function Header2({
                       </li>
                     
                       <li>
-                        <Link
+                        <Link 
                           href="/services"
                           className={`font-outfit font-18 weight-500 hov color-1 ${  pathname === "/services" ? ' havlink' : ''}`}
                           style={{}}

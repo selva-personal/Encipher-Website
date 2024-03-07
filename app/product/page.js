@@ -60,7 +60,7 @@ export default function Home() {
   const [errors, setErrors] = useState({
     first_name: '',
     last_name: '',
-    phone_number: '',
+    // phone_number: '',
     email: '',
     message: '',
   });
@@ -100,7 +100,7 @@ export default function Home() {
     //   setSuberror(true);
     // }
     Object.keys(inputValue).forEach((key) => {
-      if (!inputValue[key]) {
+      if ( key !== 'phone_number' && !inputValue[key]) {
         formValid = false;
         newErrors[key] = `*${key.replace('_', ' ')} is required`;
       }
@@ -923,7 +923,7 @@ export default function Home() {
                 <div className="portfolio-images singleportfolio">
                   <img src="/assets/images/sectionimg/case-img1.png" alt="" />
                 </div>
-                <div className="portfolio-textarea">
+                <div className="portfolio-textarea portfolio-textarea2">
                   <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                     <a className="color-17">
                     Navigating the Benifits: Risk Adjustment Programs for Providers in Value-Based Healthcare
@@ -952,7 +952,7 @@ export default function Home() {
                 <div className="portfolio-images singleportfolio">
                   <img src="/assets/images/sectionimg/case-img2.png" alt="" />
                 </div>
-                <div className="portfolio-textarea">
+                <div className="portfolio-textarea portfolio-textarea2">
                   <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
                     <a className="color-17">
                     Decoding Reimbursement: The Crucial Role of HCC Coding in Health Plans{" "}
@@ -981,7 +981,7 @@ export default function Home() {
                 <div className="portfolio-images singleportfolio">
                   <img src="/assets/images/sectionimg/case-img3.png" alt="" />
                 </div>
-                <div className="portfolio-textarea">
+                <div className="portfolio-textarea portfolio-textarea2">
                   <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}> 
                     <a className="color-17">
                     Elevating Healthcare: 8 AI Revolution in Prospective Risk Adjustment Strategies

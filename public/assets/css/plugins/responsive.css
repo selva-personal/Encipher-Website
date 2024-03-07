@@ -66,8 +66,29 @@ Description:
         width: 270px;
         height: 150px;
     }
+    .single-portfolio.singlecase .portfolio-textarea1 {
+        left: 11px;
+        width: 270px;
+        height: 222px !important;
+    }
+    .single-portfolio.singlecase .portfolio-textarea2{
+        left: 11px;
+        width: 270px;
+        height: 178px !important;
+    }
     .single-portfolio.singlecase:hover .portfolio-textarea {
         height: 326px;
+        transition: all .4s ease-in-out;
+    }
+    
+    .single-portfolio.singlecase:hover .portfolio-textarea1 {
+        overflow: auto;
+        height: 239px !important;
+        transition: all .4s ease-in-out;
+    }
+    .single-portfolio.singlecase:hover .portfolio-textarea2 {
+        overflow: auto;
+        height: 239px !important;
         transition: all .4s ease-in-out;
     }
 }
@@ -80,6 +101,11 @@ Description:
     .single-portfolio.singlecase .portfolio-textarea {
         padding: 19px;
     }
+    .single-portfolio.singlecase:hover .portfolio-textarea2 {
+        height: 289px !important;
+        transition: all .4s ease-in-out;
+      }
+      
 }
 @media screen and (min-width:1200px) and (max-width:1400px){
     img.plygon1 {
@@ -4326,6 +4352,10 @@ a.cta5btn5 {
 .single-portfolio.singlecase .portfolio-textarea {
     left: 18px;
     width: 90%;
+    transition: all .4s ease-in-out;
+}
+.single-portfolio.singlecase:hover .portfolio-textarea2 {
+    height: 247px !important;
     transition: all .4s ease-in-out;
 }
 

@@ -15,7 +15,7 @@ export default function Home() {
   const [errors, setErrors] = useState({
     first_name: '',
     last_name: '',
-    phone_number: '',
+    // phone_number: '',
     email: '',
     message: '',
   });
@@ -44,7 +44,7 @@ export default function Home() {
     const newErrors = { ...errors };
 
     Object.keys(inputValue).forEach((key) => {
-      if (!inputValue[key]) {
+      if ( key !== 'phone_number' && !inputValue[key]) {
         formValid = false;
         newErrors[key] = `*${key.replace('_', ' ')} is required`;
       }

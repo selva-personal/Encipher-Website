@@ -28,7 +28,7 @@ export default function Service2() {
               </div>
             </div>
           </div>
-          <div className="row">
+          <div className="row" style={{display:'flex',justifyContent:'center'}}>
             <div
               className="col-lg-6 col-md-8"
               data-aos="fade-down"

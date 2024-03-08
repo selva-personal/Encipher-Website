@@ -1,20 +1,24 @@
 "use client";
 import { useEffect, useState } from "react";
-import { Modal } from "antd";
+import { Modal, Select } from "antd";
 import DatePicker from "react-datepicker";
 import { Button, Form, Input, Space } from "antd";
-import moment from "moment";
+// import moment from "moment";
 import { ArrowLeftOutlined } from "@ant-design/icons";
 import styles from "./style.module.css";
 import "react-datepicker/dist/react-datepicker.css";
 import { eventSchedulePost } from "../ApiService/apiservice";
 import  Toaster  from "../../components/toaster/page";
 import { useCalendlyEventListener, InlineWidget } from "react-calendly";
-
+import moment from 'moment-timezone';
 
 
 const { TextArea } = Input;
 const ScheduleEvents = ({ open, setOpen }) => {
+  const [allTimeZones, setAllTimeZones] = useState([]);
+  // const timeZones = moment.tz.names();
+  // setAllTimeZones(timeZones);
+  const [selectedItems,setSelectedItems]=useState()
   const [form] = Form.useForm();
   const [isTimeSelect, setIsTimeSelect] = useState(null);
   const [isFormEnable, setIsFormEnable] = useState(false);
@@ -42,11 +46,16 @@ const ScheduleEvents = ({ open, setOpen }) => {
     setIsTimeSelect(value);
   };
   const onFinish = async (form) => {
+    
     setBtnTitle("Loading...")
-    var dateFormat = selectDate + "T" + isTimeSelect+":00.000Z";
-    form.datetime = dateFormat;
+    var inputDateTime = selectDate + "T" + isTimeSelect+":00.000Z";
+    const gmtDateTime = moment.tz(inputDateTime, selectedItems).utc().format('YYYY-MM-DD HH:mm:ss');
+    console.log(gmtDateTime,"")
+    const outputDateTime = moment(gmtDateTime).toISOString(); 
+    form.datetime = outputDateTime;
     var result = await eventSchedulePost(form);
     if(result?.status == 200){
+      setSelectedItems("Selected Time Zone ")
       setOpen(false);
       setBtnTitle("Submit")
       setToasterOpen(true)
@@ -61,8 +70,13 @@ const ScheduleEvents = ({ open, setOpen }) => {
   };
   const onFinishFailed = (form) => {};
   const gotoForm = (form) => {
+
     setIsFormEnable(true);
   };
+  const handilservice=(item)=>{
+    setSelectedItems(item)
+
+  }
 
   const handleOnChangePicker = (date) => {
     console.log(date);
@@ -77,6 +91,14 @@ const ScheduleEvents = ({ open, setOpen }) => {
     setIsTimeShow(false);
     setIsTimeSelect(null); 
    }, [open]);
+   useEffect(() => {
+    const fetchTimeZones = () => {
+      const timeZones = moment.tz.names();
+      setAllTimeZones(timeZones);
+    };
+
+    fetchTimeZones();
+  }, []);
 
   return (
     <>
@@ -155,7 +177,35 @@ const ScheduleEvents = ({ open, setOpen }) => {
                             handleOnChangePicker(date);
                           }}
                         />
+
                       </div>
+                      <div className="textarea" style={{marginTop:'25px'}}>
+                          <Select
+                              // mode="multiple"
+                              placeholder={(
+                                <div style={{ /* Add your custom placeholder styles here */
+                                    // fontStyle: 'italic',
+                                    color: '#727272',
+                                    // fontWeight:"600px",
+                                    fontSize:'15.6px',
+                                    // color: #727272;
+                                    // font-size: 15.6px;
+                                    paddingLeft: '7px',
+                                }}>
+                                    
+                                    Selected Time Zone
+                                </div>
+                                    )}
+                                
+                                value={selectedItems}
+                                onChange={(selectedItems) => handilservice(selectedItems)}
+                                  style={{ width: '100%',border:'none' }}
+                                options={allTimeZones.map((item) => ({
+                                value: item,
+                                label: `${item} (${moment().tz(item).format('h:mm A')})`,
+                                   }))}
+                              />
+                          </div>
                     </div>
                   </div>
                 </div>

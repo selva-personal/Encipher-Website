@@ -17,6 +17,7 @@ import Location from "@/components/sections/Location"
 
 // import Pricing1 from "@/components/sections/Pricing1"
 import Service2 from "@/components/sections/Service2"
+import Testimonial6 from "@/components/sections/Testimonial6"
 import Testimonial2 from "@/components/sections/Testimonial2"
 import Welcome2 from "@/components/sections/Welcome2"
 import Client6 from "@/components/sections/Client6"
@@ -43,6 +44,8 @@ const background="url(/_next/static/media/background3.af0d7641.png)"
                 <Casestudy1 />
                 {/* <Pricing1 /> */}
                 <Testimonial2 />
+                <Testimonial6 />
+              
                 
                 {/* <Blog2 /> */}
                 {/* <Contact2 /> */}

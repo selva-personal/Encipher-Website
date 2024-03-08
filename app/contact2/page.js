@@ -159,7 +159,7 @@ export default function Home() {
                               HIMSS24
                             </p>
                             <p className="font-18 font-outfit color-events-address weight-500">
-                              Booth#686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp;{" "}
+                              Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp;{" "}
                               <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                           </div>
                         </div>

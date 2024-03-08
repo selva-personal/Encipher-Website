@@ -1488,18 +1488,29 @@ background-color: #ffffff;
     }
 }
 
-.swiper-wrapper{
+
+/* .mobile.swiper-wrapper{
 text-align: center;
 align-items: center;
 display: flex;
 justify-content: center;
-/* padding-left: 103px !important; */
+} */
+.swiper-wrapper{
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    }
+
+.testomonial2-carousel-area23.swiper-wrapper{
+    justify-content:"space-between";
 }
-.testimonial-autor-area {
+.testimonial-autor-area .testimonial-autor-area6{
 background: transparent !important;
 display:flex;
 justify-content:center;
 }
+
 .testomoniaBtn{
 align-items: center;
 text-align: center;

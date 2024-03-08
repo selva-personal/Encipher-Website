@@ -8939,6 +8939,7 @@ a.pricingbtn10 img {
   margin-top: 60px;
 }
 
+
 .testimonial-carousel-area button.owl-dot.active {
   background: #1252DE;
 }
@@ -8955,6 +8956,9 @@ a.pricingbtn10 img {
   position: relative;
   margin-bottom: 45px;
 }
+/* .reswith{
+  width: 128%;
+} */
 .alognflx{
   display:flex;
   justify-content: center;

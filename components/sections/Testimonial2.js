@@ -20,9 +20,9 @@ const swiperOptions = {
     loop: false,
 
     // Navigation
-    pagination: {
-        clickable: false
-      },
+    // pagination: {
+    //     clickable: false
+    //   },
       navigation: {
         nextEl: ".next-slide",
         prevEl: ".prev-slide"
@@ -71,7 +71,8 @@ const swiperOptionsMobile = {
 
     // Navigation
     pagination: {
-        clickable: true
+        el: '.swiper-pagination',
+        clickable: false
       },
       navigation: {
         nextEl: ".next-slide",
@@ -112,7 +113,7 @@ export default function Testimonial2() {
     return (
         <>
 
-            <div className="testimonial2-scetion-area ">
+            <div className="testimonial2-scetion-area  " style={{marginBottom:'0px',background:'#F5F6FE',height:'204px',display:'flex',alignItems:'center'}}> 
                 {/* <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-5 aniamtion-key-1" /> */}
                 <div className="container">
                     {/* <div className="row">
@@ -123,23 +124,23 @@ export default function Testimonial2() {
                             </div>
                         </div>
                     </div> */}
-                    <div className="row clinet-desktop">
+                    <div className="row clinet-desktop reswith testomonial2-carousel-area23">
                      {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
                      </div> */}
-                     <div className="col-lg-12" data-aos="fade-down" data-aos-duration={1200}>
-                            <Swiper {...swiperOptions} className="testomonial2-carousel-area owl-carousel mySwiper row">
+                     <div className="col-lg-12 testomonial2-carousel-area23" data-aos="fade-down" data-aos-duration={1200}>
+                            <Swiper {...swiperOptions} className="testomonial2-carousel-area testomonial2-carousel-area23 owl-carousel mySwiper row" style={{display:'flex',justifyContent:"center"}}>
                           
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',display:'flex',justifyContent:'center',alignItems:'center',height:'167px',background:'none'}}>
                                     <div className="qutio1  clinet_logo" style={{
-                                        width:'94px'}}>
-                                        <img src="/assets/images/clients/3470healthcare.png" alt="" style={{width:'100%'}}/>
+                                        width:'186px'}}>
+                                        <img src="/assets/images/clients/1.png" alt="" style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
-                                    <div className="qutio1 margin-b clinet_logo" style={{
-                                        width:'82px'}}>
-                                        <img src="/assets/images/clients/alpine_pro.png" alt="" />
+                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px',display:'flex',justifyContent:'center',alignItems:'center',height:'167px',background:'none'}}>
+                                    <div className="qutio1  clinet_logo" style={{
+                                        width:'167px',marginTop:'15px'}}>
+                                        <img src="/assets/images/clients/2.png" alt="" style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide>
                                 {/* <SwiperSlide className="testimonial-autor-area col-sm-12">
@@ -148,16 +149,16 @@ export default function Testimonial2() {
                                         <img src="/assets/images/clients/clientlogo.png" alt=""  style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide> */}
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',display:'flex',justifyContent:'center',alignItems:'center',height:'167px',background:'none'}}>
                                     <div className="qutio1 margin-b clinet_logo" style={{
-                                        width:'122px',marginTop:'14px'}}>
-                                        <img src="/assets/images/clients/healthmedpro.png" alt=""  style={{width:'100%'}}/>
+                                        width:'160px',marginTop:'20px'}}>
+                                        <img src="/assets/images/clients/healthmedpro.png" alt=""  />
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',display:'flex',justifyContent:'center',alignItems:'center',height:'167px',background:'none'}}>
                                     <div className="qutio1 margin-b clinet_logo" style={{
-                                        width:'70px'}}>
-                                        <img src="/assets/images/clients/tbd.png" alt="" />
+                                        width:'179px',marginTop:'19px'}}>
+                                        <img src="/assets/images/clients/4.png" alt="" style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide>                             
                             </Swiper>
@@ -172,32 +173,32 @@ export default function Testimonial2() {
                      {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
                      </div> */}
-                     <div className="col-lg-12" data-aos="fade-down" data-aos-duration={1200}>
+                     <div className="col-lg-12 mobile" data-aos="fade-down" data-aos-duration={1200}>
                             <Swiper {...swiperOptionsMobile} className="testomonial2-carousel-area owl-carousel mySwiper row">
-                          
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/3470healthcare.png" alt="" />
-                                    </div>                                 
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/alpine_pro.png" alt="" />
-                                    </div>                                 
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px',}}>
+                            {/* <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/clientlogo.png" alt="" />
                                     </div>                                 
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/healthmedpro.png" alt="" />
+                                </SwiperSlide> */}
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',background:'none'}}>
+                                    <div className="qutio1 clinet_logo"style={{width:'200px'}} >
+                                        <img src="/assets/images/clients/1.png" alt="" style={{width:"100%"}}/>
                                     </div>                                 
                                 </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area col-sm-12" style={{width:'340.2px'}}>
-                                    <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/tbd.png" alt="" />
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',background:'none'}}>
+                                    <div className="qutio1  clinet_logo" style={{width:'200px'}}>
+                                        <img src="/assets/images/clients/2.png" alt="" style={{width:"100%"}}/>
+                                    </div>                                 
+                                </SwiperSlide>
+                              
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',background:'none'}}>
+                                    <div className="qutio1 clinet_logo" style={{width:'270px',marginBottom:'10px'}}>
+                                        <img src="/assets/images/clients/3.png" alt="" style={{width:"100%"}}/>
+                                    </div>                                 
+                                </SwiperSlide>
+                                <SwiperSlide className="testimonial-autor-area testimonial-autor-area6   col-sm-12" style={{width:'340.2px',background:'none'}}>
+                                    <div className="qutio1  clinet_logo" style={{paddingTop:"10px",width:'200px',marginBottom:'10px'}}>
+                                        <img src="/assets/images/clients/4.png" alt="" style={{width:"100%"}}/>
                                     </div>                                 
                                 </SwiperSlide>                             
                             </Swiper>
@@ -209,7 +210,7 @@ export default function Testimonial2() {
                       
                     </div>
                 </div>
-                {/* <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" /> */}
+                 {/* <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" /> */}
             </div>
         </>
     )

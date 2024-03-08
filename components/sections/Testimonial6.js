@@ -67,7 +67,11 @@ export default function Testimonial6() {
                             Testimonials
                     </span>
                                 {/* <span className="trusts font-16 lineh-16 font-nunito weight-600 color-h5 d-inline-block">Testimonials</span> */}
+<<<<<<< HEAD
                                 <h1 className="font-lora font-44 lineh-52 weight-600 colorwel margin-b" style={{fontSize:'30px'}}>Our Customers Say it Best
+=======
+                                <h1 className="font-lora font-44 lineh-52 weight-600 colorwel margin-b">Our Customers Say it Best
+>>>>>>> d623f57 (add testimonal and add time zone)
                                 </h1>
                                 <p className="font-nunito font16 weight-500 color-nuni lineh-26 margin-b30">Your journey to Encipher Health  starts now. Schedule a consultation to begin the process of  Empowering Revenue Growth With AI</p>
                                 {/* <div className="div" data-aos="fade-left" data-aos-duration={1400}>
@@ -76,9 +80,15 @@ export default function Testimonial6() {
                                 </div> */}
                             </div>
                         </div>
+<<<<<<< HEAD
                         <div className="col-lg-8 mobile-section" data-aos="fade-right" data-aos-duration={1400} style={{width:'59.666667%'}}>
                             <Swiper {...swiperOptions} className="testomonial2-carousel-area1 owl-carousel owl5-carousel">
                                 <SwiperSlide className="testimonial-autor-area  " style={{display:'flex',flexDirection:'column'}}>
+=======
+                        <div className="col-lg-8" data-aos="fade-right" data-aos-duration={1400} style={{width:'59.666667%'}}>
+                            <Swiper {...swiperOptions} className="testomonial2-carousel-area1 owl-carousel owl5-carousel">
+                                <SwiperSlide className="testimonial-autor-area  ">
+>>>>>>> d623f57 (add testimonal and add time zone)
                                     <div className="qutio1 margin-b">
                                         <img src="/assets/images/icons/quito12.png" alt="" />
                                     </div>
@@ -103,7 +113,11 @@ export default function Testimonial6() {
                                         </div>
                                     </div>
                                 </SwiperSlide>
+<<<<<<< HEAD
                                 <SwiperSlide className="testimonial-autor-area" style={{display:'flex',flexDirection:'column'}}>
+=======
+                                <SwiperSlide className="testimonial-autor-area">
+>>>>>>> d623f57 (add testimonal and add time zone)
                                     <div className="qutio1 margin-b">
                                         <img src="/assets/images/icons/quito12.png" alt="" />
                                     </div>

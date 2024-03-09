@@ -501,7 +501,7 @@ export default function Home() {
         )}
 
         {value === "two" && (
-          <div className="about3-section-area section-padding5" style={{marginBottom:"86px"}}>
+          <div    id="service_move" className="about3-section-area section-padding5" style={{marginBottom:"86px"}}>
             <div className="container">
               <div className="row align-items">
                 <div

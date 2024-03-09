@@ -198,7 +198,7 @@ export default function Home() {
                               >
                                 Calculated RAF Score:
                               </h3>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b20 ">
+                              <p className="font-ks font-16 weight-500  lineh-26 margin-b20 " style={{color:"red"}}>
                                 0.427
                               </p>
                               <h3
@@ -209,7 +209,7 @@ export default function Home() {
                               >
                                 Annual Revenue:
                               </h3>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
+                              <p className="font-ks font-16 weight-500  lineh-26 " style={{color:"red"}}>
                                 $2305.8
                               </p>
                             </div>
@@ -283,7 +283,7 @@ export default function Home() {
                               >
                                 Calculated RAF Score:
                               </h3>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b20">
+                              <p className="font-ks font-16 weight-500  lineh-26 margin-b20" style={{color:"green"}}>
                               0.427
                               </p>
                               <h2
@@ -294,7 +294,7 @@ export default function Home() {
                               >
                                 Annual Revenue:
                               </h2>
-                              <p className="font-ks font-16 weight-500 color-hp lineh-26 ">
+                              <p className="font-ks font-16 weight-500  lineh-26 " style={{color:"green"}}>
                                 $2305.8
                               </p>
                             </div>
@@ -367,9 +367,9 @@ export default function Home() {
                         
                       >
                         <div style={{width:"100%"}}>
-                          <div className="font-16 weight-400 lineh-26 color font-ks theme-get-tex">
-                      <div style={{marginLeft:"15px",fontSize:"26px",color:"black" }}>   Net Impact</div>
-                          </div>
+                          <h3 className="font-16 weight-500 lineh-26 color font-ks theme-get-tex">
+                      <div style={{marginLeft:"15px",fontSize:"20px",color:"black" }}>   Net Impact</div>
+                          </h3>
                         </div>
                       </div>
                      

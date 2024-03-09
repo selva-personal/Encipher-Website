@@ -6421,10 +6421,18 @@ img.elmentors66 {
   transition: all .4s ease-in-out;
 }
 
-.service-vectorarea {
+/* .service-vectorarea {
   position: absolute;
   top: 42%;
   left: 44%;
+  text-align: center;
+  vertical-align: middle;
+  z-index: 2;
+} */
+.service-vectorarea {
+  position: absolute;
+  top: -28%;
+  left: 8%;
   text-align: center;
   vertical-align: middle;
   z-index: 2;
@@ -14929,7 +14937,23 @@ a.solutions2 span i {
   box-shadow: 0 1px 8px 0 rgb(0 0 0/8%);
 }
 
+.work-iimigrationarea.backhav5:hover .work-textarea {
+  /* background: linear-gradient(90deg,#068a9f   0%, #C4E5EA 100%); */
+  background: #0c104c;  
+    color: #ffffff !important;
+}
 
+.work-iimigrationarea:hover .work-textarea  .service-vectorarea {
+  background: white;
+ 
+  transition: all .4s ease-in-out;
+}
+
+.work-iimigrationarea:hover .work-textarea  .service-vectorarea img{
+
+  filter: brightness(1) invert(0);
+  transition: all .4s ease-in-out;
+}
 .schedules-cal .datepicker-days .picker-switch {
   font-size: 15px;
   font-weight: 500;

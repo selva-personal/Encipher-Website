@@ -253,6 +253,14 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </li>
                 <li>
                   <Link
+                    href="/workflow"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                  Work Flow
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/product2"
                     className="font-ks font-16 weight-500 color"
                   >

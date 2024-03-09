@@ -1702,3 +1702,24 @@ width: 160px;
     left: 20%;
     z-index: 99999;
 }
+
+
+
+.schedule_events > .ant-modal-content {
+    min-width: 900px;
+    max-width: 1060px;
+    margin-left: -35%;
+  }
+  .schedule_events_small > .ant-modal-content {
+    min-width: 700px;
+    max-width: 1060px;
+    margin-left: -20%;
+  }
+  
+  
+  
+  .ant-modal-content {
+    padding: 0 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 8px 0 rgb(0 0 0/8%);
+  }

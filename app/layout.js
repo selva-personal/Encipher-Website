@@ -45,7 +45,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
     return (
         <html lang="en">
-            <body className={`${nunito.variable} ${outfit.variable} ${kumbh.variable} ${lora.variable}`} style={{background:'white',margin:'0px',padding:'0px'}}>{children}</body>
+            <body className={`${nunito.variable} ${outfit.variable} ${kumbh.variable} ${lora.variable}`} style={{background:'white',margin:'0px',padding:'0px',width:'100%'}}>{children}</body>
         </html>
     )
 }

@@ -241,7 +241,9 @@ Description:
 
 
 @media screen and (max-width:991px) {
-    
+    .mobile-section{
+        width: 100% !important;
+    }
 }
 @media screen and (min-width:768px) and (max-width:991px) {
     .theme5-btn button span {
@@ -1252,7 +1254,9 @@ img.growth1 {
 
 
 @media screen and (max-width:767px) {
-
+    .mobile-section{
+        width: 100% !important;
+    }
    
 }
 @media screen and (min-width:425px) and (max-width:767px) {
@@ -2970,6 +2974,9 @@ button.themebtn14 {
 
 @media screen and (max-width:424px) {
    
+    .mobile-section{
+        width: 100% !important;
+    }
     .userfull{
         justify-content: left !important; 
     }

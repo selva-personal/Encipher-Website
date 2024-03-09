@@ -195,7 +195,7 @@ export default function BlogDetails() {
                           <div
                             className="font-16 lineh-16 font-ks weight-600 color-29"
                           >
-                            05 Jun 2023
+                             {blogPost.date}
                           </div>
                         </div>
                         <div className="alex">

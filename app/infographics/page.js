@@ -77,7 +77,7 @@ export default function Home() {
             className="elementor-5 aniamtion-key-1"
           /> */}
           <div className="container " style={{ marginBottom: "36px" }}>
-            <div className="row">
+            <div className="row" style={{width:'100%'}}>
               <div
                 className="col-lg-12"
                 data-aos="fade-down"

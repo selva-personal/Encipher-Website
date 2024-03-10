@@ -1225,7 +1225,7 @@ button.accordion-button.collapsed {
     font-family:var(--outfit-font-family);
 }
 input,.ant-form-item-label,.ant-form-item-explain-error,.formControl,.ant-input,.ant-modal-content,.react-datepicker ,
-.react-datepicker__day-name,.react-datepicker__day,.ant-btn,.input,input::placeholder,.swal2-container, .ant-select,.ant-select-item{
+.react-datepicker__day-name,.react-datepicker__day,.ant-btn,.input,input::placeholder,.swal2-container, .ant-select,.ant-select-item,a, p , textarea,table,td,th,tr , div{
     font-family:var(--outfit-font-family) !important;
 }
 button.ant-btn {

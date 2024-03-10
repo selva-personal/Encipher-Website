@@ -181,6 +181,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                       </div>
                       <div className="textarea" style={{marginTop:'25px'}}>
                           <Select
+                          showSearch
                               // mode="multiple"
                               placeholder={(
                                 <div style={{ /* Add your custom placeholder styles here */
@@ -300,6 +301,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                         <Form.Item label="Current Team Size" name="team_size">
                           <Input
                             name="team_size"
+                            type="number"
                             className={styles.formControl}
                           />
                         </Form.Item>

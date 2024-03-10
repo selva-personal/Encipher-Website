@@ -10,8 +10,8 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
       <div className={img ? "welcomeabout-area1" : "welcomeabout-area"} >
         <div className="row" >
           <div className="col-lg-12">
-            <div className="welcomeaboiut2 text-center ">
-              <h1 className="font-outfit font-60 lineh-64 weight-500 color breadcrum-tittle" >
+            <div className="welcomeaboiut2 text-center " style={{display:'flex',justifyContent:'center',alignItems:'center',width:"100%"}} >
+              <h1 className="font-outfit font-60 lineh-64 weight-500 color breadcrum-tittle " style={{width:'80%'}} >
                 {breadcrumbTitle}
               </h1>
 

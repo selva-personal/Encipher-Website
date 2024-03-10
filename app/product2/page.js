@@ -455,7 +455,7 @@ export default function Home() {
                                 <div className="work-textarea " style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
                                     
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'14px',marginBottom:'0px'}}> Efficiency reduces file processing time</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'15px',marginBottom:'0px'}}> Efficiency reduces file processing time</p>
                                 </div>
                             </div>
                         </div>
@@ -472,7 +472,7 @@ export default function Home() {
                                 <div className="work-textarea" style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 24.png" alt="" className="plygon1 ts" />
                                  
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}>Secure channels fortify data protection</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}>Secure channels fortify data protection</p>
                                 </div>
                             </div>
                         </div>
@@ -489,7 +489,7 @@ export default function Home() {
                                 <div className="work-textarea" style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 21.png" alt="" className="plygon1 ts" />
                                    
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}> Efficient tracking streamlines file oversight</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}> Efficient tracking streamlines file oversight</p>
                                 </div>
                             </div>
                         </div>
@@ -506,7 +506,7 @@ export default function Home() {
                                 <div className="work-textarea"  style={{height:'143px'}}>
                                     <img src="/assets/images/elementor/Polygon 22.png" alt="" className="plygon1 ts" />
                                 
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}>Holistic overview fosters proactive management</p>
+                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}>Holistic overview fosters proactive management</p>
                                 </div>
                             </div>
                         </div>
@@ -1177,7 +1177,7 @@ export default function Home() {
                 >
                   <div className="contact2-header text-center margin-b60">
                   <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
-                  Contuct Us
+                  Contact Us
                  </span>
                    
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">

@@ -15,7 +15,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                 {breadcrumbTitle}
               </h1>
 
-              {pathname == "/product" || pathname == "/product2" ? (
+              {pathname == "/cogentAI" || pathname == "/sedateAI" ? (
                 <div
                   style={{
                     width: "100%",
@@ -26,7 +26,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                     padding: "0 20px", 
                   }}
                 >
-                    {pathname == "/product"  ? ( 
+                    {pathname == "/cogentAI"  ? ( 
                     
                     
                     <div

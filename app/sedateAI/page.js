@@ -5,7 +5,7 @@ import Cta3 from "@/components/sections/Cta3";
 import Service13 from "@/components/sections/Service13";
 import Certificate from "@/components/sections/Certificate"
 import Link from "next/link";
-import { sendMessagePost } from "../../app/ApiService/apiservice";
+import { sendMessagePost } from "../ApiService/apiservice";
 import {subscribePost}from "../ApiService/apiservice"
 import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";

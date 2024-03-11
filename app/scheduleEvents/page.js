@@ -181,7 +181,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                       </div>
                       <div className="textarea" style={{marginTop:'25px',width:'100%',display:'flex',justifyContent:'center'}}>
                         <div style={{width:'87%'}}>
-                        <label ><span style={{color:'red'}}>*</span> Selec timezone</label>
+                        <label ><span style={{color:'red'}}>*</span> Select Timezone</label>
                           <Select
                           showSearch
                               // mode="multiple"

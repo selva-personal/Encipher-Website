@@ -1,6 +1,6 @@
 "use client"
 import { useEffect, useState } from "react";
-import { Modal } from "antd";
+import { Modal, Select } from "antd";
 import moment from "moment";
 import DatePicker from "react-datepicker";
 import { Button, Form, Input, Space } from "antd";
@@ -13,6 +13,8 @@ import  Toaster  from "../../components/toaster/page";
 const { TextArea } = Input;
 
 const ScheduleEvents = ({ open, setOpen }) => {
+  const [allTimeZones, setAllTimeZones] = useState([]);
+  const [selectedItems,setSelectedItems]=useState()
   const [form] = Form.useForm();
   const [isTimeSelect, setIsTimeSelect] = useState(null);
   const [isFormEnable, setIsFormEnable] = useState(false);
@@ -38,10 +40,17 @@ const ScheduleEvents = ({ open, setOpen }) => {
   const selectTime = (value) => {
     setIsTimeSelect(value);
   };
+  const handilservice=(item)=>{
+    setSelectedItems(item)
+
+  }
   const onFinish = async (form) => {
     setBtnTitle("Loading...")
-    var dateFormat = selectDate + "T" + isTimeSelect+":00.000Z";
-    form.datetime = dateFormat;
+    var inputDateTime = selectDate + "T" + isTimeSelect+":00.000Z";
+    const gmtDateTime = moment.tz(inputDateTime, selectedItems).utc().format('YYYY-MM-DD HH:mm:ss');
+    console.log(gmtDateTime,"")
+    const outputDateTime = moment(gmtDateTime).toISOString(); 
+    form.datetime = outputDateTime;
     var result = await eventSchedulePost(form);
     if(result?.status == 200){
       setOpen(false);
@@ -74,6 +83,14 @@ const ScheduleEvents = ({ open, setOpen }) => {
     setIsTimeShow(false);
     setIsTimeSelect(null); 
    }, [open]);
+   useEffect(() => {
+    const fetchTimeZones = () => {
+      const timeZones = moment.tz.names();
+      setAllTimeZones(timeZones);
+    };
+
+    fetchTimeZones();
+  }, []);
 
   return (
     <>
@@ -84,7 +101,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
           <> 
             {!isTimeShow ?
           <div className="col-xl-12">
-            <div className={styles.calenderContainer}>
+            <div className={styles.calenderContainer} >
               <div className={styles.calenderContainer2}>
               <div className={styles.logoheader}> 
                <div style={{width:"55%"}}>
@@ -95,7 +112,8 @@ const ScheduleEvents = ({ open, setOpen }) => {
               </div>
               </div>
                 <h4>Select a Date</h4>
-                <div className={styles.calenderMain}>
+               
+                <div className={styles.calenderMain} >
                   <div className="schedules-cal p-2 dz-calender">
                     <DatePicker
                       className="form-control"
@@ -106,8 +124,11 @@ const ScheduleEvents = ({ open, setOpen }) => {
                         handleOnChangePicker(date)
                       }}
                     />
+                      
                   </div>
+                
                 </div>
+                
               </div>
             </div>
           </div>:
@@ -129,6 +150,34 @@ const ScheduleEvents = ({ open, setOpen }) => {
               </div>
               </div>
               <h4>Select a Time</h4>
+              <div className="textarea" style={{marginTop:'25px',}}>
+                          <Select
+                          showSearch
+                              // mode="multiple"
+                              placeholder={(
+                                <div style={{ /* Add your custom placeholder styles here */
+                                    // fontStyle: 'italic',
+                                    color: '#727272',
+                                    // fontWeight:"600px",
+                                    fontSize:'15.6px',
+                                    // color: #727272;
+                                    // font-size: 15.6px;
+                                    paddingLeft: '7px',
+                                }}>
+                                    
+                                    Selected Time Zone
+                                </div>
+                                    )}
+                                
+                                value={selectedItems}
+                                onChange={(selectedItems) => handilservice(selectedItems)}
+                                  style={{ width: '100%',border:'none' }}
+                                options={allTimeZones.map((item) => ({
+                                value: item,
+                                label: `${item} (${moment().tz(item).format('h:mm A')})`,
+                                   }))}
+                              />
+                          </div>
               <div className={styles.calenderMain}>
              {timeList.map((item) => (
                <div className="d-flex">
@@ -221,6 +270,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                         <Form.Item label="Current Team Size" name="team_size">
                           <Input
                             name="team_size"
+                            type="number"
                             className={styles.formControl}
                           />
                         </Form.Item>                    

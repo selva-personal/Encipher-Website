@@ -1607,7 +1607,7 @@ export default function Home() {
                 >
                   <div className="contact2-header text-center margin-b60">
                   <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
-                  Contuct Us
+                  Contact Us
                  </span>
                    
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">

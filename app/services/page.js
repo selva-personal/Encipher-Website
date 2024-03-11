@@ -364,7 +364,12 @@ export default function Home() {
 
 {value === "one" && (
           <div
-           
+        
+      
+        {value === "one" && (
+          <div
+          
+
             className="about3-section-area section-padding5"
             style={{marginBottom:"86px", marginTop:"86px"}}
           >
@@ -503,7 +508,12 @@ export default function Home() {
         )}
 
         {value === "two" && (
+
           <div    className="about3-section-area section-padding5"  style={{marginBottom:"86px", marginTop:"86px"}}>
+          <div   
+          //  id="service_move" 
+          className="about3-section-area section-padding5" style={{marginBottom:"86px"}}>
+
             <div className="container">
               <div className="row align-items">
                 <div
@@ -730,8 +740,12 @@ export default function Home() {
 
         {value === "three" && (
           <div
+
          
             className="about3-section-area section-padding5"   style={{marginBottom:"86px", marginTop:"86px"}}
+            // id="service_move"
+            className="about3-section-area section-padding5" style={{marginBottom:"86px"}}
+
           >
             <div className="container">
               <div className="row align-items">
@@ -867,8 +881,13 @@ export default function Home() {
         )}
         {value === "four" && (
           <div
+
           
             className="about3-section-area section-padding5"   style={{marginBottom:"86px", marginTop:"86px"}}
+
+            
+            className="about3-section-area section-padding5" style={{marginBottom:"86px"}}
+
           >
             <div className="container">
               <div className="row align-items">
@@ -1115,10 +1134,13 @@ export default function Home() {
             </div>
           </div>
         )}
+
 </div>
 
 
 
+        </div>
+        
          <div
             id="form_details"
             className="contact2-section-area section-padding5"

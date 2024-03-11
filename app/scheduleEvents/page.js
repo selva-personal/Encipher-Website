@@ -118,8 +118,8 @@ const ScheduleEvents = ({ open, setOpen }) => {
         onCancel={() => setOpen(false)}
         footer={false}
       >
-        <div className="row">
-          <div className="col-xl-4">
+        <div className="row" style={{display:'flex',justifyContent:'center'}}>
+          <div className="col-xl-4 headsechedul" >
             {isFormEnable ? (
               <div
                 className={styles.backArrow}
@@ -132,7 +132,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             ) : null}
             <div className={styles.detailsContainer}>
               <div className={styles.logoheader}>
-                <div style={{ width: "70%" }}>
+                <div className="imgsizeschudel" style={{ width: "70%" }}>
                   <img src="/assets/images/icons1/Untitled design 6.png" alt="" />
                 </div>
               </div>
@@ -168,10 +168,10 @@ const ScheduleEvents = ({ open, setOpen }) => {
           </div>
           {!isFormEnable ? (
             <>
-              <div className={!isTimeShow ? "col-xl-8" : "col-xl-5"}>
+              <div className={!isTimeShow ? "col-xl-8 clickwithout" : "col-xl-5 clickwith"}>
                 <div className={styles.calenderContainer}>
                   <div className={styles.calenderContainer2}>
-                    <h4>Select a Date & Time</h4>
+                    <h4 className="textaignsechduel" style={{textAlign:'left'}}>Select a Date & Time</h4>
                     <div className={styles.calenderMain}>
                       <div className="schedules-cal dz-calender">
                         <DatePicker
@@ -222,7 +222,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                 </div>
               </div>
               {isTimeShow ? (
-                <div className="col-xl-3">
+                <div className="col-xl-3 timeschudel" >
                   <div className={styles.timesContainer}>
                     {timeList.map((item) => (
                       <div className="d-flex">
@@ -251,7 +251,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
               ) : null}
             </>
           ) : (
-            <div className="col-xl-8">
+            <div className="col-xl-8 formsechudel">
               <div className={styles.calenderContainer}>
                 <div className={styles.calenderContainer2}>
                   <h4>Enter Details</h4>

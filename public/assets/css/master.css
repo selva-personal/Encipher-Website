@@ -1045,7 +1045,7 @@ a.theme-btn5 {
   border-radius: 30px;
   /* background: #1A237E; */
   background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
-  border: 1px solid white;
+  /* border: 1px solid white; */
   color: #ffff;
   padding: 14px 20px;
   text-transform: uppercase;
@@ -1866,8 +1866,7 @@ img.card1 {
 
 a.unlock-btn {
   border-radius: 100px;
-  /* background: #044E7C; */
-  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
+  background: #044E7C;
   padding: 18px 24px;
   display: inline-block;
   margin-top: 32px;
@@ -1876,7 +1875,7 @@ a.unlock-btn {
   transition: all .4s ease-in-out;
   position: relative;
   z-index: 1;
- 
+  border: 1px solid #860dcc;
 
 
 }
@@ -1888,8 +1887,7 @@ a.unlock-btn {
 }
 
 a.unlock-btn:hover {
-  color: #1A237E;
-  border: 1px solid #860dcc;
+  color: #860dcc;
 }
 
 a.unlock-btn::after {
@@ -4017,8 +4015,7 @@ span.freedom {
   position: absolute;
   content: "";
   border-radius: 5px;
-  /* background: #044E7C; */
-  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
+  background: #044E7C;
   height: 100%;
   width: 6px;
   top: 0;
@@ -7716,7 +7713,7 @@ img.elementor6 {
 
 .countre2-boxarea {
   border-radius: 4px;
-  background: #f5f6fe;
+  background: #FFF;
   min-width: 270px;
   min-height: 169px;
   text-align: center;
@@ -12459,7 +12456,7 @@ img.elementors67 {
   transition: all .4s ease-in-out;
 }
 .single-portfolio.singlecase:hover .portfolio-textarea2 {
-  height: 265px !important;
+  height: 356px !important;
   transition: all .4s ease-in-out;
 }
 

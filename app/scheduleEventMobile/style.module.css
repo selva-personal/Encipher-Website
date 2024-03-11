@@ -193,7 +193,7 @@
   .logoimg2{
     width: 40% !important;
 }
-.ant-modal-root .ant-modal-centered .ant-modal {
+.ant-modal {
   flex: 1;
   width: 499px !important;
 }

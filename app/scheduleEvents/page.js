@@ -15,6 +15,12 @@ import moment from 'moment-timezone';
 
 const { TextArea } = Input;
 const ScheduleEvents = ({ open, setOpen }) => {
+  const pickerStyle={
+    // ".react-datepicker":{
+      width:"300px !important",
+      border:"1px solid red",
+    // }
+  }
   const [allTimeZones, setAllTimeZones] = useState([]);
   // const timeZones = moment.tz.names();
   // setAllTimeZones(timeZones);
@@ -167,15 +173,16 @@ const ScheduleEvents = ({ open, setOpen }) => {
                   <div className={styles.calenderContainer2}>
                     <h4>Select a Date & Time</h4>
                     <div className={styles.calenderMain}>
-                      <div className="schedules-cal p-2 dz-calender">
+                      <div className="schedules-cal dz-calender">
                         <DatePicker
-                          className="form-control"
+                        // className={`form-control md:w-[100px] border border-indigo-600`}
                           dateFormat="MM-dd-yyyy"
                           inline
                           minDate={new Date()}
                           onChange={(date) => {
                             handleOnChangePicker(date);
                           }}
+                          className={styles.PickerStyle}
                         />
 
                       </div>

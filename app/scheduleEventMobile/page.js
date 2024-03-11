@@ -100,18 +100,20 @@ const ScheduleEvents = ({ open, setOpen }) => {
           {!isFormEnable ?
           <> 
             {!isTimeShow ?
-          <div className="col-xl-12" style={{height:'700px'}}>
+          <div className="col-xl-12" 
+          // style={{height:'700px'}}
+          >
             <div className={styles.calenderContainer} >
               <div className={styles.calenderContainer2}>
               <div className={styles.logoheader}> 
-               <div style={{width:"55%"}}>
+               <div className="logoimg" style={{width:"55%"}}>
                       <img
                         src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
                       />
               </div>
               </div>
-                <h4>Select a Date</h4>
+                <h4 className="fontsizemobile">Select a Date</h4>
                
                 <div className={styles.calenderMain} >
                   <div className="schedules-cal p-2 dz-calender">
@@ -142,16 +144,16 @@ const ScheduleEvents = ({ open, setOpen }) => {
             }}>
             <ArrowLeftOutlined className={styles.backArrowBtn} />
             </div>:null}
-               <div style={{width:"59%",marginRight:"39px"}}>
+               <div className="logoimg2" style={{width:"59%",marginRight:"39px"}}>
                       <img
                         src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
                       />
               </div>
               </div>
-              <h4>Select a Time</h4>
+              <h4 className="fontsizemobile">Select a Time</h4>
               <div className="textarea" style={{marginTop:'25px',}}>
-                <div style={{width:'100%'}}>
+                <div style={{width:'100%',marginBottom:'18px'}}>
               <label style={{fontSize:'15px'}}><span style={{color:'red'}}>*</span> Select Timezone</label>
                           <Select
                           showSearch

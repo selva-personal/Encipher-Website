@@ -15229,3 +15229,7 @@ button.ant-modal-close {
 .spaceChange{
   margin-bottom: 0px !important;
 }
+.PickerStyle > .react-datepicker{
+ width:100px !important;
+ border:1px solid red !important;
+}

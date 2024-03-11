@@ -4,11 +4,7 @@ export default function Counter1() {
   return (
     <>
       <div className="counter2-section-area">
-        <img
-          src="/assets/images/icons2/line3.png"
-          alt=""
-          className="elementor-10"
-        />
+      
         <div className="container ">
           <div className="row">
             <div
@@ -82,11 +78,7 @@ export default function Counter1() {
             </div>
           </div>
         </div>
-        <img
-          src="/assets/images/icons2/halfcircle.png"
-          alt=""
-          className="elementor-3 aniamtion-key-2"
-        />
+       
       </div>
     </>
   );

@@ -5143,7 +5143,8 @@ span.tax-palnning {
 }
 
 .service2-section-areas {
-  background-image: url(../images/background2/background2.png);
+  /* background-image: url(../images/background2/background2.png); */
+  background-color: #F5F6FE;
   background-size: cover;
   background-repeat: no-repeat;
   position: relative;
@@ -7698,7 +7699,7 @@ img.elementor6 {
 
 /* homepage-2 counter */
 .counter2-section-area {
-  background: #F5F6FE;
+  /* background: #F5F6FE; */
   padding: 80px 0;
 }
 .counterCenter{

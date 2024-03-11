@@ -1,13 +1,9 @@
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
-export default function Home() {
+export default function WorksFlow() {
   return (
     <>
-      <Layout
-        headerStyle={2}
-        footerStyle={2}
-        breadcrumbTitle="How the Process Flow Works"
-      >
+   
         <div>
           <div className="serviceleft-section-area section-padding5">
             <div className="container">
@@ -392,7 +388,7 @@ export default function Home() {
             />
           </div> */}
         </div>
-      </Layout>
+    
     </>
   );
 }

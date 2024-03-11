@@ -1,6 +1,6 @@
 "use client";
 // import {leaveaReplay} from "../ApiService/apiservice";
-import {leaveaReplay} from "../../ApiService/apiservice"
+import { leaveaReplay } from "../../ApiService/apiservice";
 import Layout from "@/components/layout/Layout";
 import VideoPopup from "@/components/elements/VideoPopup";
 import Toaster from "@/components/toaster/page";
@@ -10,14 +10,12 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import Cta3 from "@/components/sections/Cta3";
+import { UserOutlined } from "@ant-design/icons";
 
 export default function BlogDetails() {
   let Router = useParams();
   const [blogPost, setBlogPost] = useState(null);
   const id = Router.id;
-
-
- 
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
@@ -27,46 +25,43 @@ export default function BlogDetails() {
     email: "",
     phone: "",
     message: "",
-    subjectBody:""
+    subjectBody: "",
   });
   const [errors, setErrors] = useState({
-    firstName: '',
-    lastName: '',
-    
-    email: '',
-    message: '',
-    subjectBody:""
+    firstName: "",
+    lastName: "",
+
+    email: "",
+    message: "",
+    subjectBody: "",
   });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
     "Send message Sucessfully"
   );
-  
-  const [btnTitle, setBtnTitle] = useState("Submit");
-  
-  const handleChange = async (e) => {
 
+  const [btnTitle, setBtnTitle] = useState("Submit");
+
+  const handleChange = async (e) => {
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
     setErrors({
       ...errors,
-      [key]: value ? '' : `*${key.replace('_', ' ')} is required`});
+      [key]: value ? "" : `*${key.replace("_", " ")} is required`,
+    });
   };
   const formSubmit = async () => {
     let formValid = true;
     const newErrors = { ...errors };
 
-   
     Object.keys(inputValue).forEach((key) => {
-      if (key !== 'phone' && !inputValue[key]) {
+      if (key !== "phone" && !inputValue[key]) {
         formValid = false;
-        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+        newErrors[key] = `*${key.replace("_", " ")} is required`;
       }
-    
     });
-
 
     if (formValid) {
       setBtnTitle("Loading...");
@@ -78,11 +73,10 @@ export default function BlogDetails() {
           email: "",
           phone: "",
           message: "",
-          subjectBody:""
+          subjectBody: "",
         });
-        // setSelectedItems([]); 
-        
-        
+        // setSelectedItems([]);
+
         setToasterOpen(true);
         setToasterCondition("SUCCESS");
         setToasterMessage("Send Message Sucessfully");
@@ -95,22 +89,8 @@ export default function BlogDetails() {
       }
     }
     setBtnTitle("Submit");
-    setErrors(newErrors)
+    setErrors(newErrors);
   };
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
   // const [inputValue, setInputValue] = useState({
   //   firstName:"",
@@ -185,17 +165,25 @@ export default function BlogDetails() {
                             alt=""
                           /> */}
                           <div className="color-29">
-                            <p className="font-ks font-16 lineh-24 weight-600 color-29">
-                              {blogPost.author}
-                            </p>
+                            <div style={{display:"flex"}}>
+                              {" "}
+                              <div style={{marginRight:"8px"}}>
+                                {" "}
+                                <UserOutlined />
+                              </div>
+                              <div>
+                                {" "}
+                                <p className="font-ks font-16 lineh-24 weight-600 color-29">
+                                  {blogPost.author}
+                                </p>
+                              </div>
+                            </div>
                           </div>
                         </div>
                         <div className="alex">
                           <img src="/assets/images/icons/daterane.png" alt="" />
-                          <div
-                            className="font-16 lineh-16 font-ks weight-600 color-29"
-                          >
-                             {blogPost.date}
+                          <div className="font-16 lineh-16 font-ks weight-600 color-29">
+                            {blogPost.date}
                           </div>
                         </div>
                         <div className="alex">
@@ -206,7 +194,7 @@ export default function BlogDetails() {
                             </p>
                           </div>
                         </div>
-                        <div className="alex alex1" >
+                        <div className="alex alex1">
                           <img src="/assets/images/icons/cmnt1.svg" alt="" />
                           <Link href="#blog_details" className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29">
@@ -303,7 +291,6 @@ export default function BlogDetails() {
                       <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                         {blogPost.answer12}
                       </p>
-                     
 
                       <div className="border30" />
                       {/* <img src="/assets/images/sectionimg/blogleftimg2.png" alt="" className="w-100 innerimg" />
@@ -396,33 +383,75 @@ export default function BlogDetails() {
                                                 </div>
                                             </div> */}
                       {/* <div className="border30 borderpadding" /> */}
-                      <div className="postsocial-area" style={{marginBottom:"35px"}}>
-                        <div style={{ display: "flex", flexDirection:"row", }}>
-                          <div >
+                      <div
+                        className="postsocial-area"
+                        style={{ marginBottom: "35px" }}
+                      >
+                        <div style={{ display: "flex", flexDirection: "row" }}>
+                          <div>
                             {" "}
-                            <p className="font-ks fon-16 lineh-16 weight-600 color-29" >
-                               Tags:
+                            <p className="font-ks fon-16 lineh-16 weight-600 color-29">
+                              Tags:
                             </p>
                           </div>
 
-                          <div  >
-                         
-
+                          <div>
                             <div
                               className="font-ks font-16 lineh-16 weight-500 color-29 flex-direction-column"
 
-                              
                               // style={{
                               //   marginRight: "10px",
                               //   marginLeft: "-30px",
                               // }}
                             >
-                              <div style={{marginBottom:"10px",borderRight:"2px solid gray"}}>{blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp; </div>
-                             <div style={{marginBottom:"10px", borderRight:"2px solid gray", marginLeft:"10px"}}> {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp; </div>
-                             <div style={{marginBottom:"10px", borderRight:"2px solid gray", marginLeft:"10px"}}> {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp; </div>
-                           <div style={{marginBottom:"10px",borderRight:"2px solid gray", marginLeft:"10px"}}>   {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp; </div>
-                            <div style={{marginBottom:"10px", marginLeft:"10px"}}>  {blogPost.tag5}&nbsp;&nbsp; &nbsp;&nbsp;</div>
-                             {/* <div style={{marginBottom:"10px"}}> {blogPost.tag6}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div>
+                              <div
+                                style={{
+                                  marginBottom: "10px",
+                                  borderRight: "2px solid gray",
+                                }}
+                              >
+                                {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              </div>
+                              <div
+                                style={{
+                                  marginBottom: "10px",
+                                  borderRight: "2px solid gray",
+                                  marginLeft: "10px",
+                                }}
+                              >
+                                {" "}
+                                {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              </div>
+                              <div
+                                style={{
+                                  marginBottom: "10px",
+                                  borderRight: "2px solid gray",
+                                  marginLeft: "10px",
+                                }}
+                              >
+                                {" "}
+                                {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              </div>
+                              <div
+                                style={{
+                                  marginBottom: "10px",
+                                  borderRight: "2px solid gray",
+                                  marginLeft: "10px",
+                                }}
+                              >
+                                {" "}
+                                {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              </div>
+                              <div
+                                style={{
+                                  marginBottom: "10px",
+                                  marginLeft: "10px",
+                                }}
+                              >
+                                {" "}
+                                {blogPost.tag5}&nbsp;&nbsp; &nbsp;&nbsp;
+                              </div>
+                              {/* <div style={{marginBottom:"10px"}}> {blogPost.tag6}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div>
                               <div style={{marginBottom:"10px"}}>{blogPost.tag7}&nbsp;&nbsp; <span>|</span>&nbsp;&nbsp;</div> */}
                             </div>
 
@@ -500,89 +529,89 @@ export default function BlogDetails() {
                       </div>
                       {/* <div className="boredr30 borderpadding1" /> */}
 
-                     <div id="blog_details" style={{marginBottom:"35px"}}>
-                     <h1 className="font-24 weight-600 color-29 font-lora ">
-                        Blog Comments (2)
-                      </h1>
-                      <div className="reply-section-area margin-b30 margin-t32">
-                        <div className="replyfleex-area">
-                          <div className="repl-boxarea">
-                            <div className="replyimg">
-                              <img
-                                src="/assets/images/sectionimg/replyimg1.png"
-                                alt=""
-                              />
+                      <div id="blog_details" style={{ marginBottom: "35px" }}>
+                        <h1 className="font-24 weight-600 color-29 font-lora ">
+                          Blog Comments (2)
+                        </h1>
+                        <div className="reply-section-area margin-b30 margin-t32">
+                          <div className="replyfleex-area">
+                            <div className="repl-boxarea">
+                              <div className="replyimg">
+                                <img
+                                  src="/assets/images/sectionimg/replyimg1.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div className="reply-text">
+                                <a className="color-29">
+                                  <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
+                                    Matthew Larson
+                                  </h1>
+                                </a>
+                                <a className="color-30">
+                                  <p className="font-ks font-16 lineh-26 weight-500 color-30">
+                                    08 February 2024
+                                  </p>
+                                </a>
+                              </div>
                             </div>
-                            <div className="reply-text">
-                              <a className="color-29">
-                                <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
-                                  Matthew Larson
-                                </h1>
-                              </a>
-                              <a className="color-30">
-                                <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                                  08 February 2024
-                                </p>
-                              </a>
-                            </div>
+                            <a className="color-30">
+                              <span className="font-ks font-16 weight-600 color-29 lineh-20">
+                                <i className="fa-solid fa-reply" />
+                                Reply
+                              </span>
+                            </a>
                           </div>
-                          <a  className="color-30">
-                            <span className="font-ks font-16 weight-600 color-29 lineh-20">
-                              <i className="fa-solid fa-reply" />
-                              Reply
-                            </span>
-                          </a>
+                          <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            This article effectively highlights how AI is
+                            revolutionizing revenue cycle management in
+                            healthcare, from improved coding accuracy to
+                            personalized patient experiences. The integration of
+                            machine learning and automation is reshaping the
+                            industry, offering a more efficient and
+                            patient-centric approach to financial management.{" "}
+                          </p>
                         </div>
-                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                          This article effectively highlights how AI is
-                          revolutionizing revenue cycle management in
-                          healthcare, from improved coding accuracy to
-                          personalized patient experiences. The integration of
-                          machine learning and automation is reshaping the
-                          industry, offering a more efficient and
-                          patient-centric approach to financial management.{" "}
-                        </p>
-                      </div>
-                      <div className="reply-section-area">
-                        <div className="replyfleex-area">
-                          <div className="repl-boxarea">
-                            <div className="replyimg">
-                              <img
-                                src="/assets/images/sectionimg/replyiimg2.png"
-                                alt=""
-                              />
+                        <div className="reply-section-area">
+                          <div className="replyfleex-area">
+                            <div className="repl-boxarea">
+                              <div className="replyimg">
+                                <img
+                                  src="/assets/images/sectionimg/replyiimg2.png"
+                                  alt=""
+                                />
+                              </div>
+                              <div className="reply-text">
+                                <a className="color-29">
+                                  <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
+                                    Sergio Daugherty
+                                  </h1>
+                                </a>
+                                <a className="color-30">
+                                  <p className="font-ks font-16 lineh-26 weight-500 color-30">
+                                    12 February 2023
+                                  </p>
+                                </a>
+                              </div>
                             </div>
-                            <div className="reply-text">
-                              <a className="color-29">
-                                <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
-                                  Sergio Daugherty
-                                </h1>
-                              </a>
-                              <a  className="color-30">
-                                <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                                  12 February 2023
-                                </p>
-                              </a>
+                            <div className="color-30">
+                              <span className="font-ks font-16 weight-600 color-29 lineh-20">
+                                <i className="fa-solid fa-reply" />
+                                Reply
+                              </span>
                             </div>
                           </div>
-                          <div  className="color-30">
-                            <span className="font-ks font-16 weight-600 color-29 lineh-20">
-                              <i className="fa-solid fa-reply" />
-                              Reply
-                            </span>
-                          </div>
+                          <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            This article adeptly showcases AI's transformative
+                            impact on healthcare's revenue cycle management,
+                            from enhancing coding precision to personalizing
+                            patient interactions. The integration of machine
+                            learning and automation is fundamentally changing
+                            the sector, providing a more streamlined and
+                            patient-focused financial management approach.{" "}
+                          </p>
                         </div>
-                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
-                          This article adeptly showcases AI's transformative
-                          impact on healthcare's revenue cycle management, from
-                          enhancing coding precision to personalizing patient
-                          interactions. The integration of machine learning and
-                          automation is fundamentally changing the sector,
-                          providing a more streamlined and patient-focused
-                          financial management approach.{" "}
-                        </p>
                       </div>
-                     </div>
                       <div className="blogontact-section-area">
                         <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                           Leave a Reply
@@ -594,8 +623,17 @@ export default function BlogDetails() {
                         <div className="row">
                           <div className="col-lg-6">
                             <div className="bloginput">
-                              <input type="text" placeholder="First Name"  value={inputValue.firstName}  id="firstName" name="firstName"  onChange={handleChange}/>
-                              <span style={{color:"red"}}  className="error">{errors.firstName}</span>
+                              <input
+                                type="text"
+                                placeholder="First Name"
+                                value={inputValue.firstName}
+                                id="firstName"
+                                name="firstName"
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.firstName}
+                              </span>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -604,9 +642,14 @@ export default function BlogDetails() {
                                 type="text"
                                 placeholder="Last Name"
                                 className="font-ks"
-                                id="lastName" name="lastName" value={inputValue.lastName}  onChange={handleChange}
+                                id="lastName"
+                                name="lastName"
+                                value={inputValue.lastName}
+                                onChange={handleChange}
                               />
-                              <span style={{color:"red"}}  className="error">{errors.lastName}</span>
+                              <span style={{ color: "red" }} className="error">
+                                {errors.lastName}
+                              </span>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -615,9 +658,14 @@ export default function BlogDetails() {
                                 type="email"
                                 placeholder="Email"
                                 className="font-ks"
-                                id="email" name="email" value={inputValue.email}  onChange={handleChange}
+                                id="email"
+                                name="email"
+                                value={inputValue.email}
+                                onChange={handleChange}
                               />
-                              <span style={{color:"red"}}  className="error">{errors.email}</span>
+                              <span style={{ color: "red" }} className="error">
+                                {errors.email}
+                              </span>
                             </div>
                           </div>
                           <div className="col-lg-6">
@@ -626,10 +674,14 @@ export default function BlogDetails() {
                                 type="number"
                                 placeholder="Phone"
                                 className="font-ks"
-                                id="phone" name="phone" value={inputValue.phone}  onChange={handleChange} 
+                                id="phone"
+                                name="phone"
+                                value={inputValue.phone}
+                                onChange={handleChange}
                               />
-                              <span style={{color:"red"}}  className="error">{errors.phone}</span>
-
+                              <span style={{ color: "red" }} className="error">
+                                {errors.phone}
+                              </span>
                             </div>
                           </div>
                           <div className="col-lg-12">
@@ -638,26 +690,32 @@ export default function BlogDetails() {
                                 type="text"
                                 placeholder="Subject"
                                 className="font-ks"
-                                id="subjectBody" name="subjectBody" value={inputValue.subjectBody}  onChange={handleChange}
+                                id="subjectBody"
+                                name="subjectBody"
+                                value={inputValue.subjectBody}
+                                onChange={handleChange}
                               />
-                              <span style={{color:"red"}}  className="error">{errors.subjectBody}</span>
-
+                              <span style={{ color: "red" }} className="error">
+                                {errors.subjectBody}
+                              </span>
                             </div>
                           </div>
                           <div className="col-lg-12">
                             <div className="bloginput">
                               <textarea
-                                                           value={inputValue.message}
-                                                           cols={30}
-                                                           rows={10}
-                                                           id="message"
-                                                           name="message"
-                                                           placeholder="Message"
-                                                           onChange={handleChange}
+                                value={inputValue.message}
+                                cols={30}
+                                rows={10}
+                                id="message"
+                                name="message"
+                                placeholder="Message"
+                                onChange={handleChange}
                                 className="font-ks"
                               />
-                              <span style={{color:"red"}}  className="error">{errors.message}</span>
-                            </div> 
+                              <span style={{ color: "red" }} className="error">
+                                {errors.message}
+                              </span>
+                            </div>
                           </div>
                           {/* <div className="theme-btn4  d-inline-block margin-left service-center">
                 <a
@@ -670,22 +728,23 @@ export default function BlogDetails() {
                   </span>
                 </a>
               </div> */}
-               <div className="col-lg-12">
-                          <div
-                            className="theme-btn4 margin-t32 margn-left"
-                            data-aos="fade-left"
-                            data-aos-duration={1200}
-                          >
-                            <button   onClick={() => formSubmit()}                       
-                              className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
+                          <div className="col-lg-12">
+                            <div
+                              className="theme-btn4 margin-t32 margn-left"
+                              data-aos="fade-left"
+                              data-aos-duration={1200}
                             >
-                             {btnTitle}
-                              {/* <span className="ml-10">
+                              <button
+                                onClick={() => formSubmit()}
+                                className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
+                              >
+                                {btnTitle}
+                                {/* <span className="ml-10">
                                 <i className="fa-solid fa-arrow-right-long" />
                               </span> */}
-                            </button>
+                              </button>
+                            </div>
                           </div>
-                        </div>
                         </div>
                       </div>
                     </div>
@@ -802,14 +861,13 @@ export default function BlogDetails() {
                         </div> */}
           </>
         </Layout>
-         
       )}
-       <Toaster
-          open={toasterOpen}
-          setOpen={setToasterOpen}
-          message={toasterMessage}
-          condition={toasterCondition}
-        />
+      <Toaster
+        open={toasterOpen}
+        setOpen={setToasterOpen}
+        message={toasterMessage}
+        condition={toasterCondition}
+      />
     </>
   );
 }

@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Client3() {
   return (
     <>
-      <div className="client2-scetion-area service2-section-areas section-padding5">
+      <div className="client2-scetion-area service2-section-areas " style={{paddingBottom:"86px", paddingTop:"86px"}}>
         <img
           src="/assets/images/icons2/line2.png"
           alt=""

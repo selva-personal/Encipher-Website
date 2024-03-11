@@ -19,7 +19,7 @@ export default function BlogDetails() {
   const [blogPost, setBlogPost] = useState(null);
   const [click,setClick]=useState(false)
   const id = Router.id;
-  count[count,setCount]=useState(0)
+  // const [count,setCount]=useState(0)
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
@@ -102,10 +102,12 @@ export default function BlogDetails() {
   const clogscomments = async () => {
     var result = await BlogComments();
     if (result?.status == 200) {
+      console.log(result)
       console.log(result.data)
-   setComents(result.data)
-   setCount(result.data.count)
-     
+   setComents(result.data.leaveAReplyResponseDTOList
+    )
+  //  setCount(result.data.count)
+    
     } else {
      
     }
@@ -555,9 +557,11 @@ export default function BlogDetails() {
 
                       <div id="blog_details" style={{ marginBottom: "35px" }}>
                         <h1 className="font-24 weight-600 color-29 font-lora " style={{ marginBottom: "25px" }}>
-                          Blog Comments (2)
+                          Blog Comments (2
+                            {/* {count} */}
+                            )
                         </h1>
-                        {/* <div className="reply-section-area margin-b30 margin-t32">
+                        <div className="reply-section-area margin-b30 margin-t32">
                           <div className="replyfleex-area">
                             <div className="repl-boxarea">
                               <div className="replyimg">
@@ -634,9 +638,9 @@ export default function BlogDetails() {
                             the sector, providing a more streamlined and
                             patient-focused financial management approach.{" "}
                           </p>
-                        </div> */}
-<div>
-{coments?.slice(0,2).map((item, index) => {
+                        </div>
+{/* <div>
+      {coments?.slice(0,2).map((item, index) => {
   return (
     <div className="reply-section-area" key={index}>
       <div className="replyfleex-area">
@@ -646,10 +650,10 @@ export default function BlogDetails() {
             {item.lastName.charAt(0).toUpperCase()} {item.firstName.charAt(0).toUpperCase()}
             </b>
          
-            {/* <img
+            <img
               src="/assets/images/sectionimg/replyiimg2.png"
               alt="Profile Image"
-            /> */}
+            />
           </div>
           <div className="reply-text">
             <a className="color-29">
@@ -676,8 +680,8 @@ export default function BlogDetails() {
       </p>
     </div>
   );
-})}
-{click && coments?.slice(2).map((item, index) => {
+        })}
+        {click && coments?.slice(2).map((item, index) => {
   return (
     <div className="reply-section-area" key={index}>
       <div className="replyfleex-area">
@@ -687,10 +691,10 @@ export default function BlogDetails() {
             {item.lastName.charAt(0).toUpperCase()} {item.firstName.charAt(0).toUpperCase()}
             </b>
          
-            {/* <img
+            <img
               src="/assets/images/sectionimg/replyiimg2.png"
               alt="Profile Image"
-            /> */}
+            />
           </div>
           <div className="reply-text">
             <a className="color-29">
@@ -717,12 +721,12 @@ export default function BlogDetails() {
       </p>
     </div>
   );
-})}
-<div className="w-[100%] " style={{display:'flex',justifyContent:'end'}}>
-<Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>
+        })}
+        <div className="w-[100%] " style={{display:'flex',justifyContent:'end'}}>
+        <Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>
 
 </div>
-</div>
+</div> */}
 
 
 

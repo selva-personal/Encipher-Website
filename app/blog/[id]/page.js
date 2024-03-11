@@ -19,6 +19,7 @@ export default function BlogDetails() {
   const [blogPost, setBlogPost] = useState(null);
   const [click,setClick]=useState(false)
   const id = Router.id;
+  count[count,setCount]=useState(0)
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
@@ -103,6 +104,7 @@ export default function BlogDetails() {
     if (result?.status == 200) {
       console.log(result.data)
    setComents(result.data)
+   setCount(result.data.count)
      
     } else {
      
@@ -716,7 +718,7 @@ export default function BlogDetails() {
     </div>
   );
 })}
-<div className="w-[100%] flex justify-end">
+<div className="w-[100%] " style={{display:'flex',justifyContent:'end'}}>
 <Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>
 
 </div>

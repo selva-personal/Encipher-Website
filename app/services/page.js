@@ -271,7 +271,7 @@ export default function Home() {
                     </p>
                     <div className="service-vectorarea servicevector ts">
                   <img
-                    src="/assets/images/icons/valuemanagement.png"
+                    src="/assets/images/icons/secondserviceicon.png"
                     alt=""
                     className="ts"
                     height={40}

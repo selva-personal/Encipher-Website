@@ -19,7 +19,7 @@ export default function WorksFlow() {
               <div className="case-study-header text-center " style={{marginBottom:"36px"}}>
              
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Process flow
+                Process Flow
                 </h1>
               </div>
               <div className="case-study-header text-center margin-b60" style={{marginBottom:'30px'}}>

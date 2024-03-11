@@ -72,8 +72,8 @@ export default function About2() {
                     Experience a coding transformation with the Encipher Health
                     Platform – an AI innovation turning raw patient data into
                     actionable insights. Tackle coding complexities with
-                    precision, leveraging OCR, AI, ML, and NLP. Explore the
-                    Encipher Health, an extensive multi-specialty AI-platform,
+                    precision, Leveraging OCR, AI, ML, and NLP. Explore the
+                    Encipher Health, an extensive multi-specialty AI-Platform,
                     Seamlessly adapt to dynamic coding needs, ensuring RAF
                     scores, accurate HCC codes, and optimal billing amounts for
                     measurable coding success.

@@ -221,7 +221,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             }}>
             <ArrowLeftOutlined className={styles.backArrowBtn} />
             </div>:null}
-               <div style={{width:"55%",marginRight:"35px"}}>
+               <div className="logoimg2" style={{width:"55%",marginRight:"35px"}}>
                       <img
                         src="/assets/images/icons1/Untitled design 6.png"
                         alt=""

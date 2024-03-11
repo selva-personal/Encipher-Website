@@ -63,6 +63,19 @@ Description:
 }
    
 }
+@media (min-width: 1200px){
+   
+    .headsechedul{
+        width: 30.333333% !important;
+    }
+    .clickwith {
+       
+        width: 44.666667% !important;
+    }
+    .clickwithout{
+        width: 56.666667% !important;
+    }
+     }
 
 /*
 ================+/+/+/+/+/+/+/+/+/=================
@@ -206,6 +219,27 @@ Description:
 
 
 @media screen and (min-width:992px) and (max-width:1200px){
+    .formsechudel{
+        width: 75% !important;
+    }
+    .timeschudel{
+        width: 24% !important;
+          }
+    .textaignsechduel{
+        text-align: center !important;
+      }
+    .imgsizeschudel{
+        width: 50% !important;
+    }
+    .clickwith {
+       
+        width: 47.666667% !important;
+    }
+    .clickwithout{
+        width: 58.666667% !important;
+    }
+
+
     .dz-calender .react-datepicker__day-name,
 .dz-calender .react-datepicker__day,
 .dz-calender .react-datepicker__time-name {
@@ -1373,7 +1407,7 @@ img.growth1 {
 @media screen and (min-width:469px) and (max-width:767px) {
     :where(.css-dev-only-do-not-override-1rqnfsa).ant-modal-root .ant-modal-centered .ant-modal {
         /* flex: 1; */
-        width: 400px !important;
+        width: 394px !important;
     }
     .logoimg{
         width: 40% !important;

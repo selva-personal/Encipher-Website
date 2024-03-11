@@ -1718,7 +1718,9 @@ width: 160px;
     max-width: 1060px;
     margin-left: -20%;
   }
-  
+  .dz-calender .react-datepicker__navigation{
+    background: rgb(1 99 239 / 68%)   !important;
+   }
   
   
   .ant-modal-content {

@@ -76,17 +76,17 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            HCCcoding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                            HCC Coding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Risk stratification&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Risk Stratification&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Healthdata&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Health Data&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>

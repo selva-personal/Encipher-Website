@@ -93,7 +93,7 @@ export default function Home() {
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              error scrutiny&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Error Scrutiny&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             

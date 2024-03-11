@@ -68,7 +68,7 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            Risk adjustment&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                            Risk Adjustment&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>

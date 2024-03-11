@@ -456,7 +456,7 @@ export default function Home() {
                         <div style={{width:"100%"}}>
                          
                           <div className="font-16 weight-400 lineh-26 font-ks theme-get-tex">
-                          <div style={{marginLeft:"15px",fontSize:"26px", color:"black"}}>
+                          <div style={{marginLeft:"15px",fontSize:"20px", color:"black"}}>
                           Key Benefits:
                           </div>
                           </div>

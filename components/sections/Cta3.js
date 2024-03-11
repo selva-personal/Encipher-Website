@@ -126,7 +126,7 @@ export default function Cta3() {
                   Don't Miss Out on Important News and Insights
                 </h1>
                 <p className="font-outfit font-16 lineh-26 weight-400 color"  style={{textAlign:'center'}}>
-                  Unlock the future of healthcare coding with our AI-driven Risk
+                  Unlock the future of healthcare coding with our AI-Driven Risk
                   Adjustment Solutions. Let us simplify your ICD-10 and HCC
                   coding challenges!
                 </p>

@@ -22,6 +22,7 @@ import Welcome2 from "@/components/sections/Welcome2"
 import Client6 from "@/components/sections/Client6"
 import Client3 from "@/components/sections/Client3"
 import NotificationEvents from "@/components/toaster/page"
+import WorksFlow from "../workflow/page"
 
 export default function Home() {
 const background="url(/_next/static/media/background3.af0d7641.png)"
@@ -31,12 +32,17 @@ const background="url(/_next/static/media/background3.af0d7641.png)"
                 <NotificationEvents/>
                 <Welcome2 />
                 <About2 />
+               
               
                 {/* <Company1 /> */}
                 
                 {/* <Client2 /> */}
  <Client3/>
+ <WorksFlow/>
  <Service2 />
+
+
+ 
  <Counter1 />
                 <Client6/>
                 <Certificate/>

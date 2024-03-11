@@ -409,7 +409,7 @@ export default function Home() {
               data-aos-duration={800}
               style={{}}
             >
-              <div className="case-study-header text-center margin-b60">
+              <div className="case-study-header text-center " style={{marginBottom:"20px"}}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}

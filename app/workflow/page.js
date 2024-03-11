@@ -5,14 +5,37 @@ export default function WorksFlow() {
     <>
    
         <div>
-          <div className="serviceleft-section-area section-padding5">
+          <div className="serviceleft-section-area " style={{marginBottom:"40px", marginTop:"40px"}}>
             <div className="container">
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 ">
-                  A Provider Assistant tool in EHR systems swiftly identifies coding deficiencies, aligns documentation with HCC criteria, ensuring accurate billing, compliance, and improved documentation.
-                  </p>{" "}
+                <div
+              className="col-lg-12"
+              data-aos="fade-down"
+              data-aos-duration={800}
+              style={{marginTop:"30px"}}
+            >
+              <div className="case-study-header text-center " style={{marginBottom:"36px"}}>
+             
+                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                Process flow
+                </h1>
+              </div>
+              <div className="case-study-header text-center margin-b60" style={{marginBottom:'30px'}}>
+                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+               <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+               A Provider Assistant tool in EHR systems swiftly identifies coding deficiencies, aligns documentation with HCC criteria, ensuring accurate billing, compliance, and improved documentation.
+                  {/* We believe that informed clients make
+                  better financial decisions. As <br /> part of our service,
+                  we'll provide educational resources and <br /> workshops to
+                  help you enhance your financial knowledge. */}
+                </p>
+              </div>
+            </div>
+                  
                   <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
                     <div style={{ display: "flex", justifyContent: "center" }}>
                       <img

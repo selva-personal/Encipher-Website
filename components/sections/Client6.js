@@ -18,7 +18,7 @@ export default function Client6() {
   }, []);
   return (
     <>
-      <div className="client10-section-area " style={{backgroundColor:"#F5F6FE"}}>
+      <div className="client10-section-area " >
         <div className="container">
           
           <div

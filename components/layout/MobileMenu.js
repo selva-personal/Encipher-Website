@@ -251,14 +251,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     Cogent AI
                   </Link>
                 </li>
-                <li>
-                  <Link
-                    href="/workflow"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                  Work Flow
-                  </Link>
-                </li>
+              
                 <li>
                   <Link
                     href="/product2"

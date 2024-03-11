@@ -612,18 +612,7 @@ export default function Header2({
                            
                             </ul>
                           </li>
-                          <li >
-                            <a
-                            href="/workflow"
-                              className="font-ks font-16 weight-500 color"
-                              style={{cursor:"pointer"}}
-                            >
-                              {" "}
-                              Work Flow{" "}
-                              
-                            </a>
-                           
-                          </li>
+                         
                           <li>
                             <a
                               className="font-ks font-16 weight-500 color"

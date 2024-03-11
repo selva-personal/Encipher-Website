@@ -23,6 +23,7 @@ import Client6 from "@/components/sections/Client6"
 import Client3 from "@/components/sections/Client3"
 import NotificationEvents from "@/components/toaster/page"
 import WorksFlow from "../workflow/page"
+import Video from "@/components/sections/Video"
 
 export default function Home() {
 const background="url(/_next/static/media/background3.af0d7641.png)"
@@ -41,9 +42,9 @@ const background="url(/_next/static/media/background3.af0d7641.png)"
  <WorksFlow/>
  <Service2 />
 
-
- 
  <Counter1 />
+ <Video/>
+
                 <Client6/>
                 <Certificate/>
                 <Casestudy1 />

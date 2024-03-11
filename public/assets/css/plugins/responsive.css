@@ -1470,6 +1470,9 @@ width: 55% !important;
     }
 }
 @media screen and (min-width:425px) and (max-width:767px) {
+    .logoimg2{
+        width: 40% !important;
+    }
     .team_md{
     width: 100%;
     left: 0 !important;

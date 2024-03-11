@@ -80,7 +80,7 @@ export default function Testimonial6() {
                             <Swiper {...swiperOptions} className="testomonial2-carousel-area1 owl-carousel owl5-carousel">
                                 <SwiperSlide className="testimonial-autor-area  " style={{display:'flex',flexDirection:'column'}}>
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        {/* <img src="/assets/images/icons/quito12.png" alt="" /> */}
                                     </div>
                                     <div className="star-list">
                                         <ul>
@@ -105,7 +105,7 @@ export default function Testimonial6() {
                                 </SwiperSlide>
                                 <SwiperSlide className="testimonial-autor-area" style={{display:'flex',flexDirection:'column'}}>
                                     <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
+                                        {/* <img src="/assets/images/icons/quito12.png" alt="" /> */}
                                     </div>
                                     <div className="star-list">
                                         <ul>

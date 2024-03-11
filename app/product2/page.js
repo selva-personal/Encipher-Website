@@ -447,8 +447,8 @@ export default function Home() {
                                 <div className="work-iconarea " style={{background:"rgb(79 186 205)"}}>
                                     <img src="/assets/images/icons/Outline.svg" alt="" />
                                 </div>
-                                <div className="work-border keyframe5">
-                                </div>
+                                {/* <div className="work-border keyframe5">
+                                </div> */}
                                 <div className="points">
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">1</h1>
                                 </div>
@@ -464,8 +464,8 @@ export default function Home() {
                                 <div className="work-iconarea" style={{background:"#860DCC"}}>
                                     <img src="/assets/images/icons/password.svg" alt="" />
                                 </div>
-                                <div className="work-border keyframe5">
-                                </div>
+                                {/* <div className="work-border keyframe5">
+                                </div> */}
                                 <div className="points">
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">2</h1>
                                 </div>
@@ -481,8 +481,8 @@ export default function Home() {
                                 <div className="work-iconarea"  style={{background:"#2736FF"}}>
                                     <img src="/assets/images/icons/data-security.svg" alt="" />
                                 </div>
-                                <div className="work-border keyframe5">
-                                </div>
+                                {/* <div className="work-border keyframe5">
+                                </div> */}
                                 <div className="points">
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">3</h1>
                                 </div>
@@ -498,8 +498,8 @@ export default function Home() {
                                 <div className="work-iconarea" style={{background:"#360182"}}>
                                     <img src="/assets/images/icons/Layer 13.svg" alt="" />
                                 </div>
-                                <div className="work-border keyframe5">
-                                </div>
+                                {/* <div className="work-border keyframe5">
+                                </div> */}
                                 <div className="points">
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">4</h1>
                                 </div>

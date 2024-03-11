@@ -179,7 +179,9 @@ const ScheduleEvents = ({ open, setOpen }) => {
                         />
 
                       </div>
-                      <div className="textarea" style={{marginTop:'25px'}}>
+                      <div className="textarea" style={{marginTop:'25px',width:'100%',display:'flex',justifyContent:'center'}}>
+                        <div style={{width:'87%'}}>
+                        <label ><span style={{color:'red'}}>*</span> Selec timezone</label>
                           <Select
                           showSearch
                               // mode="multiple"
@@ -206,6 +208,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                                 label: `${item} (${moment().tz(item).format('h:mm A')})`,
                                    }))}
                               />
+                              </div>
                           </div>
                     </div>
                   </div>

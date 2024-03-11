@@ -100,7 +100,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
           {!isFormEnable ?
           <> 
             {!isTimeShow ?
-          <div className="col-xl-12">
+          <div className="col-xl-12" style={{height:'700px'}}>
             <div className={styles.calenderContainer} >
               <div className={styles.calenderContainer2}>
               <div className={styles.logoheader}> 
@@ -151,6 +151,8 @@ const ScheduleEvents = ({ open, setOpen }) => {
               </div>
               <h4>Select a Time</h4>
               <div className="textarea" style={{marginTop:'25px',}}>
+                <div style={{width:'100%'}}>
+              <label style={{fontSize:'15px'}}><span style={{color:'red'}}>*</span> Select Timezone</label>
                           <Select
                           showSearch
                               // mode="multiple"
@@ -177,6 +179,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                                 label: `${item} (${moment().tz(item).format('h:mm A')})`,
                                    }))}
                               />
+                              </div>
                           </div>
               <div className={styles.calenderMain}>
              {timeList.map((item) => (
@@ -208,7 +211,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
           
           <div className="col-xl-12">
             <div className={styles.formContainerMain}>
-            <div className={styles.calenderContainer2}>
+            <div className={styles.calenderContainer2} style={{}}>
             <div className={styles.logoheader}>
            {isTimeShow ?
             <div className={styles.backArrow}  onClick={() => {

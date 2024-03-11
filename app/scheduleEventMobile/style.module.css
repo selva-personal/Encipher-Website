@@ -14,15 +14,15 @@
 .calenderContainer{
   border-left: 1px solid #efeaea;
   height: 650px;
-  margin-left: -25px;
-  padding-top: 25px;
-  padding-right: 20px;
+  /* margin-left: -25px; */
+  /* padding-top: 25px; */
+  /* padding-right: 20px; */
 }
 .formContainerMain{
   border-left: 1px solid #efeaea;
-  margin-left: -25px;
-  padding-top: 25px;
-  padding-right: 20px;
+  /* margin-left: -25px; */
+  /* padding-top: 25px; */
+  /* padding-right: 20px; */
 }
 .title2{
   margin: 20px 0 0 20px;
@@ -35,9 +35,12 @@
   margin-top: 20px;
 }
 .calenderContainer2{
-  margin-left: 40px;
+  /* margin-left: 40px; */
+  margin: 20px;
 }
+.style_timeBtn__m2wPm {
 
+}
 .timesContainer{
   margin: 25px 30px 20px 30px;
 }
@@ -95,7 +98,7 @@
 }
 .formContainer{
   margin-top: 20px;
-  padding: 0 0 0 45px;
+  padding: 0 33px 0 45px;
 }
 .submitBtn{
   background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%) !important;

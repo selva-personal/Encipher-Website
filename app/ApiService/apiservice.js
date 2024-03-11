@@ -106,5 +106,24 @@ export const eventSchedulePost = async (data) => {
       });
     }
   };
+
+
+  export const BlogComments = async () => {
+    try {
+      const response = await axios.get(
+        `${API_ENDPOINT}/getleaveareply`,
+      );
+      // Swal.fire({
+      //   icon: "success",
+      //   title: "Subscribed Sucessfully!",
+      // });
+      return response;
+    } catch (err) {
+      // Swal.fire({
+      //   icon: "error",
+      //   title: "Subscribed failed!",
+      // });
+    }
+  };
   
   

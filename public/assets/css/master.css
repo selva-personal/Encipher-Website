@@ -10291,6 +10291,7 @@ img.w-100.innerimg {
   border-radius: 2px;
   background: var(--gray-color, #EFF7FF);
   padding: 24px;
+  margin-bottom:25px;
 }
 
 .replyimg {

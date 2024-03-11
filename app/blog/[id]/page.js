@@ -1,6 +1,6 @@
 "use client";
 // import {leaveaReplay} from "../ApiService/apiservice";
-import { leaveaReplay } from "../../ApiService/apiservice";
+import { leaveaReplay,BlogComments } from "../../ApiService/apiservice";
 import Layout from "@/components/layout/Layout";
 import VideoPopup from "@/components/elements/VideoPopup";
 import Toaster from "@/components/toaster/page";
@@ -11,11 +11,15 @@ import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import Cta3 from "@/components/sections/Cta3";
 import { UserOutlined } from "@ant-design/icons";
+import moment from "moment";
+import { Button } from "antd";
 
 export default function BlogDetails() {
   let Router = useParams();
   const [blogPost, setBlogPost] = useState(null);
+  const [click,setClick]=useState(false)
   const id = Router.id;
+  count[count,setCount]=useState(0)
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
@@ -37,6 +41,7 @@ export default function BlogDetails() {
   });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [coments,setComents]=useState([])
   const [toasterMessage, setToasterMessage] = useState(
     "Send message Sucessfully"
   );
@@ -81,6 +86,9 @@ export default function BlogDetails() {
         setToasterCondition("SUCCESS");
         setToasterMessage("Send Message Sucessfully");
         setBtnTitle("Submit");
+        setTimeout(() => {
+          clogscomments()
+        }, 1000);
       } else {
         setBtnTitle("Submit");
         setToasterOpen(true);
@@ -91,6 +99,22 @@ export default function BlogDetails() {
     setBtnTitle("Submit");
     setErrors(newErrors);
   };
+  const clogscomments = async () => {
+    var result = await BlogComments();
+    if (result?.status == 200) {
+      console.log(result.data)
+   setComents(result.data)
+   setCount(result.data.count)
+     
+    } else {
+     
+    }
+    }
+
+  useEffect(()=>{
+   
+    clogscomments()
+  },[])
 
   // const [inputValue, setInputValue] = useState({
   //   firstName:"",
@@ -530,10 +554,10 @@ export default function BlogDetails() {
                       {/* <div className="boredr30 borderpadding1" /> */}
 
                       <div id="blog_details" style={{ marginBottom: "35px" }}>
-                        <h1 className="font-24 weight-600 color-29 font-lora ">
+                        <h1 className="font-24 weight-600 color-29 font-lora " style={{ marginBottom: "25px" }}>
                           Blog Comments (2)
                         </h1>
-                        <div className="reply-section-area margin-b30 margin-t32">
+                        {/* <div className="reply-section-area margin-b30 margin-t32">
                           <div className="replyfleex-area">
                             <div className="repl-boxarea">
                               <div className="replyimg">
@@ -610,8 +634,111 @@ export default function BlogDetails() {
                             the sector, providing a more streamlined and
                             patient-focused financial management approach.{" "}
                           </p>
-                        </div>
+                        </div> */}
+<div>
+{coments?.slice(0,2).map((item, index) => {
+  return (
+    <div className="reply-section-area" key={index}>
+      <div className="replyfleex-area">
+        <div className="repl-boxarea" >
+          <div className="replyimg" style={{fontWeight:'600px',width:'50px',height:'50px',display:'flex',alignItems:'center',borderRadius:'50%',background:'linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)'}}>
+            <b style={{textAlign:'center',width:'100%',color:'white'}}>
+            {item.lastName.charAt(0).toUpperCase()} {item.firstName.charAt(0).toUpperCase()}
+            </b>
+         
+            {/* <img
+              src="/assets/images/sectionimg/replyiimg2.png"
+              alt="Profile Image"
+            /> */}
+          </div>
+          <div className="reply-text">
+            <a className="color-29">
+              <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
+                {item.lastName} {item.firstName}
+              </h1>
+            </a>
+            <a className="color-30">
+              <p className="font-ks font-16 lineh-26 weight-500 color-30">
+                {moment(item.created).format('MM-DD-YYYY')}
+              </p>
+            </a>
+          </div>
+        </div>
+        <div className="color-30">
+          <span className="font-ks font-16 weight-600 color-29 lineh-20">
+            <i className="fa-solid fa-reply" />
+            Reply
+          </span>
+        </div>
+      </div>
+      <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+        {item.message}
+      </p>
+    </div>
+  );
+})}
+{click && coments?.slice(2).map((item, index) => {
+  return (
+    <div className="reply-section-area" key={index}>
+      <div className="replyfleex-area">
+        <div className="repl-boxarea" >
+          <div className="replyimg" style={{fontWeight:'600px',width:'50px',height:'50px',display:'flex',alignItems:'center',borderRadius:'50%',background:'linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)'}}>
+            <b style={{textAlign:'center',width:'100%',color:'white'}}>
+            {item.lastName.charAt(0).toUpperCase()} {item.firstName.charAt(0).toUpperCase()}
+            </b>
+         
+            {/* <img
+              src="/assets/images/sectionimg/replyiimg2.png"
+              alt="Profile Image"
+            /> */}
+          </div>
+          <div className="reply-text">
+            <a className="color-29">
+              <h1 className="font-lora font-20 lineh-20 weight-600 color-29 margin-b13">
+                {item.lastName} {item.firstName}
+              </h1>
+            </a>
+            <a className="color-30">
+              <p className="font-ks font-16 lineh-26 weight-500 color-30">
+                {moment(item.created).format('MM-DD-YYYY')}
+              </p>
+            </a>
+          </div>
+        </div>
+        <div className="color-30">
+          <span className="font-ks font-16 weight-600 color-29 lineh-20">
+            <i className="fa-solid fa-reply" />
+            Reply
+          </span>
+        </div>
+      </div>
+      <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+        {item.message}
+      </p>
+    </div>
+  );
+})}
+<div className="w-[100%] " style={{display:'flex',justifyContent:'end'}}>
+<Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>
+
+</div>
+</div>
+
+
+
+
+
+                        
                       </div>
+
+
+
+
+
+
+
+
+
                       <div className="blogontact-section-area">
                         <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                           Leave a Reply

@@ -335,6 +335,11 @@ Description:
     }
 }
 @media screen and (min-width:768px) and (max-width:991px) {
+         .ant-modal {
+           
+            width: 464px !important;
+        } 
+
     .dz-calender .react-datepicker__day-name,
 .dz-calender .react-datepicker__day,
 .dz-calender .react-datepicker__time-name {
@@ -1405,8 +1410,11 @@ img.growth1 {
 
 
 @media screen and (min-width:469px) and (max-width:767px) {
-    :where(.css-dev-only-do-not-override-1rqnfsa).ant-modal-root .ant-modal-centered .ant-modal {
-        /* flex: 1; */
+    /* :where(.css-dev-only-do-not-override-1rqnfsa).ant-modal-root .ant-modal-centered .ant-modal {
+        flex: 1;
+        width: 394px !important;
+    } */
+    .ant-modal{
         width: 394px !important;
     }
     .logoimg{

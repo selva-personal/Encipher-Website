@@ -133,9 +133,9 @@
 }
 
 @media screen and (max-width:767px) {
-  :where(.css-dev-only-do-not-override-1rqnfsa).ant-modal-root .ant-modal-centered .ant-modal {
+    .ant-modal {
     flex: 1;
-    width: 387px !important;
+    width: 457px !important;
 }
 
 
@@ -148,10 +148,9 @@
   .logoimg2{
     width: 40% !important;
 }
-.ant-modal-root .ant-modal-centered .ant-modal {
-  flex: 1;
-  width: 387px !important;
-}
+.ant-modal{
+  width: 394px !important;
+} 
   .calenderContainer {
     border-left: 1px solid #efeaea;
     height: 420px;

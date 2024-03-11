@@ -95,7 +95,7 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                            <img src="/assets/images/sectionimg/Untitled design 7.png" alt="" />
+                                            {/* <img src="/assets/images/sectionimg/Untitled design 7.png" alt="" /> */}
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11" style={{textAlign:'left'}}>Vignesh Kumar Ezhilarasan </h1>
@@ -120,11 +120,11 @@ export default function Testimonial6() {
                                     <div className="border-4 margin-b24" />
                                     <div className="mans-author">
                                         <div className="mans">
-                                        <img src="/assets/images/sectionimg/Untitled design 7.png" alt="" />
+                                        {/* <img src="/assets/images/sectionimg/Untitled design 7.png" alt="" /> */}
                                         </div>
                                         <div className="names-text">
                                             <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11" style={{textAlign:'left'}}>Priyadharshini</h1>
-                                            <p className="font-14 weight-500 color-26 font-nunito ">Coding Manager</p>
+                                            <p className="font-14 weight-500 color-26 font-nunito ">Coding Manager @ 247 HealthMedPro</p>
                                         </div>
                                     </div>
                                 </SwiperSlide>

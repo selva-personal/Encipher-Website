@@ -578,7 +578,7 @@ export default function BlogDetails() {
                                 </a>
                                 <a className="color-30">
                                   <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                                    08 February 2024
+                                    03 March 2024
                                   </p>
                                 </a>
                               </div>
@@ -617,7 +617,7 @@ export default function BlogDetails() {
                                 </a>
                                 <a className="color-30">
                                   <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                                    12 February 2023
+                                    09 March 2023
                                   </p>
                                 </a>
                               </div>

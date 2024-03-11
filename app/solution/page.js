@@ -363,7 +363,7 @@ export default function Home() {
                   data-aos-duration={1200}
                 >
                   <Link
-                    href="/product2"
+                    href="/sedateAI"
                     className="theme-btn5 font-outfit font-14  weight-700 "
                   >
                     Learn More{" "}
@@ -565,7 +565,7 @@ export default function Home() {
                   data-aos-duration={1200}
                 >
                   <Link
-                    href="/product"
+                    href="/cogentAI"
                     className="theme-btn5 font-outfit font-14  weight-700 "
                   >
                     Learn More{" "}

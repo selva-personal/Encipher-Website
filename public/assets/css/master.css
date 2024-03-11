@@ -1876,7 +1876,7 @@ a.unlock-btn {
   transition: all .4s ease-in-out;
   position: relative;
   z-index: 1;
-  border: 1px solid #860dcc;
+ 
 
 
 }
@@ -1888,7 +1888,8 @@ a.unlock-btn {
 }
 
 a.unlock-btn:hover {
-  color: #860dcc;
+  color: #1A237E;
+  border: 1px solid #860dcc;
 }
 
 a.unlock-btn::after {
@@ -12458,7 +12459,7 @@ img.elementors67 {
   transition: all .4s ease-in-out;
 }
 .single-portfolio.singlecase:hover .portfolio-textarea2 {
-  height: 356px !important;
+  height: 265px !important;
   transition: all .4s ease-in-out;
 }
 

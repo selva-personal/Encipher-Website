@@ -164,7 +164,7 @@ export default function Home() {
                   Case Study
                 </span> */}
                   <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Healthcare Process Optimization services
+                  Healthcare Process Optimization Services
                   </h1>
                 </div>
               </div>
@@ -194,7 +194,7 @@ export default function Home() {
                         {" "}
                         Utilizing Technology for Efficient HCC Inspection:
                       </b> */}
-                      Streamlining Healthcare Processes: From Retrospective to Prospective Reviews, RADV Audits, and Specialty Surgical Services to Remote Patient Monitoring and Revenue Cycle Management
+                      Streamlining Healthcare Processes: From Retrospective to Prospective Reviews, RADV Audits, and Specialty Surgical Services to Remote Patient Monitoring and Revenue Cycle Management.
                     </p>
                   </p>
                 </div>
@@ -304,7 +304,7 @@ export default function Home() {
                       }}
                     >
                       {" "}
-                      Value added services
+                      Value Added Services
                     </p>
                     <div className="service-vectorarea servicevector ts">
                   <img
@@ -389,7 +389,7 @@ export default function Home() {
                         compliance risk reduction. They guarantee Medicare
                         Advantage data precision, minimizing overpayments and
                         ensuring adherence to CMS standards, thus enhancing
-                        healthcare quality
+                        healthcare quality.
                       </p>
                       <div
                         className="about-3-afterbefore"
@@ -748,7 +748,7 @@ export default function Home() {
                         data-aos-duration={1200}
                         style={{ color: "black" }}
                       >
-                        Value added services
+                        Value Added Services
                       </h3>
                       <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                         Predictive Risk Analysis employs data for future event
@@ -781,7 +781,10 @@ export default function Home() {
                   data-aos-duration={1000}
                 >
                   <div className="about3-textarea">
-                    <span className="finance1 font-16 font-nunito lineh-16 weight-600 color-25 ">
+                  <span
+                      className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
+                      style={{ color: "#0D1FCF" }}
+                    >
                       Sub Type
                     </span>
                     {/* <h1 className="font-lora font-44 weight-600 color-ni lineh-54">

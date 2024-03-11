@@ -245,7 +245,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <li>
                   <Link
-                    href="/product"
+                    href="/cogentAI"
                     className="font-ks font-16 weight-500 color-1"
                   >
                     Cogent AI
@@ -254,7 +254,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               
                 <li>
                   <Link
-                    href="/product2"
+                    href="/sedateAI"
                     className="font-ks font-16 weight-500 color"
                   >
                     Sedate AI
@@ -619,7 +619,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div> */}
                   <div className="contact-info-text">
                     <Link
-                      href="/product"
+                      href="/cogentAI"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       Cogent AI
@@ -632,7 +632,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div> */}
                   <div className="contact-info-text">
                     <Link
-                      href="/product2"
+                      href="/sedateAI"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       Sedate AI

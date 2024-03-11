@@ -569,7 +569,7 @@ export default function Header2({
                       <li>
                       <Link
                           href="/solution"
-                          className={`font-ks font-16 weight-500 color-1 hov ${pathname === "/solution" || pathname === "/product" || pathname === "/product2"  ? ' havlink' : ''}`}
+                          className={`font-ks font-16 weight-500 color-1 hov ${pathname === "/solution" || pathname === "/cogentAI" || pathname === "/sedateAI"  ? ' havlink' : ''}`}
                         style={{}}
                         >
 
@@ -598,7 +598,7 @@ export default function Header2({
                             <ul style={{padding:'10px 0px'}}>
                               <li  >
                                 <Link
-                                  href="/product"  
+                                  href="/cogentAI"  
                                   className="font-ks font-16 weight-500 color"
                                 >
                                 
@@ -628,7 +628,7 @@ export default function Header2({
                             
                               <li>
                                 <Link
-                                  href="/product2"  
+                                  href="/sedateAI"  
                                   className="font-ks font-16 weight-500 color"
                                 >
                                 Sedate AI

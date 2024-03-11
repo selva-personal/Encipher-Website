@@ -86,7 +86,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/product"
+                              href="/cogentAI"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                               Cogent AI
@@ -94,7 +94,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/product2"
+                              href="/sedateAI"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                              Sedate AI
@@ -311,7 +311,7 @@ export default function Footer2() {
                   Rights Reserved Designed By Fleexstudio */}{" "}
                   <div className="font-outfit font-16 lineh-26 weight-400 ">
                     {" "}
-                    © 2023 Encipher Health Private Limited. All rights reserved.
+                    © 2023 Encipher Health Inc. All rights reserved.
                     {/* <Link href="/about1">&nbsp;Privacy Policy</Link>. */}
                   </div>
                 </p>

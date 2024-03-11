@@ -366,8 +366,8 @@ export default function Home() {
                                     {" "}
                                     The data in the table above illustrates the
                                     HCC weight, as well as the RAF, which was
-                                    determined using guidelines derived from 67%
-                                    of V24 and 33% of V28.
+                                    determined using guidelines derived from
+                                    <b> 67% of V24</b> and <b>33% of V28</b>.
                                   </div>
                                 </div>
                               </div>

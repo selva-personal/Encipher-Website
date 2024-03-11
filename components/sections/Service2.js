@@ -65,7 +65,7 @@ export default function Service2() {
                   </h1>
                 </div>
                 <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-                  Cogent AI, a ProviderAssist designed for concurrent assessment
+                  Cogent AI, a Provider Assistant tool designed for concurrent assessment
                   of clinical documentation within Electronic Health Record
                   (EHR) systems in real-time.
                 </p>

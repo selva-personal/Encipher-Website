@@ -123,8 +123,8 @@ export default function Testimonial6() {
                                         <img src="/assets/images/sectionimg/Untitled design 7.png" alt="" />
                                         </div>
                                         <div className="names-text">
-                                            <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11" style={{textAlign:'left'}}>Sanjeeth Kumar J</h1>
-                                            <p className="font-14 weight-500 color-26 font-nunito ">Coding Director - 247 Healthmedpro </p>
+                                            <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11" style={{textAlign:'left'}}>Priyadharshini</h1>
+                                            <p className="font-14 weight-500 color-26 font-nunito ">Coding Manager</p>
                                         </div>
                                     </div>
                                 </SwiperSlide>

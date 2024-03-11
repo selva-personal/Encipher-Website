@@ -27,7 +27,7 @@ const OPTIONS = [
 ];
 export default function Home() {
   const [selectedItems, setSelectedItems] = useState([]);
-  const [value, setValue] = useState("one");
+  const [value, setValue] = useState("");
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
@@ -271,7 +271,7 @@ export default function Home() {
                     </p>
                     <div className="service-vectorarea servicevector ts">
                   <img
-                    src="/assets/images/icons/secondserviceicon.png"
+                    src="/assets/images/icons/valuemanagement.png"
                     alt=""
                     className="ts"
                     height={40}
@@ -359,19 +359,12 @@ export default function Home() {
           </div>
         </div>
 
-        
-<div    id="service_move" >
-
-{value === "one" && (
-          <div
-        
-      
+        <div id="service_move">
         {value === "one" && (
           <div
-          
-
+            // id="service_move"
             className="about3-section-area section-padding5"
-            style={{marginBottom:"86px", marginTop:"86px"}}
+            style={{marginBottom:"86px"}}
           >
             <div className="container">
               <div className="row align-items">
@@ -409,7 +402,12 @@ export default function Home() {
                           revenue optimization, and compliance risk mitigation.
                         </p>
                       </div>
-                     
+                      <Link
+                        href="#form_details"
+                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                      >
+                        Inquire Now
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -493,12 +491,6 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
                     </div>
                   </div>
                 </div>
@@ -508,12 +500,9 @@ export default function Home() {
         )}
 
         {value === "two" && (
-
-          <div    className="about3-section-area section-padding5"  style={{marginBottom:"86px", marginTop:"86px"}}>
           <div   
           //  id="service_move" 
           className="about3-section-area section-padding5" style={{marginBottom:"86px"}}>
-
             <div className="container">
               <div className="row align-items">
                 <div
@@ -550,7 +539,12 @@ export default function Home() {
                           in documenting medical services.
                         </p>
                       </div>
-                   
+                      <Link
+                        href="#form_details"
+                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                      >
+                        Inquire Now
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -725,12 +719,6 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-                    <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
                   </div>
                 </div>
               </div>
@@ -740,12 +728,8 @@ export default function Home() {
 
         {value === "three" && (
           <div
-
-         
-            className="about3-section-area section-padding5"   style={{marginBottom:"86px", marginTop:"86px"}}
             // id="service_move"
             className="about3-section-area section-padding5" style={{marginBottom:"86px"}}
-
           >
             <div className="container">
               <div className="row align-items">
@@ -785,7 +769,12 @@ export default function Home() {
                           (CCM) for enhanced healthcare outcomes.
                         </p>
                       </div>
-                    
+                      <Link
+                        href="#form_details"
+                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                      >
+                        Inquire Now
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -866,12 +855,6 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
                     </div>
                   </div>
                 </div>
@@ -881,13 +864,8 @@ export default function Home() {
         )}
         {value === "four" && (
           <div
-
-          
-            className="about3-section-area section-padding5"   style={{marginBottom:"86px", marginTop:"86px"}}
-
             
             className="about3-section-area section-padding5" style={{marginBottom:"86px"}}
-
           >
             <div className="container">
               <div className="row align-items">
@@ -904,7 +882,7 @@ export default function Home() {
                         data-aos-duration={1200}
                         style={{ color: "black" }}
                       >
-                         Revenue Cycle Management
+                        RCM
                       </h3>
                       <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                         AR analysis optimizes cash flow, reduces balances, and
@@ -925,7 +903,12 @@ export default function Home() {
                           revenue optimization, and compliance risk mitigation.
                         </p>
                       </div>
-                    
+                      <Link
+                        href="#form_details"
+                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                      >
+                        Inquire Now
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -1121,12 +1104,6 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
                     </div>
                   </div>
                 </div>
@@ -1134,11 +1111,6 @@ export default function Home() {
             </div>
           </div>
         )}
-
-</div>
-
-
-
         </div>
         
          <div

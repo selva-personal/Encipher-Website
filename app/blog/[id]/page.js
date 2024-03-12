@@ -66,7 +66,7 @@ export default function BlogDetails() {
     const newErrors = { ...errors };
 
     Object.keys(inputValue).forEach((key) => {
-      if (key !== "phone" && !inputValue[key]) {
+      if (key !== "phone" && key !== "email"  && key !== "subjectBody") {
         formValid = false;
         newErrors[key] = `*${key.replace("_", " ")} is required`;
       }

@@ -234,9 +234,10 @@ export default function Home() {
                   <img
                     src="/assets/images/icons/RiskAdjustment.png"
                     alt=""
-                    className="ts"
+                    className="ts "
                     height={40}
                     width={40}
+                    style={{marginTop:"8px"}}
                   />
                 </div>
                
@@ -276,6 +277,7 @@ export default function Home() {
                     className="ts"
                     height={40}
                     width={40}
+                    style={{marginTop:"8px"}}
                   />
                 </div>
                   </div>
@@ -313,6 +315,7 @@ export default function Home() {
                     className="ts"
                     height={40}
                     width={40}
+                    style={{marginTop:"8px"}}
                   />
                 </div>
                   </div>
@@ -349,6 +352,7 @@ export default function Home() {
                     className="ts"
                     height={40}
                     width={40}
+                    style={{marginTop:"8px"}}
                   />
                 </div>
                   </div>
@@ -464,7 +468,7 @@ export default function Home() {
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
-                          <div className="about3-author-list margin-t32">
+                          <div className="about3-author-list  subtypechhange">
                             <ul>
                               <li>
                                 <span className="check3-icon margin-b">
@@ -653,7 +657,7 @@ export default function Home() {
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
-                          <div className="about3-author-list margin-t32">
+                          <div className="about3-author-list subtypechhange">
                             <ul>
                               <li>
                                 <span
@@ -833,7 +837,7 @@ export default function Home() {
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
-                          <div className="about3-author-list margin-t32">
+                          <div className="about3-author-list subtypechhange">
                             <ul>
                               <li>
                                 <span className="check3-icon margin-b">
@@ -1033,7 +1037,7 @@ export default function Home() {
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
-                          <div className="about3-author-list margin-t32">
+                          <div className="about3-author-list subtypechhange">
                             <ul>
                               <li>
                                 <span

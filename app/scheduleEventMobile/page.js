@@ -54,10 +54,12 @@ const ScheduleEvents = ({ open, setOpen }) => {
     var result = await eventSchedulePost(form);
     if(result?.status == 200){
       setOpen(false);
+
       setBtnTitle("Submit")
       setToasterOpen(true)
       setToasterCondition("SUCCESS");
       setToasterMessage("Schedule Demo Sucessfully");
+      setSelectedItems("Select Timezone")
     }else{
       setBtnTitle("Submit")
       setToasterOpen(true)
@@ -163,7 +165,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                                     // fontStyle: 'italic',
                                     color: '#727272',
                                     // fontWeight:"600px",
-                                    fontSize:'15.6px',
+                                    fontSize:'13.6px',
                                     // color: #727272;
                                     // font-size: 15.6px;
                                     paddingLeft: '7px',

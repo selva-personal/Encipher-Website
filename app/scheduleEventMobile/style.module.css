@@ -245,7 +245,7 @@
 }
   .calenderContainer {
     border-left: 1px solid #efeaea;
-    height: 523px;
+    height: 665px !important;
     /* margin-left: -25px; */
     /* padding-top: 25px; */
     /* padding-right: 20px; */

@@ -193,13 +193,13 @@ export default function BlogDetails() {
                           <div className="color-29">
                             <div style={{display:"flex"}}>
                               {" "}
-                              <div style={{marginRight:"8px"}}>
+                              <div style={{marginRight:"12px"}}>
                                 {" "}
                                 <UserOutlined />
                               </div>
                               <div>
                                 {" "}
-                                <p className="font-ks font-16 lineh-24 weight-600 color-29">
+                                <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange">
                                   {blogPost.author}
                                 </p>
                               </div>

@@ -652,6 +652,8 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </Link>
                   </div>
                 </div>
+               
+
                 <div className="contact-info-single">
                   {/* <div className="contact-info-icon">
                       <img src="/assets/images/icons/location2.png" alt="" />

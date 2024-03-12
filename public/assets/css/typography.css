@@ -1543,8 +1543,8 @@ width: 60%;
                 width: 60%;
                 }
                                         
-/* .swiper-slide.testimonial-autor-area {
-    width: 35% !important;
+/* .swiper-slide {
+   margin-right: 16px;
 } */
 .events-container{
     background-color: #F3F3F3;

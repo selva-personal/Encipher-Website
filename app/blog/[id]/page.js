@@ -223,7 +223,7 @@ export default function BlogDetails() {
                         <div className="alex alex1">
                           <img src="/assets/images/icons/cmnt1.svg" alt="" />
                           <Link href="#blog_details" className="color-29">
-                            <p className="font-ks font-16 lineh-24 weight-600 color-29">
+                            <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange">
                               2 Comments
                             </p>
                           </Link>
@@ -431,44 +431,33 @@ export default function BlogDetails() {
                               // }}
                             >
                               <div
-                                style={{
-                                  marginBottom: "10px",
-                                  borderRight: "2px solid gray",
-                                }}
+                              className="posttagfirst"
+                                
                               >
                                 {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
-                                style={{
-                                  marginBottom: "10px",
-                                  borderRight: "2px solid gray",
-                                  marginLeft: "10px",
-                                }}
+                              className="postTagHide"
+                               
                               >
                                 {" "}
                                 {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
-                                style={{
-                                  marginBottom: "10px",
-                                  borderRight: "2px solid gray",
-                                  marginLeft: "10px",
-                                }}
+                                className="postTagHide"
+                               
                               >
                                 {" "}
                                 {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
-                                style={{
-                                  marginBottom: "10px",
-                                  borderRight: "2px solid gray",
-                                  marginLeft: "10px",
-                                }}
+                                 className="postTagHide"
                               >
                                 {" "}
                                 {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
+
                                 style={{
                                   marginBottom: "10px",
                                   marginLeft: "10px",

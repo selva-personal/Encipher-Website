@@ -1,6 +1,7 @@
 [
   {
     "id": 1,
+    "idname":"cycle management",
     "title": "AI Advancements in Revenue Cycle Management",
     "img": "blogs1.png",
     "category": "AI integration transforms healthcare, driving efficiency and precision.",
@@ -28,10 +29,11 @@
   },
   {
     "id": 2,
+    "idname":"medical coders",
     "title": "ICD-10: What Medical Coders Need to Know",
     "img": "blogs2.png",
     "category": "WHO introduced ICD-10, replacing ICD-9 for classification needs.",
-    "author": "Rasiga Elagovan.",
+    "author": "Rasiga Elagovan",
     "date": "19 January 2024",
     "question1": "Key Features of ICD-10:",
     "answer1": "ICD-10 includes an alphanumeric coding system, with codes ranging from 3 to 7 characters. Unlike previous versions, ICD-10 offers a higher level of specificity and can more accurately describe diseases and medical conditions. The systems are divided into two main categories: Medical Classification (ICD-10-CM), which is used for coding, and Systematic Coding System (ICD-10-PCS), which is used for coding in hospital settings.  ",
@@ -57,10 +59,11 @@
   },
   {
     "id": 3,
+    "idname":"encipher ai",
     "title": "How ENCIPHER AI Ensures Healthcare Law Compliance",
     "img": "blogs3.png",
     "category": "Tech transfer, compliance vital for modern healthcare's integrity.",
-    "author": "Rasiga Elagovan.",
+    "author": "Rasiga Elagovan",
     "date": "24 January 2024",
     "question1": "The Crucial Nexus of Medical Coding and Healthcare Laws",
     "answer1": "The medical certificate plays an important role in the healthcare system. It provides a standard language that facilitates communication between healthcare professionals, ensures proper billing practices and supports effective patient  management. The accuracy of medical indications is not only an administrative requirement. This is essential to comply with current medical laws and regulations in the field.   It is important to comply with healthcare laws such as the Health Insurance Portability and Accountability Act (HIPAA) and  Medicare and Medicaid Services (CMS) regulations. Compliance protects patient and data privacy, prevents fraud, maintains the integrity of patient data, and promotes quality of care. ",
@@ -92,6 +95,7 @@
   },
   {
     "id": 4,
+    "idname":"healthcare efficiency",
     "title": "Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions",
     "img": "blogs4.png",
     "category": "Artificial intelligence reshapes medical coding amidst evolving healthcare landscapes.",
@@ -119,10 +123,11 @@
   },
   {
     "id": 5,
+    "idname":"beyond boundaries",
     "title": "Beyond Boundaries: The Uncharted Potential of AI in Health Plans",
     "img": "blogs5.png",
     "category": "Health plans adapt, integrating AI, drastically altering operational approaches and strategies.",
-    "author": "Rasiga Elagovan.",
+    "author": "Rasiga Elagovan",
     "date": "05 February 2024",
     "question1": "The Current Landscape: Challenges and Opportunities ",
     "answer1": "Health plans play a pivotal role in the healthcare ecosystem, serving as a bridge between individuals and the complex web of healthcare services. However, the industry grapples with challenges ranging from rising healthcare costs and administrative inefficiencies to the need for personalized and preventive care solutions. Enter artificial intelligence—an innovative force poised to redefine the boundaries of what health plans can achieve.",
@@ -158,6 +163,7 @@
   },
   {
     "id": 6,
+    "idname":"ai-powered precision",
     "title": "AI-Powered Precision: The Modern Approach to Medical Coding and Billing",
     "img": "blogs6.png",
     "category": "Rapid healthcare evolution sees AI transforming medical coding and billing.",
@@ -197,6 +203,7 @@
   },
   {
     "id": 7,
+    "idname":"risk adjustment",
     "title": "Risk Adjustment Programs for Providers in Value-Based Healthcare",
     "img": "blogs7.png",
     "category": "Expanding value-based contracts with payers burdens clinical teams administratively.",
@@ -228,6 +235,7 @@
  
   {
     "id": 8,
+    "idname":"decoding reimbursement",
     "title": "Decoding Reimbursement: The Crucial Role of HCC Coding in Health Plans",
     "img": "blog8.png",
     "category": "In a swiftly changing healthcare environment, AI revolutionizes medical coding and billing procedures.",
@@ -269,6 +277,7 @@
   },
   {
     "id": 9,
+    "idname":"elevating healthcare",
     "title": "Elevating Healthcare: 8 AI Revolution in Prospective Risk Adjustment Strategies",
     "img": "blog9.png",
     "category": "AI integration transforms healthcare, driving efficiency and precision.",

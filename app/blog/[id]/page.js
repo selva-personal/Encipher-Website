@@ -27,10 +27,10 @@ export default function BlogDetails() {
   const [inputValue, setInputValue] = useState({
     firstName: "",
     lastName: "",
-    email: "",
-    phone: "",
+    // email: "",
+    // phone: "",
     message: "",
-    subjectBody: "",
+    // subjectBody: "",
     
   });
   const [errors, setErrors] = useState({
@@ -66,7 +66,7 @@ export default function BlogDetails() {
     const newErrors = { ...errors };
 
     Object.keys(inputValue).forEach((key) => {
-      if (key !== "phone" && key !== "email"  && key !== "subjectBody") {
+      if (!inputValue[key]) {
         formValid = false;
         newErrors[key] = `*${key.replace("_", " ")} is required`;
       }

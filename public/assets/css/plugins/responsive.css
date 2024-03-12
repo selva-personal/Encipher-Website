@@ -219,6 +219,9 @@ Description:
 
 
 @media screen and (min-width:992px) and (max-width:1200px){
+    .iconcalander{
+        width: 5% !important;
+    }
     .formsechudel{
         width: 75% !important;
     }

@@ -1866,7 +1866,8 @@ img.card1 {
 
 a.unlock-btn {
   border-radius: 100px;
-  background: #044E7C;
+  /* background: #044E7C; */
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
   padding: 18px 24px;
   display: inline-block;
   margin-top: 32px;
@@ -1875,7 +1876,7 @@ a.unlock-btn {
   transition: all .4s ease-in-out;
   position: relative;
   z-index: 1;
-  border: 1px solid #860dcc;
+ 
 
 
 }
@@ -1888,6 +1889,7 @@ a.unlock-btn {
 
 a.unlock-btn:hover {
   color: #860dcc;
+  border: 1px solid #860dcc;
 }
 
 a.unlock-btn::after {
@@ -4015,7 +4017,8 @@ span.freedom {
   position: absolute;
   content: "";
   border-radius: 5px;
-  background: #044E7C;
+  /* background: #044E7C; */
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);
   height: 100%;
   width: 6px;
   top: 0;
@@ -7713,7 +7716,7 @@ img.elementor6 {
 
 .countre2-boxarea {
   border-radius: 4px;
-  background: #FFF;
+  background: #f5f6fe;
   min-width: 270px;
   min-height: 169px;
   text-align: center;

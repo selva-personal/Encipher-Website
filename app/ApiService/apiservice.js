@@ -47,11 +47,11 @@ export const eventSchedulePost = async (data) => {
     }
   };
 
-  export const leaveaReplay = async (data) => {
+  export const leaveaReplay = async (data,blogidentify) => {
     try {
       const response = await axios.post(
         `${API_ENDPOINT}/leaveareply`,
-        data,
+        {...data,blogName:blogidentify}
       );
       Swal.fire({
         icon: "success",
@@ -108,10 +108,10 @@ export const eventSchedulePost = async (data) => {
   };
 
 
-  export const BlogComments = async () => {
+  export const BlogComments = async (blogidentify) => {
     try {
       const response = await axios.get(
-        `${API_ENDPOINT}/getleaveareply`,
+        `${API_ENDPOINT}/getleaveareply?blogName=${blogidentify}`,
       );
       // Swal.fire({
       //   icon: "success",

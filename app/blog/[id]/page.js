@@ -17,9 +17,10 @@ import { Button } from "antd";
 export default function BlogDetails() {
   let Router = useParams();
   const [blogPost, setBlogPost] = useState(null);
+  const [blogidentify,setBlogidentify]=useState("")
   const [click,setClick]=useState(false)
   const id = Router.id;
-  // const [count,setCount]=useState(0)
+  const [count,setCount]=useState(0)
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
@@ -30,6 +31,7 @@ export default function BlogDetails() {
     phone: "",
     message: "",
     subjectBody: "",
+    
   });
   const [errors, setErrors] = useState({
     firstName: "",
@@ -42,6 +44,7 @@ export default function BlogDetails() {
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [coments,setComents]=useState([])
+  const [comentssetup,setComentssetup]=useState(false)
   const [toasterMessage, setToasterMessage] = useState(
     "Send message Sucessfully"
   );
@@ -58,6 +61,7 @@ export default function BlogDetails() {
     });
   };
   const formSubmit = async () => {
+   
     let formValid = true;
     const newErrors = { ...errors };
 
@@ -70,7 +74,8 @@ export default function BlogDetails() {
 
     if (formValid) {
       setBtnTitle("Loading...");
-      var result = await leaveaReplay(inputValue);
+      console.log(blogidentify)
+      var result = await leaveaReplay(inputValue,blogidentify);
       if (result?.status == 200) {
         setInputValue({
           firstName: "",
@@ -87,7 +92,7 @@ export default function BlogDetails() {
         setToasterMessage("Send Message Sucessfully");
         setBtnTitle("Submit");
         setTimeout(() => {
-          clogscomments()
+          clogscomments(blogidentify)
         }, 1000);
       } else {
         setBtnTitle("Submit");
@@ -96,17 +101,19 @@ export default function BlogDetails() {
         setToasterMessage("Send Message Failed");
       }
     }
+    console.log(blogidentify)
     setBtnTitle("Submit");
     setErrors(newErrors);
   };
-  const clogscomments = async () => {
-    var result = await BlogComments();
+  const clogscomments = async (blogidentify) => {
+    console.log(blogidentify)
+    var result = await BlogComments(blogidentify);
     if (result?.status == 200) {
       console.log(result)
-      console.log(result.data)
+      console.log(result.data.leaveAReplyResponseDTOList)
    setComents(result.data.leaveAReplyResponseDTOList
     )
-  //  setCount(result.data.count)
+   setCount(result.data.count)
     
     } else {
      
@@ -114,9 +121,13 @@ export default function BlogDetails() {
     }
 
   useEffect(()=>{
+  setBlogidentify(`${blogPost?.idname}`)
+  //  setBlogidentify(blogPost.idname)
+  if(comentssetup===true){
+    clogscomments(`${blogPost?.idname}`)
+  }
    
-    clogscomments()
-  },[])
+  },[blogPost])
 
   // const [inputValue, setInputValue] = useState({
   //   firstName:"",
@@ -162,6 +173,8 @@ export default function BlogDetails() {
 
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
+    // setBlogidentify(`${blogPost.idname}`)
+    setComentssetup(true)
   }, [id]);
 
   return (
@@ -223,7 +236,7 @@ export default function BlogDetails() {
                         <div className="alex alex1">
                           <img src="/assets/images/icons/cmnt1.svg" alt="" />
                           <Link href="#blog_details" className="color-29">
-                            <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange">
+                          <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange">
                               2 Comments
                             </p>
                           </Link>
@@ -431,33 +444,29 @@ export default function BlogDetails() {
                               // }}
                             >
                               <div
-                              className="posttagfirst"
-                                
+                                className="posttagfirst"
                               >
                                 {blogPost.tag1}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
                               className="postTagHide"
-                               
                               >
                                 {" "}
                                 {blogPost.tag2}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
                                 className="postTagHide"
-                               
                               >
                                 {" "}
                                 {blogPost.tag3}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
-                                 className="postTagHide"
+                               className="postTagHide"
                               >
                                 {" "}
                                 {blogPost.tag4}&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               </div>
                               <div
-
                                 style={{
                                   marginBottom: "10px",
                                   marginLeft: "10px",
@@ -546,11 +555,12 @@ export default function BlogDetails() {
 
                       <div id="blog_details" style={{ marginBottom: "35px" }}>
                         <h1 className="font-24 weight-600 color-29 font-lora " style={{ marginBottom: "25px" }}>
-                          Blog Comments (2
-                            {/* {count} */}
+                          Blog Comments (
+                            {count}
                             )
                         </h1>
-                        <div className="reply-section-area margin-b30 margin-t32">
+                        
+                        {/* <div className="reply-section-area margin-b30 margin-t32">
                           <div className="replyfleex-area">
                             <div className="repl-boxarea">
                               <div className="replyimg">
@@ -627,8 +637,8 @@ export default function BlogDetails() {
                             the sector, providing a more streamlined and
                             patient-focused financial management approach.{" "}
                           </p>
-                        </div>
-{/* <div>
+                        </div> */}
+<div>
       {coments?.slice(0,2).map((item, index) => {
   return (
     <div className="reply-section-area" key={index}>
@@ -639,10 +649,10 @@ export default function BlogDetails() {
             {item.lastName.charAt(0).toUpperCase()} {item.firstName.charAt(0).toUpperCase()}
             </b>
          
-            <img
+            {/* <img
               src="/assets/images/sectionimg/replyiimg2.png"
               alt="Profile Image"
-            />
+            /> */}
           </div>
           <div className="reply-text">
             <a className="color-29">
@@ -658,10 +668,10 @@ export default function BlogDetails() {
           </div>
         </div>
         <div className="color-30">
-          <span className="font-ks font-16 weight-600 color-29 lineh-20">
+          {/* <span className="font-ks font-16 weight-600 color-29 lineh-20">
             <i className="fa-solid fa-reply" />
             Reply
-          </span>
+          </span> */}
         </div>
       </div>
       <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
@@ -680,10 +690,10 @@ export default function BlogDetails() {
             {item.lastName.charAt(0).toUpperCase()} {item.firstName.charAt(0).toUpperCase()}
             </b>
          
-            <img
+            {/* <img
               src="/assets/images/sectionimg/replyiimg2.png"
               alt="Profile Image"
-            />
+            /> */}
           </div>
           <div className="reply-text">
             <a className="color-29">
@@ -699,10 +709,10 @@ export default function BlogDetails() {
           </div>
         </div>
         <div className="color-30">
-          <span className="font-ks font-16 weight-600 color-29 lineh-20">
+          {/* <span className="font-ks font-16 weight-600 color-29 lineh-20">
             <i className="fa-solid fa-reply" />
             Reply
-          </span>
+          </span> */}
         </div>
       </div>
       <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
@@ -712,10 +722,11 @@ export default function BlogDetails() {
   );
         })}
         <div className="w-[100%] " style={{display:'flex',justifyContent:'end'}}>
-        <Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>
+          {count <=2 ? " ": <Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>}
+       
 
 </div>
-</div> */}
+</div>
 
 
 

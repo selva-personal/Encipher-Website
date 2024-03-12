@@ -80,10 +80,10 @@ export default function BlogDetails() {
         setInputValue({
           firstName: "",
           lastName: "",
-          email: "",
-          phone: "",
+          // email: "",
+          // phone: "",
           message: "",
-          subjectBody: "",
+          // subjectBody: "",
         });
         // setSelectedItems([]);
 
@@ -662,7 +662,7 @@ export default function BlogDetails() {
             </a>
             <a className="color-30">
               <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                {moment(item.created).format('MM-DD-YYYY')}
+                {moment(item.createdDate).format('MM-DD-YYYY')}
               </p>
             </a>
           </div>
@@ -703,7 +703,7 @@ export default function BlogDetails() {
             </a>
             <a className="color-30">
               <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                {moment(item.created).format('MM-DD-YYYY')}
+                {moment(item.createdDate).format('MM-DD-YYYY')}
               </p>
             </a>
           </div>

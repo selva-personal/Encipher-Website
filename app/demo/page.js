@@ -9,7 +9,7 @@ export default function Demo() {
   const router = usePathname()
 
   useEffect(()=>{
-    window.open("https://cogentai.encipherhealth.com/login")
+    window.open("https://cogentai.encipherhealth.com/login","_self")
 
      
      },[])

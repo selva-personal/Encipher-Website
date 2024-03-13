@@ -93,7 +93,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
     var dateForamt = moment(date).format("YYYY-MM-DD");
     var day=alldata.format('ddd');
     var month=alldata.format('MMM');
-    console.log(day,month);
+    console.log(day);
     setSelectDate(dateForamt)
     setSelectMonth(month)
     setSelectDay(day)

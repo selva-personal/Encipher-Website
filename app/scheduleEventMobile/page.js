@@ -12,7 +12,7 @@ import  Toaster  from "../../components/toaster/page";
 
 const { TextArea } = Input;
 
-const ScheduleEvents = ({ open, setOpen }) => {
+const ScheduleEventss = ({ open, setOpen }) => {
   const [allTimeZones, setAllTimeZones] = useState([]);
   const [selectedItems,setSelectedItems]=useState()
   const [form] = Form.useForm();
@@ -315,4 +315,4 @@ const ScheduleEvents = ({ open, setOpen }) => {
   );
 };
 
-export default ScheduleEvents;
+export default ScheduleEventss;

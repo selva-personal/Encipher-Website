@@ -1,6 +1,8 @@
+'use client'
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import ScheduleEvents from "../../../app/scheduleEvents/page";
+import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 import { usePathname } from 'next/navigation';
 
 
@@ -23,6 +25,21 @@ export default function Header2({
 
   console.log(scroll, "scroll");
   const pathname = usePathname();
+  // const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
+
+  useEffect(()=>{
+ if(pathname==='/demo'){
+  // setIsModalOpen(true)
+ 
+    if (window.innerWidth <992) {
+      setIsModalOpenMobile(true);
+    } else {
+      setIsModalOpen(true);
+    }
+  
+ }
+  },[])
   return (
     <>
       <header className="header  about-bg d-none d-lg-block">
@@ -1001,6 +1018,10 @@ export default function Header2({
         </div>
       </header>
       <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
+      <ScheduleEventsMobile
+        open={isModalOpenMobile}
+        setOpen={setIsModalOpenMobile}
+      />
     </>
   );
 }

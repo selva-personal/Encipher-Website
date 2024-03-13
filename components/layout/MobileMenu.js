@@ -1,4 +1,4 @@
-import ScheduleEvents from "@/app/scheduleEventMobile/page";
+import ScheduleEventss from "@/app/scheduleEventMobile/page";
 import Link from "next/link";
 import { useState } from "react";
 export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
@@ -839,7 +839,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
           </div>
         </div>
       </div>
-      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
+      <ScheduleEventss open={isModalOpen} setOpen={setIsModalOpen} />
     </>
   );
 }

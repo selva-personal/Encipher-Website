@@ -1953,7 +1953,7 @@ export default function Home() {
                   </div>
                   <div
                     className="theme5-btn btn-size"
-                    style={{ display: "flex", height: "47px" }}
+                    style={{ display: "flex", height: "45.5px" }}
                   >
                     <button className="font-16 weight-700 lineh-16 color font-outfit">
                       {btnsub}

@@ -156,7 +156,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                     <ul style={{paddingRight:"44px"}}>
                       <li>
                         <img
-                          style={{ marginLeft: "35px", color: "gray",marginBottom:'4px' }}
+                          style={{  color: "gray",marginBottom:'4px' }}
                           height={20}
                           width={20}
                           src="/assets/images/icons1/time_6862163.png"
@@ -165,7 +165,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                       </li>
                       <li>
                         {" "}
-                        <p style={{ marginLeft: "7px",textAlign:'end' }}>
+                        <p style={{ marginLeft: "7px",textAlign:'end' ,marginBottom:'0px'}}>
                           30 min
                         </p>
                        

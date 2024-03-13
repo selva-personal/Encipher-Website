@@ -90,7 +90,7 @@ export default function Home() {
                           data-aos="zoom-in"
                           data-aos-duration={1200}
                         >
-                          <div className="countre22-boxarea text-center">
+                          <div className="countre22-boxarea Industry-boxarea text-center">
                             <div className="counter-box">
                               <h1
                                 className="font-outfit font-20 lineh-52 color-17 weight-400"
@@ -117,7 +117,7 @@ export default function Home() {
                           data-aos="zoom-in"
                           data-aos-duration={1400}
                         >
-                          <div className="countre22-boxarea text-center">
+                          <div className="countre22-boxarea Author-boxarea text-center">
                             <div className="counter-box">
                               <h1
                                 className="font-outfit font-20 lineh-52 color-17 weight-400"

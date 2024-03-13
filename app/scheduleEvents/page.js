@@ -315,6 +315,10 @@ const ScheduleEvents = ({ open, setOpen }) => {
                           name="email"
                           rules={[
                             {
+                              type: 'email',
+                              message: 'please enter a valid email!',
+                            },
+                            {
                               required: true,
                             },
                           ]}

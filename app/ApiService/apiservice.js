@@ -55,13 +55,13 @@ export const eventSchedulePost = async (data) => {
       );
       Swal.fire({
         icon: "success",
-        title: "Subscribed Sucessfully!",
+        title: "Leave a Reply Sucessfully!",
       });
       return response;
     } catch (err) {
       Swal.fire({
         icon: "error",
-        title: "Subscribed failed!",
+        title: "Leave a Reply failed!",
       });
     }
   };
@@ -75,13 +75,13 @@ export const eventSchedulePost = async (data) => {
       );
       Swal.fire({
         icon: "success",
-        title: "Subscribed Sucessfully!",
+        title: "Submit Sucessfully!",
       });
       return response;
     } catch (err) {
       Swal.fire({
         icon: "error",
-        title: "Subscribed failed!",
+        title: "Submit failed!",
       });
     }
   };

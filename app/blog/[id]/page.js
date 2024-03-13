@@ -27,10 +27,10 @@ export default function BlogDetails() {
   const [inputValue, setInputValue] = useState({
     firstName: "",
     lastName: "",
-    // email: "",
-    // phone: "",
+    email: "",
+    phone: "",
     message: "",
-    // subjectBody: "",
+    subjectBody: "",
     
   });
   const [errors, setErrors] = useState({
@@ -66,9 +66,16 @@ export default function BlogDetails() {
     const newErrors = { ...errors };
 
     Object.keys(inputValue).forEach((key) => {
-      if (!inputValue[key]) {
+      if (key!=="subjectBody" && !inputValue[key]) {
         formValid = false;
         newErrors[key] = `*${key.replace("_", " ")} is required`;
+      }
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (key === "email" && inputValue[key]) {
+        if (!emailRegex.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid email address";
+        }
       }
     });
 
@@ -80,10 +87,10 @@ export default function BlogDetails() {
         setInputValue({
           firstName: "",
           lastName: "",
-          // email: "",
-          // phone: "",
+          email: "",
+          phone: "",
           message: "",
-          // subjectBody: "",
+          subjectBody: "",
         });
         // setSelectedItems([]);
 
@@ -722,7 +729,34 @@ export default function BlogDetails() {
   );
         })}
         <div className="w-[100%] " style={{display:'flex',justifyContent:'end'}}>
-          {count <=2 ? " ": <Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>}
+          {count <=2 ? " ":
+          //  <Button onClick={()=>{setClick(!click)}} className="w-[20px]" >{click?"Less":"More"}</Button>
+          <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
+                    <div className="all-3-btn theme-btn1">
+
+
+                    <div
+                  className="theme-btn4  d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <div  
+                  style={{display:"flex", alignItems:"center"}}
+                  
+                  onClick={()=>{setClick(!click)}} >
+                  <a
+               
+                    className="theme-btn5 font-outfit   weight-700  " style={{fontSize:'14px',padding:'7px 20px'}}
+                  >
+                   {click?"Less":"More"}
+                   
+                  </a>
+                  </div>
+                
+                </div>
+                    </div>
+                  </div>
+           }
        
 
 </div>

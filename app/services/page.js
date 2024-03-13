@@ -78,6 +78,13 @@ export default function Home() {
         formValid = false;
         newErrors[key] = `*${key.replace("_", " ")} is required`;
       }
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (key === "email" && inputValue[key]) {
+        if (!emailRegex.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid email address";
+        }
+      }
     });
 
     if (formValid) {

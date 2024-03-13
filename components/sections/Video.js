@@ -1,4 +1,5 @@
 import Link from "next/link";
+import posterImage from '../../public/assets/images/icons1/videoposter.jpg';
 
 export default function Video() {
   return (
@@ -61,7 +62,7 @@ export default function Video() {
             </div>
             <div className="col-lg-6">
           
-            <video width="100%" height="100%" controls preload="none">
+            <video width="100%" height="100%"   poster="/assets/images/icons1/videoposter.jpg" controls  >
                   <source
                     src="/assets/images/video/EncipherHealthvideo.mp4"
                     type="video/mp4"

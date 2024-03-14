@@ -224,7 +224,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea "
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center'}}
                   >
                     <p
                       className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
@@ -265,7 +265,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center' }}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
@@ -303,7 +303,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center' }}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
@@ -341,7 +341,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center'}}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"

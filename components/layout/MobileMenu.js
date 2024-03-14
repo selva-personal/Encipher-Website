@@ -660,7 +660,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div> */}
                   <div className="contact-info-text">
                     <Link
-                      href="/contact2"
+                      href="/about"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       Our Vision

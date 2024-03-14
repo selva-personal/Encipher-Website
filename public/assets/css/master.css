@@ -15239,3 +15239,13 @@ button.ant-modal-close {
  width:100px !important;
  border:1px solid red !important;
 }
+.zoomefect{
+  transition: transform 0.3s ease;
+  box-shadow: rgb(136, 136, 136) 0px 0px 16px 0px;
+  border-radius: 10px;
+}
+.zoomefect:hover{
+
+  transform: scale(1.1);
+  /* Increase scale to zoom in */
+}

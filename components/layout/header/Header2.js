@@ -881,7 +881,7 @@ export default function Header2({
                       </li>
                       <li>
                         <Link
-                          href="/contact2"  
+                          href="/contact"  
                           className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/contact2" ? ' havlink' : ''}`}
                           // style={{ color: scroll || color ? "black" : "white" }}
                           style={{}}

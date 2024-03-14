@@ -533,7 +533,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 <em />
               </span> */}
               <Link
-                href="/contact2"
+                href="/contact"
                 className="font-ks font-18 weight-600 color"
               >
                 Contact Us

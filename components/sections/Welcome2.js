@@ -32,10 +32,20 @@ export default function Welcome2() {
                   data-aos-duration={1200}
                 >
                   <Link
-                    href="/contact2"
+                    href="/contact"
                     className="theme-btn5 font-outfit font-14  weight-700 "
+                    style={{marginRight:"10px"}}
                   >
                     Get Start{" "}
+                    {/* <span>
+                      <i className="fa-solid fa-arrow-right-long" />
+                    </span> */}
+                  </Link>
+                  <Link
+                    href="#videowork"
+                    className="theme-btn5 font-outfit font-14  weight-700 "
+                  >
+                  Click to Explore  {" "}
                     {/* <span>
                       <i className="fa-solid fa-arrow-right-long" />
                     </span> */}

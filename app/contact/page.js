@@ -12,6 +12,13 @@ export default function Home() {
     phone_number: "",
     message: "",
   });
+  const [errors, setErrors] = useState({
+    first_name: '',
+    last_name: '',
+    // phone_number: '',
+    email: '',
+    message: '',
+  });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
@@ -19,37 +26,89 @@ export default function Home() {
   );
   const [btnTitle, setBtnTitle] = useState("Submit");
 
-
-  const handleChange = async (e) => {
-    const key = e.target.name;
-    const value = e.target.value;
-    setInputValue({ ...inputValue, [key]: value });
+ 
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setInputValue({
+      ...inputValue,
+      [name]: value,
+    });
+    setErrors({
+      ...errors,
+      [name]: value ? '' : `*${name.replace('_', ' ')} is required`,
+    });
   };
 
-  const formSubmit=async()=>{
-    if(inputValue.email != ""){
-      setBtnTitle("Loading...")
-    var result  = await sendMessagePost(inputValue);
-    if(result?.status == 200){
-      setInputValue({
-        first_name:"",
-        last_name:"",
-        email:"",
-        phone_number:"",
-        message:""
-      });
-      setToasterOpen(true)
-      setBtnTitle("Submit")
-      setToasterCondition("SUCCESS");
-      setToasterMessage("Send Message Sucessfully");
-    }else{
-      setBtnTitle("Submit")
-      setToasterOpen(true)
-      setToasterCondition("FAILURE");
-      setToasterMessage("Send Message Failed");
+  const formSubmit =  async() => {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+    Object.keys(inputValue).forEach((key) => {
+      if ( key !== 'phone_number' && !inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+      }
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (key === "email" && inputValue[key]) {
+        if (!emailRegex.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid email address";
+        }
+      }
+    });
+
+    if (formValid) {
+      if (inputValue.email != "") {
+        setBtnTitle("Loading...");
+        var result = await sendMessagePost(inputValue);
+        if (result?.status == 200) {
+          setInputValue({
+            first_name: "",
+            last_name: "",
+            email: "",
+            phone_number: "",
+            message: "",
+          });
+          setToasterOpen(true);
+          setBtnTitle("Submit");
+          setToasterCondition("SUCCESS");
+          setToasterMessage("Send Message Sucessfully");
+        } else {
+          setBtnTitle("Submit");
+          setToasterOpen(true);
+          setToasterCondition("FAILURE");
+          setToasterMessage("Send Message Failed");
+        }
+      }
     }
-  }
-  }
+
+    setErrors(newErrors);
+  };
+
+  // const formSubmit = async () => {
+  //   if (inputValue.email != "") {
+  //     setBtnTitle("Loading...");
+  //     var result = await sendMessagePost(inputValue);
+  //     if (result?.status == 200) {
+  //       setInputValue({
+  //         first_name: "",
+  //         last_name: "",
+  //         email: "",
+  //         phone_number: "",
+  //         message: "",
+  //       });
+  //       setToasterOpen(true);
+  //       setBtnTitle("Submit");
+  //       setToasterCondition("SUCCESS");
+  //       setToasterMessage("Send Message Sucessfully");
+  //     } else {
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("FAILURE");
+  //       setToasterMessage("Send Message Failed");
+  //     }
+  //   }
+  // };
 
   useEffect(() => {}, []);
 
@@ -77,16 +136,70 @@ export default function Home() {
         breadcrumbTitle="Get in touch with us! "
       >
         <div>
-          <div className="contcatinner2-scetio-area section-padding5">
+          <div className="contcatinner2-scetio-area " style={{padding:'135px 0px 90px'}}>
             <div className="container">
-              <div className="row">
+              <div className="row ">
+                <div className="events_container_contact">
+                  <div
+                    className="col-lg-12 events_container_2"
+                    data-aos="fade-right"
+                    data-aos-duration={1000}
+                //  style={{border:"1px solid #1a237e"}}
+                    
+                  >
+                    <div className="cta5-auhtor6-area">
+                      <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title text-center">
+                        Find us at the next conference
+                      </h1>
+                    </div>
+                    <div className="row">
+                      <div className="col-lg-6 events_1">
+                        <div className="d-flex justify-content-center">
+                          <div className="events_dot_logo2">
+                            <img
+                              src="/assets/images/events/favorite.png"
+                              alt=""
+                            />
+                          </div>
+                          <div>
+                            <p className="font-outfit font-22 lineheight_38 weight-500 events-heading">
+                              HIMSS24
+                            </p>
+                            <p className="font-18 font-outfit color-events-address weight-500">
+                              Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp;{" "}
+                              <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="col-lg-6">
+                        <div className="cta5-auhtor6-aream events_2">
+                          <div className="d-flex justify-content-center">
+                            <div className="events_dot_logo">
+                              <img
+                                src="/assets/images/events/favorite.png"
+                                alt=""
+                              />
+                            </div>
+                            <div>
+                              <p className="font-outfit font-22 lineheight_38 weight-500 color-21 events-heading">
+                                RISE National 2024
+                              </p>
+                              <p className="font-18 font-outfit color-events-address weight-500">
+                                March 17<sup>th</sup> – 19<sup>th</sup>, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">
                     <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
                           <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
-                            Send Us A Message 
+                            Send Us A Message
                           </h1>
                           <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
                             Our response time is within 30 minutes during
@@ -94,27 +207,59 @@ export default function Home() {
                           </p>
                           <div className="contact-from-area">
                             <div className="row">
-                            <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number" value={inputValue.phone_number}  onChange={handleChange} />
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="email" placeholder="Email Address" id="email" name="email" value={inputValue.email}  onChange={handleChange} />
-                          </div>
-                        </div>
-                        {/* <div className="col-lg-12">
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="text"
+                                    placeholder="First Name"
+                                    value={inputValue.first_name}
+                                    id="first_name"
+                                    name="first_name"
+                                    onChange={handleChange}
+                                  />
+                                  <span style={{color:"red"}}  className="error">{errors.first_name}</span>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="text"
+                                    placeholder="Last Name"
+                                    id="last_name"
+                                    name="last_name"
+                                    value={inputValue.last_name}
+                                    onChange={handleChange}
+                                  />
+                                  <span style={{color:"red"}} className="error">{errors.last_name}</span>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="number"
+                                    placeholder=" Phone Number"
+                                    id="phone_number"
+                                    name="phone_number"
+                                    value={inputValue.phone_number}
+                                    onChange={handleChange}
+                                  />
+                                  <span style={{color:"red"}} className="error">{errors.phone_number}</span>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="email"
+                                    placeholder="Email Address"
+                                    id="email"
+                                    name="email"
+                                    value={inputValue.email}
+                                    onChange={handleChange}
+                                  />
+                                   <span style={{color:"red"}} className="error">{errors.email}</span>
+                                </div>
+                              </div>
+                              {/* <div className="col-lg-12">
                           <div className="first-input">
                             <div className="first-name-input">
                               <select
@@ -134,30 +279,30 @@ export default function Home() {
                             </div>
                           </div>
                         </div> */}
-                        <div className="col-lg-12">
-                          <div className="textarea">
-                            <textarea
-                            value={inputValue.message}
-                              cols={30}
-                              rows={10}
-                              id="message"
-                              name="message"
-                              placeholder="Message"
-                              onChange={handleChange}
-                            />
-                          </div>
-                        </div>
+                              <div className="col-lg-12">
+                                <div className="textarea">
+                                  <textarea
+                                    value={inputValue.message}
+                                    cols={30}
+                                    rows={10}
+                                    id="message"
+                                    name="message"
+                                    placeholder="Message"
+                                    onChange={handleChange}
+                                  />
+                                    <span style={{color:"red"}} className="error">{errors.message}</span>
+                                </div>
+                              </div>
                               <div className="col-lg-12">
                                 <div className="contact5-btn5 margin-t32 text-left">
                                   <button
-
-                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                    className="font-ks font-16 lineh-16 weight-700 color margin-t10 contcat5"
                                     type="submit"
-                                    style={{background: "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
-
+                                    style={{
+                                      background:
+                                        "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
+                                    }}
                                     onClick={() => formSubmit()}
-                                
-
                                   >
                                     {btnTitle}
                                     {/* <span className="ml-10">
@@ -195,7 +340,7 @@ export default function Home() {
                               No 11, Ground Floor, Tek Tower,
                               OMR, Thoraipakkam, 
                                 <br />
-                                Chennai
+                                Chennai,
                                TN- 600097
                               </p>
                             </div>
@@ -214,9 +359,7 @@ export default function Home() {
                                 Call or text
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <a href="tel:123-456-7890" className="color">
-                                +1 (302) 956-4566
-                                </a>
+                                <a className="color">+1 (302) 956-4566</a>
                               </p>
                             </div>
                           </div>
@@ -234,10 +377,7 @@ export default function Home() {
                                 Email us today
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                <a
-                                  href="mailto:info@taxvice.com"
-                                  className="color-17"
-                                >
+                                <a className="color-17">
                                   contact@encipherhealth.com
                                 </a>
                               </p>
@@ -249,6 +389,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
+
               {/* <div className="row">
                 <div className="col-lg-12 margin-t60">
                   <div className="map-section-area">
@@ -430,8 +571,12 @@ export default function Home() {
                     </div> */}
         </div>
       </Layout>
-      <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
-
+      <Toaster
+        open={toasterOpen}
+        setOpen={setToasterOpen}
+        message={toasterMessage}
+        condition={toasterCondition}
+      />
     </>
   );
 }

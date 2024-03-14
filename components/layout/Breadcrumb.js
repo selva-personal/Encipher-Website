@@ -59,7 +59,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
        > 
         <div  > 
              <Link
-            href="/contact2"
+            href="/contact"
                className=" font-outfit font-16  weight-700 theme-btn57"
              >
                 TALK TO AN EXPERT{" "}
@@ -113,7 +113,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
             > 
              <div  style={{marginTop:"30px"}}> 
                   <Link
-                 href="/contact2"
+                 href="/contact"
                     className=" font-outfit font-16  weight-700 theme-btn57"
                   >
                      TALK TO AN EXPERT{" "}

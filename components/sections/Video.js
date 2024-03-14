@@ -6,6 +6,7 @@ export default function Video() {
     <>
      
       <div
+      id="videowork"
         className="client2-scetion-area service2-section-areas "
         style={{ paddingBottom: "50px", paddingTop: "70px" }}
       >
@@ -48,7 +49,7 @@ export default function Video() {
                     style={{ marginTop: "5px" }}
                   >
                     <Link
-                      href="/contact2"
+                      href="/contact"
                       className="theme-btn5 font-outfit font-14  weight-700 margin-t10"
                     >
                       Start Now{" "}

@@ -54,7 +54,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
       >
         <div className="logoicons-area">
           <div className="logos">
-            <Link href="/index2">
+            <Link href="/home">
               <div style={{ width: "129px" }}>
                 <img src="/assets/images/icons1/Untitled design 6.png" alt="" />
               </div>

@@ -41,7 +41,7 @@ export default async function SiteMap() {
       lastModified: new Date(),
     },
     {
-      url: "https://encipherhealth.com/index2",
+      url: "https://encipherhealth.com/home",
       lastModified: new Date(),
     },
     {

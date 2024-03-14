@@ -78,7 +78,7 @@ export default function Footer2() {
                         <ul>
                           <li>
                             <Link
-                              href="/solution"
+                              href="/solutions"
                               className="font-outfit font-16 color-21 lineh-16 weight-400"
                             >
                               Solutions

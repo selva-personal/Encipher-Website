@@ -69,7 +69,7 @@ export default function Client3() {
             >
               <div className=" d-inline-block margin-left service-center" style={{marginTop:'5px'}}>
                 <Link
-                  href="/solution"
+                  href="/solutions"
                   className="theme-btn5 font-outfit font-14  weight-700 margin-t32"
                 >
                    Discover Our Solutions{" "}

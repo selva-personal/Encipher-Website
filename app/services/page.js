@@ -9,6 +9,7 @@ import Link from "next/link";
 import ScheduleEvents from "@/app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 import Company3 from "@/components/sections/Company3";
+
 const OPTIONS = [
   "MIPS",
   "AR Analysis",
@@ -223,7 +224,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea "
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center'}}
                   >
                     <p
                       className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
@@ -264,7 +265,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center' }}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
@@ -302,7 +303,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center' }}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
@@ -340,7 +341,7 @@ export default function Home() {
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", paddingTop: "0px" }}
+                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center'}}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
@@ -1252,6 +1253,8 @@ export default function Home() {
                                 >
                                   <Select
                                     mode="multiple"
+                                    maxTagCount={2}
+                                    allowClear
                                     placeholder={
                                       <div
                                         style={{
@@ -1259,7 +1262,7 @@ export default function Home() {
                                           // fontStyle: 'italic',
                                           color: "#727272",
                                           // fontWeight:"600px",
-                                          fontSize: "15.6px",
+                                          fontSize: "16px",
                                           // color: #727272;
                                           // font-size: 15.6px;
                                           paddingLeft: "7px",
@@ -1273,7 +1276,7 @@ export default function Home() {
                                     onChange={(selectedItems) =>
                                       handilservice(selectedItems)
                                     }
-                                    style={{ width: "100%", height: "60px" }}
+                                    style={{ width: "100%" }}
                                     options={OPTIONS.map((item) => ({
                                       value: item,
                                       label: item,

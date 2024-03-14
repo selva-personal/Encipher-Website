@@ -942,7 +942,7 @@ export default function Home() {
                     Expanding value-based contracts with payers burdens clinical teams administratively.
                     </p>
                     <Link
-                      href="/blog/7"
+                      href="/blog/Risk_Adjustment_Programs_for_Providers_in_Value_Based_Healthcare"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -971,7 +971,7 @@ export default function Home() {
                     The healthcare landscape is rapidly changing, and artificial intelligence (AI) is playing a crucial role.
                     </p>
                     <Link
-                      href="/blog/8"
+                      href="/blog/Decoding_Reimbursement_The_Crucial_Role_of_HCC_Coding_in_Health_Plans"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -1002,7 +1002,7 @@ export default function Home() {
 
                     </p>
                     <Link
-                      href="/blog/9"
+                      href="/blog/Elevating_Healthcare_8_AI_Revolution_in_Prospective_Risk_Adjustment_Strategies"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}

@@ -1888,10 +1888,16 @@ a.unlock-btn {
 }
 
 a.unlock-btn:hover {
-  color: #860dcc;
+  color: #1A237E;
   border: 1px solid #860dcc;
 }
-
+:where(.css-dev-only-do-not-override-1rqnfsa).ant-select-outlined:not(.ant-select-disabled):not(.ant-select-customize-input):not(.ant-pagination-size-changer):hover .ant-select-selector {
+  border-color:rgb(233, 232, 232) !important;
+}
+.ant-select-show-search:where(.css-dev-only-do-not-override-1rqnfsa).ant-select:not(.ant-select-customize-input) .ant-select-selector {
+  cursor: text;
+  padding: 13px 11px !important;
+}
 a.unlock-btn::after {
   position: absolute;
   content: "";
@@ -15232,4 +15238,14 @@ button.ant-modal-close {
 .PickerStyle > .react-datepicker{
  width:100px !important;
  border:1px solid red !important;
+}
+.zoomefect{
+  transition: transform 0.3s ease;
+  box-shadow: rgb(136, 136, 136) 0px 0px 16px 0px;
+  border-radius: 10px;
+}
+.zoomefect:hover{
+
+  transform: scale(1.1);
+  /* Increase scale to zoom in */
 }

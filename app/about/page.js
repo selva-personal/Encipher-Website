@@ -174,7 +174,7 @@ export default function Home() {
                       available within the healthcare business spectrum.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">We aim to provide:</p>
-                    <ul>
+                    <ul style={{paddingLeft:"2rem"}}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
                           <img src="/assets/images/icons/check1.png" alt="" />

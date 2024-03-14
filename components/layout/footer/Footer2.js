@@ -311,7 +311,7 @@ export default function Footer2() {
                   Rights Reserved Designed By Fleexstudio */}{" "}
                   <div className="font-outfit font-16 lineh-26 weight-400 ">
                     {" "}
-                    © 2023 Encipher Health Inc. All rights reserved.
+                    © 2024 Encipher Health Inc. All rights reserved.
                     {/* <Link href="/about1">&nbsp;Privacy Policy</Link>. */}
                   </div>
                 </p>

@@ -1,7 +1,7 @@
 
 'use client'
 import { useEffect } from 'react';
-import Home from '../index2/page';
+import Home from '../home/page';
 import { usePathname } from 'next/navigation';
 
 

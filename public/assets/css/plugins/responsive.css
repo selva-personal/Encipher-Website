@@ -560,6 +560,17 @@ Description:
     .countre22-boxarea {
         margin-bottom: 30px;
     }
+    .Industry-boxarea{
+        display: flex;
+        justify-content:left    ;
+        margin-left: 37px;
+    }
+    .Author-boxarea{
+        display: flex;
+        justify-content:left    ;
+        margin-left: 100px;
+    }
+
     .counterCenter{
         text-align: left;
         margin-left: 41px;
@@ -1779,6 +1790,17 @@ width: 55% !important;
     .countre22-boxarea {
         margin-bottom: 30px;
         width:127px;
+    }
+    .Industry-boxarea{
+        display: flex;
+        justify-content:left    ;
+        margin-left: 37px;
+    }
+    .Author-boxarea{
+        display: flex;
+        justify-content:left    ;
+        margin-left: 42px;
+
     }
     .counterCenter{
         text-align: left;
@@ -3711,6 +3733,8 @@ h1.clienth2 {
 }
 .countre22-boxarea {
     margin-bottom: 30px;
+    display:flex;
+    justify-content: left;
 }
 .counterCenter{
     text-align: left;
@@ -3718,7 +3742,7 @@ h1.clienth2 {
   }
   .counterCenter1{
     text-align: left;
-   margin-left: 41px;
+   margin-left: 0px !important;
   
   }
 .case-textarea {

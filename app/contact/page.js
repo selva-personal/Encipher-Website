@@ -182,7 +182,7 @@ export default function Home() {
                 </span> */}
                     <p className="font-outfit font-16 lineh-26  weight-500 margin-b">
                    
-Experience Encipher Health, an AI-driven platform delivering accurate RAF scores, HCC codes, and billing precision. Transform coding efficiency through OCR, AI, ML, NLP, for actionable insights and precision. We're excited to meet you.
+Experience Encipher Health, an AI-driven platform delivering accurate RAF scores, HCC codes, and billing precision. Transform coding efficiency through OCR, AI, ML, NLP, for actionable insights and precision. 
 
                  
                     </p>

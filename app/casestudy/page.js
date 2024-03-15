@@ -1,13 +1,13 @@
-import VideoPopup from "@/components/elements/VideoPopup";
+
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
-import Link from "next/link";
+
 import Tables1 from "../table/page";
 import Tables2 from "../table2/page";
 import { InfoCircleOutlined } from "@ant-design/icons";
 export default function Home() {
   return (
-    <>
+    
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Case Study">
         <div>
           <div className="blogleft-section-area section-padding5">
@@ -48,8 +48,8 @@ export default function Home() {
                                 <img
                                   src="/assets/images/caseStudy/Customer.png"
                                   alt=""
-                                  style={{ marginRight: "10px" }}
-                                />
+                                  style={{ marginRight: "10px" }} />
+                               
                                 Customer
                               </h1>
                               <p className="font-outfit font-16 lineh-16 color-15 weight-400 counterCenter ">
@@ -299,7 +299,7 @@ export default function Home() {
                                 className="font-ks font-16 weight-500  lineh-26 margin-b20"
                                 style={{ color: "green" }}
                               >
-                                0.427
+                                1.776
                               </p>
                               <h2
                                 className="font-lora font-20   lineh-10 weight-500 color-h7 "
@@ -313,7 +313,7 @@ export default function Home() {
                                 className="font-ks font-16 weight-500  lineh-26 "
                                 style={{ color: "green" }}
                               >
-                                $2305.8
+                              $13186.56
                               </p>
                             </div>
                           </div>
@@ -400,11 +400,11 @@ export default function Home() {
                                       style={{
                                         marginLeft: "15px",
                                         fontSize: "20px",
-                                        color: "black",
+                                        color: "white",
                                       }}
                                     >
                                       {" "}
-                                      Net Impact
+                                    <b>  Net Impact</b>
                                     </div>
                                   </h3>
                                 </div>
@@ -496,10 +496,10 @@ export default function Home() {
                                       style={{
                                         marginLeft: "15px",
                                         fontSize: "20px",
-                                        color: "black",
+                                        color: "white",
                                       }}
                                     >
-                                      Key Benefits:
+                                     <b> Key Benefits</b>
                                     </div>
                                   </div>
                                 </div>
@@ -1116,6 +1116,6 @@ export default function Home() {
           </div> */}
         </div>
       </Layout>
-    </>
+    
   );
 }

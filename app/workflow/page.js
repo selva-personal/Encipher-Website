@@ -2,56 +2,69 @@ import Layout from "@/components/layout/Layout";
 import Link from "next/link";
 export default function WorksFlow() {
   return (
-    <>
-   
-        <div>
-          <div className="serviceleft-section-area " style={{marginBottom:"40px", marginTop:"40px"}}>
-            <div className="container">
-              <div className="row">
-                <div className="col-lg-1" />
-                <div className="col-lg-10">
+    <div>
+        <div
+          className="serviceleft-section-area "
+          style={{ marginBottom: "40px", marginTop: "40px" }}
+        >
+          <div className="container">
+            <div className="row">
+              <div className="col-lg-1" />
+              <div className="col-lg-10">
                 <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{marginTop:"30px"}}
-            >
-              <div className="case-study-header text-center " style={{marginBottom:"36px"}}>
-             
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Process Flow
-                </h1>
-              </div>
-              <div className="case-study-header text-center margin-b60" style={{marginBottom:'30px'}}>
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{ marginTop: "30px" }}
+                >
+                  <div
+                    className="case-study-header text-center "
+                    style={{ marginBottom: "36px" }}
+                  >
+                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      Process Flow
+                    </h1>
+                  </div>
+                  <div
+                    className="case-study-header text-center margin-b60"
+                    style={{ marginBottom: "30px" }}
+                  >
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-               <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
-               A Provider Assistant tool in EHR systems swiftly identifies coding deficiencies, aligns documentation with HCC criteria, ensuring accurate billing, compliance, and improved documentation.
-                  {/* We believe that informed clients make
+                    <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+                      A Provider Assistant tool in EHR systems swiftly
+                      identifies coding deficiencies, aligns documentation with
+                      HCC criteria, ensuring accurate billing, compliance, and
+                      improved documentation.
+                      {/* We believe that informed clients make
                   better financial decisions. As <br /> part of our service,
                   we'll provide educational resources and <br /> workshops to
                   help you enhance your financial knowledge. */}
-                </p>
-              </div>
-            </div>
-                  
-                  <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
-                    <div style={{ display: "flex", justifyContent: "center" }}>
-                      <img
-                        src="/assets/images/sectionImage1/workflow.gif"
-                        alt=""
-                        style={{ marginBottom: "20px", width: "100%", height: "auto" }}
-                      />
-                    </div>
-                    {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
+                    </p>
+                  </div>
+                </div>
+
+                <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
+                  <div style={{ display: "flex", justifyContent: "center" }}>
+                    <img
+                      src="/assets/images/sectionImage1/workflow.gif"
+                      alt=""
+                      style={{
+                        marginBottom: "20px",
+                        width: "100%",
+                        height: "auto",
+                      }}
+                    />
+                  </div>
+                  {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">Business Growth
                                             Plan</h1> */}
-                   
-                    {/* <div className="border30" /> */}
-                    {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+
+                  {/* <div className="border30" /> */}
+                  {/* <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
                       Legal and Regulatory Considerations
                     </h1> */}
-                    {/* <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
+                  {/* <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
                       Remember that while business consulting services offer
                       immense value, successful outcomes depend on
                       collaboration, transparency, and a commitment to
@@ -65,7 +78,7 @@ export default function WorksFlow() {
                       Management Consultant (CMC) and the Institute of
                       Management Consultants (IMC).
                     </p> */}
-                    {/* <div className="progress7 margin-b12">
+                  {/* <div className="progress7 margin-b12">
                       <div className="bussibess-plan">
                         <span className="font-16 font-outfit lineh-16 color-17 weight-500 international1">
                           Business Planning
@@ -81,7 +94,7 @@ export default function WorksFlow() {
                         <div className="progress-bar3 progress3" />
                       </div>
                     </div> */}
-                    {/* <div className="bussibess-plan">
+                  {/* <div className="bussibess-plan">
                       <span className="font-16 font-outfit lineh-16 color-17 weight-500 international1">
                         International Business
                       </span>
@@ -89,13 +102,13 @@ export default function WorksFlow() {
                         96%
                       </p>
                     </div> */}
-                    {/* <div
+                  {/* <div
                       className="progress-wrap3 progress3"
                       data-progress-percent={96}
                     >
                       <div className="progress-bar3 progress3" />
                     </div> */}
-                    {/* <div className="peragraph-pera">
+                  {/* <div className="peragraph-pera">
                       <p className="font-16 font-ks font-16 lineh-26 weight-500 color-30 ts">
                         Various professional associations and certifications
                         exist for consultants, such as Certified to any console
@@ -106,17 +119,17 @@ export default function WorksFlow() {
                         impact of the recommendations.
                       </p>
                     </div> */}
-                    {/* <div className="border30" /> */}
-                    {/* <h1 className="font-lora font-24 lineh-34 weight-600 color-29 margin-b20">
+                  {/* <div className="border30" /> */}
+                  {/* <h1 className="font-lora font-24 lineh-34 weight-600 color-29 margin-b20">
                       Industries Utilizing Business Consulting:
                     </h1> */}
-                    {/* <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
+                  {/* <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       Various professional associations and certifications exist
                       for consultants, such as Certified to any console
                       Management Consultant (CMC) and the Institute of
                       Management Consultants (IMC).
                     </p> */}
-                    {/* <div className="row">
+                  {/* <div className="row">
                       <div className="col-lg-4">
                         <div className="checkservice-area">
                           <ul>
@@ -214,14 +227,14 @@ export default function WorksFlow() {
                         </div>
                       </div>
                     </div> */}
-                  </div>
                 </div>
               </div>
             </div>
           </div>
-          {/*===== SERVCEMIDDLE END=======*/}
-          {/*===== FAQ STARTS=======*/}
-          {/* <div className="faq-section-area section-padding8">
+        </div>
+        {/*===== SERVCEMIDDLE END=======*/}
+        {/*===== FAQ STARTS=======*/}
+        {/* <div className="faq-section-area section-padding8">
             <img
               src="/assets/images/elementor/elementor23.png"
               alt=""
@@ -357,9 +370,9 @@ export default function WorksFlow() {
               className="elementor25"
             />
           </div> */}
-          {/*===== FAQ END=======*/}
-          {/*===== CTA STARST=======*/}
-          {/* <div className="cta5-section-area section-padding4">
+        {/*===== FAQ END=======*/}
+        {/*===== CTA STARST=======*/}
+        {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"
               alt=""
@@ -410,8 +423,6 @@ export default function WorksFlow() {
               className="elementors73"
             />
           </div> */}
-        </div>
-    
-    </>
+      </div>
   );
 }

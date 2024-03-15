@@ -42,7 +42,7 @@ export default function Header2({
   },[])
   return (
     <>
-    <div style={{width:"100%", height:"50px", backgroundColor:"#860dcc ", display:"flex", justifyContent:"center", alignItems:"center"}}><p  className="font-ks font-16 weight-500 color"><b>UPCOMING EVENT:</b> We are Excited to Meet You at RISE National in Music City Center Nashville, TN on March 17 – 19, 2024 | <Link href="/contact" style={{color:"#6bbecd"}}> Learn More</Link></p></div>
+    <div style={{width:"100%", height:"50px", backgroundColor:"#860dcc ", display:"flex", justifyContent:"center", alignItems:"center"}}><p  className="font-ks font-16 weight-500 color spaceChange"><b>UPCOMING EVENT:</b> We are Excited to Meet You at RISE National in Music City Center Nashville, TN on March 17 – 19, 2024 | <Link href="/contact" style={{color:"#6bbecd"}}> Learn More</Link></p></div>
       <header className="header  about-bg d-none d-lg-block">
         <div
           className={`header-area  header ${scroll ? "sticky" : ""}`}

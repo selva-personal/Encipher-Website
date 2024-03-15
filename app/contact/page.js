@@ -227,7 +227,7 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
                           </div>
                         </div>
                       </div>
-                      <div style={{display:"flex", justifyContent:"center" }}>
+                      {/* <div style={{display:"flex", justifyContent:"center" }}>
                       <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
                     <div className="all-3-btn theme-btn1">
 
@@ -255,54 +255,12 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
                 
                 </div>
 
-                      {/* <div className="theme-btn-2">
-                        <img
-                          src="/assets/images/icons/phone2.svg"
-                          alt=""
-                          className="imgic
-                          cdon"
-                        />
-                        <Link
-                          href="/tel:123-456-7890"
-                          className="font-outfit font-18 lineh-18 weight-600 color-17"
-                         style={{ color: scroll || color ? "black" : "white" }}
-                        >
-                          123-456-7890
-                        </Link>
-                      </div> */}
+                    
                
-                      {/* <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
-                        <div
-                          onClick={() => {
-                            openEventScdule();
-                          }}
-                          className="theme-btn5 font-outfit font-35  weight-700  "
-                          style={{ color: "white" }}
-                        >
-                          Schedule a Demo{" "}
-                          <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span>
-                        </div>
-                      </div> */}
-                      {/* <div
-                  className="theme-btn4 margin-t32 d-inline-block margn-left"
-                  data-aos="fade-up"
-                  data-aos-duration={1200}
-                >
-                  <Link
-                    href="/contact2"
-                    className="theme-btn5 font-outfit font-16  weight-700 "
-                  >
-                    Get Start{" "}
-                    <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span>
-                  </Link>
-                </div> */}
+                  
                     </div>
                   </div>
-                      </div>
+                      </div> */}
                     </div>
                   </div>
                 </div>
@@ -691,7 +649,7 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
         message={toasterMessage}
         condition={toasterCondition}
       />
-      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
+      {/* <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} /> */}
 
     </>
   );

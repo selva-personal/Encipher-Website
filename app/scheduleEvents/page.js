@@ -64,12 +64,13 @@ const ScheduleEvents = ({ open, setOpen }) => {
     form.datetime = outputDateTime;
     var result = await eventSchedulePost(form);
     if(result?.status == 200){
-      setSelectedItems("Selected Time Zone ")
+     
       setOpen(false);
       setBtnTitle("Submit")
       setToasterOpen(true)
       setToasterCondition("SUCCESS");
       setToasterMessage("Schedule Demo Sucessfully");
+      setSelectedItems(moment.tz.guess());
     }else{
       setBtnTitle("Submit")
       setToasterOpen(true)
@@ -110,6 +111,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
     const fetchTimeZones = () => {
       const timeZones = moment.tz.names();
       setAllTimeZones(timeZones);
+      setSelectedItems(moment.tz.guess());
     };
 
     fetchTimeZones();
@@ -210,6 +212,21 @@ const ScheduleEvents = ({ open, setOpen }) => {
                           onChange={(date) => {
                             handleOnChangePicker(date);
                           }}
+                          filterDate={(date) => {
+                            // Define the specific dates you want to enable
+                            const specificDates = [
+                                new Date("2024-03-15"),
+                                new Date("2024-03-16"),
+                                new Date("2024-03-17")
+                            ];
+                    
+                            // Check if the current date is in the specific dates array
+                            return specificDates.some((specificDate) =>
+                                date.getFullYear() === specificDate.getFullYear() &&
+                                date.getMonth() === specificDate.getMonth() &&
+                                date.getDate() === specificDate.getDate()
+                            );
+                        }}
                           className={styles.PickerStyle}
                         />
 

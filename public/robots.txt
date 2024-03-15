@@ -34,4 +34,4 @@ Disallow:
 User-agent: *
 Disallow: 
 Disallow: /cgi-bin/
-Sitemap: https//:www.encipherhealth.com/sitemap.xml
+Sitemap: https://encipherhealth.com/

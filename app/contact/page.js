@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
+import { Button } from "antd";
+import ScheduleEvents from "../scheduleEvents/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -25,6 +27,15 @@ export default function Home() {
     "Send message Sucessfully"
   );
   const [btnTitle, setBtnTitle] = useState("Submit");
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  
+
+  const openEventScdule = () => {
+    setIsModalOpen(true);
+    // window.open("https://calendly.com/encipherhealth/schedule-demo?month=2024-03", "_blank")
+    // router.push("ScheduleEvents")
+    
+  };
 
  
   const handleChange = (e) => {
@@ -60,7 +71,7 @@ export default function Home() {
     if (formValid) {
       if (inputValue.email != "") {
         setBtnTitle("Loading...");
-        var result = await sendMessagePost(inputValue);
+        let result = await sendMessagePost(inputValue);
         if (result?.status == 200) {
           setInputValue({
             first_name: "",
@@ -112,22 +123,22 @@ export default function Home() {
 
   useEffect(() => {}, []);
 
-  const [isActive, setIsActive] = useState({
-    status: false,
-    key: "",
-  });
-  const handleClick = (key) => {
-    if (isActive.key === key) {
-      setIsActive({
-        status: false,
-      });
-    } else {
-      setIsActive({
-        status: true,
-        key,
-      });
-    }
-  };
+  // const [isActive, setIsActive] = useState({
+  //   status: false,
+  //   key: "",
+  // });
+  // const handleClick = (key) => {
+  //   if (isActive.key === key) {
+  //     setIsActive({
+  //       status: false,
+  //     });
+  //   } else {
+  //     setIsActive({
+  //       status: true,
+  //       key,
+  //     });
+  //   }
+  // };
   return (
     <>
       <Layout
@@ -147,11 +158,37 @@ export default function Home() {
                 //  style={{border:"1px solid #1a237e"}}
                     
                   >
-                    <div className="cta5-auhtor6-area">
-                      <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title text-center">
+                  
+                    <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{ marginTop: "30px" }}
+                >
+                  <div
+                    className="case-study-header text-center "
+                    style={{ marginBottom: "20px" }}
+                  >
+                   <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title text-center">
                         Find us at the next conference
                       </h1>
-                    </div>
+                  </div>
+                  <div
+                    className="case-study-header text-center margin-b60"
+                    style={{ marginBottom: "30px" }}
+                  >
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                    <p className="font-outfit font-16 lineh-26  weight-500 margin-b">
+                   
+Experience Encipher Health, an AI-driven platform delivering accurate RAF scores, HCC codes, and billing precision. Transform coding efficiency through OCR, AI, ML, NLP, for actionable insights and precision. We're excited to meet you.
+
+                 
+                    </p>
+                    <p className="font-outfit font-16 lineh-26  weight-500 events-title margin-b"><b>We're excited to meet you!</b></p>
+                  </div>
+                </div>
                     <div className="row">
                       <div className="col-lg-6 events_1">
                         <div className="d-flex justify-content-center">
@@ -190,9 +227,86 @@ export default function Home() {
                           </div>
                         </div>
                       </div>
+                      <div style={{display:"flex", justifyContent:"center" }}>
+                      <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
+                    <div className="all-3-btn theme-btn1">
+
+
+                    <div
+                  className="theme-btn4  d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <div  
+                  style={{display:"flex", alignItems:"center"}}
+                  
+                  onClick={() => {
+                      openEventScdule();
+                    }}>
+                  <Link
+                 href=""
+                    className="theme-btn5 font-outfit   weight-700  " style={{fontSize:'14px',     marginTop: "30px",
+                    marginLeft: "35px"}}
+                  >
+                     Book A Meeting{" "}
+                  
+                  </Link>
+                  </div>
+                
+                </div>
+
+                      {/* <div className="theme-btn-2">
+                        <img
+                          src="/assets/images/icons/phone2.svg"
+                          alt=""
+                          className="imgic
+                          cdon"
+                        />
+                        <Link
+                          href="/tel:123-456-7890"
+                          className="font-outfit font-18 lineh-18 weight-600 color-17"
+                         style={{ color: scroll || color ? "black" : "white" }}
+                        >
+                          123-456-7890
+                        </Link>
+                      </div> */}
+               
+                      {/* <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
+                        <div
+                          onClick={() => {
+                            openEventScdule();
+                          }}
+                          className="theme-btn5 font-outfit font-35  weight-700  "
+                          style={{ color: "white" }}
+                        >
+                          Schedule a Demo{" "}
+                          <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                        </div>
+                      </div> */}
+                      {/* <div
+                  className="theme-btn4 margin-t32 d-inline-block margn-left"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <Link
+                    href="/contact2"
+                    className="theme-btn5 font-outfit font-16  weight-700 "
+                  >
+                    Get Start{" "}
+                    <span>
+                      <i className="fa-solid fa-arrow-right-long" />
+                    </span>
+                  </Link>
+                </div> */}
+                    </div>
+                  </div>
+                      </div>
                     </div>
                   </div>
                 </div>
+              
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">
                     <div className="row align-items-center">
@@ -359,7 +473,7 @@ export default function Home() {
                                 Call or text
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <a className="color">+1 (302) 956-4566</a>
+                                <p className="color">+1 (302) 956-4566</p>
                               </p>
                             </div>
                           </div>
@@ -377,9 +491,9 @@ export default function Home() {
                                 Email us today
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                <a className="color-17">
+                                <p className="color-17">
                                   contact@encipherhealth.com
-                                </a>
+                                </p>
                               </p>
                             </div>
                           </div>
@@ -577,6 +691,8 @@ export default function Home() {
         message={toasterMessage}
         condition={toasterCondition}
       />
+      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
+
     </>
   );
 }

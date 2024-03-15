@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
+import ScheduleEvents from "../scheduleEvents/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -455,6 +456,7 @@ export default function Home() {
         </div>
       </Layout>
       <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/>
+      <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} />
 
     </>
   );

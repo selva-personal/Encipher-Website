@@ -81,7 +81,7 @@ export default function Cta3() {
                     <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title">
                     Find us at the next conference
                     </h1>
-                   <div className="d-flex">
+                   {/* <div className="d-flex">
                     <div className="events_dot_logo2">
                     <img src="/assets/images/events/favorite.png" alt="" />
 
@@ -90,12 +90,12 @@ export default function Cta3() {
                    <p className="font-outfit font-22 lineheight_10 weight-500 events-heading">
                     HIMSS24
                     </p>
-                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
+                    <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
                     Non-exhibiting visit
-                    </p> */}
+                    </p>
                     <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                    </div>
-                   </div>
+                   </div> */}
                   </div>
                   <div className="cta5-auhtor6-area events-2">
                   <div className="d-flex">

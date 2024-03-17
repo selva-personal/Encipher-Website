@@ -27,7 +27,7 @@ import Video from "@/components/sections/Video";
 export default function Home() {
   const background = "url(/_next/static/media/background3.af0d7641.png)";
   return (
-    <>
+    
       <Layout headerStyle={2} footerStyle={2} color="black">
         <NotificationEvents />
         <Welcome2 />
@@ -57,6 +57,6 @@ export default function Home() {
         <Cta3 background="url(/_next/static/media/background3.af0d7641.png)" />
         {/* <Events /> */}
       </Layout>
-    </>
+    
   );
 }

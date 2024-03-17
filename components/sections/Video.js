@@ -3,7 +3,7 @@ import posterImage from '../../public/assets/images/icons1/videoposter.jpg';
 
 export default function Video() {
   return (
-    <>
+  
      
       <div
       id="videowork"
@@ -79,6 +79,6 @@ export default function Video() {
           className="elementor-7 aniamtion-key-2"
         /> */}
       </div>
-    </>
+ 
   );
 }

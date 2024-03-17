@@ -187,10 +187,33 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
                  
                     </p>
                     <p className="font-outfit font-16 lineh-26  weight-500 events-title margin-b"><b>We're excited to meet you!</b></p>
+                    <div className="cta5-auhtor6-aream events_2">
+                          <div className="d-flex justify-content-center">
+                            {/* <div className="events_dot_logo">
+                              <img
+                                src="/assets/images/events/favorite.png"
+                                alt=""
+                              />
+                            </div> */}
+                            <div>
+                              <p className="font-outfit font-22 lineheight_38 weight-500 color-21 events-heading margin-b10">
+                              <img
+                                src="/assets/images/events/favorite.png"
+                                alt=""
+                                width={30}
+                                style={{marginRight:"5px"}}
+                              />
+                                RISE National 2024
+                              </p>
+                              <p className="font-18 font-outfit color-events-address weight-500">
+                                March 17<sup>th</sup> – 19<sup>th</sup>, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
+                            </div>
+                          </div>
+                        </div>
                   </div>
                 </div>
                     <div className="row">
-                      <div className="col-lg-6 events_1">
+                      {/* <div className="col-lg-6 events_1">
                         <div className="d-flex justify-content-center">
                           <div className="events_dot_logo2">
                             <img
@@ -207,8 +230,8 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
                               <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
                           </div>
                         </div>
-                      </div>
-                      <div className="col-lg-6">
+                      </div> */}
+                      {/* <div className="col-lg-6">
                         <div className="cta5-auhtor6-aream events_2">
                           <div className="d-flex justify-content-center">
                             <div className="events_dot_logo">
@@ -226,7 +249,7 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
                             </div>
                           </div>
                         </div>
-                      </div>
+                      </div> */}
                       {/* <div style={{display:"flex", justifyContent:"center" }}>
                       <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
                     <div className="all-3-btn theme-btn1">

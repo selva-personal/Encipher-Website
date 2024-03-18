@@ -39,16 +39,16 @@ const ScheduleEvents = ({ open, setOpen }) => {
 
 
   const timeList = [
-    { label: "11:00 AM",value: "11:00 "},
-    { label: "12:00 PM",value: "12:00 " },
-    { label: "01:00 PM",value: "13:00 " },
-    { label: "02:00 PM",value: "14:00 " },
-    { label: "03:00 PM",value: "15:00 " },
-    { label: "04:00 PM",value: "16:00 " },
-    { label: "05:00 PM",value: "17:00 " },
+    { label: "11:00 AM",value: "11:00"},
+    { label: "12:00 PM",value: "12:00" },
+    { label: "01:00 PM",value: "13:00" },
+    { label: "02:00 PM",value: "14:00" },
+    { label: "03:00 PM",value: "15:00" },
+    { label: "04:00 PM",value: "16:00" },
+    { label: "05:00 PM",value: "17:00" },
     { label: "06:00 PM",value: "18:00" },
-    { label: "07:00 PM",value: "19:00 " },
-    { label: "08:00 PM",value: "20:00 " },
+    { label: "07:00 PM",value: "19:00" },
+    { label: "08:00 PM",value: "20:00" },
   ];
   const selectTime = (value) => {
     setIsTimeSelect(value);
@@ -61,7 +61,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
     const gmtDateTime = moment.tz(inputDateTime, selectedItems).utc().format('YYYY-MM-DD HH:mm:ss');
     console.log(gmtDateTime,"")
     const outputDateTime = moment(gmtDateTime).toISOString(); 
-    form.datetime = outputDateTime;
+    form.datetime = inputDateTime;
     var result = await eventSchedulePost(form);
     if(result?.status == 200){
      
@@ -194,7 +194,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
                   </div>
                 </div>
               </div>
-            </div>
+            </div>datetime
           </div>
           {!isFormEnable ? (
             <>
@@ -212,21 +212,21 @@ const ScheduleEvents = ({ open, setOpen }) => {
                           onChange={(date) => {
                             handleOnChangePicker(date);
                           }}
-                          filterDate={(date) => {
-                            // Define the specific dates you want to enable
-                            const specificDates = [
-                                new Date("2024-03-15"),
-                                new Date("2024-03-16"),
-                                new Date("2024-03-17")
-                            ];
+                        //   filterDate={(date) => {
+                        //     // Define the specific dates you want to enable
+                        //     const specificDates = [
+                        //         new Date("2024-03-15"),
+                        //         new Date("2024-03-16"),
+                        //         new Date("2024-03-17")
+                        //     ];
                     
-                            // Check if the current date is in the specific dates array
-                            return specificDates.some((specificDate) =>
-                                date.getFullYear() === specificDate.getFullYear() &&
-                                date.getMonth() === specificDate.getMonth() &&
-                                date.getDate() === specificDate.getDate()
-                            );
-                        }}
+                        //     // Check if the current date is in the specific dates array
+                        //     return specificDates.some((specificDate) =>
+                        //         date.getFullYear() === specificDate.getFullYear() &&
+                        //         date.getMonth() === specificDate.getMonth() &&
+                        //         date.getDate() === specificDate.getDate()
+                        //     );
+                        // }}
                           className={styles.PickerStyle}
                         />
 

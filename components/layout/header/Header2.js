@@ -17,8 +17,8 @@ export default function Header2({
   const router = usePathname()
 
   const openEventScdule = () => {
-    setIsModalOpen(true);
-    // window.open("https://calendly.com/encipherhealth/schedule-demo?month=2024-03", "_blank")
+    // setIsModalOpen(true);    
+    window.open("https://calendly.com/contact-encipherhealth/ai-transforming-healthcare-reimbursements", "_blank")
     // router.push("ScheduleEvents")
     
   };

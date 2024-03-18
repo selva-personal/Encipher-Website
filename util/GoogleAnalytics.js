@@ -1,20 +1,28 @@
-export default function GoogleAnalytics() {
-    return (
-      <>
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-GJHSNQ0VR0');
-            `,
-          }}
-        />
-      </>
-    );
-  }
+"use client"
+import { useEffect } from 'react';
+
+const GoogleAnalytics = () => {
+    useEffect(() => {
+        const gtmScript = document.createElement('script');
+        gtmScript.innerHTML = `
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-592TFMH6');
+        `;
+        document.head.appendChild(gtmScript);
+
+        // Google Tag Manager noscript
+        const gtmNoscript = document.createElement('noscript');
+        gtmNoscript.innerHTML = `
+            <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        `;
+        document.body.appendChild(gtmNoscript);
+        }, []);
+
+        return null;
+    };
+    
+    export default GoogleAnalytics;

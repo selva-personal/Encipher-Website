@@ -18,7 +18,7 @@ export default function Header2({
 
   const openEventScdule = () => {
     // setIsModalOpen(true);    
-    window.open("https://calendly.com/contact-encipherhealth/ai-transforming-healthcare-reimbursements", "_blank")
+    window.open("https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements", "_blank")
     // router.push("ScheduleEvents")
     
   };

@@ -1,3 +1,4 @@
+
 import { Kumbh_Sans, Nunito, Outfit, Lora } from "next/font/google";
 import "/public/assets/css/plugins/bootstrap.min.css";
 import "/public/assets/css/plugins/font-awesome-pro.css";
@@ -40,6 +41,7 @@ const lora = Lora({
 export const metadata = {
   title: "Encipher Health",
   description: "AI Transforming Healthcare Reimbursements",
+  keywords: "raf, hcc coding, risk adjustment, cms hcc, hcc medical coding, hcc coding examples, hcc coding meaning, hcc meaning in coding, raf page, raf score, hcc coding for risk adjustment, risk adjustment search tool, importance of risk adjustment, risk adjustment solution, hcc assistant for better coding, Hierarchical Condition Category Coding"
 };
 
 export default function RootLayout({ children }) {
@@ -50,7 +52,9 @@ export default function RootLayout({ children }) {
         <meta
           name="google-site-verification"
           content="S69gmgYqbHa32qMpypFn6yQ1N21KI8yuBvJvXpgLyKQ"
+         
         />
+        <meta name="keywords" content={metadata.keywords} />
       </head>
       <body
         className={`${nunito.variable} ${outfit.variable} ${kumbh.variable} ${lora.variable}`}

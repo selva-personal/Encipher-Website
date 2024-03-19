@@ -1,3 +1,5 @@
+'use client'
+
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
 
@@ -23,8 +25,37 @@ import Client3 from "@/components/sections/Client3";
 import NotificationEvents from "@/components/toaster/page";
 import WorksFlow from "../workflow/page";
 import Video from "@/components/sections/Video";
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
+
 
 export default function Home() {
+
+  const router=useRouter()
+
+
+  useEffect(() => {
+     const currentPath = window.location.pathname;
+     fetch(currentPath)
+       .then((response) => {
+         if (!response.ok) {
+           if (response.status === 404) {
+          //  setShowTerminal(false);
+          console.log("not found")
+           }
+       
+           
+         } 
+       })
+       .catch((error) => {
+         console.error("Error fetching data:", error);
+       });
+   }, [router]);
+
+
+
+
+
   const background = "url(/_next/static/media/background3.af0d7641.png)";
   return (
     

@@ -1,6 +1,6 @@
 export default function Preloader() {
   return (
-    <>
+    
       <div id="pre-load">
         <div id="loader" className="loader">
           <div className="loader-container">
@@ -15,6 +15,6 @@ export default function Preloader() {
           </div>
         </div>
       </div>
-    </>
+  
   );
 }

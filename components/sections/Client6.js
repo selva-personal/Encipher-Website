@@ -17,7 +17,7 @@ export default function Client6() {
     return () => clearTimeout(timer);
   }, []);
   return (
-    <>
+   
       <div className="client10-section-area " >
         <div className="container">
           
@@ -343,6 +343,6 @@ export default function Client6() {
           </div> */}
         </div>
       </div>
-    </>
+   
   );
 }

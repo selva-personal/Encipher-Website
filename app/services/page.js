@@ -1110,7 +1110,8 @@ export default function Home() {
                                   <i className="fa-solid fa-check" />
                                 </span>
                                 <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                Revenue Analysis and Reporting
+                                Revenue Analysis 
+                                {/* and Reporting */}
                                 </span>
                               </li>
                             </ul>

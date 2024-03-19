@@ -1077,7 +1077,7 @@ export default function Home() {
                         Artificial intelligence reshapes medical coding amidst evolving healthcare landscapes.
                         </p>
                         <Link
-                          href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
+                          href="/blog/Healthcare_Efficiency_The_5_Essential_Features_of_AI_Medical_Coding_Solutions"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -1110,7 +1110,7 @@ export default function Home() {
                           classification.
                         </p>
                         <Link
-                          href="/blog/icd-10-what-medical-coders-need-to-know"
+                          href="/blog/ICD-10_What_Medical_Coders_Need_to_Know"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -1142,7 +1142,7 @@ export default function Home() {
                         Rapid healthcare evolution sees AI transforming medical coding and billing.
                         </p>
                         <Link
-                          href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                          href="/blog/AI-Powered_Precision_The_Modern_Approach_to_Medical_Coding_and_Billing"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}

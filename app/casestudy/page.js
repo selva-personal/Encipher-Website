@@ -46,7 +46,7 @@ export default function Home() {
                             <div className="counter-box">
                               <h1 className="font-outfit font-20 lineh-52 color-17 weight-400 counterCenter1 ">
                                 <img
-                                  src="/assets/images/caseStudy/Customer.png"
+                                  src="/assets/images/caseStudy/Author13.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }} />
                                
@@ -70,7 +70,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
-                                  src="/assets/images/caseStudy/company.png"
+                                  src="/assets/images/caseStudy/company.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
                                 />
@@ -97,7 +97,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
-                                  src="/assets/images/caseStudy/Industry.png"
+                                  src="/assets/images/caseStudy/Industry.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
                                 />
@@ -124,7 +124,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
-                                  src="/assets/images/caseStudy/Author.png"
+                                  src="/assets/images/caseStudy/Author.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
                                 />
@@ -387,92 +387,79 @@ export default function Home() {
                             className="col-lg-6"
                             data-aos="fade-left"
                             data-aos-duration={1400}
+                       
                           >
-                            <div style={{ marginRight: "10px" }}>
-                              <div
-                                className="theme-btn2 margin-t32 margin-b10"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
-                              >
-                                <div style={{ width: "100%" }}>
-                                  <h3 className="font-16 weight-500 lineh-26 color font-ks theme-get-tex">
-                                    <div
-                                      style={{
-                                        marginLeft: "15px",
-                                        fontSize: "20px",
-                                        color: "white",
-                                      }}
-                                    >
-                                      {" "}
-                                    <b>  Net Impact</b>
-                                    </div>
-                                  </h3>
-                                </div>
-                              </div>
+                            <div      style={{border:"1px solid #04306F", borderRadius:"15px", backgroundColor:"#04306F"}}>
+                            <h3
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30   "
+                      style={{ color: "white", marginTop:"10px",marginBottom:"10px", textAlign:"center" }}
+                    >
+                     Net Impact
+                    </h3>
 
-                              <ul
+                              <ul 
                                 className="font-outfit font-16  color-15 margin-b20 "
-                                style={{ marginLeft: "30px" }}
+                                style={{ marginLeft: "30px",color: "white", lineHeight:"2" }}
                               >
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Real-Time Risk Adjustment
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16  "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Accurate ICD-10/HCC Mapping
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16  "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   M.E.A.T Compliance
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Coder Assist
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   3X+ Increase in Coder Productivity
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Provider Revenue Impact
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16  "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Elimination of Provider Abrasion
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Less than 10 Minutes per Member per Year to
                                   Close Gaps in EHR
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Agnostic In-App Concurrent to Patient
                                   Encounter
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16  "
+                                  style={{ listStyleType: "disc", color: "white" }}
                                 >
                                   Net Risk Adjustment Factor ~$10K per Patient
                                 </li>
@@ -483,51 +470,40 @@ export default function Home() {
                             className="col-lg-6"
                             data-aos="fade-left"
                             data-aos-duration={1400}
+                         
+                           
                           >
-                            <div style={{ marginLeft: "10px" }}>
-                              <div
-                                className="theme-btn2 margin-t32 margin-b10"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
-                              >
-                                <div style={{ width: "100%" }}>
-                                  <div className="font-16 weight-400 lineh-26 font-ks theme-get-tex">
-                                    <div
-                                      style={{
-                                        marginLeft: "15px",
-                                        fontSize: "20px",
-                                        color: "white",
-                                      }}
-                                    >
-                                     <b> Key Benefits</b>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
+                            <div  style={{border:"1px solid #04306F", borderRadius:"15px", backgroundColor:"#04306F", height:"388px"}}>
+                            <h3
+                      className="font-ks fotn-10 weight-500 lineh-26 color-30   "
+                      style={{ color: "white", marginTop:"10px",marginBottom:"10px", textAlign:"center" }}
+                    >
+                 Key Benefits
+                    </h3>
 
                               <ul
-                                className="font-outfit font-16  color-15 margin-b20 "
-                                style={{ marginLeft: "30px" }}
+                                className="font-outfit font-16   margin-b20 "
+                                style={{ marginLeft: "30px",  }}
                               >
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc" , color: "white", marginBottom:"10px" }}
                                 >
                                   Precision in Diagnostic Coding: Automated
                                   coding ensures accurate ICD-10 code mapping,
                                   enhancing RAF score accuracy.
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16  "
+                                  style={{ listStyleType: "disc", color: "white", marginBottom:"10px" }}
                                 >
                                   Efficiency Gains: Significant reduction in
                                   manual coding time and effort, improving
                                   operational efficiency.
                                 </li>
                                 <li
-                                  className="font-outfit font-16  color-15 "
-                                  style={{ listStyleType: "disc" }}
+                                  className="font-outfit font-16   "
+                                  style={{ listStyleType: "disc", color: "white", marginBottom:"10px" }}
                                 >
                                   Revenue Optimization: Accurate RAF scores lead
                                   to improved revenue generation.

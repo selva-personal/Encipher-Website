@@ -1411,6 +1411,44 @@ img.growth1 {
     margin-left: 10px;
    
 }
+.videoposter{
+    width:50%
+}
+
+
+
+
+/* Container needed to position the button. Adjust the width as needed */
+.containermain {
+    position: relative;
+    width: 100%;
+  }
+  
+  /* Make the image responsive */
+  .containermain img {
+    width: 100%;
+    height: auto;
+  }
+  
+  /* Style the button and place it in the middle of the container/image */
+  .containermain .btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    background-color: #555;
+    color: white;
+    font-size: 16px;
+    padding: 12px 24px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .containermain .btn:hover {
+    background-color: black;
+  }
 @media screen and (min-width:320px) and (max-width:469px) {
     .logoimg{
         width: 40% !important;
@@ -1448,6 +1486,9 @@ img.growth1 {
         border-right: none;
        
     }
+    .videoposter{
+        width:auto;
+    }
 }
 @media screen and (min-width:768px) and (max-width:991px) {
     .subtypechhange{
@@ -1463,6 +1504,9 @@ img.growth1 {
         border-right: none;
        
     }
+    .videoposter{
+        width:auto
+    }
 }
 @media screen and (min-width:992px) and (max-width:1226px) {
      .postTagHide{
@@ -1474,6 +1518,9 @@ img.growth1 {
       
     border-right: none;
    
+}
+.videoposter{
+    width:auto;
 }
 }
 
@@ -1522,6 +1569,9 @@ img.growth1 {
       
         border-right: none;
        
+    }
+    .videoposter{
+        width:auto;
     }
 }
 

@@ -892,48 +892,7 @@ export default function Header2({
                             {/* <i className="fa-solid fa-angle-down" /> */}
                           </span>
                         </Link>
-                        {/* <ul>
-                          <li>
-                            <Link
-                              href="/testimonials"
-                              className="font-outfit font-18 weight-500 color-1"
-                            >
-                              Testimonials
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/team"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Our Team
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/team-details"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Single Team
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/contact1"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Contact 1
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/contact2"
-                              className="font-outfit font-16 weight-500 color"
-                            >
-                              Contact 2
-                            </Link>
-                          </li>
-                        </ul> */}
+                       
                       </li>
                     </ul>
                   </div>

@@ -4,7 +4,7 @@ import Team3 from "@/components/sections/Team3";
 import Link from "next/link";
 export default function Home() {
   return (
-    <>
+   
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
           {/*===== ABOUT STARTS=======*/}
@@ -752,6 +752,6 @@ export default function Home() {
           {/*===== CTA END=======*/}
         </div>
       </Layout>
-    </>
+  
   );
 }

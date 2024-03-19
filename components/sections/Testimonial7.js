@@ -269,10 +269,7 @@ export default function Testimonial7() {
                                 <p className="font-ks font-16 weight-500 color-hp lineh-26">Explain your approach to mediation and
                                     arbitration for efficient conflict resolution. Introduce key members of your legal team,
                                     including.</p>
-                                <div className="div" data-aos="fade-up" data-aos-duration={1200}>
-                                    <Link href="/testimonials" className="font-ks font-16 weight-700 color lineh-16 shedulebtn3 margin-t32">Read More
-                                        Testimonials</Link>
-                                </div>
+                               
                             </div>
                         </div>
                     </div>

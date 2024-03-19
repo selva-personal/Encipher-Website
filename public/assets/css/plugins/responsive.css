@@ -5334,6 +5334,34 @@ button.themebtn14 {
     }
 }
 
+.ant-result .ant-result-subtitle {
+    color: rgba(0, 0, 0, 0.45);
+    font-size: 39px;
+    line-height: 1.5714285714285714;
+    text-align: center;
+}
+
+.ant-result .ant-result-title {
+    color: rgba(0, 0, 0, 0.88);
+    font-size: 100px;
+    line-height: 1.3333333333333333;
+    margin-block: 8px;
+    text-align: center;
+}.ant-result .ant-result-subtitle {
+    color: rgba(0, 0, 0, 0.45);
+    font-size: 39px;
+    line-height: 1.5714285714285714;
+    text-align: center;
+}
+
+.ant-result .ant-result-title {
+    color: rgba(0, 0, 0, 0.88);
+    font-size: 100px;
+    line-height: 1.3333333333333333;
+    margin-block: 8px;
+    text-align: center;
+}
+
 
 /*
 ================+/+/+/+/+/+/+/+/+/=================

@@ -122,7 +122,7 @@ export default function Home() {
                         and stay compliant.
                       </p>
                       <Link
-                        href="/key-benefits-of-risk-adjustment"
+                        href="/Key-Benefits-of-Risk-Adjustment"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -159,7 +159,7 @@ export default function Home() {
                         Embrace AI to safeguard your future.
                       </p>
                       <Link
-                        href="/how-i-helps-in-risk-management"
+                        href="/How-I-helps-in-Risk-Management"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -198,7 +198,7 @@ export default function Home() {
                         efficiency.
                       </p>
                       <Link
-                        href="/key-features-of-hcc"
+                        href="/Key-Features-of-HCC"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -237,7 +237,7 @@ export default function Home() {
                         precision.
                       </p>
                       <Link
-                        href="/meat-validation"
+                        href="/MEAT-Validation"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -275,7 +275,7 @@ export default function Home() {
                         Here's a solution framework for each of these areas.
                       </p>
                       <Link
-                        href="/solution-of-encipherhealth"
+                        href="/Solution-of-Encipherhealth"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -315,7 +315,7 @@ export default function Home() {
                         increased payment accuracy.
                       </p>
                       <Link
-                        href="/hcc-risk-adjustment-coding-services"
+                        href="/HCC-risk-adjustment-coding-services"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}

@@ -2,7 +2,7 @@
 
 export default function Cta12() {
     return (
-        <>
+       
 
             <div className="cta12-section-area section-padding4">
                 <img src="/assets/images/elementor/elementor81.png" alt="" className="elementors81" />
@@ -29,6 +29,6 @@ export default function Cta12() {
                     </div>
                 </div>
             </div>
-        </>
+       
     )
 }

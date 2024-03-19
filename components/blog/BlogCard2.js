@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function BlogCard2({ item }) {
   return (
-    <>
+    
       <div className="col-lg-4 col-md-6">
         <div className="blog1-boxarea">
           <div className="blog1-img">
@@ -37,6 +37,6 @@ export default function BlogCard2({ item }) {
           </div>
         </div>
       </div>
-    </>
+  
   );
 }

@@ -362,51 +362,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 Services
               </Link>
-              {/* <ul
-                className="sub-menu"
-                style={{ display: `${isActive.key == 5 ? "block" : "none"}` }}
-              >
-                <li>
-                  <Link
-                    href="/testimonials"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Testimonials{" "}
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/team"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Our Team
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/team-details"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Single Team
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact1"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Contact 1
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact2"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Contact 2
-                  </Link>
-                </li>
-              </ul> */}
+              
             </li>
             <li className="has-sub hash-has-sub">
               {/* <span
@@ -539,51 +495,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 Contact Us
               </Link>
-              {/* <ul
-                className="sub-menu"
-                style={{ display: `${isActive.key == 5 ? "block" : "none"}` }}
-              >
-                <li>
-                  <Link
-                    href="/testimonials"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Testimonials{" "}
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/team"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Our Team
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/team-details"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Single Team
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact1"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Contact 1
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/contact2"
-                    className="font-ks font-16 weight-500 color"
-                  >
-                    Contact 2
-                  </Link>
-                </li>
-              </ul> */}
+              
             </li>
           </ul>
           <div className="allmobilesection">

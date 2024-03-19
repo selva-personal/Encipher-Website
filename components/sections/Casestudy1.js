@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Casestudy1() {
   return (
-    <>
+   
    
       <div className=" " style={{ display:'flex' ,justifyContent:'center'}}>
         {/* <img
@@ -50,7 +50,7 @@ export default function Casestudy1() {
                       of this process.
                     </p>
                     <Link
-                      href="/blog/AI_Advancements_in_Revenue_Cycle_Management"
+                      href="/blog/ai-advancements-in-revenue-cycle-management"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -83,7 +83,7 @@ export default function Casestudy1() {
                       classification.
                     </p>
                     <Link
-                      href="/blog/ICD-10_What_Medical_Coders_Need_to_Know"
+                      href="/blog/icd-10-what-medical-coders-need-to-know"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -116,7 +116,7 @@ export default function Casestudy1() {
                       health index.
                     </p>
                     <Link
-                      href="/blog/How_ENCIPHER_AI_Ensures_Healthcare_Law_Compliance"
+                      href="/blog/how-encipher-ai-ensures-healthcare-law-compliance"
                       className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                     >
                       LEARN MORE{" "}
@@ -156,6 +156,6 @@ export default function Casestudy1() {
           className="elementor-11"
         /> */}
       </div>
-    </>
+  
   );
 }

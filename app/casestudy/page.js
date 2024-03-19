@@ -387,6 +387,7 @@ export default function Home() {
                             className="col-lg-6"
                             data-aos="fade-left"
                             data-aos-duration={1400}
+                            style={{marginBottom:"20px"}}
                        
                           >
                             <div      style={{border:"1px solid #04306F", borderRadius:"15px", backgroundColor:"#04306F"}}>

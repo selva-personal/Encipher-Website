@@ -79,7 +79,7 @@ export default function Video() {
                 {!isPlaying ? (
                   <>
                     <img
-                      src="/assets/images/video/postervideo.jpeg"
+                      src="/assets/images/video/cogentAIcoverimage1.png"
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>

@@ -1145,7 +1145,7 @@ export default function Home() {
           </button>
         </>
       ) : (
-        <div className="videoposter" style={{ width: "50%", height: "50%", margin: "auto" }}>
+        <div className="videoposter" style={{ width: "50%", height: "50%", margin: "auto", boxShadow: "0 3px 10px rgb(0 0 0 / 0.2)" }}>
           <video
             id="videoPlayer"
             controls

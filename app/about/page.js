@@ -1,11 +1,31 @@
 import CounterUp from "@/components/elements/CounterUp";
 import Layout from "@/components/layout/Layout";
 import Team3 from "@/components/sections/Team3";
+import Head from "next/head";
 import Link from "next/link";
+import Script from "next/script";
 export default function Home() {
   return (
-   
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
+   <>
+   <Head>
+        <title>hii</title>
+        <meta
+          name="description"
+          content="hii"
+        />
+         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
+
+     
+    <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
           {/*===== ABOUT STARTS=======*/}
           {/* <div className="about3-section-area section-padding5">
@@ -751,7 +771,25 @@ export default function Home() {
           </div> */}
           {/*===== CTA END=======*/}
         </div>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            height={0}
+            width={0}
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
       </Layout>
+      <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            height={0}
+            width={0}
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
+   </>
+     
   
   );
 }

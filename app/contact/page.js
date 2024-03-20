@@ -6,6 +6,8 @@ import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
 import { Button } from "antd";
 import ScheduleEvents from "../scheduleEvents/page";
+import Head from "next/head";
+import Script from "next/script";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -141,6 +143,24 @@ export default function Home() {
   // };
   return (
     <>
+    <Head>
+        <title>hii</title>
+        <meta
+          name="description"
+          content="hiii"
+        />
+           <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
+
+   
       <Layout
         headerStyle={2}
         footerStyle={2}
@@ -665,7 +685,23 @@ Experience Encipher Health, an AI-driven platform delivering accurate RAF scores
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div> */}
         </div>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            height={0}
+            width={0}
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
       </Layout>
+      <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            height={0}
+            width={0}
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
       <Toaster
         open={toasterOpen}
         setOpen={setToasterOpen}

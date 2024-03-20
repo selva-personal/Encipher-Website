@@ -27,6 +27,8 @@ import WorksFlow from "../workflow/page";
 import Video from "@/components/sections/Video";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
+import Head from "next/head";
+import Script from "next/script";
 
 
 export default function Home() {
@@ -58,36 +60,55 @@ export default function Home() {
 
   const background = "url(/_next/static/media/background3.af0d7641.png)";
   return (
+    <>
+     <Head>
+     <title>hii</title>
+        <meta
+          name="description"
+          content="hi"
+        />
+           <Script  src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+</Head>
+  <Layout headerStyle={2} footerStyle={2} color="black">
+    <NotificationEvents />
+    <Welcome2 />
+    <About2 />
+
+    {/* <Company1 /> */}
+
+
+    {/* <Client2 /> */}
+    <Client3 />
+    <WorksFlow />
+    <Service2 />
+
+    <Counter1 />
+    <Video />
+
+    <Client6 />
+    <Certificate />
+    <Casestudy1 />
+    {/* <Pricing1 /> */}
+    <Testimonial2 />
+    <Testimonial6 />
+
+    {/* <Blog2 /> */}
+    {/* <Contact2 /> */}
+    {/* <Location/>  */}
+    <Cta3 background="url(/_next/static/media/background3.af0d7641.png)" />
+    {/* <Events /> */}
+  </Layout>
     
-      <Layout headerStyle={2} footerStyle={2} color="black">
-        <NotificationEvents />
-        <Welcome2 />
-        <About2 />
-
-        {/* <Company1 /> */}
-
-
-        {/* <Client2 /> */}
-        <Client3 />
-        <WorksFlow />
-        <Service2 />
-
-        <Counter1 />
-        <Video />
-
-        <Client6 />
-        <Certificate />
-        <Casestudy1 />
-        {/* <Pricing1 /> */}
-        <Testimonial2 />
-        <Testimonial6 />
-
-        {/* <Blog2 /> */}
-        {/* <Contact2 /> */}
-        {/* <Location/>  */}
-        <Cta3 background="url(/_next/static/media/background3.af0d7641.png)" />
-        {/* <Events /> */}
-      </Layout>
+    </>
+   
     
   );
 }

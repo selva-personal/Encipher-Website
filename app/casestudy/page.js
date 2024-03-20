@@ -5,6 +5,8 @@ import Cta3 from "@/components/sections/Cta3";
 import Tables1 from "../table/page";
 import Tables2 from "../table2/page";
 import { InfoCircleOutlined } from "@ant-design/icons";
+import Head from "next/head";
+import Script from "next/script";
 export default function Home() {
   return (
     <>

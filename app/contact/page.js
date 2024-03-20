@@ -1,5 +1,5 @@
 "use client";
-import Layout from "@/components/layout/Layout";
+// import Layout from "@/components/layout/Layout";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sendMessagePost } from "../ApiService/apiservice";
@@ -8,6 +8,12 @@ import { Button } from "antd";
 import ScheduleEvents from "../scheduleEvents/page";
 import Head from "next/head";
 import Script from "next/script";
+import dynamic from 'next/dynamic';
+
+
+const Layout = dynamic(() => import('@/components/layout/Layout'), {
+  ssr: false
+});
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -170,143 +176,7 @@ export default function Home() {
           <div className="contcatinner2-scetio-area " style={{padding:'135px 0px 90px'}}>
             <div className="container">
               <div className="row ">
-                <div className="events_container_contact">
-                  <div
-                    className="col-lg-12 events_container_2"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                //  style={{border:"1px solid #1a237e"}}
-                    
-                  >
-                  
-                    <div
-                  className="col-lg-12"
-                  data-aos="fade-down"
-                  data-aos-duration={800}
-                  style={{ marginTop: "30px" }}
-                >
-                  <div
-                    className="case-study-header text-center "
-                    style={{ marginBottom: "20px" }}
-                  >
-                   <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title text-center">
-                        Find us at the next conference
-                      </h1>
-                  </div>
-                  <div
-                    className="case-study-header text-center margin-b60"
-                    style={{ marginBottom: "30px" }}
-                  >
-                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
-                    <p className="font-outfit font-16 lineh-26  weight-500 margin-b">
-                   
-Experience Encipher Health, an AI-driven platform delivering accurate RAF scores, HCC codes, and billing precision. Transform coding efficiency through OCR, AI, ML, NLP, for actionable insights and precision. 
-
-                 
-                    </p>
-                    <p className="font-outfit font-16 lineh-26  weight-500 events-title margin-b"><b>We're excited to meet you!</b></p>
-                    <div className="cta5-auhtor6-aream events_2">
-                          <div className="d-flex justify-content-center">
-                            {/* <div className="events_dot_logo">
-                              <img
-                                src="/assets/images/events/favorite.png"
-                                alt=""
-                              />
-                            </div> */}
-                            <div>
-                              <p className="font-outfit font-22 lineheight_38 weight-500 color-21 events-heading margin-b10">
-                              <img
-                                src="/assets/images/events/favorite.png"
-                                alt=""
-                                width={30}
-                                style={{marginRight:"5px"}}
-                              />
-                                RISE National 2024
-                              </p>
-                              <p className="font-18 font-outfit color-events-address weight-500">
-                                March 17<sup>th</sup> – 19<sup>th</sup>, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
-                            </div>
-                          </div>
-                        </div>
-                  </div>
-                </div>
-                    <div className="row">
-                      {/* <div className="col-lg-6 events_1">
-                        <div className="d-flex justify-content-center">
-                          <div className="events_dot_logo2">
-                            <img
-                              src="/assets/images/events/favorite.png"
-                              alt=""
-                            />
-                          </div>
-                          <div>
-                            <p className="font-outfit font-22 lineheight_38 weight-500 events-heading">
-                              HIMSS24
-                            </p>
-                            <p className="font-18 font-outfit color-events-address weight-500">
-                              Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024 &nbsp;{" "}
-                              <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
-                          </div>
-                        </div>
-                      </div> */}
-                      {/* <div className="col-lg-6">
-                        <div className="cta5-auhtor6-aream events_2">
-                          <div className="d-flex justify-content-center">
-                            <div className="events_dot_logo">
-                              <img
-                                src="/assets/images/events/favorite.png"
-                                alt=""
-                              />
-                            </div>
-                            <div>
-                              <p className="font-outfit font-22 lineheight_38 weight-500 color-21 events-heading">
-                                RISE National 2024
-                              </p>
-                              <p className="font-18 font-outfit color-events-address weight-500">
-                                March 17<sup>th</sup> – 19<sup>th</sup>, 2024 &nbsp;  <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
-                            </div>
-                          </div>
-                        </div>
-                      </div> */}
-                      {/* <div style={{display:"flex", justifyContent:"center" }}>
-                      <div className="contact-3 d-lg-block d-none" style={{marginRight:"34px"}}>
-                    <div className="all-3-btn theme-btn1">
-
-
-                    <div
-                  className="theme-btn4  d-inline-block margn-left"
-                  data-aos="fade-up"
-                  data-aos-duration={1200}
-                >
-                  <div  
-                  style={{display:"flex", alignItems:"center"}}
-                  
-                  onClick={() => {
-                      openEventScdule();
-                    }}>
-                  <Link
-                 href=""
-                    className="theme-btn5 font-outfit   weight-700  " style={{fontSize:'14px',     marginTop: "30px",
-                    marginLeft: "35px"}}
-                  >
-                     Book A Meeting{" "}
-                  
-                  </Link>
-                  </div>
                 
-                </div>
-
-                    
-               
-                  
-                    </div>
-                  </div>
-                      </div> */}
-                    </div>
-                  </div>
-                </div>
               
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">

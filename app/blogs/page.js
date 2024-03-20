@@ -1,10 +1,24 @@
 
-import BlogPost from "@/components/blog/BlogPost"
-import Layout from "@/components/layout/Layout"
-import Cta3 from "@/components/sections/Cta3"
+// import BlogPost from "@/components/blog/BlogPost"
+// import Layout from "@/components/layout/Layout"
+// import Cta3 from "@/components/sections/Cta3"
 import Head from "next/head"
 import Link from "next/link"
 import Script from "next/script"
+import dynamic from 'next/dynamic';
+
+
+const Layout = dynamic(() => import('@/components/layout/Layout'), {
+  ssr: false
+});
+const BlogPost = dynamic(() => import('@/components/blog/BlogPost'), {
+    ssr: false
+  });
+  const Cta3 = dynamic(() => import('@/components/sections/Cta3'), {
+    ssr: false
+  });
+
+
 export default function Home() {
 
     return (

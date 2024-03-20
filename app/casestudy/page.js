@@ -1,5 +1,5 @@
 
-import Layout from "@/components/layout/Layout";
+// import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 
 import Tables1 from "../table/page";
@@ -7,6 +7,12 @@ import Tables2 from "../table2/page";
 import { InfoCircleOutlined } from "@ant-design/icons";
 import Head from "next/head";
 import Script from "next/script";
+import dynamic from 'next/dynamic';
+
+
+const Layout = dynamic(() => import('@/components/layout/Layout'), {
+  ssr: false
+});
 export default function Home() {
   return (
     <>

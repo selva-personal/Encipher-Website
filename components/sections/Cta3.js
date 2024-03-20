@@ -72,56 +72,11 @@ export default function Cta3() {
       <div className="events_main_container   " style={{ display:'flex' ,justifyContent:'center',background:'#F5F6FE'}}>
         {/* <div className="container"> */}
           <div className="row container" style={{padding:'10px 0px', display:'flex' ,justifyContent:'center'}}>
-          <div className="col-lg-6 events_container"
-                 data-aos="fade-right"
-                 data-aos-duration={1000}
-                //  style={{border:"1px solid #1a237e"}}
+          <div className="col-lg-6 sub_container"
+                
+                
                 >
-                  <div className="cta5-auhtor6-area">
-                    <h1 className="font-outfit font-26 lineh-52 color weight-600 margin-b text-capitalize events-title">
-                    Find us at the next conference
-                    </h1>
-                   {/* <div className="d-flex">
-                    <div className="events_dot_logo2">
-                    <img src="/assets/images/events/favorite.png" alt="" />
-
-                    </div>
-                   <div>
-                   <p className="font-outfit font-22 lineheight_10 weight-500 events-heading">
-                    HIMSS24
-                    </p>
-                    <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
-                    Non-exhibiting visit
-                    </p>
-                    <p className="font-18 font-outfit color-events-address weight-500">Booth #686, March 11<sup>th</sup> – 15<sup>th</sup>, 2024&nbsp; <span className="hypen-color-events">|</span>&nbsp; Orlando, FL, USA</p>
-                   </div>
-                   </div> */}
-                  </div>
-                  <div className="cta5-auhtor6-area events-2">
-                  <div className="d-flex">
-                    <div className="events_dot_logo">
-                    <img src="/assets/images/events/favorite.png" alt="" />
-
-                    </div>
-                   <div>
-                    <p className="font-outfit font-22 lineheight_38 weight-500 color-21 events-heading">
-                    RISE National 2024 
-                    </p>
-                    {/* <p className="font-outfit font-20 lineh-38 weight-500 events-visit">
-                    Non-exhibiting visit
-                    </p> */}
-                    <p className="font-18 font-outfit color-events-address weight-500">March 17<sup>th</sup> – 19<sup>th</sup>, 2024   &nbsp; <span className="hypen-color-events">|</span>&nbsp; Nashville, TN, USA</p>
-                  </div>
-                  </div>
-                   </div>
-                </div>
-            <div
-              className="col-lg-6 sub_container"
-              data-aos="fade-right"
-              data-aos-duration={1000}
-              style={{display:'flex',flexDirection:'column',alignItems:'center'}}
-            >
-              <div className="cta2-textarea">
+                   <div className="cta2-textarea">
                 <h1 className="font-outfit font-26  color weight-600 margin-b" style={{textAlign:'center',lineHeight:'36px'}}>
                   Don't Miss Out on Important News and Insights
                 </h1>
@@ -131,6 +86,14 @@ export default function Cta3() {
                   coding challenges!
                 </p>
               </div>
+                  
+                </div>
+            <div
+              className="col-lg-6 sub_container"
+            
+              style={{display:'flex',flexDirection:'column',alignItems:'center'}}
+            >
+           
               <div className="cta2-from-area form-align-cta" style={{display:'flex',flexDirection:'column'}}>
                 <form onSubmit={formSubmit}>
                   <div className="input1-area">

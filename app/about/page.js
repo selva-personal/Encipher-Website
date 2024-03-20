@@ -1,9 +1,15 @@
 import CounterUp from "@/components/elements/CounterUp";
-import Layout from "@/components/layout/Layout";
+// import Layout from "@/components/layout/Layout";
 import Team3 from "@/components/sections/Team3";
 import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
+import dynamic from 'next/dynamic';
+
+
+const Layout = dynamic(() => import('@/components/layout/Layout'), {
+  ssr: false
+});
 export default function Home() {
   return (
    <>

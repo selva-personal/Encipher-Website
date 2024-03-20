@@ -9,6 +9,8 @@ import Link from "next/link";
 import { sendMessagePost } from "../../app/ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
 import CounterUp from "@/components/elements/CounterUp";
+import Head from "next/head";
+import Script from "next/script";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",

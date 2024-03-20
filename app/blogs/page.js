@@ -2,11 +2,29 @@
 import BlogPost from "@/components/blog/BlogPost"
 import Layout from "@/components/layout/Layout"
 import Cta3 from "@/components/sections/Cta3"
+import Head from "next/head"
 import Link from "next/link"
+import Script from "next/script"
 export default function Home() {
 
     return (
         <>
+         <Head>
+        <title>hii</title>
+        <meta
+          name="description"
+          content="hiii"
+        />
+           <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
 
             <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Our Blogs">
                 <div>

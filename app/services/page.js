@@ -9,6 +9,8 @@ import Link from "next/link";
 import ScheduleEvents from "@/app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 import Company3 from "@/components/sections/Company3";
+import Head from "next/head";
+import Script from "next/script";
 
 const OPTIONS = [
   "MIPS",

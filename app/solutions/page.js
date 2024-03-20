@@ -4,6 +4,8 @@ import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 import { PlayCircleOutlined } from "@ant-design/icons";
+import Head from "next/head";
+import Script from "next/script";
 
 export default function Home() {
   const [isActive, setIsActive] = useState({

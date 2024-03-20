@@ -5,6 +5,8 @@ import Layout from "@/components/layout/Layout";
 import Casestudy1 from "@/components/sections/Casestudy1";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
+import Head from "next/head";
+import Script from "next/script";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     email: "",

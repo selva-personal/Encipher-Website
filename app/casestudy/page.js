@@ -7,7 +7,20 @@ import Tables2 from "../table2/page";
 import { InfoCircleOutlined } from "@ant-design/icons";
 export default function Home() {
   return (
+    <>
     
+    <Head>
+       
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload"> 
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Case Study">
         <div>
           <div className="blogleft-section-area section-padding5">
@@ -1093,6 +1106,6 @@ export default function Home() {
           </div> */}
         </div>
       </Layout>
-    
+    </>
   );
 }

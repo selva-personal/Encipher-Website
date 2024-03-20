@@ -9,14 +9,12 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Design Your Signature Look: Thooni Custom Clothing App</title>
+        <title>hi</title>
         <meta
           name="description"
-          content="Design Your Signature Look: Thooni Custom Clothing App"
+          content="hi"
         />
-      </Head>
-
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -25,6 +23,9 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+
+     
 
    
 

@@ -34,6 +34,19 @@ export default function Home() {
  
 
   return (
+    <>
+     <Head>
+      
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload"> 
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
       <div className="client3-section-area section-padding5  section-padding55 margin-b30">
         <div className="container">
@@ -1412,5 +1425,6 @@ export default function Home() {
                     </div> */}
       </div>
     </Layout>
+    </>
   );
 }

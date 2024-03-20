@@ -9,6 +9,8 @@ import MobileMenu from './MobileMenu'
 import Footer2 from './footer/Footer2'
 
 import Header2 from './header/Header2'
+import Script from 'next/script'
+import Head from 'next/head'
 
 
 export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumbTitle, children ,color,img}) {
@@ -33,7 +35,21 @@ export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumb
         })
     }, [])
     return (
-        <>
+        <> 
+         <Head>
+
+      
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload"> 
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
+      
            
             {headerStyle == 2 ? <Header2 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu}  color={color}/> : null}
          

@@ -13,6 +13,8 @@ import Cta3 from "@/components/sections/Cta3";
 import { UserOutlined } from "@ant-design/icons";
 import moment from "moment";
 import { Button } from "antd";
+import Head from "next/head";
+import Script from "next/script";
 
 export default function BlogDetails() {
   let Router = useParams();
@@ -186,6 +188,22 @@ export default function BlogDetails() {
 
   return (
     <>
+     <Head>
+        <title>hii</title>
+        <meta
+          name="description"
+          content="hiii"
+        />
+           <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
       {blogPost && (
         <Layout
           headerStyle={2}
@@ -1024,7 +1042,16 @@ export default function BlogDetails() {
                             </div>
                             <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                         </div> */}
+                          <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            height={0}
+            width={0}
+            style={{ display: "none", visibility: "hidden" }}
+          ></iframe>
+        </noscript>
           </>
+       
         </Layout>
       )}
       <Toaster

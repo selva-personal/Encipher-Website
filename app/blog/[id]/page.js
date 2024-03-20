@@ -1,7 +1,7 @@
 "use client";
 // import {leaveaReplay} from "../ApiService/apiservice";
 import { leaveaReplay,BlogComments } from "../../ApiService/apiservice";
-import Layout from "@/components/layout/Layout";
+// import Layout from "@/components/layout/Layout";
 import VideoPopup from "@/components/elements/VideoPopup";
 import Toaster from "@/components/toaster/page";
 // import Toaster from "../../components/toaster/page";
@@ -15,6 +15,13 @@ import moment from "moment";
 import { Button } from "antd";
 import Head from "next/head";
 import Script from "next/script";
+import dynamic from 'next/dynamic';
+
+
+const Layout = dynamic(() => import('@/components/layout/Layout'), {
+  ssr: false
+});
+
 
 export default function BlogDetails() {
   let Router = useParams();

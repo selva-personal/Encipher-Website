@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { Select } from "antd";
 import { servicemassage } from "../ApiService/apiservice";
 import VideoPopup from "@/components/elements/VideoPopup";
-import Layout from "@/components/layout/Layout";
+// import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 import ScheduleEvents from "@/app/scheduleEvents/page";
@@ -11,6 +11,12 @@ import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 import Company3 from "@/components/sections/Company3";
 import Head from "next/head";
 import Script from "next/script";
+import dynamic from 'next/dynamic';
+
+
+const Layout = dynamic(() => import('@/components/layout/Layout'), {
+  ssr: false
+});
 
 const OPTIONS = [
   "MIPS",

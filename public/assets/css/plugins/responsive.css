@@ -1489,8 +1489,12 @@ img.growth1 {
     .videoposter{
         width:auto;
     }
+    .form-align-cta {
+        top: -80px;
+      
+    }
 }
-@media screen and (min-width:768px) and (max-width:991px) {
+@media screen and (min-width:768px) and (max-width:767px) {
     .subtypechhange{
         margin-top: 0px;
     }   
@@ -1506,6 +1510,17 @@ img.growth1 {
     }
     .videoposter{
         width:auto
+    }
+    .form-align-cta {
+        top: -80px;
+      
+    }
+}
+@media screen and (min-width:470px) and (max-width:991px) {
+
+    .form-align-cta {
+        top: -80px;
+      
     }
 }
 @media screen and (min-width:992px) and (max-width:1226px) {

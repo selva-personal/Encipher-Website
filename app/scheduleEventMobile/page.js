@@ -86,18 +86,18 @@ const ScheduleEventss = ({ open, setOpen }) => {
     setIsTimeSelect(null); 
    }, [open]);
    useEffect(() => {
-    const fetchTimeZones = () => {
-      const timeZones = moment.tz.names();
-      setAllTimeZones(timeZones);
-    };
+    // const fetchTimeZones = () => {
+    //   const timeZones = moment.tz.names();
+    //   setAllTimeZones(timeZones);
+    // };
 
-    fetchTimeZones();
+    // fetchTimeZones();
   }, []);
 
   return (
     <>
 
-      <Modal open={open} centered className="scheduleEventMobile" onCancel={() => setOpen(false)} footer={false}>
+      {/* <Modal open={open} centered className="scheduleEventMobile" onCancel={() => setOpen(false)} footer={false}>
         <div className="row">
           {!isFormEnable ?
           <> 
@@ -159,15 +159,14 @@ const ScheduleEventss = ({ open, setOpen }) => {
               <label style={{fontSize:'15px'}}><span style={{color:'red'}}>*</span> Select Timezone</label>
                           <Select
                           showSearch
-                              // mode="multiple"
+                         
                               placeholder={(
-                                <div style={{ /* Add your custom placeholder styles here */
-                                    // fontStyle: 'italic',
+                                <div style={{ 
+                                 
                                     color: '#727272',
-                                    // fontWeight:"600px",
+                                  
                                     fontSize:'13.6px',
-                                    // color: #727272;
-                                    // font-size: 15.6px;
+                                    
                                     paddingLeft: '7px',
                                 }}>
                                     
@@ -308,8 +307,8 @@ const ScheduleEventss = ({ open, setOpen }) => {
             </div>
           </div>}
         </div>
-      </Modal>
-      {/* <Toaster open={toasterOpen} setOpen={setToasterOpen} message={toasterMessage} condition={toasterCondition}/> */}
+      </Modal> */}
+      
 
     </>
   );

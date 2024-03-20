@@ -3,56 +3,90 @@
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
 
-import About2 from "@/components/sections/About2";
+// import About2 from "@/components/sections/About2";
 // import Blog2 from "@/components/sections/Blog2"
-import Casestudy1 from "@/components/sections/Casestudy1";
+// import Casestudy1 from "@/components/sections/Casestudy1";
 import Client2 from "@/components/sections/Client2";
 // import Company1 from "@/components/sections/Company1"
 import Contact2 from "@/components/sections/Contact2";
-import Counter1 from "@/components/sections/Counter1";
-import Cta3 from "@/components/sections/Cta3";
-import Events from "@/components/sections/events";
-import Certificate from "@/components/sections/Certificate";
-import Location from "@/components/sections/Location";
+// import Counter1 from "@/components/sections/Counter1";
+// import Cta3 from "@/components/sections/Cta3";
 
-// import Pricing1 from "@/components/sections/Pricing1"
-import Service2 from "@/components/sections/Service2";
-import Testimonial6 from "@/components/sections/Testimonial6";
-import Testimonial2 from "@/components/sections/Testimonial2";
-import Welcome2 from "@/components/sections/Welcome2";
-import Client6 from "@/components/sections/Client6";
-import Client3 from "@/components/sections/Client3";
-import NotificationEvents from "@/components/toaster/page";
-import WorksFlow from "../workflow/page";
-import Video from "@/components/sections/Video";
+// import Certificate from "@/components/sections/Certificate";
+
+
+
+// import Service2 from "@/components/sections/Service2";
+// import Testimonial6 from "@/components/sections/Testimonial6";
+// import Testimonial2 from "@/components/sections/Testimonial2";
+// import Welcome2 from "@/components/sections/Welcome2";
+// import Client6 from "@/components/sections/Client6";
+// import Client3 from "@/components/sections/Client3";
+// import NotificationEvents from "@/components/toaster/page";
+// import WorksFlow from "../workflow/page";
+// import Video from "@/components/sections/Video";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import Head from "next/head";
 import Script from "next/script";
+import dynamic from 'next/dynamic';
+
+
+const NotificationEvents = dynamic(() => import('@/components/toaster/page'), {
+  ssr: false
+});
+
+
+const Welcome2 = dynamic(() => import('@/components/sections/Welcome2'), {
+  ssr: false
+});
+const About2 = dynamic(() => import('@/components/sections/About2'), {
+  ssr: false
+});
+const Client3 = dynamic(() => import('@/components/sections/Client3'), {
+  ssr: false
+});
+const WorksFlow = dynamic(() => import('../workflow/page'), {
+  ssr: false
+});
+const Service2 = dynamic(() => import('@/components/sections/Service2'), {
+  ssr: false
+});
+const Counter1 = dynamic(() => import('@/components/sections/Counter1'), {
+  ssr: false
+});
+const Video = dynamic(() => import('@/components/sections/Video'), {
+  ssr: false
+});
+const Client6 = dynamic(() => import('@/components/sections/Client6'), {
+  ssr: false
+});
+const Certificate = dynamic(() => import('@/components/sections/Certificate'), {
+  ssr: false
+});
+
+const Casestudy1 = dynamic(() => import('@/components/sections/Casestudy1'), {
+  ssr: false
+});
+const Testimonial2 = dynamic(() => import('@/components/sections/Testimonial2'), {
+  ssr: false
+});
+const Testimonial6 = dynamic(() => import('@/components/sections/Testimonial6'), {
+  ssr: false
+});
+const Cta3 = dynamic(() => import('@/components/sections/Cta3'), {
+  ssr: false
+});
+// const Layout = dynamic(() => import('@/components/layout/Layout'), {
+//   ssr: false
+// });
+
+
 
 
 export default function Home() {
 
-  const router=useRouter()
-
-
-  useEffect(() => {
-     const currentPath = window.location.pathname;
-     fetch(currentPath)
-       .then((response) => {
-         if (!response.ok) {
-           if (response.status === 404) {
-          //  setShowTerminal(false);
-          console.log("not found")
-           }
-       
-           
-         } 
-       })
-       .catch((error) => {
-         console.error("Error fetching data:", error);
-       });
-   }, [router]);
+ 
 
 
 
@@ -82,10 +116,7 @@ export default function Home() {
     <Welcome2 />
     <About2 />
 
-    {/* <Company1 /> */}
-
-
-    {/* <Client2 /> */}
+    
     <Client3 />
     <WorksFlow />
     <Service2 />

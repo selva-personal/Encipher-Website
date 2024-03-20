@@ -53,6 +53,7 @@ export default function RootLayout({ children }) {
           name="google-site-verification"
           content="S69gmgYqbHa32qMpypFn6yQ1N21KI8yuBvJvXpgLyKQ"
         />
+       
         <meta name="keywords" content={metadata.keywords} />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 

@@ -3803,7 +3803,7 @@ h1.clienth2 {
 }
 .counterCenter{
     text-align: left;
-    margin-left: 41px;
+    /* margin-left: 41px; */
   }
   .counterCenter1{
     text-align: left;

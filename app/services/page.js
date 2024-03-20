@@ -233,7 +233,7 @@ export default function Home() {
               style={{ display: "flex", justifyContent: "space-between" }}
             >
               <a
-              href="#service_move"
+              href="#hcc-services"
                 className="col-lg-3 col-md-5"
                 data-aos="fade-up"
                 data-aos-duration={1000}
@@ -274,7 +274,7 @@ export default function Home() {
               </a>
               
               <a
-               href="#service_move"
+               href="#hcc-services"
                 className="col-lg-3 col-md-5"
                 data-aos="fade-up"
                 data-aos-duration={1200}
@@ -312,7 +312,7 @@ export default function Home() {
                 </div>
               </a>
               <a
-               href="#service_move"
+               href="#hcc-services"
                 className="col-lg-3 col-md-5"
                 data-aos="fade-up"
                 data-aos-duration={1000}
@@ -350,7 +350,7 @@ export default function Home() {
                 </div>
               </a>
               <a
-               href="#service_move"
+               href="#hcc-services"
                 className="col-lg-3 col-md-5"
                 data-aos="fade-up"
                 data-aos-duration={1400}
@@ -391,10 +391,10 @@ export default function Home() {
           </div>
         </div>
 
-        <div id="service_move">
+        <div id="hcc-services">
         {value === "one" && (
           <div
-            // id="service_move"
+            // id="hcc-services"
             className="about3-section-area section-padding5"
             style={{marginBottom:"86px"}}
           >
@@ -534,7 +534,7 @@ export default function Home() {
 
         {value === "two" && (
           <div   
-          //  id="service_move" 
+          //  id="hcc-services" 
           className="about3-section-area section-padding5" style={{marginBottom:"86px"}}>
             <div className="container">
               <div className="row align-items">
@@ -762,7 +762,7 @@ export default function Home() {
 
         {value === "three" && (
           <div
-            // id="service_move"
+            // id="hcc-services"
             className="about3-section-area section-padding5" style={{marginBottom:"86px"}}
           >
             <div className="container">

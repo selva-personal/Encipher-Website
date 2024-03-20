@@ -78,7 +78,7 @@ export default function Home() {
       </Script>
 </Head>
   <Layout headerStyle={2} footerStyle={2} color="black">
-    <NotificationEvents />
+    {/* <NotificationEvents /> */}
     <Welcome2 />
     <About2 />
 

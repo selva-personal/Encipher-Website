@@ -154,6 +154,18 @@ export default function Home() {
 
   return (
     <>
+     <Head>
+      
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload"> 
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      </Head>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
         <div className="works11-section-area " style={{ padding: "70px 0px" }}>
           <div className="container">

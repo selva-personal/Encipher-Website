@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Welcome2() {
   return (
     
-      <div className="welcome2-section-area ">
+      <div className="welcome2-section-area">
         <div className="container">
           <div className="row align-items-center">
             <div className="col-lg-5">

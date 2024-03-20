@@ -86,6 +86,45 @@ export default function BlogDetails() {
           newErrors[key] = "*invalid email address";
         }
       }
+      const clientname=/^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/
+      if (key === "firstName" && inputValue[key]) {
+        if(inputValue[key].length<=20){
+          if (!clientname.test(inputValue[key])) {
+            formValid = false;
+            newErrors[key] = "*invalid first Name";
+          }
+        }else{
+          formValid = false;  
+          newErrors[key] = "*valid only 20 characters";
+        }
+       
+      }
+     
+      if (key === "lastName" && inputValue[key]) {
+        if(inputValue[key].length<=20){
+        if (!clientname.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid last Name";
+        }
+      }else{
+        formValid = false;  
+        newErrors[key] = "*valid only 20 characters";
+      }
+      }
+      
+      if (key === "phone" && inputValue[key]) {
+
+        if (inputValue[key].length>20) {
+          formValid = false;
+          newErrors[key] = "*invalid phone number";
+        }
+      }
+      if (key === "message" && inputValue[key]) {
+        if (!clientname.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid message";
+        }
+      }
     });
 
     if (formValid) {

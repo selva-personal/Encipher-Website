@@ -74,6 +74,45 @@ export default function Home() {
           newErrors[key] = "*invalid email address";
         }
       }
+      const clientname=/^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/
+      if (key === "first_name" && inputValue[key]) {
+        if(inputValue[key].length<=20){
+          if (!clientname.test(inputValue[key])) {
+            formValid = false;
+            newErrors[key] = "*invalid first name";
+          }
+        }else{
+          formValid = false;  
+          newErrors[key] = "*valid only 20 characters";
+        }
+       
+      }
+     
+      if (key === "last_name" && inputValue[key]) {
+        if(inputValue[key].length<=20){
+        if (!clientname.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid last name";
+        }
+      }else{
+        formValid = false;  
+        newErrors[key] = "*valid only 20 characters";
+      }
+      }
+      
+      if (key === "phone_number" && inputValue[key]) {
+
+        if (inputValue[key].length>20) {
+          formValid = false;
+          newErrors[key] = "*invalid phone number";
+        }
+      }
+      if (key === "message" && inputValue[key]) {
+        if (!clientname.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid message";
+        }
+      }
     });
 
     if (formValid) {

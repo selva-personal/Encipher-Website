@@ -8,10 +8,10 @@ export default function Home() {
   return (
    <>
    <Head>
-        <title>Design Your Signature Look: Thooni Custom Clothing App</title>
+        <title>hii</title>
         <meta
           name="description"
-          content="Design Your Signature Look: Thooni Custom Clothing App"
+          content="hii"
         />
          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">

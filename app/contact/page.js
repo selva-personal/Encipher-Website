@@ -147,7 +147,7 @@ export default function Home() {
         <title>hii</title>
         <meta
           name="description"
-          content="Design Your Signature Look: Thooni Custom Clothing App"
+          content="hiii"
         />
            <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">

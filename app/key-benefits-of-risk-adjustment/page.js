@@ -4,7 +4,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+     {/* <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -17,7 +17,7 @@ export default function Home() {
 </title>
       <meta property="og:title" content="Key Benefits of Risk Adjustment
 "></meta>
-        <meta property="og:description" content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."/>
+        <meta property="og:description" content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."/> */}
      
       <Layout
         headerStyle={2}

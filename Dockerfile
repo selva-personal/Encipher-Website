@@ -8,7 +8,7 @@ WORKDIR /app
 COPY package.json yarn.lock ./
 
 # Install dependencies with a production-like flag and cleanup
-RUN yarn install --frozen-lockfile --production=false && \
+RUN yarn install --production=false && \
     yarn cache clean
 
 # Copy the rest of the application files

@@ -3,6 +3,20 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>MEAT Validation: Ensure Maximum Validity
+</title>
+      <meta property="og:title" content="MEAT Validation: Ensure Maximum Validity
+"></meta>
+        <meta property="og:description" content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence.  "/>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="MEAT Criteria">
         <div>
           <div className="serviceleft-section-area section-padding5">

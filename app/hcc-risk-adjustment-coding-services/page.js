@@ -3,6 +3,24 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
+    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title> 
+ 	
+      HCC Risk Adjustment Coding: Enhancing Payment Accuracy
+</title>
+      <meta property="og:title" content=" 
+ 	
+   HCC Risk Adjustment Coding: Enhancing Payment Accuracy
+"></meta>
+        <meta property="og:description" content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."/>
       <Layout
       headerStyle={2}
       footerStyle={2}

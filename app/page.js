@@ -8,13 +8,15 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-      <Head>
+      {/* <Head>
         <title>hi</title>
         <meta
           name="description"
           content="hi"
         />
-         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      
+      </Head> */}
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -23,8 +25,6 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
-
      
 
    

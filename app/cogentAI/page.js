@@ -227,7 +227,7 @@ export default function Home() {
 
   return (
     <>
-   <Head>
+   {/* <Head>
        
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
@@ -238,7 +238,21 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
+      </Head> */}
+       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          // gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Efficient Healthcare Coding Enabled by Real-Time Documentation
+</title>
+      <meta property="og:title" content="Efficient Healthcare Coding Enabled by Real-Time Documentation
+"></meta>
+        <meta property="og:description" content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."/>
 
       <Layout
         headerStyle={2}

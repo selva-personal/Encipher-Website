@@ -77,7 +77,7 @@ export default function Home() {
   };
   return (
   <>
-   <Head>
+   {/* <Head>
         
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
@@ -88,7 +88,21 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
+      </Head> */}
+       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Maximize Risk Management Efficiency with AI and Predictive Analytics
+</title>
+      <meta property="og:title" content="Maximize Risk Management Efficiency with AI and Predictive Analytics
+"></meta>
+        <meta property="og:description" content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."/>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
         <div className=" section-padding8" style={{padding:'34px 0 33px'}}>
           {/* <img

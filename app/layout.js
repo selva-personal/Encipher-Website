@@ -40,9 +40,9 @@ const lora = Lora({
 });
 
 export const metadata = {
-  title: "Encipher Health",
+ 
   description: "AI Transforming Healthcare Reimbursements",
-  keywords: "raf, hcc coding, risk adjustment, cms hcc, hcc medical coding, hcc coding examples, hcc coding meaning, hcc meaning in coding, raf page, raf score, hcc coding for risk adjustment, risk adjustment search tool, importance of risk adjustment, risk adjustment solution, hcc assistant for better coding, Hierarchical Condition Category Coding"
+  keywords: "raf, hcc coding, risk adjustment, cms hcc, hcc medical coding, hcc coding examples, hcc coding meaning, hcc meaning in coding, raf page, raf score, hcc coding for risk adjustment, risk adjustment search tool, importance of risk adjustment, risk adjustment solution, hcc assistant for better coding, Hierarchical Condition Category Coding,encipher,encipher health,encipherhealth"
 };
 
 export default function RootLayout({ children }) {

@@ -4,7 +4,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+         {/* <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -21,7 +21,7 @@ export default function Home() {
  	
    Encipherhealth Solutions: Comprehensive Healthcare Solutions
 "></meta>
-        <meta property="og:description" content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."/>
+        <meta property="og:description" content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."/> */}
       <Layout
        headerStyle={2}
        footerStyle={2}

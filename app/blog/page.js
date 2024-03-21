@@ -31,7 +31,7 @@ export default function Blog() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <link>https://encipherhealth.com/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans</link>
+      {/* <link>https://encipherhealth.com/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans</link> */}
       <title>Blogs Covering Healthcare Technology and Industry
 </title>
       <meta property="og:title" content="Blogs Covering Healthcare Technology and Industry

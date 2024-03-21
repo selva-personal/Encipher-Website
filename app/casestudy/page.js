@@ -18,9 +18,10 @@ export default function Home() {
     <>
     
     <Head>
-       
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload"> 
+
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
@@ -28,7 +29,11 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
+      <title>Case Study Precision Coding Challenge
+</title>
+      <meta property="og:title" content="Case Study Precision Coding Challenge
+"></meta>
+        <meta property="og:description" content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization.  "/>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Case Study">
         <div>
           <div className="blogleft-section-area section-padding5">

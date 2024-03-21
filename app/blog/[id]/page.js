@@ -240,7 +240,13 @@ export default function BlogDetails() {
           name="description"
           content="hiii"
         />
-           <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+   
+      </Head>
+     
+      {blogPost && (
+      <>
+       <title>{blogPost.metatitile}</title>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -249,8 +255,9 @@ export default function BlogDetails() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
-      {blogPost && (
+        <meta property="og:title" content={blogPost.metatitile}></meta>
+        <meta property="og:description" content={blogPost.metadiscription}/>
+     
         <Layout
           headerStyle={2}
           footerStyle={2}
@@ -1099,6 +1106,8 @@ export default function BlogDetails() {
           </>
        
         </Layout>
+      </>
+       
       )}
       <Toaster
         open={toasterOpen}

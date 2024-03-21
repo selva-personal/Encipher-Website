@@ -3,10 +3,28 @@ import Link from "next/link";
 export default function Home() {
   return (
     <>
+         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title> 
+ 	
+   Encipherhealth Solutions: Comprehensive Healthcare Solutions
+</title>
+      <meta property="og:title" content=" 
+ 	
+   Encipherhealth Solutions: Comprehensive Healthcare Solutions
+"></meta>
+        <meta property="og:description" content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."/>
       <Layout
        headerStyle={2}
        footerStyle={2}
-        breadcrumbTitle="Solution of Encipherhealth"
+        breadcrumbTitle="Solution of Encipherhealth" 
       >
         <div>
           <div className="serviceleft-section-area section-padding5">

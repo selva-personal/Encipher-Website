@@ -37,7 +37,7 @@ export default function Home() {
 
   return (
     <>
-     <Head>
+     {/* <Head>
       
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
@@ -48,7 +48,21 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
+      </Head> */}
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          // gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Explore Our Healthcare Data Integration & Analytics Solutions
+</title>
+      <meta property="og:title" content="Explore Our Healthcare Data Integration & Analytics Solutions
+"></meta>
+        <meta property="og:description" content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."/>
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
       <div className="client3-section-area section-padding5  section-padding55 margin-b30">
         <div className="container">

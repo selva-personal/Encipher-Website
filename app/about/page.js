@@ -29,7 +29,20 @@ export default function Home() {
         `}
       </Script>
       </Head>
-
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+</title>
+      <meta property="og:title" content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+"></meta>
+        <meta property="og:description" content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."/>
      
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>

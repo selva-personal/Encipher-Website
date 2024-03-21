@@ -95,7 +95,7 @@ export default function Home() {
   const background = "url(/_next/static/media/background3.af0d7641.png)";
   return (
     <>
-     <Head>
+     {/* <Head>
      <title>hii</title>
         <meta
           name="description"
@@ -110,7 +110,21 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-</Head>
+</Head> */}
+     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      {/* <title>Introduction Video: AI-Powered Touchless Transparency
+</title> */}
+      <meta property="og:title" content="Introduction Video: AI-Powered Touchless Transparency
+"></meta>
+        <meta property="og:description" content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."/>
   <Layout headerStyle={2} footerStyle={2} color="black">
     {/* <NotificationEvents /> */}
     <Welcome2 />

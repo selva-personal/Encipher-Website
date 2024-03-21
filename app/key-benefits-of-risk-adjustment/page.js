@@ -1,8 +1,24 @@
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
+import Script from "next/script";
 export default function Home() {
   return (
     <>
+     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Key Benefits of Risk Adjustment
+</title>
+      <meta property="og:title" content="Key Benefits of Risk Adjustment
+"></meta>
+        <meta property="og:description" content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."/>
+     
       <Layout
         headerStyle={2}
         footerStyle={2}

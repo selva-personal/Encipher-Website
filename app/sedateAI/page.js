@@ -346,7 +346,7 @@ export default function Home() {
   return (
     <>
 
-<Head>
+{/* <Head>
       
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
@@ -357,7 +357,21 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>    
+      </Head>     */}
+           <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          // gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Precise Anesthesia Coding with Sedate AI: ASA Code Precision
+</title>
+      <meta property="og:title" content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision
+"></meta>
+        <meta property="og:description" content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."/>
       <Layout
         headerStyle={2}
         footerStyle={2}

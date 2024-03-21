@@ -189,7 +189,7 @@ export default function Home() {
   return (
     <>
     <Head>
-        <title>hii</title>
+        {/* <title>hii</title>
         <meta
           name="description"
           content="hiii"
@@ -202,9 +202,22 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+      </Script> */}
       </Head>
-
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Contact Us | Encipher Health
+</title>
+      <meta property="og:title" content="Contact Us | Encipher Health
+"></meta>
+        <meta property="og:description" content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."/>
    
       <Layout
         headerStyle={2}

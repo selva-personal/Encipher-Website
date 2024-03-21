@@ -2,7 +2,7 @@ import CounterUp from "../elements/CounterUp";
 
 export default function Counter1() {
   return (
-    <>
+   
       <div className="counter2-section-area">
       
         <div className="container ">
@@ -80,6 +80,6 @@ export default function Counter1() {
         </div>
        
       </div>
-    </>
+   
   );
 }

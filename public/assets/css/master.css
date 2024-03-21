@@ -2539,13 +2539,23 @@ a.shedulebtn3 {
   border-radius: 30px;
 
 }
+.shedulebtn3 {
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%);;
+  padding: 18px 28px;
+  display: inline-block;
+  transition: all .4s;
+  border: 1px solid #860dcc;
+  border-radius: 30px;
 
-a.shedulebtn3:hover {
+}
+
+/* a.shedulebtn3:hover {
   background: none;
   transition: all .5s;
   color: #EB7C3A;
   transform: translateY(-5px);
-}
+} */
 
 a.shedulebtn4 {
   border-radius: 2px;
@@ -4618,6 +4628,8 @@ span.about-span {
   margin-bottom: 24px;
   display: inline-block;
   color:#ffffff;
+  width: 25%;
+  text-align: center;
 }
 span.about1-span {
   border-radius: 2px;
@@ -5158,6 +5170,22 @@ span.tax-palnning {
   background-repeat: no-repeat;
   position: relative;
 }
+.service2-section-areas-first {
+  /* background-image: url(../images/background2/background2.png); */
+  /* background-color: #F5F6FE; */
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.service2-section-areas-first {
+  /* background-image: url(../images/background2/background2.png); */
+  /* background-color: #F5F6FE; */
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
 
 .service2-icon {
   background: #E8EDF1;
@@ -7708,6 +7736,10 @@ img.elementor6 {
 
 /* homepage-2 counter */
 .counter2-section-area {
+  background: #F5F6FE;
+  padding: 80px 0;
+}
+.counter2-section-area-first {
   /* background: #F5F6FE; */
   padding: 80px 0;
 }
@@ -7722,7 +7754,8 @@ img.elementor6 {
 
 .countre2-boxarea {
   border-radius: 4px;
-  background: #f5f6fe;
+  background: white;
+  box-shadow: 0px 0px 9px 4px #888888;
   min-width: 270px;
   min-height: 169px;
   text-align: center;
@@ -7763,6 +7796,10 @@ img.elementor6 {
 .counter2-section-area {
   position: relative;
 }
+.counter2-section-area-first {
+position: relative;
+}
+
 
 img.elementor-10 {
   position: absolute;
@@ -12401,7 +12438,7 @@ img.elementors67 {
 
 /*----=========== CASE STUDY AREA CSS----============*/
 .case-study-scetion-area {
-  background-image: url(../images/background2/background3.png);
+  /* background-image: url(../images/background2/background3.png); */
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -15248,4 +15285,9 @@ button.ant-modal-close {
 
   transform: scale(1.1);
   /* Increase scale to zoom in */
+}
+
+.activebuttonserve {
+  background-color: #ff0000; /* Change this to your desired color */
+  color: #ffffff; /* Change this to your desired text color */
 }

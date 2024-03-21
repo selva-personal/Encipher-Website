@@ -69,7 +69,7 @@ export default function Cta3() {
 
   return (
     <>
-      <div className="events_main_container   " style={{ display:'flex' ,justifyContent:'center',background:'#F5F6FE'}}>
+      <div className="events_main_container   " style={{ display:'flex' ,justifyContent:'center'}}>
         {/* <div className="container"> */}
           <div className="row container" style={{padding:'10px 0px', display:'flex' ,justifyContent:'center'}}>
           <div className="col-lg-6 sub_container"

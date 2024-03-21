@@ -536,6 +536,10 @@ Description:
     .counter2-section-area {
         padding: 40px 10px;
     }
+    .counter2-section-area-first {
+      
+        padding: 40px 10px;
+      }
     .countre2-boxarea {
         margin-bottom: 30px;
     }
@@ -550,6 +554,10 @@ Description:
     .counter2-section-area {
         padding: 40px 10px;
     }
+    .counter2-section-area-first {
+       
+        padding: 40px 10px;
+      }
     .counterCenter{
         text-align: left;
         margin-left: 41px;
@@ -1216,7 +1224,7 @@ body,html{
 
 .about-7textarea {
     padding: 0;
-    margin-top: 30px;
+    /* margin-top: 30px; */
 }
 
 .welcome7-textarea {
@@ -1449,6 +1457,20 @@ img.growth1 {
   .containermain .btn:hover {
     background-color: black;
   }
+
+  .serve-mobile-view{
+    width:100%;
+    height: auto;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+  }
+  .servethreebutton{
+    width:100%;
+    text-align: center;
+  }
+  
 @media screen and (min-width:320px) and (max-width:469px) {
     .logoimg{
         width: 40% !important;
@@ -1493,6 +1515,21 @@ img.growth1 {
         top: -80px;
       
     }
+    .serve-mobile-view{
+        width:20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      span.about-span{
+        width:52%;
+      }
+      .servethreebutton{
+        width:188px;
+      
+      }
 }
 @media screen and (min-width:768px) and (max-width:767px) {
     .subtypechhange{
@@ -1522,6 +1559,20 @@ img.growth1 {
         top: -80px;
       
     }
+    .serve-mobile-view{
+        width:20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      span.about-span{
+        width:52%;
+      }
+      .servethreebutton{
+        width:188px;
+      
+      }
 }
 @media screen and (min-width:992px) and (max-width:1226px) {
      .postTagHide{
@@ -1849,6 +1900,10 @@ width: 55% !important;
     .counter2-section-area {
         padding: 40px 10px;
     }
+    .counter2-section-area-first {
+       
+        padding: 40px 10px;
+      }
     .countre2-boxarea {
         margin-bottom: 30px;
     }
@@ -2549,7 +2604,7 @@ img.imagesgreen {
 
 .about-7textarea {
     padding: 0;
-    margin-top: 30px;
+    /* margin-top: 30px; */
 }
 
 .about-7textarea h1 {
@@ -4196,7 +4251,7 @@ img.imagesgreen {
 
 .about-7textarea {
     padding: 0;
-    margin-top: 30px;
+    /* margin-top: 30px; */
 }
 
 .about-7textarea h1 {

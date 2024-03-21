@@ -30,6 +30,7 @@ import { useEffect } from "react";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from 'next/dynamic';
+// import WhoWeServe from "../who-we-serve/page";
 
 
 const NotificationEvents = dynamic(() => import('@/components/toaster/page'), {
@@ -41,6 +42,9 @@ const Welcome2 = dynamic(() => import('@/components/sections/Welcome2'), {
   ssr: false
 });
 const About2 = dynamic(() => import('@/components/sections/About2'), {
+  ssr: false
+});
+const WhoWeServe = dynamic(() => import('../who-we-serve/page'), {
   ssr: false
 });
 const Client3 = dynamic(() => import('@/components/sections/Client3'), {
@@ -115,21 +119,25 @@ export default function Home() {
     {/* <NotificationEvents /> */}
     <Welcome2 />
     <About2 />
+    <WhoWeServe/>
 
     
     <Client3 />
-    <WorksFlow />
     <Service2 />
+    <WorksFlow />
+ 
 
     <Counter1 />
-    <Video />
+  
 
     <Client6 />
+    <Video />
     <Certificate />
     <Casestudy1 />
     {/* <Pricing1 /> */}
-    <Testimonial2 />
     <Testimonial6 />
+    <Testimonial2 />
+   
 
     {/* <Blog2 /> */}
     {/* <Contact2 /> */}

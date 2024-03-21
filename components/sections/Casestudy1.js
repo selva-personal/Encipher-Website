@@ -4,7 +4,7 @@ export default function Casestudy1() {
   return (
    
    
-      <div className=" " style={{ display:'flex' ,justifyContent:'center'}}>
+      <div className=" " style={{ display:'flex' ,justifyContent:'center',backgroundColor: "#F5F6FE",}}>
         {/* <img
           src="/assets/images/icons2/halfcircle.png"
           alt=""

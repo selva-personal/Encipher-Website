@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function About2() {
   return (
-    <>
+   
 
       <div className="about2-section-area section-padding5">
         <div className="container">
@@ -106,6 +106,6 @@ export default function About2() {
           </div>
         </div>
       </div>
-    </>
+   
   );
 }

@@ -1,7 +1,7 @@
 export default function Certificate() {
   return (
     <>
-      <div className="counter2-section-area case-study-scetion-area">
+      <div className="counter2-section-area-first case-study-scetion-area">
     
    
         <img

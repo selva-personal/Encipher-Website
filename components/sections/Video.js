@@ -15,7 +15,7 @@ export default function Video() {
   return (
     <div
       id="videowork"
-      className="client2-scetion-area service2-section-areas "
+      className="client2-scetion-area service2-section-areas"
       style={{ paddingBottom: "50px", paddingTop: "70px" }}
     >
       {/* <img
@@ -89,7 +89,7 @@ export default function Video() {
                 ) : (
                   <div
                     className="videoposter"
-                    style={{ width: "100%", height: "100%", margin: "auto" }}
+                    style={{ width: "100%", height: "100%", margin: "auto", boxShadow: "0px 0px 9px 4px #888888" }}
                   >
                     <video
                       id="videoPlayer"

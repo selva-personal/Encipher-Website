@@ -53,7 +53,7 @@ export default function Header2({
             <div className="row">
               <div className="col-12" style={{padding:'0px'}}>
                 {/* <div className="header-elements"> */}
-                <div className={ pathname == "/home" || pathname == "/" ? "header-elements header-index-2" : "header-elements"}>
+                <div className={  pathname == "/" ? "header-elements header-index-2" : "header-elements"}>
                   <div className="site-logo main-menu-ex homepage5 mainmenuex" >
                     
                   <ul >
@@ -81,7 +81,7 @@ export default function Header2({
                   <div className="main-menu-ex homepage5 mainmenuex ">
                     <ul style={{display:'flex',flexDirection:'row'}}>
                       <li >
-                        <Link className={ `mega-dropdawn font-outfit font-18 weight-500 hov ${ pathname === "/home" || pathname === "/" ? ' havlink' : ''} `} 
+                        <Link className={ `mega-dropdawn font-outfit font-18 weight-500 hov ${  pathname === "/" ? ' havlink' : ''} `} 
                           href="/" 
                           style={{paddingLeft:'0px'}}
                           // style={{ color: scroll || color ? "black" : "white" }}

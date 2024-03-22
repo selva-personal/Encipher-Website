@@ -14,11 +14,19 @@ export default function Home() {
   return (
    <>
    <Head>
-        <title>hii</title>
+   <link rel="canonical" href="https://encipherhealth.com/about"></link>
+   <title>About Us | Encipher Health 
+</title>
+<link rel="canonical" href="https://encipherhealth.com/about"></link>
+      <meta property="og:title" content="About Us | Encipher Health 
+"></meta>
+        <meta property="og:description" content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."/>
+        <meta property="og:url" content="https://encipherhealth.com/about"></meta>
+        {/* <title>hii</title>
         <meta
           name="description"
           content="hii"
-        />
+        /> */}
          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`

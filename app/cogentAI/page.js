@@ -266,7 +266,8 @@ export default function Home() {
 
   return (
     <>
-   {/* <Head>
+   <Head>
+
        
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
@@ -277,7 +278,14 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head> */}
+      <link rel="canonical" href="https://encipherhealth.com/cogentAI"></link>
+      <title>Cogent AI | Encipher Health 
+</title>
+      <meta property="og:title" content="Efficient Healthcare Coding Enabled by Real-Time Documentation
+"></meta>
+        <meta property="og:description" content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."/>
+        <meta property="og:url" content="https://encipherhealth.com/cogentAI"></meta>
+      </Head>
        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`

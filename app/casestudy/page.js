@@ -18,6 +18,14 @@ export default function Home() {
     <>
     
     <Head>
+    <link rel="canonical" href="https://encipherhealth.com/casestudy"></link>
+
+<title>Case Study Precision Coding Challenge
+</title>
+<meta property="og:title" content="Case Study Precision Coding Challenge
+"></meta>
+  <meta property="og:description" content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization.  "/>
+  <meta property="og:url" content="https://encipherhealth.com/contact"></meta>
 
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />

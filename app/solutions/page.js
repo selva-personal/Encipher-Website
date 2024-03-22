@@ -37,7 +37,7 @@ export default function Home() {
 
   return (
     <>
-     {/* <Head>
+     <Head>
       
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
@@ -48,7 +48,14 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head> */}
+      <link rel="canonical" href="https://encipherhealth.com/solutions"></link>
+      <title>Explore Our Healthcare Data Integration & Analytics Solutions
+</title>
+      <meta property="og:title" content="Explore Our Healthcare Data Integration & Analytics Solutions
+"></meta>
+        <meta property="og:description" content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."/>
+        <meta property="og:url" content="https://encipherhealth.com/solutions"></meta>
+      </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`

@@ -201,7 +201,7 @@ export default function Home() {
 
   return (
     <>
-     {/* <Head>
+     <Head>
      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
@@ -211,13 +211,15 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      <link rel="canonical" href="https://encipherhealth.com/services"></link>
       <title>Healthcare Risk Adjustment Coding Services
 </title>
       <meta property="og:title" content="Healthcare Risk Adjustment Coding Services
 "></meta>
         <meta property="og:description" content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation"/>
+        <meta property="og:url" content="https://encipherhealth.com/services"></meta>
 
-      </Head> */}
+      </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`

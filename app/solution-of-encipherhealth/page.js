@@ -1,9 +1,24 @@
 import Layout from "@/components/layout/Layout";
+import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
 export default function Home() {
   return (
     <>
+    <Head>
+    <link rel="canonical" href="https://encipherhealth.com/solution-of-encipherhealth"></link>
+      <title> 
+ 	
+   Encipherhealth Solutions: Comprehensive Healthcare Solutions | Encipher Health
+</title>
+      <meta property="og:title" content=" 
+ 	
+   Encipherhealth Solutions: Comprehensive Healthcare Solutions
+"></meta>
+        <meta property="og:description" content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."/>
+        <meta property="og:url" content="https://encipherhealth.com/solution-of-encipherhealth"></meta>
+
+    </Head>
          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`

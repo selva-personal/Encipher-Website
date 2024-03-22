@@ -1,9 +1,24 @@
 import Layout from "@/components/layout/Layout";
+import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
 export default function Home() {
   return (
     <>
+    <Head>
+    <link rel="canonical" href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"></link>
+
+<title> 
+
+HCC Risk Adjustment Coding: Enhancing Payment Accuracy | Encipher Health
+</title>
+<meta property="og:title" content=" 
+
+HCC Risk Adjustment Coding: Enhancing Payment Accuracy
+"></meta>
+  <meta property="og:description" content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."/>
+  <meta property="og:url" content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"></meta>
+    </Head>
     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`

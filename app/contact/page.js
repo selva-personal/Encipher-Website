@@ -197,34 +197,6 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script> */}
-        <link rel="canonical" href="https://encipherhealth.com/contact"></link>
-      <title>Contact Us | Encipher Health
-</title>
-<link rel="canonical" href="https://encipherhealth.com/contact"></link>
-      <meta property="og:title" content="Contact Us | Encipher Health
-"></meta>
-        <meta property="og:description" content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."/>
-        <meta property="og:url" content="https://encipherhealth.com/contact"></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
-<<<<<<< HEAD
-      <link rel="canonical" href="https://encipherhealth.com/contact"></link>
-      <title>Contact Us | Encipher Health
-</title>
-<link rel="canonical" href="https://encipherhealth.com/contact"></link>
-      <meta property="og:title" content="Contact Us | Encipher Health
-"></meta>
-        <meta property="og:description" content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."/>
-        <meta property="og:url" content="https://encipherhealth.com/contact"></meta>
-=======
       <title>Contact Us | Encipher Health</title>
       <link rel="canonical" href="https://encipherhealth.com/contact"></link>
       <meta
@@ -240,7 +212,31 @@ export default function Home() {
         property="og:url"
         content="https://encipherhealth.com/contact"
       ></meta>
->>>>>>> a0b99d49d356c2733564a2d446ab72f22dcc91a2
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <title>Contact Us | Encipher Health</title>
+      <link rel="canonical" href="https://encipherhealth.com/contact"></link>
+      <meta
+        property="og:title"
+        content="Contact Us | Encipher Health
+"
+      ></meta>
+      <meta
+        property="og:description"
+        content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
+      />
+      <meta
+        property="og:url"
+        content="https://encipherhealth.com/contact"
+      ></meta>
 
       <Layout
         headerStyle={2}
@@ -683,3 +679,4 @@ export default function Home() {
     </>
   );
 }
+

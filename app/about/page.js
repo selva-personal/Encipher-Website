@@ -11,26 +11,6 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
 });
 export default function Home() {
   return (
-<<<<<<< HEAD
-   <>
-   <Head>
-   <link rel="canonical" href="https://encipherhealth.com/about"></link>
-   <title>About Us | Encipher Health 
-</title>
-<link rel="canonical" href="https://encipherhealth.com/about"></link>
-      <meta property="og:title" content="About Us | Encipher Health 
-"></meta>
-        <meta property="og:description" content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."/>
-        <meta property="og:url" content="https://encipherhealth.com/about"></meta>
-        {/* <title>hii</title>
-        <meta
-          name="description"
-          content="hii"
-        /> */}
-         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-=======
     <>
       <Head>
         <title>hii</title>
@@ -38,12 +18,23 @@ export default function Home() {
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
->>>>>>> a0b99d49d356c2733564a2d446ab72f22dcc91a2
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
+         <title>About Us | Encipher Health</title>
+      <link rel="canonical" href="https://encipherhealth.com/about"></link>
+      <meta
+        property="og:title"
+        content="About Us | Encipher Health 
+"
+      ></meta>
+      <meta
+        property="og:description"
+        content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+      />
+      <meta property="og:url" content="https://encipherhealth.com/about"></meta>
         </Script>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />

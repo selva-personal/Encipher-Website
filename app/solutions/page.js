@@ -58,11 +58,13 @@ export default function Home() {
           // gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      <link rel="canonical" href="https://encipherhealth.com/solutions"></link>
       <title>Explore Our Healthcare Data Integration & Analytics Solutions
 </title>
       <meta property="og:title" content="Explore Our Healthcare Data Integration & Analytics Solutions
 "></meta>
         <meta property="og:description" content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."/>
+        <meta property="og:url" content="https://encipherhealth.com/solutions"></meta>
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
       <div className="client3-section-area section-padding5  section-padding55 margin-b30">
         <div className="container">

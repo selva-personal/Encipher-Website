@@ -227,11 +227,13 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      <link rel="canonical" href="https://encipherhealth.com/services"></link>
       <title>Healthcare Risk Adjustment Coding Services
 </title>
       <meta property="og:title" content="Healthcare Risk Adjustment Coding Services
 "></meta>
         <meta property="og:description" content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation"/>
+        <meta property="og:url" content="https://encipherhealth.com/services"></meta>
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
         <div className="works11-section-area " style={{ padding: "70px 0px" }}>
           <div className="container">

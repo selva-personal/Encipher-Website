@@ -81,12 +81,17 @@ export default function Home() {
      
 
    
+    
 
       {/* <Welcome /> */}
-
+      <title>Encipher Health
+</title>
+<link rel="canonical" href="https://encipherhealth.com/"></link>
       <meta property="og:title" content="Introduction Video: AI-Powered Touchless Transparency
 "></meta>
         <meta property="og:description" content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."/>
+        <meta property="og:url" content="https://encipherhealth.com/"></meta>
+
   <Layout headerStyle={2} footerStyle={2} color="black">
     {/* <NotificationEvents /> */}
     <Welcome2 />

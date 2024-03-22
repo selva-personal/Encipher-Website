@@ -367,11 +367,13 @@ export default function Home() {
           // gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>Precise Anesthesia Coding with Sedate AI: ASA Code Precision
+      <link rel="canonical" href="https://encipherhealth.com/sedateAI"></link>
+      <title>Sedate AI | Encipher Health
 </title>
       <meta property="og:title" content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision
 "></meta>
         <meta property="og:description" content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."/>
+        <meta property="og:url" content="https://encipherhealth.com/sedateAI"></meta>
       <Layout
         headerStyle={2}
         footerStyle={2}

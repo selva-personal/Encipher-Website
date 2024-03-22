@@ -287,12 +287,13 @@ export default function Home() {
           // gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>Efficient Healthcare Coding Enabled by Real-Time Documentation
+      <link rel="canonical" href="https://encipherhealth.com/cogentAI"></link>
+      <title>Cogent AI | Encipher Health 
 </title>
       <meta property="og:title" content="Efficient Healthcare Coding Enabled by Real-Time Documentation
 "></meta>
         <meta property="og:description" content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."/>
-
+        <meta property="og:url" content="https://encipherhealth.com/cogentAI"></meta>
       <Layout
         headerStyle={2}
         footerStyle={2}

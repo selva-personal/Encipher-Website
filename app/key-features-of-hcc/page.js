@@ -16,23 +16,7 @@ export default function Home() {
   <meta property="og:url" content="https://encipherhealth.com/key-features-of-hcc"></meta>
 
     </Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
-      <link rel="canonical" href="https://encipherhealth.com/key-features-of-hcc"></link>
-
-      <title>Key Benefits of Risk Adjustment | Encipher Health
-</title>
-      <meta property="og:title" content="Key Benefits of Risk Adjustment
-"></meta>
-        <meta property="og:description" content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."/>
-        <meta property="og:url" content="https://encipherhealth.com/key-features-of-hcc"></meta>
+   
       <Layout
        headerStyle={2}
        footerStyle={2}

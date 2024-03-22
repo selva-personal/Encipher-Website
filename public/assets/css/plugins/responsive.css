@@ -1494,6 +1494,23 @@ img.growth1 {
      margin-left:22px;
 }
 
+.hippamain2{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: left;
+    
+}
+.hippaimage2{
+    width: 45%;
+}
+.hippaparagraph2{
+    width: 80%;
+  
+    text-align: left;
+}
+
+
   
 @media screen and (min-width:320px) and (max-width:469px) {
     .logoimg{

@@ -86,7 +86,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/cogentAI"
+                              href="/cogentai"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                               Cogent AI
@@ -94,7 +94,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/sedateAI"
+                              href="/sedateai"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                              Sedate AI
@@ -110,7 +110,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <Link
-                              href="/about"
+                              href="/about-us"
                               className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
                             >
                              Our Vision

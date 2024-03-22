@@ -70,7 +70,7 @@ export default function Service2() {
                   (EHR) systems in real-time.
                 </p>
                 <Link
-                  href="/cogentAI"
+                  href="/cogentai"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
                   LEARN MORE{" "}
@@ -107,7 +107,7 @@ export default function Service2() {
                   and other relevant Anesthesia-related codes.
                 </p>
                 <Link
-                  href="/sedateAI"
+                  href="/sedateai"
                   className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
                 >
                   LEARN MORE{" "}

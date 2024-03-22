@@ -56,22 +56,7 @@ export default function Home() {
         <meta property="og:description" content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."/>
         <meta property="og:url" content="https://encipherhealth.com/solutions"></meta>
       </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          // gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
-      <link rel="canonical" href="https://encipherhealth.com/solutions"></link>
-      <title>Explore Our Healthcare Data Integration & Analytics Solutions
-</title>
-      <meta property="og:title" content="Explore Our Healthcare Data Integration & Analytics Solutions
-"></meta>
-        <meta property="og:description" content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."/>
-        <meta property="og:url" content="https://encipherhealth.com/solutions"></meta>
+ 
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
       <div className="client3-section-area section-padding5  section-padding55 margin-b30">
         <div className="container">
@@ -394,7 +379,7 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <Link
-                        href="/sedateAI"
+                        href="/sedateai"
                         className="theme-btn5 font-outfit font-14  weight-700 "
                       >
                         Learn More{" "}
@@ -597,7 +582,7 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <Link
-                        href="/cogentAI"
+                        href="/cogentai"
                         className="theme-btn5 font-outfit font-14  weight-700 "
                       >
                         Learn More{" "}
@@ -1194,7 +1179,7 @@ export default function Home() {
                             style={{ width: "100%", textAlign: "center" }}
                           >
                             <Link
-                              href="/cogentAI"
+                              href="/cogentai"
                               className="theme-btn5 font-outfit font-14  weight-700 "
                               style={{ marginRight: "10px" }}
                             >

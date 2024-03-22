@@ -246,7 +246,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               >
                 <li>
                   <Link
-                    href="/cogentAI"
+                    href="/cogentai"
                     className="font-ks font-16 weight-500 color-1"
                   >
                     Cogent AI
@@ -255,7 +255,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               
                 <li>
                   <Link
-                    href="/sedateAI"
+                    href="/sedateai"
                     className="font-ks font-16 weight-500 color"
                   >
                     Sedate AI
@@ -474,7 +474,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               </ul>
             </li>
             <li className="has-sub hash-has-sub">
-              <Link href="/about" className="font-ks font-18 weight-600 color">
+              <Link href="/about-us" className="font-ks font-18 weight-600 color">
                 About
               </Link>
             </li>
@@ -532,7 +532,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div> */}
                   <div className="contact-info-text">
                     <Link
-                      href="/cogentAI"
+                      href="/cogentai"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       Cogent AI
@@ -545,7 +545,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div> */}
                   <div className="contact-info-text">
                     <Link
-                      href="/sedateAI"
+                      href="/sedateai"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       Sedate AI
@@ -573,7 +573,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     </div> */}
                   <div className="contact-info-text">
                     <Link
-                      href="/about"
+                      href="/about-us"
                       className="font-ks font-16 lineh-26 weight-500 color-21"
                     >
                       Our Vision

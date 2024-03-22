@@ -23,18 +23,21 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-         <title>About Us | Encipher Health</title>
-      <link rel="canonical" href="https://encipherhealth.com/about"></link>
-      <meta
-        property="og:title"
-        content="About Us | Encipher Health 
+          <title>About Us | Encipher Health</title>
+          <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
+          <meta
+            property="og:title"
+            content="About Us | Encipher Health 
 "
-      ></meta>
-      <meta
-        property="og:description"
-        content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-      />
-      <meta property="og:url" content="https://encipherhealth.com/about"></meta>
+          ></meta>
+          <meta
+            property="og:description"
+            content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+          />
+          <meta
+            property="og:url"
+            content="https://encipherhealth.com/about-us"
+          ></meta>
         </Script>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
@@ -47,7 +50,7 @@ export default function Home() {
         `}
       </Script>
       <title>About Us | Encipher Health</title>
-      <link rel="canonical" href="https://encipherhealth.com/about"></link>
+      <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
       <meta
         property="og:title"
         content="About Us | Encipher Health 
@@ -57,7 +60,7 @@ export default function Home() {
         property="og:description"
         content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
       />
-      <meta property="og:url" content="https://encipherhealth.com/about"></meta>
+      <meta property="og:url" content="https://encipherhealth.com/about-us"></meta>
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
@@ -398,14 +401,78 @@ export default function Home() {
                       Our Partners in Patient Data Protection Platform
                     </h1>
                     <div className="hippamain">
-                    
-
                       <div className="micro-two">
                         {" "}
                         <h4 className="font-outfit font-22 lineh-26 color-17 weight-500 margin-b10">
-                        Microsoft Azure
-                          </h4>
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-500" style={{paddingBottom:"40px"}}>
+                          Microsoft Azure
+                        </h4>
+                        <p
+                          className="font-outfit font-16 lineh-26 color-17 weight-500"
+                          style={{ paddingBottom: "40px" }}
+                        >
+                            Microsoft Azure's robust compliance certifications,
+                      including HIPAA, underscore its dedication to adhering to
+                      industry standards and regulatory frameworks governing
+                      patient data management. Azure further aids healthcare
+                      organizations in navigating compliance requirements by
+                      offering compliance tools and resources.
+                        </p>
+                      </div>
+                      <div className="hippaimage">
+                        <img
+                          src="/assets/images/contact/microsoft.png"
+                          alt=""
+                          className="microsoftimage"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+
+
+          {/* <div
+            className="about2-section-area vision-down "
+            style={{ paddingBottom: "85px", paddingTop: "85px" }}
+          >
+            <div className="container">
+              <div className="row ">
+                <div
+                  className="col-lg-6"
+                  data-aos="fade-center"
+                  data-aos-duration={800}
+                >
+                  <div
+                    className="about-2-textarea"
+                    style={{
+                      textAlign: "left",
+                      marginBottom: "10px",
+                    }}
+                  >
+                    <h1
+                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                    >
+                      Next-Generation Security Solutions for Superior Data
+                      Protection
+                    </h1>
+                    <div className="hippamain2">
+                      <div className="hippaimage2">
+                        <img
+                          src="/assets/images/contact/hippaImage.png"
+                          alt=""
+                        />
+                      </div>
+
+                      <div className="hippaparagraph2">
+                        {" "}
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-500">
                           As electronic health records (EHRs) and digital health
                           systems are increasingly integrated, there's an
                           imperative for robust security measures to safeguard
@@ -417,20 +484,60 @@ export default function Home() {
                           electronic PHI.
                         </p>
                       </div>
-                      <div className="hippaimage">
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-6"
+                  data-aos="fade-center"
+                  data-aos-duration={800}
+
+                >
+                  <div
+                    className="about-2-textarea"
+                    style={{
+                      textAlign: "left",
+                      marginBottom: "10px",
+                      flexDirection:'column',
+                      display:'flex',
+                      justifyContent:'space-between',
+                    
+                    }}
+                  >
+                    <h1
+                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                    >
+                      Our Partners in Patient Data Protection Platform
+                    </h1>
+                    <div className="hippamain2">
+                      <div className="hippaimage2">
                         <img
-                          src="/assets/images/contact/microsoft.png"
+                          src="/assets/images/contact/hippaImage.png"
                           alt=""
-                          
-                          className="microsoftimage"
                         />
+                      </div>
+
+                      <div className="hippaparagraph2">
+                        {" "}
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-500">
+                        Microsoft Azure's robust compliance certifications,
+                      including HIPAA, underscore its dedication to adhering to
+                      industry standards and regulatory frameworks governing
+                      patient data management. Azure further aids healthcare
+                      organizations in navigating compliance requirements by
+                      offering compliance tools and resources.
+                          
+                        </p>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
+
           {/*===== MISSION END=======*/}
           {/*===== VISSION STARTS=======*/}
           {/* <div className="vission-section-area section-padding5">

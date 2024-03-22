@@ -29,6 +29,7 @@ export default function BlogDetails() {
   const [blogidentify,setBlogidentify]=useState("")
   const [click,setClick]=useState(false)
   const id = Router.id;
+ 
   const [count,setCount]=useState(0)
 
   // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
@@ -179,6 +180,7 @@ export default function BlogDetails() {
   setBlogidentify(`${blogPost?.idname}`)
   //  setBlogidentify(blogPost.idname)
   if(comentssetup===true){
+    // console.log("hiiii")
     clogscomments(`${blogPost?.idname}`)
   }
    
@@ -228,6 +230,8 @@ export default function BlogDetails() {
 
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
+    // console.log(id)
+    // data.find((data) =>{console.log(data.id)})
     // setBlogidentify(`${blogPost.idname}`)
     setComentssetup(true)
   }, [id]);
@@ -251,20 +255,7 @@ export default function BlogDetails() {
         <meta property="og:url" content={blogPost.metalink}></meta>
       </Head>
        
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
-      <link rel="canonical" href={blogPost.metalink}></link>
-       <title>{blogPost.metatitile}</title>
-        <meta property="og:title" content={blogPost.metatitile}></meta>
-        <meta property="og:description" content={blogPost.metadiscription}/>
-        <meta property="og:url" content={blogPost.metalink}></meta>
+     
         <Layout
           headerStyle={2}
           footerStyle={2}

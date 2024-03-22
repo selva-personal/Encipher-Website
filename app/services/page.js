@@ -2,13 +2,11 @@
 import { useEffect, useState } from "react";
 import { Select } from "antd";
 import { servicemassage } from "../ApiService/apiservice";
-import VideoPopup from "@/components/elements/VideoPopup";
-// import Layout from "@/components/layout/Layout";
-import Cta3 from "@/components/sections/Cta3";
+
 import Link from "next/link";
 import ScheduleEvents from "@/app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
-import Company3 from "@/components/sections/Company3";
+
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from 'next/dynamic';
@@ -220,22 +218,7 @@ export default function Home() {
         <meta property="og:url" content="https://encipherhealth.com/services"></meta>
 
       </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
-      <link rel="canonical" href="https://encipherhealth.com/services"></link>
-      <title>Healthcare Risk Adjustment Coding Services
-</title>
-      <meta property="og:title" content="Healthcare Risk Adjustment Coding Services
-"></meta>
-        <meta property="og:description" content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation"/>
-        <meta property="og:url" content="https://encipherhealth.com/services"></meta>
+  
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
         <div className="works11-section-area " style={{ padding: "70px 0px" }}>
           <div className="container">

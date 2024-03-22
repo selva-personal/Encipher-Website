@@ -375,7 +375,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Products"
+        breadcrumbTitle="Sedate AI"
         img="/"
       >
         <div>

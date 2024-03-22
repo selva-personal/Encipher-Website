@@ -4,14 +4,14 @@ import Team3 from "@/components/sections/Team3";
 import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
-import dynamic from 'next/dynamic';
+import dynamic from "next/dynamic";
 
-
-const Layout = dynamic(() => import('@/components/layout/Layout'), {
-  ssr: false
+const Layout = dynamic(() => import("@/components/layout/Layout"), {
+  ssr: false,
 });
 export default function Home() {
   return (
+<<<<<<< HEAD
    <>
    <Head>
    <link rel="canonical" href="https://encipherhealth.com/about"></link>
@@ -30,12 +30,21 @@ export default function Home() {
          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
+=======
+    <>
+      <Head>
+        <title>hii</title>
+        <meta name="description" content="hii" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
+>>>>>>> a0b99d49d356c2733564a2d446ab72f22dcc91a2
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+        </Script>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
@@ -46,15 +55,20 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>About Us | Encipher Health 
-</title>
-<link rel="canonical" href="https://encipherhealth.com/about"></link>
-      <meta property="og:title" content="About Us | Encipher Health 
-"></meta>
-        <meta property="og:description" content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."/>
-        <meta property="og:url" content="https://encipherhealth.com/about"></meta>
-     
-    <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
+      <title>About Us | Encipher Health</title>
+      <link rel="canonical" href="https://encipherhealth.com/about"></link>
+      <meta
+        property="og:title"
+        content="About Us | Encipher Health 
+"
+      ></meta>
+      <meta
+        property="og:description"
+        content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+      />
+      <meta property="og:url" content="https://encipherhealth.com/about"></meta>
+
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
           {/*===== ABOUT STARTS=======*/}
           {/* <div className="about3-section-area section-padding5">
@@ -222,8 +236,10 @@ export default function Home() {
                       obstacles they face and maximizing the advantages
                       available within the healthcare business spectrum.
                     </p>
-                    <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">We aim to provide:</p>
-                    <ul style={{paddingLeft:"2rem"}}>
+                    <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
+                      We aim to provide:
+                    </p>
+                    <ul style={{ paddingLeft: "2rem" }}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
                           <img src="/assets/images/icons/check1.png" alt="" />
@@ -243,17 +259,23 @@ export default function Home() {
                         Identify risks promptly
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17">
-                       <div  style={{display:"flex"}}>
-                       <div>
-                        <span>
-                          <img src="/assets/images/icons/check1.png" alt="" />
-                        </span>
+                        <div style={{ display: "flex" }}>
+                          <div>
+                            <span>
+                              <img
+                                src="/assets/images/icons/check1.png"
+                                alt=""
+                              />
+                            </span>
+                          </div>
+
+                          <div>
+                            {" "}
+                            Revolutionize care delivery for optimal health
+                            outcomes
+                          </div>
                         </div>
-                       
-<div> Revolutionize care delivery for optimal health outcomes</div>   
-                        
-                        </div>               
-    </li>
+                      </li>
                     </ul>
                     {/* <Link
                       href="/servicev1"
@@ -264,6 +286,155 @@ export default function Home() {
                         <i className="fa-solid fa-arrow-right" />
                       </span>
                     </Link> */}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="about2-section-area ">
+            <div className="container">
+              <div className="column align-items-center">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-center"
+                  data-aos-duration={800}
+                >
+                  <div
+                    className="about-2-textarea"
+                    style={{
+                      textAlign: "center",
+                      marginBottom: "70px",
+                      marginTop: "70px",
+                    }}
+                  >
+                    <h1
+                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                      style={{}}
+                    >
+                      Our Dedication to Protecting Patient Data
+                    </h1>
+
+                    <p className="font-outfit font-16 lineh-26 color-17 weight-500">
+                      At Encipher Health, we are dedicated to ensuring the
+                      privacy and security of your patients' data. We recognize
+                      the substantial responsibility borne by healthcare
+                      providers, payors, medical coding, and health tech
+                      companies in managing extensive sensitive information. It
+                      is our responsibility to furnish secure technology
+                      solutions and services that exceed industry standards,
+                      safeguarding this invaluable data.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="about2-section-area vision-down ">
+            <div className="container">
+              <div className="column align-items-center">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-center"
+                  data-aos-duration={800}
+                >
+                  <div
+                    className="about-2-textarea"
+                    style={{
+                      textAlign: "center",
+                      marginBottom: "10px",
+                      marginTop: "70px",
+                    }}
+                  >
+                    <h1
+                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                      style={{ paddingTop: "40px" }}
+                    >
+                      Next-Generation Security Solutions for Superior Data
+                      Protection
+                    </h1>
+                    <div className="hippamain">
+                      <div className="hippaimage">
+                        <img
+                          src="/assets/images/contact/hippaImage.png"
+                          alt=""
+                        />
+                      </div>
+
+                      <div className="hippaparagraph">
+                        {" "}
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-500">
+                          As electronic health records (EHRs) and digital health
+                          systems are increasingly integrated, there's an
+                          imperative for robust security measures to safeguard
+                          patient data against unauthorized access, breaches, or
+                          cyberattacks. The Health Insurance Portability and
+                          Accountability Act (HIPAA) furnishes guidelines for
+                          establishing safeguards and controls to ensure the
+                          confidentiality, integrity, and availability of
+                          electronic PHI.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="container">
+              <div className="column align-items-center">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-center"
+                  data-aos-duration={800}
+                >
+                  <div
+                    className="about-2-textarea"
+                    style={{
+                      textAlign: "center",
+                      marginBottom: "10px",
+                      marginTop: "40px",
+                    }}
+                  >
+                    <h1
+                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                      // style={{ paddingTop: "40px" }}
+                    >
+                      Our Partners in Patient Data Protection Platform
+                    </h1>
+                    <div className="hippamain">
+                    
+
+                      <div className="micro-two">
+                        {" "}
+                        <h4 className="font-outfit font-22 lineh-26 color-17 weight-500 margin-b10">
+                        Microsoft Azure
+                          </h4>
+                        <p className="font-outfit font-16 lineh-26 color-17 weight-500" style={{paddingBottom:"40px"}}>
+                          As electronic health records (EHRs) and digital health
+                          systems are increasingly integrated, there's an
+                          imperative for robust security measures to safeguard
+                          patient data against unauthorized access, breaches, or
+                          cyberattacks. The Health Insurance Portability and
+                          Accountability Act (HIPAA) furnishes guidelines for
+                          establishing safeguards and controls to ensure the
+                          confidentiality, integrity, and availability of
+                          electronic PHI.
+                        </p>
+                      </div>
+                      <div className="hippaimage">
+                        <img
+                          src="/assets/images/contact/microsoft.png"
+                          alt=""
+                          
+                          className="microsoftimage"
+                        />
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -461,95 +632,195 @@ export default function Home() {
                       Our Expert Attorneys
                     </span> */}
                     <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
-                    Meet Our Core Team 
+                      Meet Our Core Team
                     </h1>
                   </div>
                 </div>
               </div>
               <div className="row">
-              <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1000} data-aos-easing="linear">
-                            <div className="team11-parent-boxarea team12-boxarea">
-                                <div className="team11-boxarea" style={{display:'flex',justifyContent:'center',flexDirection:'column',alignItems:'center'}}>
-                                    <div className="team11imges" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <img src="/assets/images/icons1/image-028.jpg" alt="" />
-                                    </div>
-                                    <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <ul>
-                                            <li><Link href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"     target="blanlk"><i className="fa-brands fa-linkedin" /></Link></li>
-                                            {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
+                <div
+                  className="col-lg-4 col-md-6"
+                  data-aos="zoom-in"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                >
+                  <div className="team11-parent-boxarea team12-boxarea">
+                    <div
+                      className="team11-boxarea"
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        flexDirection: "column",
+                        alignItems: "center",
+                      }}
+                    >
+                      <div
+                        className="team11imges"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <img src="/assets/images/icons1/image-028.jpg" alt="" />
+                      </div>
+                      <div
+                        className="team11-social-links"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <ul>
+                          <li>
+                            <Link
+                              href="https://www.linkedin.com/in/prem-kumar-p-b8488727/	"
+                              target="blanlk"
+                            >
+                              <i className="fa-brands fa-linkedin" />
+                            </Link>
+                          </li>
+                          {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
-                                        </ul>
-                                    </div>
-                                </div>
-                                <div className="team11-textarea">
-                                    <div className="teamsname">
-                                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12"> Prem Kumar </p>
-                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">Chairman/Co-Founder</p>
-                                    </div>
-                                    {/* <div className="shareicon">
+                        </ul>
+                      </div>
+                    </div>
+                    <div className="team11-textarea">
+                      <div className="teamsname">
+                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
+                          {" "}
+                          Prem Kumar{" "}
+                        </p>
+                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
+                          Chairman/Co-Founder
+                        </p>
+                      </div>
+                      {/* <div className="shareicon">
                                         <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>
                                     </div> */}
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1200} data-aos-easing="linear">
-                            <div className="team11-parent-boxarea team12-boxarea">
-                                <div className="team11-boxarea" style={{height:'473px'}}>
-                                    <div className="team11imges" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <img src="/assets/images/icons1/IMG-20240301-WA0001-removebg-preview.png" alt="" style={{width:'88.7%',height:'476px'}}/>
-                                    </div>
-                                    <div className="team11-social-links" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <ul>
-                                            <li><Link href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"    target="blanlk"><i className="fa-brands fa-linkedin" /></Link></li>
-                                            {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-4 col-md-6"
+                  data-aos="zoom-in"
+                  data-aos-duration={1200}
+                  data-aos-easing="linear"
+                >
+                  <div className="team11-parent-boxarea team12-boxarea">
+                    <div className="team11-boxarea" style={{ height: "473px" }}>
+                      <div
+                        className="team11imges"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <img
+                          src="/assets/images/icons1/IMG-20240301-WA0001-removebg-preview.png"
+                          alt=""
+                          style={{ width: "88.7%", height: "476px" }}
+                        />
+                      </div>
+                      <div
+                        className="team11-social-links"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <ul>
+                          <li>
+                            <Link
+                              href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"
+                              target="blanlk"
+                            >
+                              <i className="fa-brands fa-linkedin" />
+                            </Link>
+                          </li>
+                          {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
-                                        </ul>
-                                    </div>
-                                </div>
-                                <div className="team11-textarea " style={{position:'absolute',width:'381px',left:'4%'}}>
-                                    <div className="teamsname">
-                                        <p  className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">Sanjeeth Jayabalan</p>
-                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">CEO/Co-Founder</p>
-                                    </div>
-                                    {/* <div className="shareicon">
+                        </ul>
+                      </div>
+                    </div>
+                    <div
+                      className="team11-textarea "
+                      style={{
+                        position: "absolute",
+                        width: "381px",
+                        left: "4%",
+                      }}
+                    >
+                      <div className="teamsname">
+                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
+                          Sanjeeth Jayabalan
+                        </p>
+                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
+                          CEO/Co-Founder
+                        </p>
+                      </div>
+                      {/* <div className="shareicon">
                                         <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>
                                     </div> */}
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-duration={1400} data-aos-easing="linear">
-                            <div className="team11-parent-boxarea team12-boxarea">
-                                <div className="team11-boxarea">
-                                    <div className="team11imges"style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
-                                        <img src="/assets/images/icons1/raju sir.png" alt="" />
-                                    </div>
-                                    <div className="team11-social-links">
-                                        <ul>
-                                            <li><Link href="https://www.linkedin.com/in/mike-lazar-191165270/"    target="blanlk"><i className="fa-brands fa-linkedin" /></Link></li>
-                                            {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-4 col-md-6"
+                  data-aos="zoom-in"
+                  data-aos-duration={1400}
+                  data-aos-easing="linear"
+                >
+                  <div className="team11-parent-boxarea team12-boxarea">
+                    <div className="team11-boxarea">
+                      <div
+                        className="team11imges"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <img src="/assets/images/icons1/raju sir.png" alt="" />
+                      </div>
+                      <div className="team11-social-links">
+                        <ul>
+                          <li>
+                            <Link
+                              href="https://www.linkedin.com/in/mike-lazar-191165270/"
+                              target="blanlk"
+                            >
+                              <i className="fa-brands fa-linkedin" />
+                            </Link>
+                          </li>
+                          {/* <li><Link href="#"><i className="fa-brands fa-linkedin" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-instagram" /></Link></li>
                                             <li><Link href="#"><i className="fa-brands fa-facebook-f" /></Link></li> */}
-                                        </ul>
-                                    </div>
-                                </div>
-                                <div className="team11-textarea ">
-                                    <div className="teamsname">
-                                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">Mike Lazar</p>
-                                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">CFO/Co-Founder</p>
-                                    </div>
-                                    {/* <div className="shareicon">
+                        </ul>
+                      </div>
+                    </div>
+                    <div className="team11-textarea ">
+                      <div className="teamsname">
+                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
+                          Mike Lazar
+                        </p>
+                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
+                          CFO/Co-Founder
+                        </p>
+                      </div>
+                      {/* <div className="shareicon">
                                         <Link href="#"><i className="fa-solid fa-share-nodes" /></Link>
                                     </div> */}
-                                </div>
-                            </div>
-                        </div>
+                    </div>
+                  </div>
+                </div>
 
-
-
-
-{/* 
+                {/* 
                         <div className="col-lg-4 margin-b30 col-md-6">
                   <div className="project-item-two" style={{display:'flex',justifyContent:'center',flexDirection:'column',alignItems:'center'}}>
                     <div className="project-thumb-two" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
@@ -810,15 +1081,13 @@ export default function Home() {
         </noscript>
       </Layout>
       <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
-            height={0}
-            width={0}
-            style={{ display: "none", visibility: "hidden" }}
-          ></iframe>
-        </noscript>
-   </>
-     
-  
+        <iframe
+          src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+          height={0}
+          width={0}
+          style={{ display: "none", visibility: "hidden" }}
+        ></iframe>
+      </noscript>
+    </>
   );
 }

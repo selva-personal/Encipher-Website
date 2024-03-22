@@ -204,7 +204,7 @@ export default function WhoWeServe() {
                   >
                     <div className="about7-images" style={{marginTop:"30px", marginBottom:"30px"}}>
                       <img
-                        src="/assets/images/serve/healthplan.png"
+                        src="/assets/images/serve/healthplans.png"
                         alt=""
                         className="about7images"
                       />
@@ -311,7 +311,7 @@ export default function WhoWeServe() {
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
                       <img
-                        src="/assets/images/serve/provider.png"
+                        src="/assets/images/serve/providers.png"
                         alt=""
                         className="about7images"
                       />
@@ -410,7 +410,7 @@ export default function WhoWeServe() {
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
                       <img
-                        src="/assets/images/serve/aco.png"
+                        src="/assets/images/serve/acos.png"
                         alt=""
                         className="about7images"
                       />

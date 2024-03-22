@@ -4,7 +4,7 @@ export default function About2() {
   return (
    
 
-      <div className="about2-section-area section-padding5">
+      <div className="about2-section-area ">
         <div className="container">
           <div className="column align-items-center">
             {/* <div className="col-lg-6">
@@ -51,7 +51,7 @@ export default function About2() {
             >
               
 
-              <div className="about-2-textarea" style={{ textAlign: 'center',marginBottom:"101px" }}>
+              <div className="about-2-textarea" style={{ textAlign: 'center',marginBottom:"70px", marginTop:"70px" }}>
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   About Us
                 </span> */}

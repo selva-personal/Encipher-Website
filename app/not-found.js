@@ -15,7 +15,7 @@ export default function NotFoundPage() {
       subTitle="OPPS! PAGE NOT FOUND"
     //   extra={<Button type="primary" onClick={() => router.push('/')}>Back Home</Button>}
     />
-   <Link href="/home" style={{display:"flex", justifyContent:"center", alignItems:"center"}}>Go to Home Page </Link>
+   <Link href="/" style={{display:"flex", justifyContent:"center", alignItems:"center"}}>Go to Home Page </Link>
    </div>
 
   );

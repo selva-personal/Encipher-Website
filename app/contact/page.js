@@ -215,9 +215,11 @@ export default function Home() {
       </Script>
       <title>Contact Us | Encipher Health
 </title>
+<link rel="canonical" href="https://encipherhealth.com/contact"></link>
       <meta property="og:title" content="Contact Us | Encipher Health
 "></meta>
         <meta property="og:description" content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."/>
+        <meta property="og:url" content="https://encipherhealth.com/contact"></meta>
    
       <Layout
         headerStyle={2}

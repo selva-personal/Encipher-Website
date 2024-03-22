@@ -38,11 +38,13 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+      <title>About Us | Encipher Health 
 </title>
-      <meta property="og:title" content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+<link rel="canonical" href="https://encipherhealth.com/about"></link>
+      <meta property="og:title" content="About Us | Encipher Health 
 "></meta>
         <meta property="og:description" content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."/>
+        <meta property="og:url" content="https://encipherhealth.com/about"></meta>
      
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>

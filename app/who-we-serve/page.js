@@ -203,7 +203,7 @@ export default function WhoWeServe() {
                   >
                     <div className="about7-images" style={{marginTop:"30px", marginBottom:"30px"}}>
                       <img
-                        src="/assets/images/serve/healthplan.png"
+                        src="/assets/images/serve/healthplans.png"
                         alt=""
                         className="about7images"
                       />

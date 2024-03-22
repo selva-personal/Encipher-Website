@@ -8,11 +8,10 @@ import { Button } from "antd";
 import ScheduleEvents from "../scheduleEvents/page";
 import Head from "next/head";
 import Script from "next/script";
-import dynamic from 'next/dynamic';
+import dynamic from "next/dynamic";
 
-
-const Layout = dynamic(() => import('@/components/layout/Layout'), {
-  ssr: false
+const Layout = dynamic(() => import("@/components/layout/Layout"), {
+  ssr: false,
 });
 export default function Home() {
   const [inputValue, setInputValue] = useState({
@@ -23,11 +22,11 @@ export default function Home() {
     message: "",
   });
   const [errors, setErrors] = useState({
-    first_name: '',
-    last_name: '',
+    first_name: "",
+    last_name: "",
     // phone_number: '',
-    email: '',
-    message: '',
+    email: "",
+    message: "",
   });
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
@@ -36,16 +35,13 @@ export default function Home() {
   );
   const [btnTitle, setBtnTitle] = useState("Submit");
   const [isModalOpen, setIsModalOpen] = useState(false);
-  
 
   const openEventScdule = () => {
     setIsModalOpen(true);
     // window.open("https://calendly.com/encipherhealth/schedule-demo?month=2024-03", "_blank")
     // router.push("ScheduleEvents")
-    
   };
 
- 
   const handleChange = (e) => {
     const { name, value } = e.target;
     setInputValue({
@@ -54,18 +50,18 @@ export default function Home() {
     });
     setErrors({
       ...errors,
-      [name]: value ? '' : `*${name.replace('_', ' ')} is required`,
+      [name]: value ? "" : `*${name.replace("_", " ")} is required`,
     });
   };
 
-  const formSubmit =  async() => {
+  const formSubmit = async () => {
     let formValid = true;
     const newErrors = { ...errors };
 
     Object.keys(inputValue).forEach((key) => {
-      if ( key !== 'phone_number' && !inputValue[key]) {
+      if (key !== "phone_number" && !inputValue[key]) {
         formValid = false;
-        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+        newErrors[key] = `*${key.replace("_", " ")} is required`;
       }
       const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
       if (key === "email" && inputValue[key]) {
@@ -74,35 +70,33 @@ export default function Home() {
           newErrors[key] = "*invalid email address";
         }
       }
-      const clientname=/^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/
+      const clientname = /^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/;
       if (key === "first_name" && inputValue[key]) {
-        if(inputValue[key].length<=20){
+        if (inputValue[key].length <= 20) {
           if (!clientname.test(inputValue[key])) {
             formValid = false;
             newErrors[key] = "*invalid first name";
           }
-        }else{
-          formValid = false;  
+        } else {
+          formValid = false;
           newErrors[key] = "*valid only 20 characters";
         }
-       
       }
-     
-      if (key === "last_name" && inputValue[key]) {
-        if(inputValue[key].length<=20){
-        if (!clientname.test(inputValue[key])) {
-          formValid = false;
-          newErrors[key] = "*invalid last name";
-        }
-      }else{
-        formValid = false;  
-        newErrors[key] = "*valid only 20 characters";
-      }
-      }
-      
-      if (key === "phone_number" && inputValue[key]) {
 
-        if (inputValue[key].length>20) {
+      if (key === "last_name" && inputValue[key]) {
+        if (inputValue[key].length <= 20) {
+          if (!clientname.test(inputValue[key])) {
+            formValid = false;
+            newErrors[key] = "*invalid last name";
+          }
+        } else {
+          formValid = false;
+          newErrors[key] = "*valid only 20 characters";
+        }
+      }
+
+      if (key === "phone_number" && inputValue[key]) {
+        if (inputValue[key].length > 20) {
           formValid = false;
           newErrors[key] = "*invalid phone number";
         }
@@ -188,7 +182,7 @@ export default function Home() {
   // };
   return (
     <>
-    <Head>
+      <Head>
         {/* <title>hii</title>
         <meta
           name="description"
@@ -213,25 +207,35 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>Contact Us | Encipher Health
-</title>
-<link rel="canonical" href="https://encipherhealth.com/contact"></link>
-      <meta property="og:title" content="Contact Us | Encipher Health
-"></meta>
-        <meta property="og:description" content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."/>
-        <meta property="og:url" content="https://encipherhealth.com/contact"></meta>
-   
+      <title>Contact Us | Encipher Health</title>
+      <link rel="canonical" href="https://encipherhealth.com/contact"></link>
+      <meta
+        property="og:title"
+        content="Contact Us | Encipher Health
+"
+      ></meta>
+      <meta
+        property="og:description"
+        content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
+      />
+      <meta
+        property="og:url"
+        content="https://encipherhealth.com/contact"
+      ></meta>
+
       <Layout
         headerStyle={2}
         footerStyle={2}
         breadcrumbTitle="Get in touch with us! "
       >
         <div>
-          <div className="contcatinner2-scetio-area " style={{padding:'135px 0px 90px'}}>
+        
+          <div
+            className="contcatinner2-scetio-area "
+            style={{ padding: "50px 0px 90px" }}
+          >
             <div className="container">
               <div className="row ">
-                
-              
                 <div className="col-lg-12">
                   <div className="contact2-all-contact contact2inner">
                     <div className="row align-items-center">
@@ -256,7 +260,12 @@ export default function Home() {
                                     name="first_name"
                                     onChange={handleChange}
                                   />
-                                  <span style={{color:"red"}}  className="error">{errors.first_name}</span>
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.first_name}
+                                  </span>
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -269,7 +278,12 @@ export default function Home() {
                                     value={inputValue.last_name}
                                     onChange={handleChange}
                                   />
-                                  <span style={{color:"red"}} className="error">{errors.last_name}</span>
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.last_name}
+                                  </span>
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -282,7 +296,12 @@ export default function Home() {
                                     value={inputValue.phone_number}
                                     onChange={handleChange}
                                   />
-                                  <span style={{color:"red"}} className="error">{errors.phone_number}</span>
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.phone_number}
+                                  </span>
                                 </div>
                               </div>
                               <div className="col-lg-6">
@@ -295,7 +314,12 @@ export default function Home() {
                                     value={inputValue.email}
                                     onChange={handleChange}
                                   />
-                                   <span style={{color:"red"}} className="error">{errors.email}</span>
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.email}
+                                  </span>
                                 </div>
                               </div>
                               {/* <div className="col-lg-12">
@@ -329,7 +353,12 @@ export default function Home() {
                                     placeholder="Message"
                                     onChange={handleChange}
                                   />
-                                    <span style={{color:"red"}} className="error">{errors.message}</span>
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.message}
+                                  </span>
                                 </div>
                               </div>
                               <div className="col-lg-12">
@@ -376,11 +405,10 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                              No 11, Ground Floor, Tek Tower,
-                              OMR, Thoraipakkam, 
+                                No 11, Ground Floor, Tek Tower, OMR,
+                                Thoraipakkam,
                                 <br />
-                                Chennai,
-                               TN- 600097
+                                Chennai, TN- 600097
                               </p>
                             </div>
                           </div>
@@ -619,13 +647,13 @@ export default function Home() {
         </noscript>
       </Layout>
       <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
-            height={0}
-            width={0}
-            style={{ display: "none", visibility: "hidden" }}
-          ></iframe>
-        </noscript>
+        <iframe
+          src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+          height={0}
+          width={0}
+          style={{ display: "none", visibility: "hidden" }}
+        ></iframe>
+      </noscript>
       <Toaster
         open={toasterOpen}
         setOpen={setToasterOpen}
@@ -633,7 +661,6 @@ export default function Home() {
         condition={toasterCondition}
       />
       {/* <ScheduleEvents open={isModalOpen} setOpen={setIsModalOpen} /> */}
-
     </>
   );
 }

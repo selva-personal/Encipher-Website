@@ -12,7 +12,7 @@ export default function WhoWeServe() {
       >
         <div className="about-2-textarea" style={{ textAlign: "center" }}>
           <h1
-            className="font-outfit font-44 weight-600 lineh-52 color-17 "
+            className="font-outfit font-44 weight-600 lineh-52 color-17 whomweservebottom"
             data-aos="fade-left"
             data-aos-duration={1000}
             style={{ paddingTop: "50px"}}

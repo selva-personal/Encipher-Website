@@ -15291,3 +15291,9 @@ button.ant-modal-close {
   background-color: #ff0000; /* Change this to your desired color */
   color: #ffffff; /* Change this to your desired text color */
 }
+.vision-down{
+  background-color: #F5F6FE;
+}
+.whomweservebottom{
+  margin-bottom: 0px !important;
+}

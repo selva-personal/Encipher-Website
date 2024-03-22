@@ -1470,6 +1470,30 @@ img.growth1 {
     width:100%;
     text-align: center;
   }
+  .hippamain{
+     display: flex;
+      width: 100%;
+  }
+  .hippaimage{
+    width: 20%;
+  }
+  .hippaparagraph{
+      
+    width: 80%;
+    margin-top: 50px;
+    text-align: left;
+ 
+}
+.micro-two{
+    width: 80%;
+    margin-top: 50px;
+    text-align: right;
+}
+.microsoftimage{
+    margin-top:22px;
+     margin-left:22px;
+}
+
   
 @media screen and (min-width:320px) and (max-width:469px) {
     .logoimg{
@@ -1530,6 +1554,33 @@ img.growth1 {
         width:188px;
       
       }
+      .hippamain{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .hippaimage{
+        width: 52%;
+      }
+      .hippaparagraph{
+      
+          
+            margin-top: 0px;
+            margin-bottom: 40px;
+          
+         
+      }
+      .micro-two{
+        margin-top: 0px;
+        margin-bottom: 40px;
+      }
+      .microsoftimage{
+        margin-top:-55px;
+       padding-bottom: 30px;
+    }
+      
+      
 }
 @media screen and (min-width:768px) and (max-width:767px) {
     .subtypechhange{
@@ -1573,6 +1624,31 @@ img.growth1 {
         width:188px;
       
       }
+      .hippamain{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .hippaimage{
+        width: 52%;
+      }
+      .hippaparagraph{
+      
+          
+            margin-top: 0px;
+            margin-bottom: 40px;
+          
+         
+      }
+      .micro-two{
+        margin-top: 0px;
+        margin-bottom: 40px;
+      }
+      .microsoftimage{
+        margin-top:-55px;
+       padding-bottom: 30px;
+    }
 }
 @media screen and (min-width:992px) and (max-width:1226px) {
      .postTagHide{
@@ -1588,6 +1664,44 @@ img.growth1 {
 .videoposter{
     width:auto;
 }
+.hippaparagraph{
+      
+          
+    margin-top: 0px;
+    margin-bottom: 40px;
+  
+ 
+}
+.micro-two{
+    margin-top: 0px;
+    margin-bottom: 40px;
+}
+.microsoftimage{
+    margin-top:0px;
+
+}
+
+}
+@media screen and (min-width:1227px) and (max-width:1399px) {
+    .microsoftimage{
+        margin-top:0px;
+       /* padding-bottom: 30px; */
+    }
+}
+@media screen and (min-width:1227px) and (max-width:1399px) {
+
+    .hippaparagraph{
+      
+          
+        margin-top: 0px;
+        margin-bottom: 40px;
+      
+     
+    }
+    .micro-two{
+        margin-top: 0px;
+        margin-bottom: 40px;
+    }
 }
 
 

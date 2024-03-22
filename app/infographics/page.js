@@ -98,11 +98,15 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>Maximize Risk Management Efficiency with AI and Predictive Analytics
+      <link rel="canonical" href="https://encipherhealth.com/infographics"></link>
+
+      <title>Maximize Risk Management Efficiency with AI and Predictive Analytics | Encipher Health
 </title>
       <meta property="og:title" content="Maximize Risk Management Efficiency with AI and Predictive Analytics
 "></meta>
         <meta property="og:description" content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."/>
+        <meta property="og:url" content="https://encipherhealth.com/infographics"></meta>
+
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
         <div className=" section-padding8" style={{padding:'34px 0 33px'}}>
           {/* <img

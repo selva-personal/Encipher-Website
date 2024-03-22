@@ -245,6 +245,7 @@ export default function BlogDetails() {
      
       {blogPost && (
       <>
+       <link rel="canonical" href={blogPost.metalink}></link>
        <title>{blogPost.metatitile}</title>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
@@ -257,7 +258,7 @@ export default function BlogDetails() {
       </Script>
         <meta property="og:title" content={blogPost.metatitile}></meta>
         <meta property="og:description" content={blogPost.metadiscription}/>
-     
+        <meta property="og:url" content={blogPost.metalink}></meta>
         <Layout
           headerStyle={2}
           footerStyle={2}

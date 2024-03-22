@@ -4,7 +4,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-     {/* <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -13,11 +13,15 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>How AI helps in Risk Management
+      <link rel="canonical" href="https://encipherhealth.com/how-i-helps-in-risk-management"></link>
+
+      <title>How AI helps in Risk Management | Encipher Health
 </title>
       <meta property="og:title" content="How AI helps in Risk Management
 "></meta>
-        <meta property="og:description" content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation. "/> */}
+        <meta property="og:description" content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation. "/>
+        <meta property="og:url" content="https://encipherhealth.com/how-i-helps-in-risk-management"></meta>
+
       <Layout
    headerStyle={2}
    footerStyle={2}

@@ -1187,7 +1187,7 @@ export default function Home() {
                               CogentAI{" "}
                             </Link>
                             <Link
-                              href="sedateAI"
+                              href="sedateai"
                               className="theme-btn5 font-outfit font-14  weight-700 "
                             >
                               SedateAI{" "}

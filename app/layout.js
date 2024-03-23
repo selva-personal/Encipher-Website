@@ -55,7 +55,9 @@ export default function RootLayout({ children }) {
         />
        
         <meta name="keywords" content={metadata.keywords} />
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
         {`
           window.dataLayer = window.dataLayer || [];
@@ -64,7 +66,6 @@ export default function RootLayout({ children }) {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
       <body
         className={`${nunito.variable} ${outfit.variable} ${kumbh.variable} ${lora.variable}`}
         style={{

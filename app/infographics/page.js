@@ -87,16 +87,17 @@ export default function Home() {
   <meta property="og:description" content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."/>
   <meta property="og:url" content="https://encipherhealth.com/infographics"></meta>
         
-        {/* <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload"> 
+     
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script> */}
-      </Head>
+      </Script>
      
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">

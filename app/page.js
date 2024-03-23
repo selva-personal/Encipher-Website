@@ -14,6 +14,7 @@ import Layout from "@/components/layout/Layout";
 
 import Script from "next/script";
 import dynamic from 'next/dynamic';
+import Head from "next/head";
 
 
 
@@ -68,6 +69,15 @@ const Cta3 = dynamic(() => import('@/components/sections/Cta3'), {
 export default function Home() {
   return (
     <>
+    <Head>
+    <title>Encipher Health
+</title>
+<link rel="canonical" href="https://encipherhealth.com/"></link>
+      <meta property="og:title" content="Introduction Video: AI-Powered Touchless Transparency
+"></meta>
+        <meta property="og:description" content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."/>
+        <meta property="og:url" content="https://encipherhealth.com/"></meta>
+    </Head>
     
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics">
@@ -84,13 +94,7 @@ export default function Home() {
     
 
       {/* <Welcome /> */}
-      <title>Encipher Health
-</title>
-<link rel="canonical" href="https://encipherhealth.com/"></link>
-      <meta property="og:title" content="Introduction Video: AI-Powered Touchless Transparency
-"></meta>
-        <meta property="og:description" content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."/>
-        <meta property="og:url" content="https://encipherhealth.com/"></meta>
+    
 
   <Layout headerStyle={2} footerStyle={2} color="black">
     {/* <NotificationEvents /> */}

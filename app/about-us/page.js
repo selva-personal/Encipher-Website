@@ -13,17 +13,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>hii</title>
-        <meta name="description" content="hii" />
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-        <Script id="google-analytics" strategy="lazyOnload">
-          {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-          <title>About Us | Encipher Health</title>
+      <title>About Us | Encipher Health</title>
           <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
           <meta
             property="og:title"
@@ -38,7 +28,7 @@ export default function Home() {
             property="og:url"
             content="https://encipherhealth.com/about-us"
           ></meta>
-        </Script>
+     
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
@@ -49,18 +39,7 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <title>About Us | Encipher Health</title>
-      <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
-      <meta
-        property="og:title"
-        content="About Us | Encipher Health 
-"
-      ></meta>
-      <meta
-        property="og:description"
-        content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-      />
-      <meta property="og:url" content="https://encipherhealth.com/about-us"></meta>
+     
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>

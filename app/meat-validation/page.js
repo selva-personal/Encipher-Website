@@ -6,15 +6,7 @@ export default function Home() {
   return (
     <>
     <Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
+  
     <link rel="canonical" href="https://encipherhealth.com/meat-validation"></link>
 
       <title>MEAT Validation: Ensure Maximum Validity
@@ -25,6 +17,15 @@ export default function Home() {
   <meta property="og:url" content="https://encipherhealth.com/meat-validation"></meta>
 
     </Head>
+    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
 
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="MEAT Criteria">

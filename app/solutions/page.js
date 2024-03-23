@@ -38,16 +38,7 @@ export default function Home() {
   return (
     <>
      <Head>
-      
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload"> 
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script>
+     
       <link rel="canonical" href="https://encipherhealth.com/solutions"></link>
       <title>Explore Our Healthcare Data Integration & Analytics Solutions
 </title>
@@ -56,6 +47,16 @@ export default function Home() {
         <meta property="og:description" content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."/>
         <meta property="og:url" content="https://encipherhealth.com/solutions"></meta>
       </Head>
+       
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload"> 
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
  
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
       <div className="client3-section-area section-padding5  section-padding55 margin-b30">

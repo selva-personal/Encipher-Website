@@ -49,7 +49,9 @@ export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumb
          <Head>
 
       
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+     
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 
         {`
           window.dataLayer = window.dataLayer || [];
@@ -58,7 +60,6 @@ export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumb
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      </Head>
       
            
             {headerStyle == 2 ? <Header2 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu}  color={color}/> : null}

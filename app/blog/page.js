@@ -7,23 +7,7 @@ export default function Blog() {
     return (
         <>
           <Head>
-        {/* <title>hii</title>
-        <meta
-          name="description"
-          content="hiii"
-        />
-           <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
-        `}
-      </Script> */}
-       <link rel="canonical" href="https://encipherhealth.com/blogs"></link>
-
-{/* <link>https://encipherhealth.com/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans</link> */}
+      
 <title>Blogs Covering Healthcare Technology and Industry
 </title>
 <meta property="og:title" content="Blogs Covering Healthcare Technology and Industry
@@ -32,6 +16,15 @@ export default function Blog() {
   <meta property="og:url" content="https://encipherhealth.com/blogs"></meta>
 
       </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
    
 
 

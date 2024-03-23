@@ -266,7 +266,7 @@ export default function Home() {
 
   return (
     <>
-   <Head>
+   {/* <Head>
 
        
    
@@ -286,7 +286,7 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+      </Script> */}
   
       <Layout
         headerStyle={2}

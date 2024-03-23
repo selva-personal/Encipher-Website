@@ -12,7 +12,7 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
 export default function Home() {
   return (
     <>
-      <Head>
+      {/* <Head>
       <title>About Us | Encipher Health</title>
           <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
           <meta
@@ -38,7 +38,7 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+      </Script> */}
      
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">

@@ -6,7 +6,7 @@ import Script from 'next/script'
 export default function Blog() {
     return (
         <>
-          <Head>
+          {/* <Head>
       
 <title>Blogs Covering Healthcare Technology and Industry
 </title>
@@ -24,7 +24,7 @@ export default function Blog() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+      </Script> */}
    
 
 

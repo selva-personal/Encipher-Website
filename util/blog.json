@@ -1,6 +1,7 @@
 [
   {
-      "id": "ai-advancements-in-revenue-cycle-management",
+    "id":1,
+  
       "idname": "cyclemanagement",
       "title": "AI Advancements in Revenue Cycle Management",
       "img": "blogs1.png",
@@ -30,7 +31,7 @@
       "metalink":"https://encipherhealth.com/blog/ai-advancements-in-revenue-cycle-management"
   },
   {
-      "id": "icd-10-what-medical-coders-need-to-know",
+     "id":2,
       "idname": "medicalcoders",
       "title": "ICD-10: What Medical Coders Need to Know",
       "img": "blogs2.png",
@@ -62,7 +63,7 @@
       "metalink":"https://encipherhealth.com/blog/icd-10-what-medical-coders-need-to-know"
   },
   {
-      "id": "how-encipher-ai-ensures-healthcare-law-compliance",
+      "id":3,
       "idname": "encipherai",
       "title": "How ENCIPHER AI Ensures Healthcare Law Compliance",
       "img": "blogs3.png",
@@ -100,7 +101,7 @@
       "metalink":"https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"
   },
   {
-      "id": "healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions",
+   "id":4,
       "idname": "healthcareefficiency",
       "title": "Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions",
       "img": "blogs4.png",
@@ -130,7 +131,7 @@
       "metalink":"https://encipherhealth.com/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
   },
   {
-      "id": "beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans",
+    "id":5,
       "idname": "beyondboundaries",
       "title": "Beyond Boundaries: The Uncharted Potential of AI in Health Plans",
       "img": "blogs5.png",
@@ -172,7 +173,7 @@
       "metalink":"https://encipherhealth.com/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
   },
   {
-      "id": "ai-powered-precision-the-modern-approach-to-medical-coding-and-billing",
+      "id":6,
       "idname": "ai-poweredprecision",
       "title": "AI-Powered Precision: The Modern Approach to Medical Coding and Billing",
       "img": "blogs6.png",
@@ -214,7 +215,7 @@
       "metalink":"https://encipherhealth.com/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
   },
   {
-      "id": "risk-adjustment-programs-for-providers-in-value-based-healthcare",
+  "id":7,
       "idname": "riskadjustment",
       "title": "Risk Adjustment Programs for Providers in Value-Based Healthcare",
       "img": "blogs7.png",
@@ -244,7 +245,7 @@
       "metalink":"https://encipherhealth.com/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
   },
   {
-      "id": "decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans",
+    "id":8,
       "idname": "decodingreimbursement",
       "title": "Decoding Reimbursement: The Crucial Role of HCC Coding in Health Plans",
       "img": "blog8.png",
@@ -283,7 +284,7 @@
       "metalink":"https://encipherhealth.com/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
   },
   {
-      "id": "elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies",
+    "id":9,
       "idname": "elevatinghealthcare",
       "title": "Elevating Healthcare: 8 AI Revolution in Prospective Risk Adjustment Strategies",
       "img": "blog9.png",

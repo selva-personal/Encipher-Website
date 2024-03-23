@@ -1805,8 +1805,14 @@ img.main-imgs {
 .main-img {
   position: relative;
 }
+/* img.ecommer {
+  position: absolute;
+  left: -100px;
+  bottom: 40px;
+} */
 
-img.ecommer {
+
+.ecommer {
   position: absolute;
   left: -100px;
   bottom: 40px;

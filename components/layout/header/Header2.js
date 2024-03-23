@@ -58,7 +58,7 @@ export default function Header2({
                     
                   <ul >
                     <li>
-                    <Link href="/" style={{paddingLeft:'0px'}} >
+                    <Link href="/" style={{paddingLeft:'0px'}} aria-label="Encipher Health logo" >
                       <div className="withlarg" style={{width:"163px"}}>
                       <img
                       // width={140}

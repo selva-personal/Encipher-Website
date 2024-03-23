@@ -130,7 +130,8 @@ export default function WhoWeServe() {
                    <h1 style={{marginBottom:"10px"}}>
                         Health plan
                         </h1>
-                      <h4
+                        <div>
+                        <h4
                         className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                         data-aos="fade-left"
                         data-aos-duration={1200}
@@ -138,6 +139,8 @@ export default function WhoWeServe() {
                       >
                         Enhance Operational Precision and Efficiency through AI
                       </h4>
+                        </div>
+                     
                       <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24" style={{textAlign:"justify"}}>
                         Health plan operations face growing complexity due to
                         diverse performance programs. AI-driven Risk Adjustment,

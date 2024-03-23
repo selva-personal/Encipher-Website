@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer2() {
   return (
-    <>
+    
       <div className="footer2-section-area">
         <div className="col-11 m-auto">
           <div className="row">
@@ -35,7 +35,7 @@ export default function Footer2() {
                               <i className="fa-brands fa-facebook-f" />
                             </Link> */}
                             <a
-                              href="https://www.facebook.com/profile.php?id=61555319109778"
+                              href="https://www.facebook.com/profile.php?id=61555319109778" aria-label="facebook"
                               target="_blank"
                             >
                               <i className="fa-brands fa-facebook-f"></i>
@@ -43,7 +43,7 @@ export default function Footer2() {
                           </li>
                           <li style={{marginLeft:"5px"}}>
                           <a
-                              href="https://www.linkedin.com/company/encipher-health-private-limited/?viewAsMember=true"
+                              href="https://www.linkedin.com/company/encipher-health-private-limited/?viewAsMember=true" aria-label="linkedin"
                               target="_blank"
                             >
                                  <i className="fa-brands fa-linkedin-in" />
@@ -53,7 +53,7 @@ export default function Footer2() {
                           <li style={{marginLeft:"5px"}}>
                           
                           <a
-                              href="https://www.instagram.com/encipher_health/"
+                              href="https://www.instagram.com/encipher_health/" aria-label="instagram"
                               target="_blank"
                             >
                            <i className="fa-brands fa-instagram" />
@@ -333,6 +333,6 @@ export default function Footer2() {
           className="elementor-14"
         />
       </div>
-    </>
+    
   );
 }

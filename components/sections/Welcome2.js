@@ -68,15 +68,15 @@ export default function Welcome2() {
                       alt=""
                       className="main-imgs"
                     />
-                  <div >
+                  <div className="ecommer" style={{height:'250px'}}>
                     <img
                       src=" /assets/images/sectionImage1/DashboardCAI.png"
                       alt=""
-                      className="ecommer aniamtion-key-2"
+                      className=" aniamtion-key-2"
                       data-aos="fade-left"
                       data-aos-duration={1400}
-                      width={350}
-                      height={250}
+                      // width={1366}
+                      // height={1022}
                       style={{borderRadius:"10px"}}
                     />
                     </div>

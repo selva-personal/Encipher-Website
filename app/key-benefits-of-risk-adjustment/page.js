@@ -5,7 +5,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    <Head>
+    {/* <Head>
     <link rel="canonical" href="https://encipherhealth.com/key-benefits-of-risk-adjustment"></link>
 
 <title>Key Benefits of Risk Adjustment | Encipher Health
@@ -15,7 +15,7 @@ export default function Home() {
   <meta property="og:description" content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."/>
   <meta property="og:url" content="https://encipherhealth.com/key-benefits-of-risk-adjustment"></meta>
 
-    </Head>
+    </Head> */}
     
      
       <Layout

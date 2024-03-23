@@ -242,7 +242,7 @@ export default function BlogDetails() {
      
       {blogPost && (
       <>
-       <Head>
+       {/* <Head>
         <title>hii</title>
         <meta
           name="description"
@@ -253,7 +253,7 @@ export default function BlogDetails() {
         <meta property="og:title" content={blogPost.metatitile}></meta>
         <meta property="og:description" content={blogPost.metadiscription}/>
         <meta property="og:url" content={blogPost.metalink}></meta>
-      </Head>
+      </Head> */}
        
      
         <Layout
@@ -1093,14 +1093,14 @@ export default function BlogDetails() {
                             </div>
                             <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                         </div> */}
-                          <noscript>
+                          {/* <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
             height={0}
             width={0}
             style={{ display: "none", visibility: "hidden" }}
           ></iframe>
-        </noscript>
+        </noscript> */}
           </>
        
         </Layout>

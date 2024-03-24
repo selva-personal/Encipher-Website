@@ -496,7 +496,7 @@ export default function Home() {
                          
                            
                           >
-                            <div  style={{border:"1px solid #04306F", borderRadius:"15px", backgroundColor:"#04306F", height:"388px"}}>
+                            <div  style={{border:"1px solid #04306F", borderRadius:"15px", backgroundColor:"#04306F", height:"421px"}}>
                             <h3
                       className="font-ks fotn-10 weight-500 lineh-26 color-30   "
                       style={{ color: "white", marginTop:"10px",marginBottom:"10px", textAlign:"center" }}

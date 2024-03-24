@@ -156,7 +156,7 @@ export default function Home() {
                                 className="font-outfit font-16 lineh-16 color-15 weight-400 "
                                 style={{ textAlign: "left" }}
                               >
-                                Santhosh Gopynadhan
+                                Santhosh
                               </p>
                             </div>
                           </div>

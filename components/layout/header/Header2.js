@@ -273,17 +273,7 @@ export default function Header2({
                                         </span>
                                       </span>
                                     </Link>
-                                    <Link
-                                      href="/single-index5"
-                                      className="theme-btn11 font-f-3 consultingbtn2 d-inline-block margin-t"
-                                    >
-                                      <span className="font-outfit font-16 lineh-16 weight-600 color">
-                                        Landing Page{" "}
-                                        <span>
-                                          <i className="fa-solid fa-arrow-right" />
-                                        </span>
-                                      </span>
-                                    </Link>
+                                  
                                   </div>
                                 </div>
                                 <Link

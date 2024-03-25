@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Client3() {
   return (
-    <>
+    
       <div className="client2-scetion-area service2-section-areas-first " style={{paddingBottom:"86px", paddingTop:"86px"}}>
         <img
           src="/assets/images/icons2/line2.png"
@@ -163,6 +163,6 @@ export default function Client3() {
           className="elementor-7 aniamtion-key-2"
         />
       </div>
-    </>
+  
   );
 }

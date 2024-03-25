@@ -92,7 +92,7 @@ export default function Home() {
                                   alt="Snow"
                                 />
                                 <button className="btn" onClick={toggleVideo} style={{display:"flex", justifyContent:"center",alignItems:"center"}}>
-                                  <PlayCircleOutlined  />
+                                <img loading="lazy" src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
                                 </button>
                               </>
                             ) : (

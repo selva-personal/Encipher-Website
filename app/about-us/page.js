@@ -5,30 +5,36 @@ import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+import { Button } from "antd";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
 export default function Home() {
+  const openEventScdule = () => {
+    window.open(
+      "https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements",
+      "_blank"
+    );
+  };
   return (
     <>
       <Head>
-      <title>About Us | Encipher Health</title>
-          <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
-          <meta
-            property="og:title"
-            content="About Us | Encipher Health 
+        <title>About Us | Encipher Health</title>
+        <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
+        <meta
+          property="og:title"
+          content="About Us | Encipher Health 
 "
-          ></meta>
-          <meta
-            property="og:description"
-            content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-          />
-          <meta
-            property="og:url"
-            content="https://encipherhealth.com/about-us"
-          ></meta>
-     
+        ></meta>
+        <meta
+          property="og:description"
+          content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/about-us"
+        ></meta>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
@@ -39,7 +45,6 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-     
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
@@ -250,15 +255,6 @@ export default function Home() {
                         </div>
                       </li>
                     </ul>
-                    {/* <Link
-                      href="/servicev1"
-                      className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32"
-                    >
-                      Learn More{" "}
-                      <span>
-                        <i className="fa-solid fa-arrow-right" />
-                      </span>
-                    </Link> */}
                   </div>
                 </div>
               </div>
@@ -299,223 +295,162 @@ export default function Home() {
                       solutions and services that exceed industry standards,
                       safeguarding this invaluable data.
                     </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="about2-section-area vision-down ">
-            <div className="container">
-              <div className="column align-items-center">
-                <div
-                  className="col-lg-12"
-                  data-aos="fade-center"
-                  data-aos-duration={800}
+                    <Link
+                  href="/contact"
+                  className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t12 d-inline-block learn-more"
                 >
-                  <div
-                    className="about-2-textarea"
-                    style={{
-                      textAlign: "center",
-                      marginBottom: "10px",
-                      marginTop: "70px",
-                    }}
-                  >
-                    <h1
-                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
-                      data-aos="fade-left"
-                      data-aos-duration={1000}
-                      style={{ paddingTop: "40px" }}
-                    >
-                      Next-Generation Security Solutions for Superior Data
-                      Protection
-                    </h1>
-                    <div className="hippamain">
-                      <div className="hippaimage">
-                        <img
-                          src="/assets/images/contact/hippaImage.png"
-                          alt=""
-                        />
-                      </div>
-
-                      <div className="hippaparagraph">
-                        {" "}
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-500">
-                          As electronic health records (EHRs) and digital health
-                          systems are increasingly integrated, there's an
-                          imperative for robust security measures to safeguard
-                          patient data against unauthorized access, breaches, or
-                          cyberattacks. The Health Insurance Portability and
-                          Accountability Act (HIPAA) furnishes guidelines for
-                          establishing safeguards and controls to ensure the
-                          confidentiality, integrity, and availability of
-                          electronic PHI.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="container">
-              <div className="column align-items-center">
-                <div
-                  className="col-lg-12"
-                  data-aos="fade-center"
-                  data-aos-duration={800}
-                >
-                  <div
-                    className="about-2-textarea"
-                    style={{
-                      textAlign: "center",
-                      marginBottom: "10px",
-                      marginTop: "40px",
-                    }}
-                  >
-                    <h1
-                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
-                      data-aos="fade-left"
-                      data-aos-duration={1000}
-                      // style={{ paddingTop: "40px" }}
-                    >
-                      Our Partners in Patient Data Protection Platform
-                    </h1>
-                    <div className="hippamain">
-                      <div className="micro-two">
-                        {" "}
-                        <h4 className="font-outfit font-22 lineh-26 color-17 weight-500 margin-b10">
-                          Microsoft Azure
-                        </h4>
-                        <p
-                          className="font-outfit font-16 lineh-26 color-17 weight-500"
-                          style={{ paddingBottom: "40px" }}
-                        >
-                            Microsoft Azure's robust compliance certifications,
-                      including HIPAA, underscore its dedication to adhering to
-                      industry standards and regulatory frameworks governing
-                      patient data management. Azure further aids healthcare
-                      organizations in navigating compliance requirements by
-                      offering compliance tools and resources.
-                        </p>
-                      </div>
-                      <div className="hippaimage">
-                        <img
-                          src="/assets/images/contact/microsoft.png"
-                          alt=""
-                          className="microsoftimage"
-                        />
-                      </div>
-                    </div>
+                  LEARN MORE{" "}
+                  <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                </Link>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-
-
-
-
-          {/* <div
-            className="about2-section-area vision-down "
-            style={{ paddingBottom: "85px", paddingTop: "85px" }}
+          <div
+            className="client2-scetion-area service2-section-areas-first "
+            style={{
+              paddingBottom: "10px",
+              paddingTop: "86px",
+              backgroundColor: "rgb(245, 246, 254)",
+            }}
           >
             <div className="container">
-              <div className="row ">
+              <div className="row  " style={{ marginBottom: "25px" }}>
                 <div
                   className="col-lg-6"
-                  data-aos="fade-center"
-                  data-aos-duration={800}
+                  data-aos="fade-left"
+                  data-aos-duration={1000}
+                  style={{ padding: "20px" }}
                 >
-                  <div
-                    className="about-2-textarea"
-                    style={{
-                      textAlign: "left",
-                      marginBottom: "10px",
-                    }}
-                  >
-                    <h1
-                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
-                      data-aos="fade-left"
-                      data-aos-duration={1000}
-                    >
+                  <div className="client2-textarea">
+                    <h1 className="font-lora  weight-600 color-ni  hippafont ">
                       Next-Generation Security Solutions for Superior Data
-                      Protection
+                      Protection{" "}
                     </h1>
-                    <div className="hippamain2">
-                      <div className="hippaimage2">
-                        <img
-                          src="/assets/images/contact/hippaImage.png"
-                          alt=""
-                        />
-                      </div>
-
-                      <div className="hippaparagraph2">
-                        {" "}
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-500">
-                          As electronic health records (EHRs) and digital health
-                          systems are increasingly integrated, there's an
-                          imperative for robust security measures to safeguard
-                          patient data against unauthorized access, breaches, or
-                          cyberattacks. The Health Insurance Portability and
-                          Accountability Act (HIPAA) furnishes guidelines for
-                          establishing safeguards and controls to ensure the
-                          confidentiality, integrity, and availability of
-                          electronic PHI.
-                        </p>
-                      </div>
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                      }}
+                    >
+                      <img
+                        src="/assets/images/contact/hippaImage.png"
+                        alt=""
+                        width={250}
+                        height={200}
+                      />
                     </div>
+                    <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                    HIPAA Compliant
+                    </p>
+
+                    <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+                      As electronic health records (EHRs) and digital health
+                      systems are increasingly integrated, there's an imperative
+                      for robust security measures to safeguard patient data
+                      against unauthorized access, breaches, or cyberattacks.
+                      The Health Insurance Portability and Accountability Act
+                      (HIPAA) furnishes guidelines for establishing safeguards
+                      and controls to ensure the confidentiality, integrity, and
+                      availability of electronic PHI.
+                    </p>
                   </div>
                 </div>
                 <div
                   className="col-lg-6"
-                  data-aos="fade-center"
-                  data-aos-duration={800}
-
+                  data-aos="fade-left"
+                  data-aos-duration={1000}
+                  style={{ padding: "20px" }}
                 >
-                  <div
-                    className="about-2-textarea"
-                    style={{
-                      textAlign: "left",
-                      marginBottom: "10px",
-                      flexDirection:'column',
-                      display:'flex',
-                      justifyContent:'space-between',
-                    
-                    }}
-                  >
-                    <h1
-                      className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
-                      data-aos="fade-left"
-                      data-aos-duration={1000}
-                    >
-                      Our Partners in Patient Data Protection Platform
+                  <div className="client2-textarea">
+                    <h1 className="font-lora  weight-600 color-ni  bottomspaceremove hippafont ">
+                      Our Partners in Patient Data Protection Platform{" "}
                     </h1>
-                    <div className="hippamain2">
-                      <div className="hippaimage2">
-                        <img
-                          src="/assets/images/contact/hippaImage.png"
-                          alt=""
-                        />
-                      </div>
-
-                      <div className="hippaparagraph2">
-                        {" "}
-                        <p className="font-outfit font-16 lineh-26 color-17 weight-500">
-                        Microsoft Azure's robust compliance certifications,
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                        marginBottom: "20px",
+                      }}
+                    >
+                      <img
+                        src="/assets/images/contact/microsoft.png"
+                        alt=""
+                        width={250}
+                        height={150}
+                      />
+                    </div>
+                    <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                    Microsoft Azure
+                    </p>
+                    <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+                      Microsoft Azure's robust compliance certifications,
                       including HIPAA, underscore its dedication to adhering to
                       industry standards and regulatory frameworks governing
                       patient data management. Azure further aids healthcare
                       organizations in navigating compliance requirements by
                       offering compliance tools and resources.
-                          
-                        </p>
-                      </div>
-                    </div>
+                    </p>
                   </div>
                 </div>
               </div>
             </div>
-          </div> */}
+          </div>
+          <div
+            className="about2-section-area "
+            style={{
+             
+                background:" linear-gradient(130deg, #1252DE 0%, rgba(109, 15, 221, 0.53) 100%)"
+            }}
+          >
+            <div className="container">
+              <div className="column align-items-center">
+                <div className="col-lg-12">
+                  <div
+                    className="about-2-textarea"
+                    style={{
+                      textAlign: "center",
+                    }}
+                  >
+                    <h1
+                      className="font-outfit font-20 weight-400  color-17 margin-b20 speaktoanexpert"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                      style={{
+                        paddingBottom: "25px",
+                        paddingTop: "25px",
+                        color: "white",
+                       
+                      }}
+                    >
+                     <p style={{marginTop:"10px", marginBottom:"10px" }}> Interested in ENCIPHER HEALTH'S Secure Solutions &
+                      Services?{" "}</p>
+                    
+        <a href="https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements" target="_blank" rel="noopener noreferrer" style={{
+          marginLeft: "10px",
+          padding: "10px",
+          paddingTop:"12px",
+          backgroundColor: "white",
+          borderRadius: "10px",
+          fontSize:"16px",
+          
+          cursor: "pointer", // Add cursor pointer for better UX
+        }}>
+          SPEAK TO AN EXPERT
+        </a>
+      
+                    </h1>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
 
           {/*===== MISSION END=======*/}
           {/*===== VISSION STARTS=======*/}

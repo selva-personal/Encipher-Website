@@ -83,7 +83,8 @@ export default function Video() {
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>
-                      <PlayCircleOutlined />
+                      {/* <PlayCircleOutlined /> */}
+                      <img loading="lazy" src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
                     </button>
                   </>
                 ) : (

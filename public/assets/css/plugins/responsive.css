@@ -1458,7 +1458,7 @@ img.growth1 {
     left: 50%;
     transform: translate(-50%, -50%);
     -ms-transform: translate(-50%, -50%);
-    background-color: #555;
+    /* background-color: #555; */
     color: white;
     font-size: 16px;
     padding: 12px 24px;
@@ -1468,7 +1468,7 @@ img.growth1 {
   }
   
   .containermain .btn:hover {
-    background-color: black;
+    /* background-color: black; */
   }
 
   .serve-mobile-view{
@@ -1521,6 +1521,20 @@ img.growth1 {
     width: 80%;
   
     text-align: left;
+}
+.bottomspaceremove{
+    margin-bottom: 85px;
+}
+.hippafont{
+    font-size: 40px;
+   
+        line-height: 55px;
+    
+}
+.speaktoanexpert{
+    display: flex;
+    justify-content: center;
+    
 }
 
 
@@ -1609,6 +1623,19 @@ img.growth1 {
         margin-top:-55px;
        padding-bottom: 30px;
     }
+    .bottomspaceremove{
+        margin-bottom: 0px;
+    }
+    .hippafont{
+        font-size: 35px;
+        line-height: 45px;
+    }
+    .speaktoanexpert{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        
+    }
       
       
 }
@@ -1632,6 +1659,19 @@ img.growth1 {
     .form-align-cta {
         top: -80px;
       
+    }
+    .bottomspaceremove{
+        margin-bottom: 0px;
+    }
+    .hippafont{
+        font-size: 35px;
+        line-height: 45px;
+    }
+    .speaktoanexpert{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        
     }
 }
 @media screen and (min-width:470px) and (max-width:991px) {
@@ -1682,7 +1722,35 @@ img.growth1 {
         margin-top:-55px;
        padding-bottom: 30px;
     }
+    .bottomspaceremove{
+        margin-bottom: 0px;
+    }
+    .hippafont{
+        font-size: 35px;
+        line-height: 45px;
+    }
+    .speaktoanexpert{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        
+    }
+    .speaktoanexpert{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        
+    }
 }
+@media screen and (min-width:768px) and (max-width:992px) {
+    .speaktoanexpert{
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        
+    }
+}
+
 @media screen and (min-width:992px) and (max-width:1226px) {
      .postTagHide{
    
@@ -1713,12 +1781,31 @@ img.growth1 {
     margin-top:0px;
 
 }
+.bottomspaceremove{
+    margin-bottom: 85px;
+}
+.hippafont{
+    font-size: 35px;
+}
+.speaktoanexpert{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    
+}
 
 }
 @media screen and (min-width:1227px) and (max-width:1399px) {
     .microsoftimage{
         margin-top:0px;
        /* padding-bottom: 30px; */
+    }
+    .bottomspaceremove{
+        margin-bottom: 85px;
+    }
+    .hippafont{
+        font-size: 35px;
+        line-height: 45px;
     }
 }
 @media screen and (min-width:1227px) and (max-width:1399px) {
@@ -1734,6 +1821,16 @@ img.growth1 {
     .micro-two{
         margin-top: 0px;
         margin-bottom: 40px;
+    }
+    .bottomspaceremove{
+        margin-bottom: 0px;
+    }
+    .hippafont{
+        font-size: 35px;
+        line-height: 45px;
+    }
+    .bottomspaceremove{
+        margin-bottom: 70px;
     }
 }
 

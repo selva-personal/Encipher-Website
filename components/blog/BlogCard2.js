@@ -6,11 +6,11 @@ export default function BlogCard2({ item }) {
       <div className="col-lg-4 col-md-6">
         <div className="blog1-boxarea">
           <div className="blog1-img">
-            <img src={`/assets/images/sectionimg/${item.img}`} alt="" />
+            <img  loading="lazy" src={`/assets/images/sectionimg/${item.img}`} alt="" />
           </div>
           <div className="blog1-padding">
             <div className="blog1-text">
-              <img src="/assets/images/icons/vector1.png" alt="" />
+              <img loading="lazy" src="/assets/images/icons/vector1.png" alt="" />
               <div className="color-29">
                 <p className="font-ks font-16 weight-600 color-29 lineh-26 spaceChange">
                   {item.date}

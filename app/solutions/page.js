@@ -396,7 +396,7 @@ export default function Home() {
               data-aos-duration={1000}
             >
               <div className="client4-img1" style={{ height: "100%" }}>
-                <img
+                <img loading="lazy"
                   src="/assets/images/sectionImage1/asian-microbiologists-wrapped-up-discussion 1.png"
                   alt=""
                   data-aos="zoom-in"
@@ -419,7 +419,7 @@ export default function Home() {
               data-aos-duration={1000}
             >
               <div className="client4-img1">
-                <img
+                <img loading="lazy"
                   src="/assets/images/sectionImage1/biotechnology-specialist-laboratory-conducting-experiments 2.png"
                   alt=""
                   data-aos="zoom-in"
@@ -1062,7 +1062,7 @@ export default function Home() {
               data-aos-duration={1000}
             >
               <div className="client4-img1">
-                <img
+                <img loading="lazy"
                   src="/assets/images/sectionImage1/consulting-with-lawyer.jpg"
                   alt=""
                   data-aos="zoom-in"
@@ -1145,7 +1145,7 @@ export default function Home() {
                         <div className="containermain">
       {!isPlaying ? (
         <>
-          <img
+          <img loading="lazy"
             src="/assets/images/video/postervideo.jpeg"
             alt="Snow"
           />

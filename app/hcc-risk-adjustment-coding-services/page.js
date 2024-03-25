@@ -45,7 +45,7 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/sectionImage1/infographics66.png"
                       alt=""
                       style={{marginBottom:"20px"}}

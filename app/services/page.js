@@ -305,7 +305,7 @@ export default function Home() {
                     </p>
 
                     <div className="service-vectorarea servicevector ts">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/icons/RiskAdjustment.png"
                     alt=""
                     className="ts "
@@ -345,7 +345,7 @@ export default function Home() {
                       Multi-Specialty Coding
                     </p>
                     <div className="service-vectorarea servicevector ts">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/icons/secondserviceicon.png"
                     alt=""
                     className="ts"
@@ -383,7 +383,7 @@ export default function Home() {
                       Value Added Services
                     </p>
                     <div className="service-vectorarea servicevector ts">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/icons/Valueaddedservices.png"
                     alt=""
                     className="ts"
@@ -420,7 +420,7 @@ export default function Home() {
                       Revenue Cycle Management
                     </p>
                     <div className="service-vectorarea servicevector ts">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/icons/Revenuecyclemanagement.png"
                     alt=""
                     className="ts"
@@ -1203,7 +1203,7 @@ export default function Home() {
             id="form_details"
             className="contact2-section-area section-padding5"
           >
-            <img
+            <img loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
               alt=""
               className="elementor14 aniamtion-key-1"
@@ -1408,7 +1408,7 @@ export default function Home() {
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <im loading="lazy"g
                                 src="assets/images/icons/clock1.svg"
                                 alt=""
                               />
@@ -1437,7 +1437,7 @@ export default function Home() {
                         <div className="contact-padding margin-t">
                           <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img loading="lazy"
                                 src="assets/images/icons/phone4.svg"
                                 alt=""
                               />
@@ -1455,7 +1455,7 @@ export default function Home() {
                         <div className="contact-padding margin-t ">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img loading="lazy"
                                 src="assets/images/icons/email3.svg"
                                 alt=""
                               />
@@ -1478,7 +1478,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <img
+            <img loading="lazy"
               src="/assets/images/icons2/line1(1).png"
               className="elementor13"
               alt=""

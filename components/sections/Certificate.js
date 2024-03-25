@@ -4,7 +4,7 @@ export default function Certificate() {
       <div className="counter2-section-area-first case-study-scetion-area">
     
    
-        <img
+        <img loading="lazy"
           src="/assets/images/icons2/line3.png"
           alt=""
           className="elementor-10"
@@ -23,7 +23,7 @@ export default function Certificate() {
             >
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
-                  <img src="/assets/images/certificate/hipaa_logo.png" alt="" />
+                  <img  loading="lazy" src="/assets/images/certificate/hipaa_logo.png" alt="" />
                 </div>
               </div>
             </div>
@@ -34,7 +34,7 @@ export default function Certificate() {
             >
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/certificate/iso_1.png"
                     alt=""
                     className="certificate_iso_imge"
@@ -49,7 +49,7 @@ export default function Certificate() {
             >
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/certificate/iso_2.png"
                     alt=""
                     className="certificate_iso_imge"
@@ -64,7 +64,7 @@ export default function Certificate() {
             >
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
-                  <img
+                  <img loading="lazy"
                     src="/assets/images/certificate/iso_3.png"
                     alt=""
                     className="certificate_iso_imge"
@@ -74,7 +74,7 @@ export default function Certificate() {
             </div>
           </div>
         </div>
-        <img
+        <img loading="lazy"
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-3 aniamtion-key-2"

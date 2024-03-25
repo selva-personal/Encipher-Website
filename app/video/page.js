@@ -86,8 +86,8 @@ export default function Home() {
                         <div>
                           <div className="containermain">
                             {!isPlaying ? (
-                              <>
-                                <img
+                              <> 
+                                <img loading="lazy"
                                   src="/assets/images/video/postervideo.jpeg"
                                   alt="Snow"
                                 />

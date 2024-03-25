@@ -12,7 +12,7 @@ export default function Footer2() {
                   <div className=" col-md-6" style={{width:'48p%'}}>
                     <div className="footer-logo2">
                       <div style={{ width: "163px" }}>
-                        <img
+                        <img loading="lazy"
                           // width={140}
                           // height={55}
 
@@ -130,7 +130,7 @@ export default function Footer2() {
                         <ul>
                           <li>
                             <div className="email4">
-                              <img
+                              <img loading="lazy"
                                 src="/assets/images/icons/email4.svg"
                                 alt=""
                               />
@@ -144,7 +144,7 @@ export default function Footer2() {
                           </li>
                           <li style={{marginBottom:"36px"}}>
                             <div className="email4 margin-t margin-b10">
-                              <img
+                              <img loading="lazy"
                                style={{marginTop:"-48px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
@@ -176,7 +176,7 @@ export default function Footer2() {
                           </li> */}
                           <li>
                             <div className="email4 margin-t">
-                              <img
+                              <img loading="lazy"
                                 style={{marginTop:"-48px"}}
                                 src="/assets/images/icons/location3.svg"
                                 alt=""
@@ -192,7 +192,7 @@ export default function Footer2() {
                           </li>
                           <li>
                             <div className="email4 margin-t">
-                              <img
+                              <img loading="lazy"
                                 src="/assets/images/icons/phone5.svg"
                                 alt=""
                               />
@@ -327,7 +327,7 @@ export default function Footer2() {
             </div>
           </div>
         </div>
-        <img
+        <img loading="lazy"
           src="/assets/images/elementor/elementor14.png"
           alt=""
           className="elementor-14"

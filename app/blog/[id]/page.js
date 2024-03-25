@@ -269,6 +269,7 @@ export default function BlogDetails() {
                   <div className="col-lg-10">
                     <div className="blogleftinner3-area p-0">
                       <img
+                      loading="lazy"
                         src={`/assets/images/sectionimg/${blogPost.img}`}
                         alt=""
                         className="w-100 innerimg"
@@ -296,13 +297,13 @@ export default function BlogDetails() {
                           </div>
                         </div>
                         <div className="alex">
-                          <img src="/assets/images/icons/daterane.png" alt="" />
+                          <img loading="lazy" src="/assets/images/icons/daterane.png" alt="" />
                           <div className="font-16 lineh-16 font-ks weight-600 color-29">
                             {blogPost.date}
                           </div>
                         </div>
                         <div className="alex">
-                          <img src="/assets/images/icons/tag1.png" alt="" />
+                          <img loading="lazy" src="/assets/images/icons/tag1.png" alt="" />
                           <div className="color-29">
                             <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange ">
                               Healthcare
@@ -310,7 +311,7 @@ export default function BlogDetails() {
                           </div>
                         </div>
                         <div className="alex alex1">
-                          <img src="/assets/images/icons/cmnt1.svg" alt="" />
+                          <img loading="lazy" src="/assets/images/icons/cmnt1.svg" alt="" />
                           <Link href="#blog_details" className="color-29">
                           <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange">
                               2 Comments

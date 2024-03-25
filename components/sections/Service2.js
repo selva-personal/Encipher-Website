@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function Service2() {
   return (
-    <>
+  
       <div
         className="service2-section-areas section-padding8 pt-5 pb-5"
         // style={{ background: "none" }}
@@ -14,7 +14,7 @@ export default function Service2() {
           alt=""
           className="elementoe5"
         /> */}
-          <img
+          <img loading="lazy"
           src="/assets/images/icons2/line3.png"
           alt=""
           className="elementor-10"
@@ -53,7 +53,7 @@ export default function Service2() {
                 style={{ boxShadow: "0px 0px 16px 0px #888888" }}
               >
                 <div className="service2-icon">
-                  <img
+                  <img loading="lazy"
                     width={60}
                     src="/assets/images/icons1/CAICell.png"
                     alt=""
@@ -90,7 +90,7 @@ export default function Service2() {
                 style={{ boxShadow: "0px 0px 16px 0px #888888" }}
               >
                 <div className="service2-icon">
-                  <img
+                  <img loading="lazy"
                     width={60}
                     src="/assets/images/icons1/Sedate AIlogoF.png"
                     alt=""
@@ -247,7 +247,7 @@ export default function Service2() {
             </div>
           </div> */}
         </div>
-        <img
+        <img loading="lazy"
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-3 aniamtion-key-2"
@@ -258,6 +258,6 @@ export default function Service2() {
           className="elementor-7 aniamtion-key-2"
         /> */}
       </div>
-    </>
+    
   );
 }

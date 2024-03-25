@@ -55,7 +55,7 @@ import Link from "next/link"
 
 export default function Testimonial6() {
     return (
-        <>
+        
 
             <div className="testimonial6-section-area section-padding5" >
                 <div className="container" style={{marginBottom:'91px'}}>
@@ -246,6 +246,6 @@ export default function Testimonial6() {
                     </div>
                 </div>
             </div>
-        </>
+        
     )
 }

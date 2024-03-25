@@ -123,8 +123,8 @@ export default function WhoWeServe() {
                 <div className="row align-items-center">
                   <div
                     className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1400}
+                    // data-aos="fade-left"
+                    // data-aos-duration={1400}
                   >
                     <div className="about-7textarea">
                    <h1 style={{marginBottom:"10px"}}>
@@ -133,8 +133,8 @@ export default function WhoWeServe() {
                         <div>
                         <h4
                         className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
-                        data-aos="fade-left"
-                        data-aos-duration={1200}
+                        // data-aos="fade-left"
+                        // data-aos-duration={1200}
                         style={{textAlign:"justify"}}
                       >
                         Enhance Operational Precision and Efficiency through AI
@@ -207,7 +207,8 @@ export default function WhoWeServe() {
                     data-aos-duration={1000}
                   >
                     <div className="about7-images" style={{marginTop:"30px", marginBottom:"30px"}}>
-                      <img
+                      <img loading="lazy"
+                      tabIndex="-1"
                         src="/assets/images/serve/healthplans.png"
                         alt=""
                         className="about7images"
@@ -232,8 +233,8 @@ export default function WhoWeServe() {
                 <div className="row align-items-center">
                   <div
                     className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1400}
+                    // data-aos="fade-left"
+                    // data-aos-duration={1400}
                   >
                     <div className="about-7textarea">
                     <h1 style={{marginBottom:"10px"}}>
@@ -314,7 +315,8 @@ export default function WhoWeServe() {
                     data-aos-duration={1000}
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
-                      <img
+                      <img loading="lazy"
+                      tabIndex="-1"
                         src="/assets/images/serve/providers.png"
                         alt=""
                         className="about7images"
@@ -334,8 +336,8 @@ export default function WhoWeServe() {
                 <div className="row align-items-center">
                   <div
                     className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1400}
+                    // data-aos="fade-left"
+                    // data-aos-duration={1400}
                   >
                     <div className="about-7textarea">
                     <h1 style={{marginBottom:"10px"}}>
@@ -409,11 +411,13 @@ export default function WhoWeServe() {
                   </div>
                   <div
                     className="col-lg-6"
-                    data-aos="zoom-out"
-                    data-aos-duration={1000}
+                   
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
-                      <img
+                      <img loading="lazy"
+                       data-aos="zoom-out"
+                       data-aos-duration={1000}
+                      tabIndex="-1"
                         src="/assets/images/serve/acos.png"
                         alt=""
                         className="about7images"

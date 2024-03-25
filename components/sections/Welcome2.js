@@ -15,7 +15,7 @@ export default function Welcome2() {
                 {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b24 d-inline-block">
                   Maximize Your Potential with Expert Consultation
                 </span> */}
-                <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
+                <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24 bg-color-voilet" >
                    
                    Maximize Your Potential with Expert Consultation
                     </span>
@@ -63,30 +63,36 @@ export default function Welcome2() {
                 <div className="welcome-imgs-area">
                   <div className="main-img">
                  
-                    <img
+                    <img  loading="lazy"
+                    tabIndex="-1"
                       src="/assets/images/sectionimg/welcome-img-2.png"
                       alt=""
+                      height='auto'
+
                       className="main-imgs"
                     />
-                  <div className="ecommer" style={{height:'250px'}}>
-                    <img
+                  <div className="ecommer ecommer-img" >
+                    <img loading="lazy"
+                    tabIndex="-1"
                       src=" /assets/images/sectionImage1/DashboardCAI.png"
                       alt=""
-                      className=" aniamtion-key-2"
+                      className=" aniamtion-key-2 img-welcome1"
                       data-aos="fade-left"
                       data-aos-duration={1400}
-                      // width={1366}
-                      // height={1022}
+                      width={350}
+                      // min-height='auto'  
                       style={{borderRadius:"10px"}}
                     />
                     </div>
                   </div>
-                  <img
+                  <img loading="lazy"
+                  tabIndex="-1"
                     src="/assets/images/icons2/round.png"
                     alt=""
                     className="elementor-8 aniamtion-key-1"
                   />
-                  <img
+                  <img loading="lazy"
+                  tabIndex="-1"
                     src="/assets/images/icons2/halfcircle.png"
                     alt=""
                     className="elementor9 aniamtion-key-2"
@@ -96,7 +102,7 @@ export default function Welcome2() {
             </div>
           </div>
         </div>
-        <img
+        <img loading="lazy"
           src="/assets/images/icons2/line1(1).png"
           alt=""
           className="elementor-6"

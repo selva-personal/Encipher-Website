@@ -39,6 +39,7 @@ export default function Home() {
                 <div className="col-lg-10">
                   <div className="blogleftinner3-area p-0">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/casestudy.png"
                       alt=""
                       className="w-100 innerimg"
@@ -61,13 +62,14 @@ export default function Home() {
                       <div className="row">
                         <div
                           className="col-lg-3 col-md-6"
-                          data-aos="zoom-in"
-                          data-aos-duration={800}
+                          // data-aos="zoom-in"
+                          // data-aos-duration={800}
                         >
                           <div className="countre22-boxarea text-center">
                             <div className="counter-box">
                               <h1 className="font-outfit font-20 lineh-52 color-17 weight-400 counterCenter1 ">
                                 <img
+                                loading="lazy"
                                   src="/assets/images/caseStudy/Author13.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }} />
@@ -82,8 +84,8 @@ export default function Home() {
                         </div>
                         <div
                           className="col-lg-3 col-md-6"
-                          data-aos="zoom-in"
-                          data-aos-duration={1000}
+                          // data-aos="zoom-in"
+                          // data-aos-duration={1000}
                         >
                           <div className="countre22-boxarea text-center">
                             <div className="counter-box">
@@ -92,6 +94,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
+                                loading="lazy"
                                   src="/assets/images/caseStudy/company.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
@@ -109,8 +112,8 @@ export default function Home() {
                         </div>
                         <div
                           className="col-lg-3 col-md-6"
-                          data-aos="zoom-in"
-                          data-aos-duration={1200}
+                          // data-aos="zoom-in"
+                          // data-aos-duration={1200}
                         >
                           <div className="countre22-boxarea Industry-boxarea text-center">
                             <div className="counter-box">
@@ -119,6 +122,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
+                                loading="lazy"
                                   src="/assets/images/caseStudy/Industry.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
@@ -136,8 +140,8 @@ export default function Home() {
                         </div>
                         <div
                           className="col-lg-3 col-md-6"
-                          data-aos="zoom-in"
-                          data-aos-duration={1400}
+                          // data-aos="zoom-in"
+                          // data-aos-duration={1400}
                         >
                           <div className="countre22-boxarea Author-boxarea text-center">
                             <div className="counter-box">
@@ -146,6 +150,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
+                                loading="lazy"
                                   src="/assets/images/caseStudy/Author.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
@@ -168,14 +173,14 @@ export default function Home() {
                         <div className="row align-items-start">
                           <div
                             className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1400}
+                            // data-aos="fade-left"
+                            // data-aos-duration={1400}
                           >
                             <div>
                               <h3
                                 className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Challenges
@@ -192,14 +197,14 @@ export default function Home() {
                           </div>
                           <div
                             className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1400}
+                            // data-aos="fade-left"
+                            // data-aos-duration={1400}
                           >
                             <div>
                               <h3
                                 className="font-lora  lineh-42 weight-500 color-h7 "
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Title
@@ -216,8 +221,8 @@ export default function Home() {
                               </h3>
                               <h3
                                 className="font-outfit font-20  lineh-10 weight-500 color-h7 "
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Calculated RAF Score:
@@ -230,8 +235,8 @@ export default function Home() {
                               </p>
                               <h3
                                 className="font-outfit  font-20 lineh-10 weight-500 color-h7 "
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Annual Revenue:
@@ -264,14 +269,14 @@ export default function Home() {
                         <div className="row align-items-start">
                           <div
                             className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1400}
+                            // data-aos="fade-left"
+                            // data-aos-duration={1400}
                           >
                             <div>
                               <h3
                                 className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Solutions
@@ -285,15 +290,15 @@ export default function Home() {
                           </div>
                           <div
                             className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1400}
+                            // data-aos="fade-left"
+                            // data-aos-duration={1400}
                           >
                             <div>
                               <h3
                                 className="font-lora  lineh-42 weight-500 color-h7 "
                                 data-aos="fade-left"
-                                data-aos-duration={1200}
-                                style={{ color: "black" }}
+                                // data-aos-duration={1200}
+                                // style={{ color: "black" }}
                               >
                                 Title
                               </h3>
@@ -304,15 +309,15 @@ export default function Home() {
                               <h3
                                 className="font-lora font-20  lineh-42 weight-500 color-h7 "
                                 style={{ color: "black" }}
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                               >
                                 Accurate Risk Adjustment Factor
                               </h3>
                               <h3
                                 className="font-lora font-20  lineh-10 weight-500 color-h7 "
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Calculated RAF Score:
@@ -325,8 +330,8 @@ export default function Home() {
                               </p>
                               <h2
                                 className="font-lora font-20   lineh-10 weight-500 color-h7 "
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Annual Revenue:
@@ -357,8 +362,8 @@ export default function Home() {
                         <div className="column align-items-center">
                           <div
                             className="col-lg-12"
-                            data-aos="fade-center"
-                            data-aos-duration={800}
+                            // data-aos="fade-center"
+                            // data-aos-duration={800}
                           >
                             <div
                               className="about-2-textarea"
@@ -367,8 +372,8 @@ export default function Home() {
              >
                               <div
                                 className="pera-background12"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
+                                // data-aos="fade-left"
+                                // data-aos-duration={1200}
                                 style={{ borderLeft: "10px solid #2736FF" }}
                               >
                                 <div
@@ -407,8 +412,8 @@ export default function Home() {
                         <div className="row align-items-start">
                           <div
                             className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1400}
+                            // data-aos="fade-left"
+                            // data-aos-duration={1400}
                             style={{marginBottom:"20px"}}
                        
                           >
@@ -491,8 +496,8 @@ export default function Home() {
                           </div>
                           <div
                             className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1400}
+                            // data-aos="fade-left"
+                            // data-aos-duration={1400}
                          
                            
                           >

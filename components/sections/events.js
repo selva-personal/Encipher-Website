@@ -93,7 +93,7 @@ export default function Events() {
         />
       </div> */}
          <div className="cta5-section-area section-padding4">
-            <img
+            <img loading="lazy"
               src="/assets/images/elementor/elementor72.png"
               alt=""
               className="elementors72"
@@ -138,7 +138,7 @@ export default function Events() {
                 </div>
               </div>
             </div>
-            <img
+            <img loading="lazy"
               src="/assets/images/elementor/elementor72.png"
               alt=""
               className="elementors73"

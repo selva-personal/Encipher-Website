@@ -105,7 +105,7 @@ export default function Testimonial2() {
   const swiper = useSwiper();
 
   return (
-    <>
+    
       <div
         className="testimonial2-scetion-area  "
         style={{
@@ -157,7 +157,7 @@ export default function Testimonial2() {
                       width: "186px",
                     }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/1.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -182,7 +182,7 @@ export default function Testimonial2() {
                       marginTop: "15px",
                     }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/2.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -213,7 +213,7 @@ export default function Testimonial2() {
                       marginTop: "20px",
                     }}
                   >
-                    <img src="/assets/images/clients/healthmedpro.png" alt="" />
+                    <img loading="lazy" src="/assets/images/clients/healthmedpro.png" alt="" />
                   </div>
                 </SwiperSlide>
                 <SwiperSlide
@@ -234,7 +234,7 @@ export default function Testimonial2() {
                       marginTop: "19px",
                     }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/4.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -274,7 +274,7 @@ export default function Testimonial2() {
                     className="qutio1 clinet_logo"
                     style={{ width: "200px" }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/1.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -289,7 +289,7 @@ export default function Testimonial2() {
                     className="qutio1  clinet_logo"
                     style={{ width: "200px" }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/2.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -305,7 +305,7 @@ export default function Testimonial2() {
                     className="qutio1 clinet_logo"
                     style={{ width: "270px", marginBottom: "10px" }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/3.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -324,7 +324,7 @@ export default function Testimonial2() {
                       marginBottom: "10px",
                     }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/4.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -341,6 +341,6 @@ export default function Testimonial2() {
         </div>
         {/* <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" /> */}
       </div>
-    </>
+    
   );
 }

@@ -131,6 +131,7 @@ export default function Home() {
                 <div className="single-portfolio singlecase " >
                   <div className="portfolio-images singleportfolio">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/info1.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -170,6 +171,7 @@ export default function Home() {
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/info2.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -207,6 +209,7 @@ export default function Home() {
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/info3.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -246,6 +249,7 @@ export default function Home() {
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/info4.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -285,6 +289,7 @@ export default function Home() {
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/info5.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -323,6 +328,7 @@ export default function Home() {
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
+                    loading="lazy"
                       src="/assets/images/sectionImage1/info6.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}

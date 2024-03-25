@@ -375,7 +375,7 @@ export default function Home() {
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img loading="lazy"
                                 src="assets/images/icons/clock1.svg"
                                 alt=""
                               />
@@ -404,7 +404,7 @@ export default function Home() {
                         <div className="contact-padding margin-t">
                           <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img loading="lazy"
                                 src="assets/images/icons/phone4.svg"
                                 alt=""
                               />
@@ -422,7 +422,7 @@ export default function Home() {
                         <div className="contact-padding margin-t ">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img loading="lazy"
                                 src="assets/images/icons/email3.svg"
                                 alt=""
                               />
@@ -625,14 +625,7 @@ export default function Home() {
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div> */}
         </div>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
-            height={0}
-            width={0}
-            style={{ display: "none", visibility: "hidden" }}
-          ></iframe>
-        </noscript>
+      
       </Layout>
       <noscript>
         <iframe

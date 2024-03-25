@@ -515,7 +515,7 @@ Description:
         left: 0;
         position: relative;
         top: 0;
-        width: 100%;
+        width: 100% !important;
         height: 100% !important;
         margin-top: 30px;
         object-fit: cover;
@@ -1635,6 +1635,9 @@ img.growth1 {
     }
 }
 @media screen and (min-width:470px) and (max-width:991px) {
+    .img-welcome1{
+        width: 100% !important;
+    }
 
     .form-align-cta {
         top: -80px;
@@ -2017,7 +2020,7 @@ width: 55% !important;
         left: 0;
         position: relative;
         top: 0;
-        width: 100%;
+        width: 100% !important;
         height: 100% !important; 
         margin-top: 30px;
         object-fit: cover;
@@ -3696,7 +3699,7 @@ button.themebtn14 {
         left: 0;
         position: relative;
         top: 0;
-        width: 100%;
+        width: 100% !important;
         height: 100% !important;
         margin-top: 30px;
         object-fit: cover;

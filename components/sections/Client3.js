@@ -2,9 +2,9 @@ import Link from "next/link";
 
 export default function Client3() {
   return (
-    <>
+    
       <div className="client2-scetion-area service2-section-areas-first " style={{paddingBottom:"86px", paddingTop:"86px"}}>
-        <img
+        <img loading="lazy"
           src="/assets/images/icons2/line2.png"
           alt=""
           className="elementoe5"
@@ -13,8 +13,8 @@ export default function Client3() {
           <div className="row align-items-center " style={{marginBottom:'25px'}}>
             <div
               className="col-lg-6"
-              data-aos="fade-left"
-              data-aos-duration={1000}
+              // data-aos="fade-left"
+              // data-aos-duration={1000}
             >
               <div className="client2-textarea">
                 {/* <span className="finance1 font-16 font-nunito lineh-16 weight-600 color-25 margin-b24">
@@ -89,7 +89,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1 margin-b30">
                   <div className="service3-icon">
-                    <img width={40} src="/assets/images/icons1/process_6078787.png" alt="" />
+                    <img loading="lazy" width={40} src="/assets/images/icons1/process_6078787.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <div
@@ -113,7 +113,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1 margin-b30">
                   <div className="service3-icon">
-                    <img width={40} src="/assets/images/icons1/magnifying-glass_3539648.png" alt="" />
+                    <img loading="lazy" width={40} src="/assets/images/icons1/magnifying-glass_3539648.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <div
@@ -137,7 +137,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1">
                   <div className="service3-icon">
-                    <img width={40} src="/assets/images/icons1/computer-screen_14122579.png" alt="" />
+                    <img loading="lazy" width={40} src="/assets/images/icons1/computer-screen_14122579.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <div
@@ -157,12 +157,12 @@ export default function Client3() {
             </div>
           </div>
         </div>
-         <img
+         <img   loading="lazy"
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-7 aniamtion-key-2"
         />
       </div>
-    </>
+    
   );
 }

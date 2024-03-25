@@ -78,7 +78,7 @@ export default function Video() {
               <div className="containermain">
                 {!isPlaying ? (
                   <>
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/video/cogentAIcoverimage1.png"
                       alt="Snow"
                     />

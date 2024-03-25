@@ -33,7 +33,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               <div className="mobile-logo">
                 <Link href="/">
                   <div style={{ width: "129px" }}>
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/icons1/Untitled design 6.png"
                       alt=""
                     />
@@ -57,7 +57,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
           <div className="logos">
             <Link href="/">
               <div style={{ width: "129px" }}>
-                <img src="/assets/images/icons1/Untitled design 6.png" alt="" />
+                <img loading="lazy" src="/assets/images/icons1/Untitled design 6.png" alt="" />
               </div>
             </Link>
           </div>
@@ -588,7 +588,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
               <div className="footer4-contact-info">
                 <div className="contact-info-single">
                   <div className="contact-info-icon">
-                    <img src="/assets/images/icons/phone5.svg" alt="" />
+                    <img loading="lazy" src="/assets/images/icons/phone5.svg" alt="" />
                   </div>
                   <div className="contact-info-text">
                     <div className="font-ks font-16 lineh-26 weight-500 color-21">
@@ -598,7 +598,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                 </div>
                 <div className="contact-info-single">
                   <div className="contact-info-icon">
-                    <img src="/assets/images/icons/email4.svg" alt="" />
+                    <img loading="lazy" src="/assets/images/icons/email4.svg" alt="" />
                   </div>
                   <div className="contact-info-text">
                     <div className="font-ks font-16 lineh-26 weight-500 color-21">
@@ -612,7 +612,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   </h3>
                   <div className="contact-info-single">
                     <div className="contact-info-icon">
-                      <img src="/assets/images/icons/location2.png" alt="" />
+                      <img loading="lazy"  src="/assets/images/icons/location2.png" alt="" />
                     </div>
                     <div className="contact-info-text">
                       <div className="font-ks font-16 lineh-26 weight-500 color-21">
@@ -629,7 +629,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   </h3>
                   <div className="contact-info-single">
                     <div className="contact-info-icon">
-                      <img src="/assets/images/icons/location2.png" alt="" />
+                      <img loading="lazy"  src="/assets/images/icons/location2.png" alt="" />
                     </div>
                     <div className="contact-info-text">
                       <div className="font-ks font-16 lineh-26 weight-500 color-21">

@@ -69,7 +69,7 @@ const Cta3 = dynamic(() => import('@/components/sections/Cta3'), {
 export default function Home() {
   return (
     <>
-    {/* <Head>
+    <Head>
     <title>Encipher Health
 </title>
 <link rel="canonical" href="https://encipherhealth.com/"></link>
@@ -87,7 +87,7 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script> */}
+      </Script>
      
 
    

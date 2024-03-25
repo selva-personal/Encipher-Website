@@ -182,7 +182,7 @@ export default function Home() {
   // };
   return (
     <>
-      {/* <Head>
+      <Head>
         
       <title>Contact Us | Encipher Health</title>
       <link rel="canonical" href="https://encipherhealth.com/contact"></link>
@@ -208,7 +208,7 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script> */}
+      </Script>
     
 
       <Layout

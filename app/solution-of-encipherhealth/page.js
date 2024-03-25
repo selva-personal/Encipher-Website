@@ -5,7 +5,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    {/* <Head>
+    <Head>
     <link rel="canonical" href="https://encipherhealth.com/solution-of-encipherhealth"></link>
       <title> 
  	
@@ -18,7 +18,7 @@ export default function Home() {
         <meta property="og:description" content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."/>
         <meta property="og:url" content="https://encipherhealth.com/solution-of-encipherhealth"></meta>
 
-    </Head> */}
+    </Head>
      
       <Layout
        headerStyle={2}

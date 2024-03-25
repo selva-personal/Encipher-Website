@@ -5,7 +5,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    {/* <Head>
+    <Head>
     <link rel="canonical" href="https://encipherhealth.com/how-i-helps-in-risk-management"></link>
 
 <title>How AI helps in Risk Management | Encipher Health
@@ -14,7 +14,7 @@ export default function Home() {
 "></meta>
   <meta property="og:description" content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation. "/>
   <meta property="og:url" content="https://encipherhealth.com/how-i-helps-in-risk-management"></meta>
-    </Head> */}
+    </Head>
    
 
       <Layout

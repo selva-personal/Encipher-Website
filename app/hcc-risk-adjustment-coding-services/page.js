@@ -5,7 +5,7 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    {/* <Head>
+    <Head>
     <link rel="canonical" href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"></link>
 
 <title> 
@@ -18,7 +18,7 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
 "></meta>
   <meta property="og:description" content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."/>
   <meta property="og:url" content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"></meta>
-    </Head> */}
+    </Head>
   
 
       <Layout

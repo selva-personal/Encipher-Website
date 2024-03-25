@@ -37,7 +37,7 @@ export default function Home() {
 
   return (
     <>
-     {/* <Head>
+     <Head>
      
       <link rel="canonical" href="https://encipherhealth.com/solutions"></link>
       <title>Explore Our Healthcare Data Integration & Analytics Solutions
@@ -56,7 +56,7 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script> */}
+      </Script>
  
     <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solution Overview">
       <div className="client3-section-area section-padding5  section-padding55 margin-b30">

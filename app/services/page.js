@@ -199,7 +199,7 @@ export default function Home() {
 
   return (
     <>
-     {/* <Head>
+     <Head>
     
       <link rel="canonical" href="https://encipherhealth.com/services"></link>
       <title>Healthcare Risk Adjustment Coding Services
@@ -218,7 +218,7 @@ export default function Home() {
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script> */}
+      </Script>
   
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
         <div className="works11-section-area " style={{ padding: "70px 0px" }}>

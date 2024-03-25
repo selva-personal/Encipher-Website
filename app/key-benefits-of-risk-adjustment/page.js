@@ -16,6 +16,15 @@ export default function Home() {
   <meta property="og:url" content="https://encipherhealth.com/key-benefits-of-risk-adjustment"></meta>
 
     </Head>
+    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
     
      
       <Layout

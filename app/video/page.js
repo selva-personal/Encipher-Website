@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
 
 import { PlayCircleOutlined } from "@ant-design/icons";
+import Script from "next/script";
 
 export default function Home() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -13,8 +14,17 @@ export default function Home() {
     setShouldAutoplay(true);
   };
 
-  return (
-    <div style={{width:"100%", height:"100%"}}>
+  return (<>
+    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <div style={{width:"100%", height:"100%"}}>
       <div className="client10-section-area ">
         <div className="container">
           <div className="blog-11-section-area  margin-b30">
@@ -133,6 +143,8 @@ export default function Home() {
         </div>
       </div>
     </div>
+  </>
+    
   );
 }
  

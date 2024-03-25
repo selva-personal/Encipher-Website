@@ -1,4 +1,4 @@
-.detailsContainer{
+/* .detailsContainer{
   height: 200px;
   text-align: center;
   display: flex;
@@ -13,35 +13,35 @@
 }
 .calenderContainer{
   border-left: 1px solid #efeaea;
-  height: 650px;
+  height: 650px; */
   /* margin-left: -25px; */
   /* padding-top: 25px; */
   /* padding-right: 20px; */
-}
-.formContainerMain{
-  border-left: 1px solid #efeaea;
+/* } */
+/* .formContainerMain{
+  border-left: 1px solid #efeaea; */
   /* margin-left: -25px; */
   /* padding-top: 25px; */
   /* padding-right: 20px; */
-}
-.title2{
+/* } */
+/* .title2{
   margin: 20px 0 0 20px;
 }
 .detailsContainer2 h4{
   margin: 10px;
   text-align: center;
 }
-.calenderMain{
+.calenderMain{ */
   /* margin-top: 20px; */
-}
-.calenderContainer2{
+/* } */
+/* .calenderContainer2{ */
   /* margin-left: 40px; */
-  margin: 20px;
-}
-.style_timeBtn__m2wPm {
+  /* margin: 20px; */
+/* } */
+/* .style_timeBtn__m2wPm {
 
-}
-.timesContainer{
+} */
+/* .timesContainer{
   margin: 25px 30px 20px 30px;
 }
 .timeBtn {
@@ -153,14 +153,14 @@
 } 
   .calenderContainer {
     border-left: 1px solid #efeaea;
-    height: 420px;
+    height: 420px; */
     /* margin-left: -25px; */
     /* padding-top: 25px; */
     /* padding-right: 20px; */
-}
+/* } */
 
 
-.timeBtn{
+/* .timeBtn{
   border: 1px solid #0069ff;
   margin-bottom: 10px;
   padding: 7px;
@@ -199,11 +199,11 @@
 }
   .calenderContainer {
     border-left: 1px solid #efeaea;
-    height: 523px;
+    height: 523px; */
     /* margin-left: -25px; */
     /* padding-top: 25px; */
     /* padding-right: 20px; */
-}
+/* }
 
 
 .timeBtn{
@@ -245,11 +245,11 @@
 }
   .calenderContainer {
     border-left: 1px solid #efeaea;
-    height: 665px !important;
+    height: 665px !important; */
     /* margin-left: -25px; */
     /* padding-top: 25px; */
     /* padding-right: 20px; */
-}
+/* }
 
 
 .timeBtn{
@@ -282,4 +282,4 @@
   top: -6px;
   right: 68px;
 }
-}
+} */

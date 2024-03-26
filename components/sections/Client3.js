@@ -4,7 +4,7 @@ export default function Client3() {
   return (
     
       <div className="client2-scetion-area service2-section-areas-first " style={{paddingBottom:"86px", paddingTop:"86px"}}>
-        <img loading="lazy"
+        <img 
           src="/assets/images/icons2/line2.png"
           alt=""
           className="elementoe5"
@@ -89,7 +89,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1 margin-b30">
                   <div className="service3-icon">
-                    <img loading="lazy" width={40} src="/assets/images/icons1/process_6078787.png" alt="" />
+                    <img  width={40} src="/assets/images/icons1/process_6078787.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <div
@@ -113,7 +113,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1 margin-b30">
                   <div className="service3-icon">
-                    <img loading="lazy" width={40} src="/assets/images/icons1/magnifying-glass_3539648.png" alt="" />
+                    <img  width={40} src="/assets/images/icons1/magnifying-glass_3539648.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <div
@@ -137,7 +137,7 @@ export default function Client3() {
               >
                 <div className="service3-boxarea1">
                   <div className="service3-icon">
-                    <img loading="lazy" width={40} src="/assets/images/icons1/computer-screen_14122579.png" alt="" />
+                    <img  width={40} src="/assets/images/icons1/computer-screen_14122579.png" alt="" />
                   </div>
                   <div className="service3-auhtor3">
                     <div
@@ -157,7 +157,7 @@ export default function Client3() {
             </div>
           </div>
         </div>
-         <img   loading="lazy"
+         <img   
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-7 aniamtion-key-2"

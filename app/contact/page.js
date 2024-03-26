@@ -375,7 +375,7 @@ export default function Home() {
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img 
                                 src="assets/images/icons/clock1.svg"
                                 alt=""
                               />
@@ -404,7 +404,7 @@ export default function Home() {
                         <div className="contact-padding margin-t">
                           <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img 
                                 src="assets/images/icons/phone4.svg"
                                 alt=""
                               />
@@ -422,7 +422,7 @@ export default function Home() {
                         <div className="contact-padding margin-t ">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img 
                                 src="assets/images/icons/email3.svg"
                                 alt=""
                               />

@@ -32,7 +32,7 @@ export default function Casestudy1() {
             <div className="col-lg-4">
               <div className="single-portfolio singlecase">
                 <div className="portfolio-images singleportfolio">
-                  <img loading="lazy" src="/assets/images/sectionimg/case-img1.png" alt="" />
+                  <img  src="/assets/images/sectionimg/case-img1.png" alt="" />
                 </div>
                 <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -65,7 +65,7 @@ export default function Casestudy1() {
             <div className="col-lg-4">
               <div className="single-portfolio singlecase">
                 <div className="portfolio-images singleportfolio">
-                  <img loading="lazy" src="/assets/images/sectionimg/case-img2.png" alt="" />
+                  <img  src="/assets/images/sectionimg/case-img2.png" alt="" />
                 </div>
                 <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
@@ -98,7 +98,7 @@ export default function Casestudy1() {
             <div className="col-lg-4">
               <div className="single-portfolio singlecase">
                 <div className="portfolio-images singleportfolio">
-                  <img loading="lazy" src="/assets/images/sectionimg/case-img3.png" alt="" />
+                  <img  src="/assets/images/sectionimg/case-img3.png" alt="" />
                 </div>
                 <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">

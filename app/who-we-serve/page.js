@@ -218,7 +218,7 @@ export default function WhoWeServe() {
                     data-aos-duration={1000}
                   >
                     <div className="about7-images" style={{marginTop:"30px", marginBottom:"30px"}}>
-                      <img loading="lazy"
+                      <img
                       tabIndex="-1"
                         src="/assets/images/serve/healthplans.png"
                         alt=""
@@ -326,7 +326,7 @@ export default function WhoWeServe() {
                     data-aos-duration={1000}
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
-                      <img loading="lazy"
+                      <img 
                       tabIndex="-1"
                         src="/assets/images/serve/providers.png"
                         alt=""
@@ -425,7 +425,7 @@ export default function WhoWeServe() {
                    
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
-                      <img loading="lazy"
+                      <img
                        data-aos="zoom-out"
                        data-aos-duration={1000}
                       tabIndex="-1"

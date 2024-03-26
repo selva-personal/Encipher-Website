@@ -78,13 +78,13 @@ export default function Video() {
               <div className="containermain">
                 {!isPlaying ? (
                   <>
-                    <img loading="lazy"
+                    <img
                       src="/assets/images/video/cogentAIcoverimage1.png"
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>
                       {/* <PlayCircleOutlined /> */}
-                      <img loading="lazy" src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
+                      <img src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
                     </button>
                   </>
                 ) : (

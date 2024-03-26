@@ -14,7 +14,7 @@ export default function Service2() {
           alt=""
           className="elementoe5"
         /> */}
-          <img loading="lazy"
+          <img 
           src="/assets/images/icons2/line3.png"
           alt=""
           className="elementor-10"
@@ -53,7 +53,7 @@ export default function Service2() {
                 style={{ boxShadow: "0px 0px 16px 0px #888888" }}
               >
                 <div className="service2-icon">
-                  <img loading="lazy"
+                  <img 
                     width={60}
                     src="/assets/images/icons1/CAICell.png"
                     alt=""
@@ -90,7 +90,7 @@ export default function Service2() {
                 style={{ boxShadow: "0px 0px 16px 0px #888888" }}
               >
                 <div className="service2-icon">
-                  <img loading="lazy"
+                  <img 
                     width={60}
                     src="/assets/images/icons1/Sedate AIlogoF.png"
                     alt=""
@@ -247,7 +247,7 @@ export default function Service2() {
             </div>
           </div> */}
         </div>
-        <img loading="lazy"
+        <img 
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-3 aniamtion-key-2"

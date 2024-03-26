@@ -63,7 +63,7 @@ export default function Welcome2() {
                 <div className="welcome-imgs-area">
                   <div className="main-img">
                  
-                    <img  loading="lazy"
+                    <img 
                     tabIndex="-1"
                       src="/assets/images/sectionimg/welcome-img-2.png"
                       alt=""
@@ -72,7 +72,7 @@ export default function Welcome2() {
                       className="main-imgs"
                     />
                   <div className="ecommer ecommer-img" >
-                    <img loading="lazy"
+                    <img
                     tabIndex="-1"
                       src=" /assets/images/sectionImage1/DashboardCAI.png"
                       alt=""
@@ -85,13 +85,13 @@ export default function Welcome2() {
                     />
                     </div>
                   </div>
-                  <img loading="lazy"
+                  <img
                   tabIndex="-1"
                     src="/assets/images/icons2/round.png"
                     alt=""
                     className="elementor-8 aniamtion-key-1"
                   />
-                  <img loading="lazy"
+                  <img
                   tabIndex="-1"
                     src="/assets/images/icons2/halfcircle.png"
                     alt=""
@@ -102,7 +102,7 @@ export default function Welcome2() {
             </div>
           </div>
         </div>
-        <img loading="lazy"
+        <img
           src="/assets/images/icons2/line1(1).png"
           alt=""
           className="elementor-6"

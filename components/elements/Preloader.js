@@ -6,7 +6,7 @@ export default function Preloader() {
           <div className="loader-container">
             <div className="loader-icon">
                 <div style={{width:"100%", height:"100%"}}>
-              <img loading="lazy"
+              <img 
                 src="/assets/images/icons1/Cogent AI logo 3 (1).png"
                 alt=" "
               />

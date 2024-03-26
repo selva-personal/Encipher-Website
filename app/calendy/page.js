@@ -1,6 +1,6 @@
 "use client"
 import Script from 'next/script';
-import { useEffect } from 'react';
+
 
 export default function CalendlyButton() {
   const calendlyLink = 'https://calendly.com/foo/bar';

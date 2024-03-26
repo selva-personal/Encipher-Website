@@ -34,21 +34,10 @@ export default function BlogPost({ style, showItem, showPagination }) {
     const getPaginatedProducts = data.slice(startIndex, endIndex)
 
 
-    let start = Math.floor((currentPage - 1) / paginationItem) * paginationItem
-    let end = start + paginationItem
-    const getPaginationGroup = pagination.slice(start, end)
+   
+   
 
-    const next = () => {
-        setCurrentPage((page) => page + 1)
-    }
 
-    const prev = () => {
-        setCurrentPage((page) => page - 1)
-    }
-
-    const handleActive = (item) => {
-        setCurrentPage(item)
-    }
     return (
         <>
 
@@ -59,25 +48,12 @@ export default function BlogPost({ style, showItem, showPagination }) {
 
             {getPaginatedProducts.map(item => (
                 <React.Fragment key={item.id}>
-                    {/* {!style && <BlogCard1 item={item} />} */}
-                    {/* {style === 1 && <BlogCard1 item={item} />} */}
+                  
                     {style === 2 && <BlogCard2 item={item} />}
-                    {/* {style === 3 && <BlogCard3 item={item} />} */}
+                   
                 </React.Fragment>
             ))}
-{/* 
-            {showPagination &&
-                <Pagination
-                    getPaginationGroup={
-                        getPaginationGroup
-                    }
-                    currentPage={currentPage}
-                    pages={pages}
-                    next={next}
-                    prev={prev}
-                    handleActive={handleActive}
-                />
-            } */}
+
         </>
     )
 }

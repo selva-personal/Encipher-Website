@@ -1,6 +1,5 @@
 import Layout from "@/components/layout/Layout";
 import Head from "next/head";
-import Link from "next/link";
 import Script from "next/script";
 export default function Home() {
   return (

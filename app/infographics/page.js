@@ -1,93 +1,39 @@
 "use client";
-import { useEffect, useState } from "react";
-import VideoPopup from "@/components/elements/VideoPopup";
-// import Layout from "@/components/layout/Layout";
-import Casestudy1 from "@/components/sections/Casestudy1";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 import Head from "next/head";
 import Script from "next/script";
-import dynamic from 'next/dynamic';
+import dynamic from "next/dynamic";
 
-
-const Layout = dynamic(() => import('@/components/layout/Layout'), {
-  ssr: false
+const Layout = dynamic(() => import("@/components/layout/Layout"), {
+  ssr: false,
 });
 export default function Home() {
-  const [inputValue, setInputValue] = useState({
-    email: "",
-  });
-  const [error,setError]=useState(false)
-  const [errormsg,setErrormsg]=useState("")
-  const [toasterOpen, setToasterOpen] = useState(false);
-  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  const [toasterMessage, setToasterMessage] = useState(
-    "Subscribed Sucessfully"
-  );
-  const [btnTitle, setBtnTitle] = useState("Subscribe");
-
-  const handleChange = async (e) => {
-    setError(false)
-    const key = e.target.name;
-    const value = e.target.value;
-    setInputValue({ ...inputValue, [key]: value });
-  };
-
-  const formSubmit = async (event) => {
-    
-    console.log(inputValue)
-    event.preventDefault();
-    if(inputValue.email!=""){
-     
-      var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-      if(regex.test(inputValue.email))
-      {
-        
-        setError(false)
-        const form = event.currentTarget;
-        setBtnTitle("Loading...");
-        var result = await subscribePost(inputValue);
-        if (result?.status == 200) {
-          setInputValue({
-            email: "",
-          });
-          setBtnTitle("Subscribe");
-          setToasterOpen(true);
-          setToasterCondition("SUCCESS");
-          setToasterMessage("Subscribed Sucessfully");
-        } else {
-          setBtnTitle("Subscribe");
-          setToasterOpen(true);
-          setToasterCondition("FAILURE");
-          setToasterMessage("Subscribed Failed");
-        }
-      }
-      else{
-        setErrormsg("Place enter the valid email address")
-        setError(true)
-      }
-     
-    }else{
-      console.log(inputValue.email)
-      setErrormsg("Place enter the email address")
-      setError(true)
-      
-    }
-
-  };
   return (
-  <>
-   <Head>
-   <link rel="canonical" href="https://encipherhealth.com/infographics"></link>
+    <>
+      <Head>
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/infographics"
+        ></link>
 
-<title>Maximize Risk Management Efficiency with AI and Predictive Analytics | Encipher Health
-</title>
-<meta property="og:title" content="Maximize Risk Management Efficiency with AI and Predictive Analytics
-"></meta>
-  <meta property="og:description" content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."/>
-  <meta property="og:url" content="https://encipherhealth.com/infographics"></meta>
-        
-     
+        <title>
+          Maximize Risk Management Efficiency with AI and Predictive Analytics |
+          Encipher Health
+        </title>
+        <meta
+          property="og:title"
+          content="Maximize Risk Management Efficiency with AI and Predictive Analytics
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/infographics"
+        ></meta>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
@@ -98,17 +44,16 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-     
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
-        <div className=" section-padding8" style={{padding:'34px 0 33px'}}>
+        <div className=" section-padding8" style={{ padding: "34px 0 33px" }}>
           {/* <img
             src="/assets/images/elementor/elementor8.png"
             alt=""
             className="elementor-5 aniamtion-key-1"
           /> */}
           <div className="container " style={{ marginBottom: "36px" }}>
-            <div className="row" style={{width:'100%'}}>
+            <div className="row" style={{ width: "100%" }}>
               <div
                 className="col-lg-12"
                 data-aos="fade-down"
@@ -125,13 +70,14 @@ export default function Home() {
               </div>
             </div>
             <div className="row">
-              <div className="col-lg-4" 
+              <div
+                className="col-lg-4"
                 data-aos="fade-right"
-                data-aos-duration={800}>
-                <div className="single-portfolio singlecase " >
+                data-aos-duration={800}
+              >
+                <div className="single-portfolio singlecase ">
                   <div className="portfolio-images singleportfolio">
                     <img
-                   
                       src="/assets/images/sectionImage1/info1.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -139,7 +85,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
-                      <div className="color-17" >
+                      <div className="color-17">
                         Key Benefits of Risk Adjustment
                       </div>
                     </h1>
@@ -166,12 +112,14 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4"  data-aos="fade-down"
-                data-aos-duration={800}>
+              <div
+                className="col-lg-4"
+                data-aos="fade-down"
+                data-aos-duration={800}
+              >
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
-                   
                       src="/assets/images/sectionImage1/info2.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -204,12 +152,14 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4"  data-aos="fade-left"
-                data-aos-duration={800}>
+              <div
+                className="col-lg-4"
+                data-aos="fade-left"
+                data-aos-duration={800}
+              >
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
-                   
                       src="/assets/images/sectionImage1/info3.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -217,9 +167,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">
-                        Key Features of HCC
-                      </div>
+                      <div className="color-17">Key Features of HCC</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-29 font-16">
                       Unveil the power of HCC coding! Accurate risk
@@ -244,12 +192,14 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
+              <div
+                className="col-lg-4"
+                data-aos="fade-up"
+                data-aos-duration={800}
+              >
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
-                   
                       src="/assets/images/sectionImage1/info4.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -257,9 +207,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
-                      <div className="color-17">
-                        MEAT Validation
-                      </div>
+                      <div className="color-17">MEAT Validation</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                       MEAT Validation Unleashed! Scrutinize the clinical
@@ -284,12 +232,14 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
+              <div
+                className="col-lg-4"
+                data-aos="fade-up"
+                data-aos-duration={800}
+              >
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
-                   
                       src="/assets/images/sectionImage1/info5.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -297,9 +247,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
-                      <div className="color-17">
-                        Solution of Encipherhealth
-                      </div>
+                      <div className="color-17">Solution of Encipherhealth</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                       Addressing the challenges related to data integration,
@@ -323,12 +271,14 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="col-lg-4" data-aos="fade-up"
-                data-aos-duration={800}>
+              <div
+                className="col-lg-4"
+                data-aos="fade-up"
+                data-aos-duration={800}
+              >
                 <div className="single-portfolio singlecase">
                   <div className="portfolio-images singleportfolio">
                     <img
-                   
                       src="/assets/images/sectionImage1/info6.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
@@ -373,7 +323,6 @@ export default function Home() {
           /> */}
         </div>
         <Cta3 />
-        
 
         {/* <div className="blogleft-section-area section-padding5">
           <div className="container">
@@ -1261,6 +1210,6 @@ export default function Home() {
           />
         </div> */}
       </Layout>
-  </>
+    </>
   );
 }

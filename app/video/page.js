@@ -1,8 +1,8 @@
 "use client";
-import { useEffect, useState } from "react";
-import Layout from "@/components/layout/Layout";
+import { useState } from "react";
 
-import { PlayCircleOutlined } from "@ant-design/icons";
+
+
 import Script from "next/script";
 
 export default function Home() {
@@ -102,7 +102,7 @@ export default function Home() {
                                   alt="Snow"
                                 />
                                 <button className="btn" onClick={toggleVideo} style={{display:"flex", justifyContent:"center",alignItems:"center"}}>
-                                <img  src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
+                                <img  src="/assets/images/icons/buttonPause.png" alt="" style={{height:"60px"}}></img>
                                 </button>
                               </>
                             ) : (

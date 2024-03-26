@@ -3,7 +3,7 @@ import Link from "next/link"
 
 export default function Post2() {
     return (
-        <>
+    
 
             <div className="post11-section-area section-padding8">
                 <div className="container">
@@ -60,6 +60,6 @@ export default function Post2() {
                     </div>
                 </div>
             </div>
-        </>
+    
     )
 }

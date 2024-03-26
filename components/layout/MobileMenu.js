@@ -9,7 +9,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const openEventScdule = () => {
-    // setIsModalOpen(true);
+  
     window.open("https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements", "_blank")
   };
   const handleToggle = (key) => {

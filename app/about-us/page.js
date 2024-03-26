@@ -1,22 +1,15 @@
-import CounterUp from "@/components/elements/CounterUp";
-// import Layout from "@/components/layout/Layout";
-import Team3 from "@/components/sections/Team3";
+
 import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
 import dynamic from "next/dynamic";
-import { Button } from "antd";
+
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
 export default function Home() {
-  const openEventScdule = () => {
-    window.open(
-      "https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements",
-      "_blank"
-    );
-  };
+
   return (
     <>
       <Head>
@@ -1083,18 +1076,12 @@ export default function Home() {
           </div> */}
           {/*===== CTA END=======*/}
         </div>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
-            height={0}
-            width={0}
-            style={{ display: "none", visibility: "hidden" }}
-          ></iframe>
-        </noscript>
+     
       </Layout>
       <noscript>
         <iframe
           src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+          title="Google Tag Manager"
           height={0}
           width={0}
           style={{ display: "none", visibility: "hidden" }}

@@ -123,10 +123,10 @@ ul, li{
 ul.mobile-nav-list {
     margin-bottom: 40px;
     margin-top: 30px;
+    max-height: 500px;
+    overflow-y: scroll;
 }
-.mobile-nav-list2{
-    padding-left: 0px !important;
-}
+
 
 
 li.has-children {
@@ -218,7 +218,3 @@ span.multi-drop-icon {
 }
 
 
-ul.mobile-nav-list {
-    max-height: 500px;
-    overflow-y: scroll;
-}

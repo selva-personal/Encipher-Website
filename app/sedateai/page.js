@@ -6,94 +6,13 @@ import Cta3 from "@/components/sections/Cta3";
 import Certificate from "@/components/sections/Certificate"
 import Link from "next/link";
 import { sendMessagePost } from "../ApiService/apiservice";
-import {subscribePost}from "../ApiService/apiservice"
 import Toaster from "../../components/toaster/page";
 
 import Head from "next/head";
 import Script from "next/script";
 export default function Home() {
  
-  // const [inputValue, setInputValue] = useState({
-  //   email: "",
-  // });
-  // const [error,setError]=useState(false)
-  // const [errormsg,setErrormsg]=useState("")
-  // const [toasterOpen, setToasterOpen] = useState(false);
-  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  // const [toasterMessage, setToasterMessage] = useState(
-  //   "Subscribed Sucessfully"
-  // );
-  // const [btnTitle, setBtnTitle] = useState("Subscribe");
-
-  // const handleChange = async (e) => {
-  //   setError(false)
-  //   const key = e.target.name;
-  //   const value = e.target.value;
-  //   setInputValue({ ...inputValue, [key]: value });
-  // };
-
-  // const formSubmit = async (event) => {
-    
-  //   console.log(inputValue)
-  //   event.preventDefault();
-  //   if(inputValue.email!=""){
-     
-  //     var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-  //     if(regex.test(inputValue.email))
-  //     {
-        
-  //       setError(false)
-  //       const form = event.currentTarget;
-  //       setBtnTitle("Loading...");
-  //       var result = await subscribePost(inputValue);
-  //       if (result?.status == 200) {
-  //         setInputValue({
-  //           email: "",
-  //         });
-  //         setBtnTitle("Subscribe");
-  //         setToasterOpen(true);
-  //         setToasterCondition("SUCCESS");
-  //         setToasterMessage("Subscribed Sucessfully");
-  //       } else {
-  //         setBtnTitle("Subscribe");
-  //         setToasterOpen(true);
-  //         setToasterCondition("FAILURE");
-  //         setToasterMessage("Subscribed Failed");
-  //       }
-  //     }
-  //     else{
-  //       setErrormsg("Place enter the valid email address")
-  //       setError(true)
-  //     }
-     
-  //   }else{
-  //     console.log(inputValue.email)
-  //     setErrormsg("Place enter the email address")
-  //     setError(true)
-      
-  //   }
-
-  // };
-
-  // useEffect(() => {}, []);
-
-  // const [isActive, setIsActive] = useState({
-  //   status: false,
-  //   key: "",
-  // });
-
-  // const handleClick = (key) => {
-  //   if (isActive.key === key) {
-  //     setIsActive({
-  //       status: false,
-  //     });
-  //   } else {
-  //     setIsActive({
-  //       status: true,
-  //       key,
-  //     });
-  //   }
-  // };
+ 
   const [inputValue, setInputValue] = useState({
     first_name: "",
     last_name: "",
@@ -101,46 +20,8 @@ export default function Home() {
     phone_number: "",
     message: "",
   });
-  // const [toasterOpen, setToasterOpen] = useState(false);
-  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  // const [toasterMessage, setToasterMessage] = useState(
-  //   "Send message Sucessfully"
-  // );
-  // const [btnTitle, setBtnTitle] = useState("Submit");
+  
 
-  // const handleChange = async (e) => {
-  //   const key = e.target.name;
-  //   const value = e.target.value;
-  //   setInputValue({ ...inputValue, [key]: value });
-  // };
-
-  // const formSubmit = async () => {
-  //   if (inputValue.email != "") {
-  //     setBtnTitle("Loading...");
-  //     var result = await sendMessagePost(inputValue);
-  //     if (result?.status == 200) {
-  //       setInputValue({
-  //         first_name: "",
-  //         last_name: "",
-  //         email: "",
-  //         phone_number: "",
-  //         message: "",
-  //       });
-  //       setBtnTitle("Submit");
-  //       setToasterOpen(true);
-  //       setToasterCondition("SUCCESS");
-  //       setToasterMessage("Send Message Sucessfully");
-  //     } else {
-  //       setBtnTitle("Submit");
-  //       setToasterOpen(true);
-  //       setToasterCondition("FAILURE");
-  //       setToasterMessage("Send Message Failed");
-  //     }
-  //   }
-  // };
-  const [inputValuesub, setInputValuesub] = useState({
-    email: "",
-  });
   const [errors, setErrors] = useState({
     first_name: '',
     last_name: '',
@@ -148,22 +29,13 @@ export default function Home() {
     email: '',
     message: '',
   });
-  const [errorsub,setErrorsub]=useState(false)
-  const [errormsg,setErrormsg]=useState("")
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
     "Subscribed Sucessfully"
   );
   const [btnTitle, setBtnTitle] = useState("submit");
-    const [btnsub,setBtnSub]=useState("Subscribe")
-  const handleChangesub = async (e) => {
-    setErrorsub(false)
-    const key = e.target.name;
-    const value = e.target.value;
-    setInputValuesub({ ...inputValuesub, [key]: value });
-  };
-
+ 
   const handleChange = async (e) => {
 
     const key = e.target.name;
@@ -179,10 +51,6 @@ export default function Home() {
     let formValid = true;
     const newErrors = { ...errors };
 
-    // if (selectedItems === null || selectedItems.length === 0) {
-    //   formValid = false;
-    //   setSuberror(true);
-    // }
     Object.keys(inputValue).forEach((key) => {
       if (key !== 'phone_number' && !inputValue[key]) {
         formValid = false;
@@ -248,7 +116,7 @@ export default function Home() {
 
     if (formValid) {
       setBtnTitle("Loading...");
-      var result = await sendMessagePost(inputValue);
+      const result = await sendMessagePost(inputValue);
       if (result?.status == 200) {
         setInputValue({
           first_name: "",
@@ -258,7 +126,7 @@ export default function Home() {
           message: "",
          
         });
-        // setSelectedItems([]); 
+      
         
         setBtnTitle("Submit");
         setToasterOpen(true);
@@ -276,72 +144,6 @@ export default function Home() {
   };
 
 
-
-
-  const formSubmitsub = async (event) => {
-    
-    console.log(inputValue)
-    event.preventDefault();
-    if(inputValuesub.email!=""){
-     
-      var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-      if(regex.test(inputValuesub.email))
-      {
-        
-        setErrorsub(false)
-        // const form = event.currentTarget;
-        setBtnSub("Loading...");
-        var result = await subscribePost(inputValuesub);
-        if (result?.status == 200) {
-          setInputValuesub({
-            email: "",
-          });
-          setBtnSub("Subscribe");
-          setBtnTitle("Submit");
-          setToasterOpen(true);
-          setToasterCondition("SUCCESS");
-          setToasterMessage("Subscribed Sucessfully");
-        } else {
-          setBtnSub("Subscribe");
-          setBtnTitle("Submit");
-          setToasterOpen(true);
-          setToasterCondition("FAILURE");
-          setToasterMessage("Subscribed Failed");
-        }
-      }
-      else{
-        setBtnSub("Subscribe");
-        setErrormsg("Place enter the valid email address")
-        setErrorsub(true)
-      }
-     
-    }else{
-      // console.log(inputValue.email)
-      setErrormsg("Place enter the email address")
-      setErrorsub(true)
-      
-    }
-
-  };
-  useEffect(() => {}, []);
-
-  const [isActive, setIsActive] = useState({
-    status: false,
-    key: "",
-  });
-
-  const handleClick = (key) => {
-    if (isActive.key === key) {
-      setIsActive({
-        status: false,
-      });
-    } else {
-      setIsActive({
-        status: true,
-        key,
-      });
-    }
-  };
  
   return (
     <>
@@ -1130,9 +932,9 @@ export default function Home() {
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
                       <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
-                        <a className="color-17">
+                        <p className="color-17">
                         Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
-                        </a>
+                        </p>
                       </h1>
                      
                       <div className="portfolio-visible-textarea margin-t">
@@ -1162,9 +964,9 @@ export default function Home() {
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
                       <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
-                        <a className="color-17">
+                        <p className="color-17">
                           ICD-10: What Medical Coders Need to Know
-                        </a>
+                        </p>
                       </h1>
                     
                       <div className="portfolio-visible-textarea margin-t">
@@ -1195,9 +997,9 @@ export default function Home() {
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
                       <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
-                        <a className="color-17">
+                        <p className="color-17">
                         AI-Powered Precision: The Modern Approach to Medical Coding and Billing
-                        </a>
+                        </p>
                       </h1>
                      
                       <div className="portfolio-visible-textarea margin-t">
@@ -1377,9 +1179,9 @@ export default function Home() {
                                 Call or text
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <a className="color">
+                                <p className="color">
                                 +1 (302) 956-4566
-                                </a>
+                                </p>
                               </p>
                             </div>
                           </div>
@@ -1397,12 +1199,12 @@ export default function Home() {
                                 Email us today
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                <a
+                                <p
                                   
                                   className="color-17"
                                 >
                                   contact@encipherhealth.com
-                                </a>
+                                </p>
                               </p>
                             </div>
                           </div>

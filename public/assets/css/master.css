@@ -1772,7 +1772,6 @@ img.elementor-2 {
   background-size: cover;
   position: relative;
   transition: none;
-  
 }
 
 .welcome2-section-area {
@@ -1795,7 +1794,7 @@ span.succes {
 
 img.main-imgs {
   width: 100%;
-  min-height: 100%;
+  height: 100%;
   object-fit: cover;
   border-radius: 5px;
 }
@@ -1811,12 +1810,6 @@ img.main-imgs {
 .main-img {
   position: relative;
 }
-/* img.ecommer {
-  position: absolute;
-  left: -100px;
-  bottom: 40px;
-} */
-
 
 .ecommer {
   position: absolute;

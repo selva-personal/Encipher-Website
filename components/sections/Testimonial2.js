@@ -158,7 +158,6 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
-                 
                       src="/assets/images/clients/alpine-pro-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -236,7 +235,7 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
-                      src="/assets/images/clients/3470-healthcare-logo.png"
+                      src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -276,7 +275,7 @@ export default function Testimonial2() {
                     style={{ width: "200px" }}
                   >
                     <img
-                      src="/assets/images/clients/1.png"
+                      src="/assets/images/clients/alpine-pro-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -291,7 +290,7 @@ export default function Testimonial2() {
                     style={{ width: "200px" }}
                   >
                     <img
-                      src="/assets/images/clients/2.png"
+                      src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -307,7 +306,7 @@ export default function Testimonial2() {
                     style={{ width: "270px", marginBottom: "10px" }}
                   >
                     <img
-                      src="/assets/images/clients/3.png"
+                      src="/assets/images/clients/healthmedpro.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -326,7 +325,7 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
-                      src="/assets/images/clients/4.png"
+                      src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -342,6 +341,6 @@ export default function Testimonial2() {
         </div>
         {/* <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" /> */}
       </div>
-    
+  
   );
 }

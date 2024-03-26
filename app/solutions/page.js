@@ -1165,7 +1165,7 @@ export default function Home() {
             onEnded={() => setShouldAutoplay(false)}
           >
             <source
-              src="/assets/images/video/EncipherHealthvideo.mp4"
+              src="/assets/images/video/product-explanation-video.mp4"
               type="video/mp4"
             />
           </video>

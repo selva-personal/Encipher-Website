@@ -1,4 +1,4 @@
-import { Button } from "antd";
+
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -6,7 +6,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
   const pathname = usePathname();
 
   return (
-    <>
+ 
       <div className={img ? "welcomeabout-area1" : "welcomeabout-area"} >
         <div className="row" style={{width:'100%'}}>
           <div className="col-lg-12">
@@ -104,7 +104,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                     >
                       Efficiently gather the data your organization needs with flexible data acquisition services from EHRs, designed to suit your organization and healthcare partners.
                     </p>
-                    <div style={{ display: "flex" ,   marginBottom:'25px',marginBottom:'20px'}}>
+                    <div style={{ display: "flex" ,   marginBottom:'25px'}}>
                       
                            <div
               className="col-lg-12 text-start"
@@ -145,6 +145,6 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
           </div>
         </div>
       </div>
-    </>
+
   );
 }

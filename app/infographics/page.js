@@ -19,9 +19,8 @@ export default function Home() {
 
  
   return (
-
   <>
-    <Head>
+   <Head>
    <link rel="canonical" href="https://encipherhealth.com/infographics"></link>
 
 <title>Maximize Risk Management Efficiency with AI and Predictive Analytics | Encipher Health
@@ -1206,8 +1205,5 @@ export default function Home() {
         </div> */}
       </Layout>
   </>
- 
-
   );
 }
-

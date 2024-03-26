@@ -1,17 +1,17 @@
 import { Kumbh_Sans, Nunito, Outfit, Lora } from "next/font/google";
 import Head from "next/head";
-import "/public/assets/css/plugins/bootstrap.min.css";
-import "/public/assets/css/plugins/font-awesome-pro.css";
-import "/public/assets/css/plugins/nice-select.css";
-import "/public/assets/css/plugins/swiper.bundle.css";
-import "/public/assets/icon/font-awesome/css/all.css";
+import "../public/assets/css/plugins/bootstrap.min.css";
+import "../public/assets/css/plugins/font-awesome-pro.css";
+import "../public/assets/css/plugins/nice-select.css";
+import "../public/assets/css/plugins/swiper.bundle.css";
+import "../public/assets/icon/font-awesome/css/all.css";
 // import "/public/assets/css/plugins/owl.carousel.min.css"
-import "/public/assets/css/plugins/modal-video.min.css";
-import "/public/assets/css/plugins/mobile.css";
-import "/public/assets/css/plugins/aos.css";
-import "/public/assets/css/typography.css";
-import "/public/assets/css/master.css";
-import "/public/assets/css/plugins/responsive.css";
+import "../public/assets/css/plugins/modal-video.min.css";
+import "../public/assets/css/plugins/mobile.css";
+import "../public/assets/css/plugins/aos.css";
+import "../public/assets/css/typography.css";
+import "../public/assets/css/master.css";
+import "../public/assets/css/plugins/responsive.css";
 import Script from "next/script";
 
 const nunito = Nunito({
@@ -78,6 +78,7 @@ export default function RootLayout({ children }) {
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
+            title="Google Tag Manager"
             height={0}
             width={0}
             style={{ display: "none", visibility: "hidden" }}

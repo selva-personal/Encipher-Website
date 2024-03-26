@@ -1,5 +1,4 @@
-import Layout from "@/components/layout/Layout";
-import Link from "next/link";
+"use client"
 import Script from "next/script";
 export default function WorksFlow() {
   return (

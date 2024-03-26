@@ -98,7 +98,7 @@ export default function Casestudy1() {
             <div className="col-lg-4">
               <div className="single-portfolio singlecase">
                 <div className="portfolio-images singleportfolio">
-                  <img  src="/assets/images/home-blog/how-encipher-ai-ensures-healthcare-law-compliance.png" alt="" />
+                  <img  src="/assets/images/home-blog/Elevating-Healthcare.png" alt="" />
                 </div>
                 <div className="portfolio-textarea portfolio-textarea1">
                   <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">

@@ -402,7 +402,7 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img loading="lazy"
-                        src="/assets/images/icons1/Frame 16.png"
+                        src="/assets/images/icons1/Frame16.png"
                         alt=""
                         className="about-img2 aniamtion-key-2"
                       />

@@ -61,10 +61,7 @@ export default function Header2({
                     <Link href="/" style={{paddingLeft:'0px'}} aria-label="Encipher Health logo" >
                       <div className="withlarg" style={{width:"163px"}}>
                       <img
-                      // width={140}
-                      // height={55}
-  //                       style={{marginTop : "5px"
-  // ,                      marginBottom: "0px"}}
+                     
                         src="/assets/images/icons1/ELogo2.png"
                         alt=""
                       />

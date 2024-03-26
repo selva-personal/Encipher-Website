@@ -82,7 +82,7 @@ export default function Home() {
                                   src="/assets/images/caseStudy/Customer.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }} />
-                               
+                               {" "}
                                 Customer
                               </h1>
                               <p className="font-outfit font-16 lineh-16 color-15 weight-400 counterCenter ">
@@ -107,7 +107,7 @@ export default function Home() {
                                   src="/assets/images/caseStudy/company.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
-                                />
+                                />{" "}
                                 Company
                               </h1>
                               <p
@@ -135,7 +135,7 @@ export default function Home() {
                                   src="/assets/images/caseStudy/Industry.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
-                                />
+                                />{" "}
                                 Industry
                               </h1>
                               <p
@@ -163,7 +163,7 @@ export default function Home() {
                                   src="/assets/images/caseStudy/Author.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
-                                />
+                                />{" "}
                                 Author
                               </h1>
                               <p

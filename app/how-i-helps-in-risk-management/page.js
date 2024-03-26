@@ -45,7 +45,7 @@ export default function Home() {
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34 ">
                   <div style={{display:"flex", justifyContent:"center"}}> 
-                  <img  
+                  <img  loading="lazy"
                       src="/assets/images/infographics/how-i-helps-in-risk-management.png"
                       alt=""
                       style={{marginBottom:"20px"}}

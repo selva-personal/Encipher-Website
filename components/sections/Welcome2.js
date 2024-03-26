@@ -63,7 +63,7 @@ export default function Welcome2() {
                 <div className="welcome-imgs-area">
                   <div className="main-img">
                  
-                    <img 
+                    <img loading="lazy"
                     tabIndex="-1"
                       src="/assets/images/welcome/welcome-encipher.png"
                       alt=""
@@ -72,7 +72,7 @@ export default function Welcome2() {
                       className="main-imgs"
                     />
                   <div className="ecommer ecommer-img" >
-                    <img
+                    <img loading="lazy"
                     tabIndex="-1"
                       src="/assets/images/welcome/Cogentai-Dashboard.png"
                       alt=""

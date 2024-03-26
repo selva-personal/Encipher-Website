@@ -85,7 +85,7 @@ export default function Client6() {
                       <div className="col-lg-12 col-md-12">
                         <div className="blog-divided1 margin-b20" style={{display:'flex',justifyContent:'center',alignItems:'center'}}>
                         
-                          <img 
+                          <img loading="lazy"
                             src={gifSrc}
                             alt=""
                             className="  h-100"

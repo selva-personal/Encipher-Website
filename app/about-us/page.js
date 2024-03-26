@@ -176,12 +176,12 @@ export default function Home() {
               <div className="row align-items-center">
                 <div className="col-lg-6">
                   <div className="missionimg">
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/about-us/our-mission-image.png"
                       alt=""
                       className="missionimg2"
                     />
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/elementor/elementor17.png"
                       alt=""
                       className="elementor-9 keyframe3"
@@ -213,19 +213,19 @@ export default function Home() {
                     <ul style={{ paddingLeft: "2rem" }}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img src="/assets/images/icons/check1.png" alt="" />
+                          <img loading="lazy" src="/assets/images/icons/check1.png" alt="" />
                         </span>
                         Precise
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img src="/assets/images/icons/check1.png" alt="" />
+                          <img loading="lazy" src="/assets/images/icons/check1.png" alt="" />
                         </span>
                         Real-time information
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img src="/assets/images/icons/check1.png" alt="" />
+                          <img loading="lazy" src="/assets/images/icons/check1.png" alt="" />
                         </span>
                         Identify risks promptly
                       </li>
@@ -233,7 +233,7 @@ export default function Home() {
                         <div style={{ display: "flex" }}>
                           <div>
                             <span>
-                              <img
+                              <img loading="lazy"
                                 src="/assets/images/icons/check1.png"
                                 alt=""
                               />
@@ -331,7 +331,7 @@ export default function Home() {
                         alignItems: "center",
                       }}
                     >
-                      <img
+                      <img loading="lazy"
                         src="/assets/images/about-us/hippaImage.png"
                         alt=""
                         width={250}
@@ -372,7 +372,7 @@ export default function Home() {
                         marginBottom: "20px",
                       }}
                     >
-                      <img
+                      <img loading="lazy"
                         src="/assets/images/about-us/microsoft.png"
                         alt=""
                         width={250}
@@ -667,7 +667,7 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img src="/assets/images/about-us/Prem-kumar.jpg" alt="" />
+                        <img  loading="lazy" src="/assets/images/about-us/Prem-kumar.jpg" alt="" />
                       </div>
                       <div
                         className="team11-social-links"
@@ -724,7 +724,7 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img
+                        <img  loading="lazy"
                           src="/assets/images/about-us/Sanjeeth-Jayabalan.png"
                           alt=""
                           style={{ width: "88.7%", height: "476px" }}
@@ -791,7 +791,7 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img src="/assets/images/about-us/Mike-Lazar.png" alt="" />
+                        <img loading="lazy" src="/assets/images/about-us/Mike-Lazar.png" alt="" />
                       </div>
                       <div className="team11-social-links">
                         <ul>

@@ -48,7 +48,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
                     <div style={{ display: "flex", justifyContent: "center" }}>
                       <img
-                        src="/assets/images/sectionImage1/infographics11.png"
+                        src="/assets/images/infographics/key-benefits-of-risk-adjustment.png"
                         alt=""
                         style={{ marginBottom: "20px" }}
                       />

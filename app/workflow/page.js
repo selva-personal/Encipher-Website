@@ -58,7 +58,7 @@ export default function WorksFlow() {
                 <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
                   <div style={{ display: "flex", justifyContent: "center" }}>
                     <img 
-                      src="/assets/images/sectionImage1/workflow.gif"
+                      src="/assets/images/work flow/Process-flow.gif"
                       alt=""
                       style={{
                         marginBottom: "20px",

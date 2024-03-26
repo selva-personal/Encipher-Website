@@ -292,7 +292,7 @@ export default function Home() {
 
                     <div className="service-vectorarea servicevector ts">
                   <img
-                    src="/assets/images/icons/RiskAdjustment.png"
+                    src="/assets/images/services/RiskAdjustment-coding-icon.png"
                     alt=""
                     className="ts "
                     height={40}
@@ -332,7 +332,7 @@ export default function Home() {
                     </p>
                     <div className="service-vectorarea servicevector ts">
                   <img
-                    src="/assets/images/icons/secondserviceicon.png"
+                    src="/assets/images/services/multispeciality-coding-icon.png"
                     alt=""
                     className="ts"
                     height={40}
@@ -370,7 +370,7 @@ export default function Home() {
                     </p>
                     <div className="service-vectorarea servicevector ts">
                   <img
-                    src="/assets/images/icons/Valueaddedservices.png"
+                    src="/assets/images/services/Valueaddedservices-icon.png"
                     alt=""
                     className="ts"
                     height={40}
@@ -407,7 +407,7 @@ export default function Home() {
                     </p>
                     <div className="service-vectorarea servicevector ts">
                   <img
-                    src="/assets/images/icons/Revenuecyclemanagement.png"
+                    src="/assets/images/services/Revenuecyclemanagement-icon.png"
                     alt=""
                     className="ts"
                     height={40}

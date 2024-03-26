@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function Service2() {
   return (
-  
+  <>
       <div
         className="service2-section-areas section-padding8 pt-5 pb-5"
         // style={{ background: "none" }}
@@ -55,7 +55,7 @@ export default function Service2() {
                 <div className="service2-icon">
                   <img 
                     width={60}
-                    src="/assets/images/icons1/CAICell.png"
+                    src="/assets/images/al-driven/cogentai-logo.png"
                     alt=""
                   />
                 </div>
@@ -92,7 +92,7 @@ export default function Service2() {
                 <div className="service2-icon">
                   <img 
                     width={60}
-                    src="/assets/images/icons1/Sedate AIlogoF.png"
+                    src="/assets/images/al-driven/Sedateai-logo.png"
                     alt=""
                   />
                 </div>
@@ -258,6 +258,7 @@ export default function Service2() {
           className="elementor-7 aniamtion-key-2"
         /> */}
       </div>
-
+  </>
   );
 }
+

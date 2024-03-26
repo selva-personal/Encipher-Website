@@ -177,7 +177,7 @@ export default function Home() {
                 <div className="col-lg-6">
                   <div className="missionimg">
                     <img
-                      src="/assets/images/icons1/visionpage1.png"
+                      src="/assets/images/about-us/our-mission-image.png"
                       alt=""
                       className="missionimg2"
                     />
@@ -332,7 +332,7 @@ export default function Home() {
                       }}
                     >
                       <img
-                        src="/assets/images/contact/hippaImage.png"
+                        src="/assets/images/about-us/hippaImage.png"
                         alt=""
                         width={250}
                         height={200}
@@ -373,7 +373,7 @@ export default function Home() {
                       }}
                     >
                       <img
-                        src="/assets/images/contact/microsoft.png"
+                        src="/assets/images/about-us/microsoft.png"
                         alt=""
                         width={250}
                         height={150}
@@ -667,7 +667,7 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img src="/assets/images/icons1/image-028.jpg" alt="" />
+                        <img src="/assets/images/about-us/Prem-kumar.jpg" alt="" />
                       </div>
                       <div
                         className="team11-social-links"
@@ -725,7 +725,7 @@ export default function Home() {
                         }}
                       >
                         <img
-                          src="/assets/images/icons1/IMG-20240301-WA0001-removebg-preview.png"
+                          src="/assets/images/about-us/Sanjeeth-Jayabalan.png"
                           alt=""
                           style={{ width: "88.7%", height: "476px" }}
                         />
@@ -791,7 +791,7 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img src="/assets/images/icons1/raju sir.png" alt="" />
+                        <img src="/assets/images/about-us/Mike-Lazar.png" alt="" />
                       </div>
                       <div className="team11-social-links">
                         <ul>

@@ -1,8 +1,8 @@
 "use client";
 import Link from "next/link";
-import posterImage from "../../public/assets/images/icons1/videoposter.jpg";
+
 import { useState } from "react";
-import { PlayCircleOutlined } from "@ant-design/icons";
+
 
 export default function Video() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -79,12 +79,12 @@ export default function Video() {
                 {!isPlaying ? (
                   <>
                     <img
-                      src="/assets/images/video/cogentAIcoverimage1.png"
+                      src="/assets/images/video/video-cover-image.png"
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>
                       {/* <PlayCircleOutlined /> */}
-                      <img src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
+                      <img src="/assets/images/video/buttonPause.png" alt="" style={{height:"60px"}}></img>
                     </button>
                   </>
                 ) : (
@@ -102,7 +102,7 @@ export default function Video() {
                       onEnded={() => setShouldAutoplay(false)}
                     >
                       <source
-                        src="/assets/images/video/EncipherHealthvideo.mp4"
+                        src="/assets/images/video/product-explanation-video.mp4"
                         type="video/mp4"
                       />
                     </video>

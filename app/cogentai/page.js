@@ -1,13 +1,14 @@
 "use client";
-import { useState } from "react";
+import {  useState } from "react";
 import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
 
-// import {subscribePost}from "../ApiService/apiservice"
+
 import Link from "next/link";
 import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
+
 import Head from "next/head";
 import Script from "next/script";
 export default function Home() {
@@ -33,7 +34,8 @@ export default function Home() {
     "Subscribed Sucessfully"
   );
   const [btnTitle, setBtnTitle] = useState("submit");
-  // const [btnsub,setBtnSub]=useState("Subscribe")
+
+
 
   const handleChange = async (e) => {
     const key = e.target.name;
@@ -49,6 +51,7 @@ export default function Home() {
     let formValid = true;
     const newErrors = { ...errors };
 
+ 
     Object.keys(inputValue).forEach((key) => {
       if (key !== "phone_number" && !inputValue[key]) {
         formValid = false;
@@ -61,7 +64,7 @@ export default function Home() {
           newErrors[key] = "*invalid email address";
         }
       }
-   
+    
       const clientname = /^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/;
       if (key === "first_name" && inputValue[key]) {
         if (inputValue[key].length <= 20) {
@@ -100,13 +103,7 @@ export default function Home() {
         }
       }
     });
-    // Object.keys(inputValue).forEach((key) => {
-    //   if (!inputValue[key]) {
-    //     formValid = false;
-    //     newErrors[key] = `*${key.replace('_', ' ')} is required`;
-    //   }
 
-    // });
 
     if (formValid) {
       setBtnTitle("Loading...");
@@ -119,6 +116,7 @@ export default function Home() {
           phone_number: "",
           message: "",
         });
+
 
         setBtnTitle("Submit");
         setToasterOpen(true);
@@ -134,6 +132,12 @@ export default function Home() {
     setBtnTitle("Submit");
     setErrors(newErrors);
   };
+
+
+
+
+
+
 
   return (
     <>
@@ -185,12 +189,12 @@ export default function Home() {
                   <div className="about-author-imges">
                     <div className="about1-img">
                       <img
-                        src="/assets/images/sectionImage1/DashboardCAI.png"
+                        src="/assets/images/cogentai/Cogentai-Dashboard.png"
                         alt=""
                         className="about-img"
                       />
                       <img
-                        src="/assets/images/elementor/elementor4.png"
+                        src="/assets/images/cogentai/elementor4.png"
                         alt=""
                         className="elementor-4"
                       />
@@ -202,7 +206,7 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/icons1/Frame569.png"
+                        src="/assets/images/cogentai/cogentai-logo.png"
                         alt=""
                         className="about-img2 aniamtion-key-2 "
                         style={{ width: "250px" }}
@@ -600,7 +604,7 @@ export default function Home() {
                         <b
                           style={{
                             display: "inline-block",
-                            marginRight: "3px",
+                            
                           }}
                         >
                           {" "}
@@ -630,7 +634,7 @@ export default function Home() {
                       className="work-iconarea "
                       style={{ background: "rgb(79 186 205)" }}
                     >
-                      <img src="/assets/images/icons/Clipboard.svg" alt="" />
+                      <img src="/assets/images/cogentai/time-span.svg" alt="" />
                     </div>
                     {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -641,7 +645,7 @@ export default function Home() {
                     </div>
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/elementor/Polygon 25 .png"
+                        src="/assets/images/cogentai/Polygon25.png"
                         alt=""
                         className="plygon1 ts"
                       />
@@ -669,7 +673,7 @@ export default function Home() {
                       style={{ background: "#860DCC" }}
                     >
                       <img
-                        src="/assets/images/icons/processor-setting.svg"
+                        src="/assets/images/cogentai/tackle-coding-complexities.svg"
                         alt=""
                       />
                     </div>
@@ -682,7 +686,7 @@ export default function Home() {
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/elementor/Polygon 24.png"
+                        src="/assets/images/cogentai/Polygon24.png"
                         alt=""
                         className="plygon1 ts"
                       />
@@ -709,7 +713,7 @@ export default function Home() {
                       className="work-iconarea"
                       style={{ background: "#2736FF" }}
                     >
-                      <img src="/assets/images/icons/chart.svg" alt="" />
+                      <img src="/assets/images/cogentai/validate-patients-charts.svg" alt="" />
                     </div>
                     {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -720,7 +724,7 @@ export default function Home() {
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/elementor/Polygon 21.png"
+                        src="/assets/images/cogentai/Polygon21.png"
                         alt=""
                         className="plygon1 ts"
                       />
@@ -748,7 +752,7 @@ export default function Home() {
                       style={{ background: "#360182" }}
                     >
                       <img
-                        src="/assets/images/icons/Vector.svg"
+                        src="/assets/images/cogentai/past-inspections-database.svg"
                         alt=""
                         style={{
                           paddingLeft: "6px",
@@ -766,7 +770,7 @@ export default function Home() {
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/elementor/Polygon 22.png"
+                        src="/assets/images/cogentai/Polygon22.png"
                         alt=""
                         className="plygon1 ts"
                       />
@@ -880,7 +884,7 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                      src="/assets/images/meat/cogent11.gif"
+                      src="/assets/images/cogentai/risk-adjusment-precision.gif"
                       alt=""
                       className="imghover w-100 h-100"
                       style={{}}
@@ -902,7 +906,7 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                      src="/assets/images/meat/cogent22.gif"
+                      src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
                       alt=""
                       className="imghover w-100 h-100"
                       style={{}}
@@ -923,7 +927,7 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                      src="/assets/images/meat/cogent33.gif"
+                      src="/assets/images/cogentai/patient-centric-care.gif"
                       alt=""
                       className="imghover w-100 h-100"
                       style={{}}
@@ -947,7 +951,7 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                      src="/assets/images/meat/cogent44.gif"
+                      src="/assets/images/cogentai/data-acquision-process.gif"
                       alt=""
                       className="imghover w-100 h-100"
                       style={{}}
@@ -990,7 +994,7 @@ export default function Home() {
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
                       <img
-                        src="/assets/images/sectionimg/case-img1.png"
+                        src="/assets/images/cogentai/Navigating-the-Benifits.png"
                         alt=""
                       />
                     </div>
@@ -1027,7 +1031,7 @@ export default function Home() {
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
                       <img
-                        src="/assets/images/sectionimg/case-img2.png"
+                        src="/assets/images/cogentai/Decoding-Reimbursement.png"
                         alt=""
                       />
                     </div>
@@ -1065,7 +1069,7 @@ export default function Home() {
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
                       <img
-                        src="/assets/images/sectionimg/case-img3.png"
+                        src="/assets/images/cogentai/Elevating-Healthcare.png"
                         alt=""
                       />
                     </div>
@@ -2000,3 +2004,4 @@ export default function Home() {
     </>
   );
 }
+

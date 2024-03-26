@@ -47,7 +47,7 @@ export default function Home() {
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
                     <img 
-                      src="/assets/images/sectionImage1/infographics33.png"
+                      src="/assets/images/infographics/key-features-of-hcc.png"
                       alt=""
                       style={{marginBottom:"20px"}}
                     />

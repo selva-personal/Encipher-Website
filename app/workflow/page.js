@@ -1,8 +1,19 @@
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
+import Script from "next/script";
 export default function WorksFlow() {
   return (
-    <div>
+    <>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <div>
         <div
           className="serviceleft-section-area "
           style={{ marginBottom: "40px", marginTop: "40px" }}
@@ -424,5 +435,7 @@ export default function WorksFlow() {
             />
           </div> */}
       </div>
+    </>
+    
   );
 }

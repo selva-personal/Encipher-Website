@@ -254,7 +254,15 @@ export default function BlogDetails() {
         <meta property="og:description" content={blogPost.metadiscription}/>
         <meta property="og:url" content={blogPost.metalink}></meta>
       </Head>
-       
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
      
         <Layout
           headerStyle={2}

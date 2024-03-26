@@ -1,12 +1,23 @@
 'use client'
 import Layout from "@/components/layout/Layout";
 import Link from "next/link";
+import Script from "next/script";
 import { useState } from "react";
 export default function WhoWeServe() {
   const [value, setValue] = useState("one");
 
   return (
-    <div>
+    <>
+     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+      <Script id="google-analytics" strategy="lazyOnload">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-D3BLE12QN0');
+        `}
+      </Script>
+      <div>
       
       <div
         style={{ width: "100%", height: "auto", backgroundColor: "#F5F6FE" }}
@@ -431,5 +442,7 @@ export default function WhoWeServe() {
         </div>
       </div>
     </div>
+    </>
+   
   );
 }

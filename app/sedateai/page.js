@@ -1100,10 +1100,10 @@ export default function Home() {
                         className=" weight-600 font-outfit lineh-24 color-17 margin-b14"
                         style={{ fontSize: "19px" }}
                       >
-                        <a className="color-17">
+                        <p className="color-17">
                           AI-Powered Precision: The Modern Approach to Medical
                           Coding and Billing
-                        </a>
+                        </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
@@ -1337,7 +1337,7 @@ export default function Home() {
                                   Call or text
                                 </h1>
                                 <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                  <a className="color">+1 (302) 956-4566</a>
+                                  <p className="color">+1 (302) 956-4566</p>
                                 </p>
                               </div>
                             </div>
@@ -1355,9 +1355,9 @@ export default function Home() {
                                   Email us today
                                 </h1>
                                 <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                  <a className="color-17">
+                                  <p className="color-17">
                                     contact@encipherhealth.com
-                                  </a>
+                                  </p>
                                 </p>
                               </div>
                             </div>

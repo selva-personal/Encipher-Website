@@ -182,7 +182,7 @@ export default function Testimonial2() {
                       marginTop: "15px",
                     }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -213,7 +213,7 @@ export default function Testimonial2() {
                       marginTop: "20px",
                     }}
                   >
-                    <img src="/assets/images/clients/healthmedpro.png" alt="" />
+                    <img loading="lazy" src="/assets/images/clients/healthmedpro.png" alt="" />
                   </div>
                 </SwiperSlide>
                 <SwiperSlide
@@ -274,7 +274,7 @@ export default function Testimonial2() {
                     className="qutio1 clinet_logo"
                     style={{ width: "200px" }}
                   >
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/clients/alpine-pro-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}

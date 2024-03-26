@@ -318,9 +318,9 @@ export default function Home() {
                           }}
                         >
                           {" "}
-                          Utilizing Technology for Efficient HCC Inspection:
+                          Maximizing efficiency and security in file management:
                         </b>{" "}
-                        Maximizing efficiency and security in file management:
+                        
                         Streamlined processing, fortified data protection, and
                         proactive oversight create a holistic approach for
                         effective management, reducing processing time and
@@ -345,7 +345,7 @@ export default function Home() {
                       className="work-iconarea "
                       style={{ background: "rgb(79 186 205)" }}
                     >
-                      <img src="/assets/images/sedateai/file-processing-time.svg" alt="" />
+                      <img  loading="lazy" src="/assets/images/sedateai/file-processing-time.svg" alt="" />
                     </div>
                     {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -382,7 +382,7 @@ export default function Home() {
                       className="work-iconarea"
                       style={{ background: "#860DCC" }}
                     >
-                      <img src="/assets/images/sedateai/data-protection.svg" alt="" />
+                      <img  loading="lazy" src="/assets/images/sedateai/data-protection.svg" alt="" />
                     </div>
                     {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -458,7 +458,7 @@ export default function Home() {
                       className="work-iconarea"
                       style={{ background: "#360182" }}
                     >
-                      <img src="/assets/images/sedateai/protective-management.svg" alt="" />
+                      <img loading="lazy" src="/assets/images/sedateai/protective-management.svg" alt="" />
                     </div>
                     {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -928,7 +928,7 @@ export default function Home() {
                         Accurate diagnosis documentation
                       </p>
                     </div> */}
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/sedateai/proficient-component-identification.gif"
                       alt=""
                       className="imghover w-100 h-100"
@@ -949,7 +949,7 @@ export default function Home() {
                         Patient-centric care
                       </p>
                     </div> */}
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/sedateai/customizable-rule-adherence.gif"
                       alt=""
                       className="imghover w-100 h-100"

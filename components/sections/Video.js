@@ -78,13 +78,13 @@ export default function Video() {
               <div className="containermain">
                 {!isPlaying ? (
                   <>
-                    <img
+                    <img loading="lazy"
                       src="/assets/images/video/video-cover-image.png"
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>
                       {/* <PlayCircleOutlined /> */}
-                      <img src="/assets/images/video/buttonPause.png" alt="" style={{height:"60px"}}></img>
+                      <img loading="lazy" src="/assets/images/video/buttonPause.png" alt="" style={{height:"60px"}}></img>
                     </button>
                   </>
                 ) : (

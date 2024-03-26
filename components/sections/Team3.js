@@ -28,7 +28,7 @@ export default function Team3() {
               <div className="team11-parent-boxarea">
                 <div className="team11-boxarea">
                   <div className="team11imges">
-                    <img 
+                    <img loading="lazy"
                      
                       style={{height:"500px",borderRadius:"50%", border:"1px solid #d9d9d9"}}
                       src="/assets/images/icons1/image-028.jpg"
@@ -76,7 +76,7 @@ export default function Team3() {
               <div className="team11-parent-boxarea">
                 <div className="team11-boxarea">
                   <div className="team11imges">
-                    <img 
+                    <img loading="lazy"
                       
                        style={{height:"500px", borderRadius:"50%", border:"1px solid #d9d9d9"}}
                       src="/assets/images/icons1/image-027.jpg"
@@ -143,7 +143,7 @@ export default function Team3() {
               <div className="team11-parent-boxarea">
                 <div className="team11-boxarea">
                   <div className="team11imges">
-                    <img 
+                    <img loading="lazy"
                     
                       style={{height:"500px", borderRadius:"50%", border:"1px solid #d9d9d9"}}
                       src="/assets/images/icons1/image-030.jpg"

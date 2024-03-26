@@ -325,7 +325,7 @@ export default function WhoWeServe() {
                     data-aos-duration={1000}
                   >
                     <div className="about7-images" style={{marginBottom:"20px", marginTop:"20px"}}>
-                      <img 
+                      <img loading="lazy"
                       tabIndex="-1"
                         src="/assets/images/serve/providers.png"
                         alt=""

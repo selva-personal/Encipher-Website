@@ -23,7 +23,7 @@ export default function Location() {
   return (
     <>
       <div className="counter2-section-area">
-        <img loading="lazy"
+        <img 
           src="/assets/images/icons2/line3.png"
           alt=""
           className="elementor-10"
@@ -67,7 +67,7 @@ export default function Location() {
                 </div>
           </div>
         </div>
-        <img loading="lazy"
+        <img 
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-3 aniamtion-key-2"

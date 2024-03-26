@@ -48,7 +48,7 @@ export default function Home() {
                 <div className="col-lg-10">
                   <div className="blogleftinner3-area p-0">
                     <img
-                    loading="lazy"
+                    
                       src="/assets/images/sectionImage1/casestudy.png"
                       alt=""
                       className="w-100 innerimg"
@@ -78,7 +78,7 @@ export default function Home() {
                             <div className="counter-box">
                               <h1 className="font-outfit font-20 lineh-52 color-17 weight-400 counterCenter1 ">
                                 <img
-                                loading="lazy"
+                                
                                   src="/assets/images/caseStudy/Author13.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }} />
@@ -103,7 +103,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
-                                loading="lazy"
+                                
                                   src="/assets/images/caseStudy/company.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
@@ -131,7 +131,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
-                                loading="lazy"
+                                
                                   src="/assets/images/caseStudy/Industry.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}
@@ -159,7 +159,7 @@ export default function Home() {
                                 style={{ textAlign: "left" }}
                               >
                                 <img
-                                loading="lazy"
+                                
                                   src="/assets/images/caseStudy/Author.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }}

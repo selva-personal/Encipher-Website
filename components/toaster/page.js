@@ -47,8 +47,8 @@ const Toaster = ({ open, setOpen, message, condition }) => {
           className={`toasterGrid_cust ${styles.toasterGrid_cust} ${styles.sucToaster_Gre}`}
         >
          
-           <img loading="lazy" onClick={()=> setEventsOpen(false)} className={styles.close_icon} src="/assets/images/events/cancel.png" alt="" />
-           <img loading="lazy" src="/assets/images/events/events_demo.png" alt="" />
+           <img onClick={()=> setEventsOpen(false)} className={styles.close_icon} src="/assets/images/events/cancel.png" alt="" />
+           <img  src="/assets/images/events/events_demo.png" alt="" />
            {/* <div className="events_lottifile">
           <Lottie animationData={welcomeSparkle} loop={true} />
           </div> */}

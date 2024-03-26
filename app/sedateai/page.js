@@ -384,12 +384,12 @@ export default function Home() {
                 >
                   <div className="about-author-imges">
                     <div className="about1-img">
-                      <img loading="lazy"
+                      <img
                         src="/assets/images/icons1/anesthesiafileview.png"
                         alt=""
                         className="about-img"
                       />
-                      <img loading="lazy"
+                      <img
                         src="/assets/images/elementor/elementor4.png"
                         alt=""
                         className="elementor-4"
@@ -401,8 +401,8 @@ export default function Home() {
                       data-aos="fade-up"
                       data-aos-duration={1200}
                     >
-                      <img loading="lazy"
-                        src="/assets/images/icons1/Frame16.png"
+                      <img
+                        src="/assets/images/icons1/Frame 16.png"
                         alt=""
                         className="about-img2 aniamtion-key-2"
                       />
@@ -515,7 +515,7 @@ export default function Home() {
                         <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
                             <div className="work-iimigrationarea workimmigration backhav1 text-center">
                                 <div className="work-iconarea " style={{background:"rgb(79 186 205)"}}>
-                                    <img loading="lazy" src="/assets/images/icons/Outline.svg" alt="" />
+                                    <img src="/assets/images/icons/Outline.svg" alt="" />
                                 </div>
                                 {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -523,7 +523,7 @@ export default function Home() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">1</h1>
                                 </div>
                                 <div className="work-textarea " style={{height:'143px'}}>
-                                    <img loading="lazy" src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
+                                    <img src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
                                     
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'15px',marginBottom:'0px'}}> Efficiency reduces file processing time</p>
                                 </div>
@@ -540,7 +540,7 @@ export default function Home() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">2</h1>
                                 </div>
                                 <div className="work-textarea" style={{height:'143px'}}>
-                                    <img  loading="lazy" src="/assets/images/elementor/Polygon 24.png" alt="" className="plygon1 ts" />
+                                    <img  src="/assets/images/elementor/Polygon 24.png" alt="" className="plygon1 ts" />
                                  
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}>Secure channels fortify data protection</p>
                                 </div>
@@ -549,7 +549,7 @@ export default function Home() {
                         <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
                             <div className="work-iimigrationarea workimmigration backhav4 text-center">
                                 <div className="work-iconarea"  style={{background:"#2736FF"}}>
-                                    <img loading="lazy" src="/assets/images/icons/data-security.svg" alt="" />
+                                    <img src="/assets/images/icons/data-security.svg" alt="" />
                                 </div> 
                                 {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -557,7 +557,7 @@ export default function Home() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">3</h1>
                                 </div>
                                 <div className="work-textarea" style={{height:'143px'}}>
-                                    <img loading="lazy" src="/assets/images/elementor/Polygon 21.png" alt="" className="plygon1 ts" />
+                                    <img src="/assets/images/elementor/Polygon 21.png" alt="" className="plygon1 ts" />
                                    
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}> Efficient tracking streamlines file oversight</p>
                                 </div>
@@ -566,7 +566,7 @@ export default function Home() {
                         <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1400} data-aos-easing="linear">
                             <div className="work-iimigrationarea workimmigration backhav3 text-center">
                                 <div className="work-iconarea" style={{background:"#360182"}}>
-                                    <img loading="lazy" src="/assets/images/icons/Layer 13.svg" alt="" />
+                                    <img src="/assets/images/icons/Layer 13.svg" alt="" />
                                 </div> 
                                 {/* <div className="work-border keyframe5">
                                 </div> */}
@@ -574,7 +574,7 @@ export default function Home() {
                                     <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">4</h1>
                                 </div>
                                 <div className="work-textarea"  style={{height:'143px'}}>
-                                    <img loading="lazy" src="/assets/images/elementor/Polygon 22.png" alt="" className="plygon1 ts" />
+                                    <img src="/assets/images/elementor/Polygon 22.png" alt="" className="plygon1 ts" />
                                 
                                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}>Holistic overview fosters proactive management</p>
                                 </div>
@@ -1011,7 +1011,7 @@ export default function Home() {
                         Enhanced risk adjustment precision
                       </p>
                     </div> */}
-                     <img loading="lazy"
+                     <img
                             src="/assets/images/meat/sedate11.gif"
                             alt=""
                             className="imghover w-100 h-100"
@@ -1034,7 +1034,7 @@ export default function Home() {
                         Accurate diagnosis documentation
                       </p>
                     </div> */}
-                    <img loading="lazy"
+                    <img
                             src="/assets/images/meat/sedate22.gif"
                             alt=""
                             className="imghover w-100 h-100"
@@ -1056,7 +1056,7 @@ export default function Home() {
                         Patient-centric care
                       </p>
                     </div> */}
-                     <img loading="lazy"
+                     <img
                             src="/assets/images/meat/sedate33.gif"
                             alt=""
                             className="imghover w-100 h-100"
@@ -1080,7 +1080,7 @@ export default function Home() {
                         Enhanced data acquisition process
                       </p>
                     </div> */}
-                     <img loading="lazy"
+                     <img
                             src="/assets/images/meat/sedate44.gif"
                             alt=""
                             className="imghover w-100 h-100"
@@ -1123,7 +1123,7 @@ export default function Home() {
                 <div className="col-lg-4">
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
-                      <img loading="lazy"
+                      <img
                         src="/assets/images/sectionimg/case-img1.png"
                         alt=""
                       />
@@ -1155,7 +1155,7 @@ export default function Home() {
                 <div className="col-lg-4">
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
-                      <img loading="lazy"
+                      <img
                         src="/assets/images/sectionimg/case-img2.png"
                         alt=""
                       />
@@ -1188,7 +1188,7 @@ export default function Home() {
                 <div className="col-lg-4">
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
-                      <img loading="lazy"
+                      <img
                         src="/assets/images/sectionimg/case-img3.png"
                         alt=""
                       />
@@ -1233,7 +1233,7 @@ export default function Home() {
             className="contact2-section-area "
           style={{paddingTop:'70px'}}
           >
-            <img loading="lazy"
+            <img
               src="/assets/images/icons2/halfcircle.png"
               alt=""
               className="elementor14 aniamtion-key-1"
@@ -1337,7 +1337,7 @@ export default function Home() {
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img
                                 src="assets/images/icons/clock1.svg"
                                 alt=""
                               />
@@ -1367,7 +1367,7 @@ export default function Home() {
                         <div className="contact-padding margin-t">
                           <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img
                                 src="assets/images/icons/phone4.svg"
                                 alt=""
                               />
@@ -1387,7 +1387,7 @@ export default function Home() {
                         <div className="contact-padding margin-t ">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img
                                 src="assets/images/icons/email3.svg"
                                 alt=""
                               />
@@ -1414,7 +1414,7 @@ export default function Home() {
               </div>
              
             </div>
-            <img loading="lazy"
+            <img
               src="/assets/images/icons2/line1(1).png"
               className="elementor13"
               alt=""

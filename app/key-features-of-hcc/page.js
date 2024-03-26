@@ -47,7 +47,7 @@ export default function Home() {
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
                   <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img loading="lazy"
+                    <img 
                       src="/assets/images/sectionImage1/infographics33.png"
                       alt=""
                       style={{marginBottom:"20px"}}

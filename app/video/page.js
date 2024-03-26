@@ -97,12 +97,12 @@ export default function Home() {
                           <div className="containermain">
                             {!isPlaying ? (
                               <> 
-                                <img loading="lazy"
+                                <img 
                                   src="/assets/images/video/postervideo.jpeg"
                                   alt="Snow"
                                 />
                                 <button className="btn" onClick={toggleVideo} style={{display:"flex", justifyContent:"center",alignItems:"center"}}>
-                                <img loading="lazy" src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
+                                <img  src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
                                 </button>
                               </>
                             ) : (

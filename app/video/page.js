@@ -1,8 +1,8 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import Layout from "@/components/layout/Layout";
 
-
-
+import { PlayCircleOutlined } from "@ant-design/icons";
 import Script from "next/script";
 
 export default function Home() {
@@ -98,11 +98,11 @@ export default function Home() {
                             {!isPlaying ? (
                               <> 
                                 <img 
-                                  src="/assets/images/video/postervideo.jpeg"
+                                  src="/assets/images/video/video-cover-image.png"
                                   alt="Snow"
                                 />
                                 <button className="btn" onClick={toggleVideo} style={{display:"flex", justifyContent:"center",alignItems:"center"}}>
-                                <img  src="/assets/images/icons/buttonPause.png" alt="" style={{height:"60px"}}></img>
+                                <img  src="/assets/images/video/buttonPause.png" style={{height:"60px"}}></img>
                                 </button>
                               </>
                             ) : (
@@ -125,7 +125,7 @@ export default function Home() {
                                   onEnded={() => setShouldAutoplay(false)}
                                 >
                                   <source
-                                    src="/assets/images/video/EncipherHealthvideo.mp4"
+                                    src="/assets/images/video/product-explanation-video.mp4"
                                     type="video/mp4"
                                   />
                                 </video>

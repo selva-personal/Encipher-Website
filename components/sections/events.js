@@ -1,49 +1,51 @@
 "use client";
-// import {  useState } from "react";
-// import { subscribePost } from "../../app/ApiService/apiservice";
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { subscribePost } from "../../app/ApiService/apiservice";
+import Toaster from "../toaster/page";
 
 export default function Events() {
-  // const [inputValue, setInputValue] = useState({
-  //   email: "",
-  // });
-  // // const [toasterOpen, setToasterOpen] = useState(false);
-  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  // const [toasterMessage, setToasterMessage] = useState(
-  //   "Subscribed Sucessfully"
-  // );
-  // const [btnTitle, setBtnTitle] = useState("Subscribe");
+  const [inputValue, setInputValue] = useState({
+    email: "",
+  });
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState(
+    "Subscribed Sucessfully"
+  );
+  const [btnTitle, setBtnTitle] = useState("Subscribe");
 
-  // const handleChange = async (e) => {
-  //   const key = e.target.name;
-  //   const value = e.target.value;
-  //   setInputValue({ ...inputValue, [key]: value });
-  // };
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+  };
 
-  // const formSubmit = async (event) => {
+  const formSubmit = async (event) => {
     
     
-  //   event.preventDefault();
-  //   if(inputValue.email!=""){
-  //     const form = event.currentTarget;
-  //     setBtnTitle("Loading...");
-  //     var result = await subscribePost(inputValue);
-  //     if (result?.status == 200) {
-  //       setInputValue({
-  //         email: "",
-  //       });
-  //       setBtnTitle("Subscribe");
-  //       setToasterOpen(true);
-  //       setToasterCondition("SUCCESS");
-  //       setToasterMessage("Subscribed Sucessfully");
-  //     } else {
-  //       setBtnTitle("Subscribe");
-  //       setToasterOpen(true);
-  //       setToasterCondition("FAILURE");
-  //       setToasterMessage("Subscribed Failed");
-  //     }
-  //   }
+    event.preventDefault();
+    if(inputValue.email!=""){
+      const form = event.currentTarget;
+      setBtnTitle("Loading...");
+      var result = await subscribePost(inputValue);
+      if (result?.status == 200) {
+        setInputValue({
+          email: "",
+        });
+        setBtnTitle("Subscribe");
+        setToasterOpen(true);
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Subscribed Sucessfully");
+      } else {
+        setBtnTitle("Subscribe");
+        setToasterOpen(true);
+        setToasterCondition("FAILURE");
+        setToasterMessage("Subscribed Failed");
+      }
+    }
 
-  // };
+  };
 
   return (
     <>
@@ -90,7 +92,7 @@ export default function Events() {
           className="elementor-13"
         />
       </div> */}
-         {/* <div className="cta5-section-area section-padding4">
+         <div className="cta5-section-area section-padding4">
             <img 
               src="/assets/images/elementor/elementor72.png"
               alt=""
@@ -141,7 +143,7 @@ export default function Events() {
               alt=""
               className="elementors73"
             />
-          </div> */}
+          </div>
     </>
   );
 }

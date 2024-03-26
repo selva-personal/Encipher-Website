@@ -4,8 +4,8 @@ import Link from "next/link";
 
 export default function Service2() {
   return (
-
-      <div
+<>
+<div
         className="service2-section-areas section-padding8 pt-5 pb-5"
         // style={{ background: "none" }}
       >
@@ -258,6 +258,8 @@ export default function Service2() {
           className="elementor-7 aniamtion-key-2"
         /> */}
       </div>
+</>
+     
 
   );
 }

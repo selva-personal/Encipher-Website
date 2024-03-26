@@ -26,6 +26,8 @@ export default function CounterUp({ count }) {
         // window.addEventListener('scroll', handleScroll)
     }, [])
     return (
+        <>
             <span className="counter">{inViewport && <Counter end={count} duration={20} />}</span>
+        </>
     )
 }

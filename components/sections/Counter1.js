@@ -1,4 +1,4 @@
-
+import CounterUp from "../elements/CounterUp";
 
 export default function Counter1() {
   return (

@@ -129,7 +129,6 @@ export default function Home() {
       <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
-            title="Google Tag Manager"
             height={0}
             width={0}
             style={{ display: "none", visibility: "hidden" }}

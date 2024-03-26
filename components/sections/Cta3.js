@@ -1,8 +1,8 @@
 "use client";
-import { useState } from "react";
-
+import { useEffect, useState } from "react";
+import Link from "next/link";
 import { subscribePost } from "../../app/ApiService/apiservice";
-
+import Toaster from "../toaster/page";
 
 export default function Cta3() {
   const [inputValue, setInputValue] = useState({
@@ -30,14 +30,14 @@ export default function Cta3() {
     event.preventDefault();
     if(inputValue.email!=""){
      
-      const regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
+      var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
       if(regex.test(inputValue.email))
       {
         
         setError(false)
-      
+        const form = event.currentTarget;
         setBtnTitle("Loading...");
-        const result = await subscribePost(inputValue);
+        var result = await subscribePost(inputValue);
         if (result?.status == 200) {
           setInputValue({
             email: "",
@@ -120,7 +120,7 @@ export default function Cta3() {
                     </button>
                   </div>
                 </form>
-               
+                {/* {error===true ? <label style={{color:'rgb(225 224 224)',marginLeft:'1.5pc'}}>{errormsg} </label>:""} */}
               </div>
               
             </div>

@@ -2,7 +2,8 @@
 import React, { useEffect, useState } from "react";
 import styles from "./styles.module.css";
 import { usePathname } from 'next/navigation';
-
+import Lottie from "lottie-react";
+import welcomeSparkle from "../../public/assets/animation/spark_2.json"
 
 
 const Toaster = ({ open, setOpen, message, condition }) => {

@@ -14,9 +14,10 @@ export default function Header2({
   img
 }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const router = usePathname()
 
   const openEventScdule = () => {
-  
+    // setIsModalOpen(true);    
     window.open("https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements", "_blank")
     // router.push("ScheduleEvents")
     
@@ -24,6 +25,7 @@ export default function Header2({
 
   console.log(scroll, "scroll");
   const pathname = usePathname();
+  // const [isModalOpen, setIsModalOpen] = useState(false);
   const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
 
   useEffect(()=>{
@@ -892,7 +894,7 @@ export default function Header2({
                 >
                   <div  
                   style={{display:"flex", alignItems:"center"}}
-                 
+                  
                   onClick={() => {
                       openEventScdule();
                     }}>
@@ -925,7 +927,20 @@ export default function Header2({
                         </Link>
                       </div> */}
                
-                    
+                      {/* <div className="theme-btn4 schedule_btn margin-t20 d-inline-block margn-left" style={{marginRight:"-21px"}}>
+                        <div
+                          onClick={() => {
+                            openEventScdule();
+                          }}
+                          className="theme-btn5 font-outfit font-35  weight-700  "
+                          style={{ color: "white" }}
+                        >
+                          Schedule a Demo{" "}
+                          <span>
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                        </div>
+                      </div> */}
                       {/* <div
                   className="theme-btn4 margin-t32 d-inline-block margn-left"
                   data-aos="fade-up"

@@ -36,7 +36,7 @@ export default function Home() {
   const [selectedItems, setSelectedItems] = useState([]);
   const [value, setValue] = useState("one");
 
-
+  // const filteredOptions = OPTIONS.filter((o) => !selectedItems.includes(o));
 
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -135,7 +135,7 @@ export default function Home() {
 
     if (formValid) {
       setBtnTitle("Loading...");
-      const result = await servicemassage(inputValue, selectedItems);
+      var result = await servicemassage(inputValue, selectedItems);
       if (result?.status == 200) {
         setInputValue({
           first_name: "",
@@ -162,9 +162,23 @@ export default function Home() {
 
   useEffect(() => {}, []);
 
+  const [isActive, setIsActive] = useState({
+    status: false,
+    key: "",
+  });
 
-
- 
+  const handleClick = (key) => {
+    if (isActive.key === key) {
+      setIsActive({
+        status: false,
+      });
+    } else {
+      setIsActive({
+        status: true,
+        key,
+      });
+    }
+  };
   console.log(value);
 
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -1433,7 +1447,7 @@ export default function Home() {
                                 Call or text
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <p className="color">+1 (302) 956-4566</p>
+                                <a className="color">+1 (302) 956-4566</a>
                               </p>
                             </div>
                           </div>
@@ -1451,9 +1465,9 @@ export default function Home() {
                                 Email us today
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                <p className="color-17">
+                                <a className="color-17">
                                   contact@encipherhealth.com
-                                </p>
+                                </a>
                               </p>
                             </div>
                           </div>

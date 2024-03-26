@@ -1,5 +1,6 @@
 'use client'
-
+import Layout from "@/components/layout/Layout";
+import Link from "next/link";
 import Script from "next/script";
 import { useState } from "react";
 export default function WhoWeServe() {

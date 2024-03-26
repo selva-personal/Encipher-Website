@@ -1,7 +1,11 @@
 "use client";
+// import Layout from "@/components/layout/Layout";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
+import { Button } from "antd";
+import ScheduleEvents from "../scheduleEvents/page";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
@@ -30,9 +34,13 @@ export default function Home() {
     "Send message Sucessfully"
   );
   const [btnTitle, setBtnTitle] = useState("Submit");
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
-
-
+  const openEventScdule = () => {
+    setIsModalOpen(true);
+    // window.open("https://calendly.com/encipherhealth/schedule-demo?month=2024-03", "_blank")
+    // router.push("ScheduleEvents")
+  };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -129,26 +137,68 @@ export default function Home() {
     setErrors(newErrors);
   };
 
+  // const formSubmit = async () => {
+  //   if (inputValue.email != "") {
+  //     setBtnTitle("Loading...");
+  //     var result = await sendMessagePost(inputValue);
+  //     if (result?.status == 200) {
+  //       setInputValue({
+  //         first_name: "",
+  //         last_name: "",
+  //         email: "",
+  //         phone_number: "",
+  //         message: "",
+  //       });
+  //       setToasterOpen(true);
+  //       setBtnTitle("Submit");
+  //       setToasterCondition("SUCCESS");
+  //       setToasterMessage("Send Message Sucessfully");
+  //     } else {
+  //       setBtnTitle("Submit");
+  //       setToasterOpen(true);
+  //       setToasterCondition("FAILURE");
+  //       setToasterMessage("Send Message Failed");
+  //     }
+  //   }
+  // };
+
   useEffect(() => {}, []);
 
+  // const [isActive, setIsActive] = useState({
+  //   status: false,
+  //   key: "",
+  // });
+  // const handleClick = (key) => {
+  //   if (isActive.key === key) {
+  //     setIsActive({
+  //       status: false,
+  //     });
+  //   } else {
+  //     setIsActive({
+  //       status: true,
+  //       key,
+  //     });
+  //   }
+  // };
   return (
     <>
       <Head>
-        <title>Contact Us | Encipher Health</title>
-        <link rel="canonical" href="https://encipherhealth.com/contact"></link>
-        <meta
-          property="og:title"
-          content="Contact Us | Encipher Health
+        
+      <title>Contact Us | Encipher Health</title>
+      <link rel="canonical" href="https://encipherhealth.com/contact"></link>
+      <meta
+        property="og:title"
+        content="Contact Us | Encipher Health
 "
-        ></meta>
-        <meta
-          property="og:description"
-          content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/contact"
-        ></meta>
+      ></meta>
+      <meta
+        property="og:description"
+        content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
+      />
+      <meta
+        property="og:url"
+        content="https://encipherhealth.com/contact"
+      ></meta>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
@@ -159,6 +209,7 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+    
 
       <Layout
         headerStyle={2}
@@ -166,6 +217,7 @@ export default function Home() {
         breadcrumbTitle="Get in touch with us! "
       >
         <div>
+        
           <div
             className="contcatinner2-scetio-area "
             style={{ padding: "50px 0px 90px" }}
@@ -323,7 +375,7 @@ export default function Home() {
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img 
                                 src="assets/images/icons/clock1.svg"
                                 alt=""
                               />
@@ -352,7 +404,7 @@ export default function Home() {
                         <div className="contact-padding margin-t">
                           <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img 
                                 src="assets/images/icons/phone4.svg"
                                 alt=""
                               />
@@ -370,7 +422,7 @@ export default function Home() {
                         <div className="contact-padding margin-t ">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img
+                              <img 
                                 src="assets/images/icons/email3.svg"
                                 alt=""
                               />
@@ -573,11 +625,11 @@ export default function Home() {
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div> */}
         </div>
+      
       </Layout>
       <noscript>
         <iframe
           src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"
-          title="Google Tag Manager"
           height={0}
           width={0}
           style={{ display: "none", visibility: "hidden" }}
@@ -593,3 +645,4 @@ export default function Home() {
     </>
   );
 }
+

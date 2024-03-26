@@ -158,7 +158,8 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
-                      src="/assets/images/clients/1.png"
+                 
+                      src="/assets/images/clients/alpine-pro-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -183,7 +184,7 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
-                      src="/assets/images/clients/2.png"
+                      src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />
@@ -235,7 +236,7 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
-                      src="/assets/images/clients/4.png"
+                      src="/assets/images/clients/3470-healthcare-logo.png"
                       alt=""
                       style={{ width: "100%" }}
                     />

@@ -132,7 +132,7 @@ export default function Home() {
                   <div className="portfolio-images singleportfolio">
                     <img
                    
-                      src="/assets/images/sectionImage1/info1.png"
+                      src="/assets/images/infographics/doctors-discussing.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
@@ -172,7 +172,7 @@ export default function Home() {
                   <div className="portfolio-images singleportfolio">
                     <img
                    
-                      src="/assets/images/sectionImage1/info2.png"
+                      src="/assets/images/infographics/doctor-monitoring.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
@@ -210,7 +210,7 @@ export default function Home() {
                   <div className="portfolio-images singleportfolio">
                     <img
                    
-                      src="/assets/images/sectionImage1/info3.png"
+                      src="/assets/images/infographics/patient-recovers.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
@@ -250,7 +250,7 @@ export default function Home() {
                   <div className="portfolio-images singleportfolio">
                     <img
                    
-                      src="/assets/images/sectionImage1/info4.png"
+                      src="/assets/images/infographics/doctors-discussing-meat-valitation.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
@@ -290,7 +290,7 @@ export default function Home() {
                   <div className="portfolio-images singleportfolio">
                     <img
                    
-                      src="/assets/images/sectionImage1/info5.png"
+                      src="/assets/images/infographics/addressing-challenges.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />
@@ -329,7 +329,7 @@ export default function Home() {
                   <div className="portfolio-images singleportfolio">
                     <img
                    
-                      src="/assets/images/sectionImage1/info6.png"
+                      src="/assets/images/infographics/discussing-hcc-codes.png"
                       alt=""
                       style={{ height: "390px", borderRadius: "5px" }}
                     />

@@ -1,10 +1,10 @@
 "use client";
 import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
-import Certificate from "@/components/sections/Certificate"
+import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
 
-import {subscribePost}from "../ApiService/apiservice"
+import { subscribePost } from "../ApiService/apiservice";
 import Link from "next/link";
 import { sendMessagePost } from "../ApiService/apiservice";
 import Toaster from "../../components/toaster/page";
@@ -60,38 +60,37 @@ export default function Home() {
     email: "",
   });
   const [errors, setErrors] = useState({
-    first_name: '',
-    last_name: '',
+    first_name: "",
+    last_name: "",
     // phone_number: '',
-    email: '',
-    message: '',
+    email: "",
+    message: "",
   });
-  const [errorsub,setErrorsub]=useState(false)
-  const [errormsg,setErrormsg]=useState("")
+  const [errorsub, setErrorsub] = useState(false);
+  const [errormsg, setErrormsg] = useState("");
   const [toasterOpen, setToasterOpen] = useState(false);
   const [toasterCondition, setToasterCondition] = useState("SUCCESS");
   const [toasterMessage, setToasterMessage] = useState(
     "Subscribed Sucessfully"
   );
   const [btnTitle, setBtnTitle] = useState("submit");
-    const [btnsub,setBtnSub]=useState("Subscribe")
+  const [btnsub, setBtnSub] = useState("Subscribe");
   const handleChangesub = async (e) => {
-    setErrorsub(false)
+    setErrorsub(false);
     const key = e.target.name;
     const value = e.target.value;
     setInputValuesub({ ...inputValuesub, [key]: value });
   };
 
   const handleChange = async (e) => {
-
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
     setErrors({
       ...errors,
-      [key]: value ? '' : `*${key.replace('_', ' ')} is required`});
+      [key]: value ? "" : `*${key.replace("_", " ")} is required`,
+    });
   };
-
 
   const formSubmit = async () => {
     let formValid = true;
@@ -102,9 +101,9 @@ export default function Home() {
     //   setSuberror(true);
     // }
     Object.keys(inputValue).forEach((key) => {
-      if ( key !== 'phone_number' && !inputValue[key]) {
+      if (key !== "phone_number" && !inputValue[key]) {
         formValid = false;
-        newErrors[key] = `*${key.replace('_', ' ')} is required`;
+        newErrors[key] = `*${key.replace("_", " ")} is required`;
       }
       const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
       if (key === "email" && inputValue[key]) {
@@ -114,35 +113,33 @@ export default function Home() {
         }
       }
       // const clientname = /^[a-zA-Z0-9._%-]+/;
-      const clientname=/^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/
+      const clientname = /^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/;
       if (key === "first_name" && inputValue[key]) {
-        if(inputValue[key].length<=20){
+        if (inputValue[key].length <= 20) {
           if (!clientname.test(inputValue[key])) {
             formValid = false;
             newErrors[key] = "*invalid first name";
           }
-        }else{
-          formValid = false;  
+        } else {
+          formValid = false;
           newErrors[key] = "*valid only 20 characters";
         }
-       
       }
-     
-      if (key === "last_name" && inputValue[key]) {
-        if(inputValue[key].length<=20){
-        if (!clientname.test(inputValue[key])) {
-          formValid = false;
-          newErrors[key] = "*invalid last name";
-        }
-      }else{
-        formValid = false;  
-        newErrors[key] = "*valid only 20 characters";
-      }
-      }
-      
-      if (key === "phone_number" && inputValue[key]) {
 
-        if (inputValue[key].length>20) {
+      if (key === "last_name" && inputValue[key]) {
+        if (inputValue[key].length <= 20) {
+          if (!clientname.test(inputValue[key])) {
+            formValid = false;
+            newErrors[key] = "*invalid last name";
+          }
+        } else {
+          formValid = false;
+          newErrors[key] = "*valid only 20 characters";
+        }
+      }
+
+      if (key === "phone_number" && inputValue[key]) {
+        if (inputValue[key].length > 20) {
           formValid = false;
           newErrors[key] = "*invalid phone number";
         }
@@ -159,10 +156,8 @@ export default function Home() {
     //     formValid = false;
     //     newErrors[key] = `*${key.replace('_', ' ')} is required`;
     //   }
-    
+
     // });
-
-
 
     if (formValid) {
       setBtnTitle("Loading...");
@@ -174,10 +169,9 @@ export default function Home() {
           email: "",
           phone_number: "",
           message: "",
-         
         });
-        // setSelectedItems([]); 
-        
+        // setSelectedItems([]);
+
         setBtnTitle("Submit");
         setToasterOpen(true);
         setToasterCondition("SUCCESS");
@@ -190,23 +184,16 @@ export default function Home() {
       }
     }
     setBtnTitle("Submit");
-    setErrors(newErrors)
+    setErrors(newErrors);
   };
 
-
-
-
   const formSubmitsub = async (event) => {
-    
     // console.log(inputValue)
     event.preventDefault();
-    if(inputValuesub.email!=""){
-     
+    if (inputValuesub.email != "") {
       var regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-      if(regex.test(inputValuesub.email))
-      {
-        
-        setErrorsub(false)
+      if (regex.test(inputValuesub.email)) {
+        setErrorsub(false);
         // const form = event.currentTarget;
         setBtnSub("Loading...");
         var result = await subscribePost(inputValuesub);
@@ -226,21 +213,17 @@ export default function Home() {
           setToasterCondition("FAILURE");
           setToasterMessage("Subscribed Failed");
         }
-      }
-      else{
+      } else {
         setBtnSub("Subscribe");
-        setErrormsg("Place enter the valid email address")
-        setErrorsub(true)
+        setErrormsg("Place enter the valid email address");
+        setErrorsub(true);
       }
-     
-    }else{
+    } else {
       // console.log(inputValue.email)
       setBtnSub("Subscribe");
-      setErrormsg("Place enter the email address")
-      setErrorsub(true)
-      
+      setErrormsg("Place enter the email address");
+      setErrorsub(true);
     }
-
   };
   useEffect(() => {}, []);
 
@@ -261,25 +244,28 @@ export default function Home() {
       });
     }
   };
- 
-
 
   return (
     <>
-   <Head>
-
-       
-   
-      <link rel="canonical" href="https://encipherhealth.com/cogentai"></link>
-      <title>Cogent AI | Encipher Health 
-</title>
-      <meta property="og:title" content="Efficient Healthcare Coding Enabled by Real-Time Documentation
-"></meta>
-        <meta property="og:description" content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."/>
-        <meta property="og:url" content="https://encipherhealth.com/cogentai"></meta>
+      <Head>
+        <link rel="canonical" href="https://encipherhealth.com/cogentai"></link>
+        <title>Cogent AI | Encipher Health</title>
+        <meta
+          property="og:title"
+          content="Efficient Healthcare Coding Enabled by Real-Time Documentation
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/cogentai"
+        ></meta>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload"> 
+      <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
@@ -287,7 +273,7 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-  
+
       <Layout
         headerStyle={2}
         footerStyle={2}
@@ -295,7 +281,10 @@ export default function Home() {
         img="/"
       >
         <div>
-          <div className="about-section-area section-padding14 section-area-mobile" style={{marginBottom:"111px"}}>
+          <div
+            className="about-section-area section-padding14 section-area-mobile"
+            style={{ marginBottom: "111px" }}
+          >
             <div className="container">
               <div className="row align-items-center">
                 <div
@@ -306,29 +295,27 @@ export default function Home() {
                   <div className="about-author-imges">
                     <div className="about1-img">
                       <img
-                     
-                        src="/assets/images/sectionImage1/DashboardCAI.png"
+                        src="/assets/images/cogentai/Cogentai-Dashboard.png"
                         alt=""
                         className="about-img"
                       />
                       <img
-                     
-                        src="/assets/images/elementor/elementor4.png"
+                        src="/assets/images/cogentai/elementor4.png"
                         alt=""
                         className="elementor-4"
                       />
                     </div>
-                    <div style={{display:'flex',justifyContent:'center'}}
+                    <div
+                      style={{ display: "flex", justifyContent: "center" }}
                       className="about2-img"
                       data-aos="fade-up"
                       data-aos-duration={1200}
                     >
                       <img
-                     
-                        src="/assets/images/icons1/Frame569.png"
+                        src="/assets/images/cogentai/cogentai-logo.png"
                         alt=""
                         className="about-img2 aniamtion-key-2 "
-                        style={{width:'250px'}}
+                        style={{ width: "250px" }}
                       />
                     </div>
                   </div>
@@ -337,17 +324,15 @@ export default function Home() {
                   className="col-lg-6"
                   data-aos="fade-left"
                   data-aos-duration={1000}
-                  
                 >
-                  <div className="about-pages-area about-pages2-area" >
+                  <div className="about-pages-area about-pages2-area">
                     <div className="about-textarea">
                       <div
                         className="theme-btn2 margin-t32 margin-b10"
                         data-aos="fade-left"
                         data-aos-duration={1200}
-                        
                       >
-                        <div style={{width:"100%"}}>
+                        <div style={{ width: "100%" }}>
                           <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
                             Cogent AI
                           </div>
@@ -388,11 +373,6 @@ export default function Home() {
               </div>
             </div>
           </div>
-
-
-
-
-
 
           {/* <div className="servicebenefites11-section-area section1-padding5 ">
             <div className="container">
@@ -526,8 +506,7 @@ export default function Home() {
             />
           </div> */}
 
-
-{/* <div className="servicebenefites11-section-area  ">
+          {/* <div className="servicebenefites11-section-area  ">
             <div className="container">
             <div className="row">
             <div
@@ -681,172 +660,299 @@ export default function Home() {
             />
           </div> */}
 
-<div className="works11-section-area " style={{padding:'70px 0px'}}>
-                <div className="container">
-                    <div className="row">
-                    <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{}}
-            >
-              <div className="case-study-header text-center margin-b60" style={{marginBottom:'23px'}}>
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Why Choose Cogent AI
-                </h1>
-              </div>
-            </div>
-                        
-                    </div>
-                    <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{}}
-            >
-              <div className="case-study-header text-center " style={{marginBottom:'61px'}}>
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
-                <p className="font-outfit  lineh-52 color-17" 
-                style={{
-                  fontSize:'20px'
-                }}>
-                <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> <b   style={{display:'inline-block',marginRight:'3px'}}> Utilizing Technology for Efficient HCC Inspection:</b>Efficient HCC code inspection. AI, OCR, and NLP simplify chart validation, reducing complexity and time spent. Access a searchable database for past inspections. Automate chart validation for precision.</p>
-
-                </p>
-              </div>
-            </div>
-          </div>
-                    <div className="row" style={{display:'flex',justifyContent:'space-between'}}>
-                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
-                            <div className="work-iimigrationarea workimmigration backhav1 text-center">
-                                <div className="work-iconarea " style={{background:"rgb(79 186 205)"}}>
-                                    <img src="/assets/images/icons/Clipboard.svg" alt=""  />
-                                </div>
-                                {/* <div className="work-border keyframe5">
-                                </div> */}
-                                <div className="points">
-                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">1</h1>
-                                </div>
-                                <div className="work-textarea " style={{height:'143px'}}>
-                                    <img src="/assets/images/elementor/Polygon 25 .png" alt="" className="plygon1 ts" />
-                                    
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit" style={{fontSize:'15px',marginBottom:'0px'}}> Minimize the time span of HCC code inspection in the
-                            patient’s charts</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1200} data-aos-easing="linear">
-                            <div className="work-iimigrationarea workimmigration backhav2 text-center">
-                                <div className="work-iconarea" style={{background:"#860DCC"}}>
-                                    <img src="/assets/images/icons/processor-setting.svg" alt="" />
-                                </div>
-                                {/* <div className="work-border keyframe5">
-                                </div> */}
-                                <div className="points">
-                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">2</h1>
-                                </div>
-                                <div className="work-textarea" style={{height:'143px'}}>
-                                    <img src="/assets/images/elementor/Polygon 24.png" alt="" className="plygon1 ts" />
-                                 
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}> Tackle coding complexities with precision, leveraging OCR, AI, ML and NLP</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1000} data-aos-easing="linear">
-                            <div className="work-iimigrationarea workimmigration backhav4 text-center">
-                                <div className="work-iconarea"  style={{background:"#2736FF"}}>
-                                    <img src="/assets/images/icons/chart.svg" alt="" />
-                                </div>
-                                {/* <div className="work-border keyframe5">
-                                </div> */}
-                                <div className="points">
-                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">3</h1>
-                                </div>
-                                <div className="work-textarea" style={{height:'143px'}}>
-                                    <img src="/assets/images/elementor/Polygon 21.png" alt="" className="plygon1 ts" />
-                                   
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'14px',marginBottom:'0px'}}>  Provides an automated platform for the coders to validate the patient’s charts</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-md-5" data-aos="fade-up" data-aos-duration={1400} data-aos-easing="linear">
-                            <div className="work-iimigrationarea workimmigration backhav3 text-center">
-                                <div className="work-iconarea" style={{background:"#360182"}}>
-                                    <img src="/assets/images/icons/Vector.svg" alt="" style={{paddingLeft:'6px',paddingBottom:'6px',width:'58px'}}/>
-                                </div>
-                                {/* <div className="work-border keyframe5">
-                                </div> */}
-                                <div className="points">
-                                    <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">4</h1>
-                                </div>
-                                <div className="work-textarea"  style={{height:'143px'}}>
-                                    <img src="/assets/images/elementor/Polygon 22.png" alt="" className="plygon1 ts" />
-                                
-                                    <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts" style={{fontSize:'15px',marginBottom:'0px'}}>Provides a searchable database of all past inspections</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                    </div>
-                </div>
-              
-            </div>  
-
-
-
-
-
-
-        
-         
-
-          <div className="counter3-area section-padding7  " style={{paddingTop:'70px 0px'}}>
+          <div
+            className="works11-section-area "
+            style={{ padding: "70px 0px" }}
+          >
             <div className="container">
-            <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{}}
-            >
-              <div className="case-study-header text-center " style={{marginBottom:'23px'}}>
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+              <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{}}
+                >
+                  <div
+                    className="case-study-header text-center margin-b60"
+                    style={{ marginBottom: "23px" }}
+                  >
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                How does Cogent AI functions
-                </h1>
+                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      Why Choose Cogent AI
+                    </h1>
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-          <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{}}
-            >
-              <div className="case-study-header text-center " style={{marginBottom:'61px'}}>
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+              <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{}}
+                >
+                  <div
+                    className="case-study-header text-center "
+                    style={{ marginBottom: "61px" }}
+                  >
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-                <p className="font-outfit  lineh-52 color-17" 
-                style={{
-                  fontSize:'20px'
-                }}>
-                <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"> Pioneering healthcare services through the implementation of advanced data collection methodologies to accurately diagnose patients, customize care interventions, and adjust risk factors, thus ensuring the provision of personalized and effective treatment solutions.</p>
+                    <p
+                      className="font-outfit  lineh-52 color-17"
+                      style={{
+                        fontSize: "20px",
+                      }}
+                    >
+                      <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
+                        {" "}
+                        <b
+                          style={{
+                            display: "inline-block",
+                            marginRight: "3px",
+                          }}
+                        >
+                          {" "}
+                          Utilizing Technology for Efficient HCC Inspection:
+                        </b>
+                        Efficient HCC code inspection. AI, OCR, and NLP simplify
+                        chart validation, reducing complexity and time spent.
+                        Access a searchable database for past inspections.
+                        Automate chart validation for precision.
+                      </p>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="row"
+                style={{ display: "flex", justifyContent: "space-between" }}
+              >
+                <div
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                >
+                  <div className="work-iimigrationarea workimmigration backhav1 text-center">
+                    <div
+                      className="work-iconarea "
+                      style={{ background: "rgb(79 186 205)" }}
+                    >
+                      <img src="/assets/images/cogentai/time-span.svg" alt="" />
+                    </div>
+                    {/* <div className="work-border keyframe5">
+                                </div> */}
+                    <div className="points">
+                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                        1
+                      </h1>
+                    </div>
+                    <div className="work-textarea " style={{ height: "143px" }}>
+                      <img
+                        src="/assets/images/cogentai/Polygon25.png"
+                        alt=""
+                        className="plygon1 ts"
+                      />
 
-                </p>
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit"
+                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                      >
+                        {" "}
+                        Minimize the time span of HCC code inspection in the
+                        patient’s charts
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                  data-aos-easing="linear"
+                >
+                  <div className="work-iimigrationarea workimmigration backhav2 text-center">
+                    <div
+                      className="work-iconarea"
+                      style={{ background: "#860DCC" }}
+                    >
+                      <img
+                        src="/assets/images/cogentai/tackle-coding-complexities.svg"
+                        alt=""
+                      />
+                    </div>
+                    {/* <div className="work-border keyframe5">
+                                </div> */}
+                    <div className="points">
+                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                        2
+                      </h1>
+                    </div>
+                    <div className="work-textarea" style={{ height: "143px" }}>
+                      <img
+                        src="/assets/images/cogentai/Polygon24.png"
+                        alt=""
+                        className="plygon1 ts"
+                      />
+
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
+                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                      >
+                        {" "}
+                        Tackle coding complexities with precision, leveraging
+                        OCR, AI, ML and NLP
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                >
+                  <div className="work-iimigrationarea workimmigration backhav4 text-center">
+                    <div
+                      className="work-iconarea"
+                      style={{ background: "#2736FF" }}
+                    >
+                      <img src="/assets/images/cogentai/validate-patients-charts.svg" alt="" />
+                    </div>
+                    {/* <div className="work-border keyframe5">
+                                </div> */}
+                    <div className="points">
+                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                        3
+                      </h1>
+                    </div>
+                    <div className="work-textarea" style={{ height: "143px" }}>
+                      <img
+                        src="/assets/images/cogentai/Polygon21.png"
+                        alt=""
+                        className="plygon1 ts"
+                      />
+
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
+                        style={{ fontSize: "14px", marginBottom: "0px" }}
+                      >
+                        {" "}
+                        Provides an automated platform for the coders to
+                        validate the patient’s charts
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1400}
+                  data-aos-easing="linear"
+                >
+                  <div className="work-iimigrationarea workimmigration backhav3 text-center">
+                    <div
+                      className="work-iconarea"
+                      style={{ background: "#360182" }}
+                    >
+                      <img
+                        src="/assets/images/cogentai/past-inspections-database.svg"
+                        alt=""
+                        style={{
+                          paddingLeft: "6px",
+                          paddingBottom: "6px",
+                          width: "58px",
+                        }}
+                      />
+                    </div>
+                    {/* <div className="work-border keyframe5">
+                                </div> */}
+                    <div className="points">
+                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                        4
+                      </h1>
+                    </div>
+                    <div className="work-textarea" style={{ height: "143px" }}>
+                      <img
+                        src="/assets/images/cogentai/Polygon22.png"
+                        alt=""
+                        className="plygon1 ts"
+                      />
+
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
+                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                      >
+                        Provides a searchable database of all past inspections
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-          {/* <div className="row">
+
+          <div
+            className="counter3-area section-padding7  "
+            style={{ paddingTop: "70px 0px" }}
+          >
+            <div className="container">
+              <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{}}
+                >
+                  <div
+                    className="case-study-header text-center "
+                    style={{ marginBottom: "23px" }}
+                  >
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      How does Cogent AI functions
+                    </h1>
+                  </div>
+                </div>
+              </div>
+              <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{}}
+                >
+                  <div
+                    className="case-study-header text-center "
+                    style={{ marginBottom: "61px" }}
+                  >
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+                  Case Study
+                </span> */}
+                    <p
+                      className="font-outfit  lineh-52 color-17"
+                      style={{
+                        fontSize: "20px",
+                      }}
+                    >
+                      <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
+                        {" "}
+                        Pioneering healthcare services through the
+                        implementation of advanced data collection methodologies
+                        to accurately diagnose patients, customize care
+                        interventions, and adjust risk factors, thus ensuring
+                        the provision of personalized and effective treatment
+                        solutions.
+                      </p>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              {/* <div className="row">
             <div
               className="col-lg-12"
               data-aos="fade-down"
@@ -871,7 +977,6 @@ export default function Home() {
                   className="col-lg-3 col-md-6 horizintal-view"
                   data-aos="fade-up"
                   data-aos-duration={800}
-
                 >
                   <div className="teamconnection-area">
                     {/* <img
@@ -884,13 +989,12 @@ export default function Home() {
                         Enhanced risk adjustment precision
                       </p>
                     </div> */}
-                     <img
-                            src="/assets/images/meat/cogent11.gif"
-                            alt=""
-                            className="imghover w-100 h-100"
-                            style={{}}
-                          />
-
+                    <img
+                      src="/assets/images/cogentai/risk-adjusment-precision.gif"
+                      alt=""
+                      className="imghover w-100 h-100"
+                      style={{}}
+                    />
                   </div>
                 </div>
                 <div
@@ -908,12 +1012,11 @@ export default function Home() {
                       </p>
                     </div> */}
                     <img
-                            src="/assets/images/meat/cogent22.gif"
-                            alt=""
-                            className="imghover w-100 h-100"
-                            style={{}}
-                          />
-
+                      src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
+                      alt=""
+                      className="imghover w-100 h-100"
+                      style={{}}
+                    />
                   </div>
                 </div>
                 <div
@@ -929,12 +1032,12 @@ export default function Home() {
                         Patient-centric care
                       </p>
                     </div> */}
-                     <img
-                             src="/assets/images/meat/cogent33.gif"
-                            alt=""
-                            className="imghover w-100 h-100"
-                            style={{}}
-                          />
+                    <img
+                      src="/assets/images/cogentai/patient-centric-care.gif"
+                      alt=""
+                      className="imghover w-100 h-100"
+                      style={{}}
+                    />
                   </div>
                 </div>
                 <div
@@ -953,143 +1056,166 @@ export default function Home() {
                         Enhanced data acquisition process
                       </p>
                     </div> */}
-                     <img
-                            src="/assets/images/meat/cogent44.gif"
-                            alt=""
-                            className="imghover w-100 h-100"
-                            style={{}}
-                          />
+                    <img
+                      src="/assets/images/cogentai/data-acquision-process.gif"
+                      alt=""
+                      className="imghover w-100 h-100"
+                      style={{}}
+                    />
                   </div>
                 </div>
               </div>
-             
             </div>
           </div>
-          <Certificate/>
-          <div className="case-study-scetion-area " style={{backgroundImage:'none'}}>
-        {/* <img
+          <Certificate />
+          <div
+            className="case-study-scetion-area "
+            style={{ backgroundImage: "none" }}
+          >
+            {/* <img
           src="/assets/images/icons2/halfcircle.png"
           alt=""
           className="elementor-5 aniamtion-key-1"
         /> */}
-        <div className="container">
-          <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{marginTop:"70px"}}
-            >
-              <div className="case-study-header text-center margin-b60">
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
+            <div className="container">
+              <div className="row">
+                <div
+                  className="col-lg-12"
+                  data-aos="fade-down"
+                  data-aos-duration={800}
+                  style={{ marginTop: "70px" }}
+                >
+                  <div className="case-study-header text-center margin-b60">
+                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
                   Case Study
                 </span> */}
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                  Related Blogs
-                </h1>
-              </div>
-            </div>
-          </div>
-          <div className="row" style={{marginBottom:'60px'}}>
-            <div className="col-lg-4">
-              <div className="single-portfolio singlecase">
-                <div className="portfolio-images singleportfolio">
-                  <img src="/assets/images/sectionimg/case-img1.png" alt="" />
-                </div>
-                <div className="portfolio-textarea portfolio-textarea2">
-                  <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
-                    <a className="color-17">
-                    Navigating the Benifits: Risk Adjustment Programs for Providers in Value-Based Healthcare
-                    </a>
-                  </h1>
-                
-                  <div className="portfolio-visible-textarea margin-t">
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    Expanding value-based contracts with payers burdens clinical teams administratively.
-                    </p>
-                    <Link
-                      href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
-                      className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                    >
-                      LEARN MORE{" "}
-                      <span>
-                        <i className="fa-solid fa-arrow-right-long" />
-                      </span>
-                    </Link>
+                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      Related Blogs
+                    </h1>
                   </div>
                 </div>
               </div>
-            </div>
-            <div className="col-lg-4">
-              <div className="single-portfolio singlecase">
-                <div className="portfolio-images singleportfolio">
-                  <img src="/assets/images/sectionimg/case-img2.png" alt="" />
-                </div>
-                <div className="portfolio-textarea portfolio-textarea2">
-                  <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}>
-                    <a className="color-17">
-                    Decoding Reimbursement: The Crucial Role of HCC Coding in Health Plans{" "}
-                    </a>
-                  </h1>
-                  
-                  <div className="portfolio-visible-textarea margin-t">
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    The healthcare landscape is rapidly changing, and artificial intelligence (AI) is playing a crucial role.
-                    </p>
-                    <Link
-                      href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
-                      className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                    >
-                      LEARN MORE{" "}
-                      <span>
-                        <i className="fa-solid fa-arrow-right-long" />
-                      </span>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="col-lg-4">
-              <div className="single-portfolio singlecase">
-                <div className="portfolio-images singleportfolio">
-                  <img src="/assets/images/sectionimg/case-img3.png" alt="" />
-                </div>
-                <div className="portfolio-textarea portfolio-textarea2">
-                  <h1 className=" weight-600 font-outfit lineh-24 color-17 margin-b14" style={{fontSize:"19px"}}> 
-                    <a className="color-17">
-                    Elevating Healthcare: 8 AI Revolution in Prospective Risk Adjustment Strategies
-                    </a>
-                  </h1>
-              
-                  <div className="portfolio-visible-textarea margin-t">
-                    <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                    AI integration transforms healthcare, driving efficiency and precision.
+              <div className="row" style={{ marginBottom: "60px" }}>
+                <div className="col-lg-4">
+                  <div className="single-portfolio singlecase">
+                    <div className="portfolio-images singleportfolio">
+                      <img
+                        src="/assets/images/cogentai/Navigating-the-Benifits.png"
+                        alt=""
+                      />
+                    </div>
+                    <div className="portfolio-textarea portfolio-textarea2">
+                      <h1
+                        className=" weight-600 font-outfit lineh-24 color-17 margin-b14"
+                        style={{ fontSize: "19px" }}
+                      >
+                        <a className="color-17">
+                          Navigating the Benifits: Risk Adjustment Programs for
+                          Providers in Value-Based Healthcare
+                        </a>
+                      </h1>
 
+                      <div className="portfolio-visible-textarea margin-t">
+                        <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                          Expanding value-based contracts with payers burdens
+                          clinical teams administratively.
+                        </p>
+                        <Link
+                          href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                          className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                        >
+                          LEARN MORE{" "}
+                          <span>
+                            <i className="fa-solid fa-arrow-right-long" />
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4">
+                  <div className="single-portfolio singlecase">
+                    <div className="portfolio-images singleportfolio">
+                      <img
+                        src="/assets/images/cogentai/Decoding-Reimbursement.png"
+                        alt=""
+                      />
+                    </div>
+                    <div className="portfolio-textarea portfolio-textarea2">
+                      <h1
+                        className=" weight-600 font-outfit lineh-24 color-17 margin-b14"
+                        style={{ fontSize: "19px" }}
+                      >
+                        <a className="color-17">
+                          Decoding Reimbursement: The Crucial Role of HCC Coding
+                          in Health Plans{" "}
+                        </a>
+                      </h1>
 
-                    </p>
-                    <Link
-                      href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
-                      className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
-                    >
-                      LEARN MORE{" "}
-                      <span>
-                        <i className="fa-solid fa-arrow-right-long" />
-                      </span>
-                    </Link>
+                      <div className="portfolio-visible-textarea margin-t">
+                        <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                          The healthcare landscape is rapidly changing, and
+                          artificial intelligence (AI) is playing a crucial
+                          role.
+                        </p>
+                        <Link
+                          href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                          className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                        >
+                          LEARN MORE{" "}
+                          <span>
+                            <i className="fa-solid fa-arrow-right-long" />
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-lg-4">
+                  <div className="single-portfolio singlecase">
+                    <div className="portfolio-images singleportfolio">
+                      <img
+                        src="/assets/images/cogentai/Elevating-Healthcare.png"
+                        alt=""
+                      />
+                    </div>
+                    <div className="portfolio-textarea portfolio-textarea2">
+                      <h1
+                        className=" weight-600 font-outfit lineh-24 color-17 margin-b14"
+                        style={{ fontSize: "19px" }}
+                      >
+                        <a className="color-17">
+                          Elevating Healthcare: 8 AI Revolution in Prospective
+                          Risk Adjustment Strategies
+                        </a>
+                      </h1>
+
+                      <div className="portfolio-visible-textarea margin-t">
+                        <p className="font-outfit weight-400 color-17 lineh-26 font-16">
+                          AI integration transforms healthcare, driving
+                          efficiency and precision.
+                        </p>
+                        <Link
+                          href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+                          className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                        >
+                          LEARN MORE{" "}
+                          <span>
+                            <i className="fa-solid fa-arrow-right-long" />
+                          </span>
+                        </Link>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        {/* <img
+            {/* <img
           src="/assets/images/icons2/line4.png"
           alt=""
           className="elementor-11"
         /> */}
-      </div>
-
-        
+          </div>
 
           {/* <Service13/> */}
           {/* <div className="servicev1-section-area section-padding5">
@@ -1493,13 +1619,13 @@ export default function Home() {
           {/*===== CTA STARST=======*/}
 
           <div>
-        <div>
-          {/* <div className="contcatinner2-scetio-area section-padding5">
+            <div>
+              {/* <div className="contcatinner2-scetio-area section-padding5">
            
           </div> */}
-          {/*===== CONTACT  END=======*/}
-          {/*===== FAQ STARTS=======*/}
-          {/* <div className="faq-section-area section-padding5">
+              {/*===== CONTACT  END=======*/}
+              {/*===== FAQ STARTS=======*/}
+              {/* <div className="faq-section-area section-padding5">
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
                         <div className="container">
                             <div className="row">
@@ -1626,9 +1752,9 @@ export default function Home() {
                         </div>
                         <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
                     </div> */}
-          {/*===== FAQ END=======*/}
-          {/*===== CTA STARST=======*/}
-          {/* <div className="cta5-section-area section-padding4">
+              {/*===== FAQ END=======*/}
+              {/*===== CTA STARST=======*/}
+              {/* <div className="cta5-section-area section-padding4">
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
                         <div className="container">
                             <div className="row align-items-center">
@@ -1659,44 +1785,47 @@ export default function Home() {
                         </div>
                         <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
                     </div> */}
-        </div>
-        </div>
+            </div>
+          </div>
 
           <div
             className="contact2-section-area "
-          style={{paddingTop:'70px'}}
+            style={{ paddingTop: "70px" }}
           >
             <img
               src="/assets/images/icons2/halfcircle.png"
               alt=""
               className="elementor14 aniamtion-key-1"
             />
-          <div className="container">
-          <div className="row">
+            <div className="container">
+              <div className="row">
                 <div
                   className="col-lg-12"
                   data-aos="fade-down"
                   data-aos-duration={800}
                 >
                   <div className="contact2-header text-center margin-b60">
-                  <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
-                  Contact Us
-                 </span>
-                   
+                    <span
+                      className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24"
+                      style={{ color: "#0D1FCF" }}
+                    >
+                      Contact Us
+                    </span>
+
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                    Get In Touch With Us Today
+                      Get In Touch With Us Today
                     </h1>
                   </div>
                 </div>
               </div>
-              <div className="row" >
-                <div className="col-lg-12" style={{marginBottom:'60px'}}>
-                  <div className="contact2-all-contact contact2inner" >
+              <div className="row">
+                <div className="col-lg-12" style={{ marginBottom: "60px" }}>
+                  <div className="contact2-all-contact contact2inner">
                     <div className="row align-items-center">
                       <div className="col-lg-6">
                         <div className="contact2-maincontact">
                           <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
-                            Send Us A Message 
+                            Send Us A Message
                           </h1>
                           <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
                             Our response time is within 30 minutes during
@@ -1704,56 +1833,110 @@ export default function Home() {
                           </p>
                           <div className="contact-from-area">
                             <div className="row">
-                            <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="text" placeholder="First Name" value={inputValue.first_name}  id="first_name" name="first_name"  onChange={handleChange}/>
-                            <span style={{color:"red"}}  className="error">{errors.first_name}</span>
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="text" placeholder="Last Name" id="last_name" name="last_name" value={inputValue.last_name}  onChange={handleChange} />
-                          </div>
-                          <span style={{color:"red"}}  className="error">{errors.last_name}</span>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="number" placeholder=" Phone Number" id="phone_number" name="phone_number"  maxlength="20" value={inputValue.phone_number}  onChange={handleChange} />
-                            <span style={{color:"red"}}  className="error">{errors.phone_number}</span>
-                          </div>
-                        </div>
-                        <div className="col-lg-6">
-                          <div className="first-input">
-                            <input type="email" placeholder="Email Address" id="email" name="email"  required value={inputValue.email}  onChange={handleChange} />
-                            <span style={{color:"red"}}  className="error">{errors.email}</span>
-                          </div>
-                        </div>
-                      
-                        <div className="col-lg-12">
-                          <div className="textarea">
-                            <textarea
-                            value={inputValue.message}
-                              cols={30}
-                              rows={10}
-                              id="message"
-                              name="message"
-                              placeholder="Message"
-                              onChange={handleChange}
-                            />
-                            <span style={{color:"red"}}  className="error">{errors.message}</span>
-                          </div>
-                        </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="text"
+                                    placeholder="First Name"
+                                    value={inputValue.first_name}
+                                    id="first_name"
+                                    name="first_name"
+                                    onChange={handleChange}
+                                  />
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.first_name}
+                                  </span>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="text"
+                                    placeholder="Last Name"
+                                    id="last_name"
+                                    name="last_name"
+                                    value={inputValue.last_name}
+                                    onChange={handleChange}
+                                  />
+                                </div>
+                                <span
+                                  style={{ color: "red" }}
+                                  className="error"
+                                >
+                                  {errors.last_name}
+                                </span>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="number"
+                                    placeholder=" Phone Number"
+                                    id="phone_number"
+                                    name="phone_number"
+                                    maxlength="20"
+                                    value={inputValue.phone_number}
+                                    onChange={handleChange}
+                                  />
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.phone_number}
+                                  </span>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <input
+                                    type="email"
+                                    placeholder="Email Address"
+                                    id="email"
+                                    name="email"
+                                    required
+                                    value={inputValue.email}
+                                    onChange={handleChange}
+                                  />
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.email}
+                                  </span>
+                                </div>
+                              </div>
+
+                              <div className="col-lg-12">
+                                <div className="textarea">
+                                  <textarea
+                                    value={inputValue.message}
+                                    cols={30}
+                                    rows={10}
+                                    id="message"
+                                    name="message"
+                                    placeholder="Message"
+                                    onChange={handleChange}
+                                  />
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    {errors.message}
+                                  </span>
+                                </div>
+                              </div>
                               <div className="col-lg-12">
                                 <div className="contact5-btn5 margin-t32 text-left">
                                   <button
-
                                     className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
                                     type="submit"
-                                    style={{background: "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
-
+                                    style={{
+                                      background:
+                                        "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
+                                    }}
                                     onClick={() => formSubmit()}
-                                
-
                                   >
                                     {btnTitle}
                                     {/* <span className="ml-10">
@@ -1788,11 +1971,10 @@ export default function Home() {
                               </p>
                               <p>India Address</p>
                               <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                              No 11, Ground Floor, Tek Tower,
-                              OMR, Thoraipakkam, 
+                                No 11, Ground Floor, Tek Tower, OMR,
+                                Thoraipakkam,
                                 <br />
-                                Chennai,
-                               TN- 600097
+                                Chennai, TN- 600097
                               </p>
                             </div>
                           </div>
@@ -1810,9 +1992,7 @@ export default function Home() {
                                 Call or text
                               </h1>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <a className="color">
-                                +1 (302) 956-4566
-                                </a>
+                                <a className="color">+1 (302) 956-4566</a>
                               </p>
                             </div>
                           </div>
@@ -1830,10 +2010,7 @@ export default function Home() {
                                 Email us today
                               </h1>
                               <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                <a
-                                  
-                                  className="color-17"
-                                >
+                                <a className="color-17">
                                   contact@encipherhealth.com
                                 </a>
                               </p>
@@ -1845,7 +2022,6 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-             
             </div>
             <img
               src="/assets/images/icons2/line1(1).png"
@@ -1854,50 +2030,6 @@ export default function Home() {
             />
           </div>
 
-
-
-
-
-
-
-
-
-
-
-
-          
-          
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-          
           {/* <div className="cta5-section-area section-padding4">
             <img
               src="/assets/images/elementor/elementor72.png"
@@ -1950,16 +2082,23 @@ export default function Home() {
             />
           </div> */}
           <Cta3 />
-          <div className="events_main_container  case-study-scetion-area " style={{ display:'flex' ,justifyContent:'center',backgroundImage:'none'}}>
-        {/* <div className="container"> */}
-         
-        {/* </div> */}
-        {/* <img
+          <div
+            className="events_main_container  case-study-scetion-area "
+            style={{
+              display: "flex",
+              justifyContent: "center",
+              backgroundImage: "none",
+            }}
+          >
+            {/* <div className="container"> */}
+
+            {/* </div> */}
+            {/* <img
           src="/assets/images/elementor/elementor13.png"
           alt=""
           className="elementor-13"
         /> */}
-      </div>
+          </div>
         </div>
       </Layout>
       <Toaster

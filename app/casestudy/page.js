@@ -49,7 +49,7 @@ export default function Home() {
                   <div className="blogleftinner3-area p-0">
                     <img
                     
-                      src="/assets/images/sectionImage1/casestudy.png"
+                      src="/assets/images/caseStudy/casestudy.png"
                       alt=""
                       className="w-100 innerimg"
                       style={{ marginBottom: "20px" }}
@@ -79,7 +79,7 @@ export default function Home() {
                               <h1 className="font-outfit font-20 lineh-52 color-17 weight-400 counterCenter1 ">
                                 <img
                                 
-                                  src="/assets/images/caseStudy/Author13.jpeg"
+                                  src="/assets/images/caseStudy/Customer.jpeg"
                                   alt=""
                                   style={{ marginRight: "10px" }} />
                                

@@ -65,7 +65,7 @@ export default function Welcome2() {
                  
                     <img 
                     tabIndex="-1"
-                      src="/assets/images/sectionimg/welcome-img-2.png"
+                      src="/assets/images/welcome/welcome-encipher.png"
                       alt=""
                       height='auto'
 
@@ -74,7 +74,7 @@ export default function Welcome2() {
                   <div className="ecommer ecommer-img" >
                     <img
                     tabIndex="-1"
-                      src="/assets/images/sectionImage1/DashboardCAI.png"
+                      src="/assets/images/welcome/Cogentai-Dashboard.png"
                       alt=""
                       className=" aniamtion-key-2 img-welcome1"
                       data-aos="fade-left"

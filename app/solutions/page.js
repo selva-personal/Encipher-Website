@@ -397,7 +397,7 @@ export default function Home() {
             >
               <div className="client4-img1" style={{ height: "100%" }}>
                 <img
-                  src="/assets/images/sectionImage1/asian-microbiologists-wrapped-up-discussion 1.png"
+                  src="/assets/images/solutions/Integrated-Digital-Health-Data-Acquisition-solutions.png"
                   alt=""
                   data-aos="zoom-in"
                   data-aos-duration={1200}
@@ -420,7 +420,7 @@ export default function Home() {
             >
               <div className="client4-img1">
                 <img
-                  src="/assets/images/sectionImage1/biotechnology-specialist-laboratory-conducting-experiments 2.png"
+                  src="/assets/images/solutions/Risk-Adjustment-solutions.png"
                   alt=""
                   data-aos="zoom-in"
                   data-aos-duration={1200}
@@ -1063,7 +1063,7 @@ export default function Home() {
             >
               <div className="client4-img1">
                 <img
-                  src="/assets/images/sectionImage1/consulting-with-lawyer.jpg"
+                  src="/assets/images/solutions/Interoperability-solutions.jpg"
                   alt=""
                   data-aos="zoom-in"
                   data-aos-duration={1200}
@@ -1146,11 +1146,11 @@ export default function Home() {
       {!isPlaying ? (
         <>
           <img
-            src="/assets/images/video/postervideo.jpeg"
+            src="/assets/images/video/video-cover-image.png"
             alt="Snow"
           />
           <button className="btn" onClick={toggleVideo}>
-          <img src="/assets/images/icons/buttonPause.png" style={{height:"60px"}}></img>
+          <img src="/assets/images/video/buttonPause.png" alt="" style={{height:"60px"}}></img>
           </button>
         </>
       ) : (

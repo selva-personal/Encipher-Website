@@ -10,7 +10,7 @@ export default function Certificate() {
           className="elementor-10"
         />
         <div className="container ">
-        {/* <div className="certified_head">
+         {/* <div className="certified_head">
             <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>                   
             Our Certifications
                     </span>
@@ -23,7 +23,7 @@ export default function Certificate() {
             >
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
-                  <img   src="/assets/images/certificate/hipaa_logo.png" alt="" />
+                  <img   src="/assets/images/certificate/hipaa.png" alt="" />
                 </div>
               </div>
             </div>
@@ -35,7 +35,7 @@ export default function Certificate() {
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
                   <img 
-                    src="/assets/images/certificate/iso_1.png"
+                    src="/assets/images/certificate/iso-27001-2013.png"
                     alt=""
                     className="certificate_iso_imge"
                   />
@@ -50,7 +50,7 @@ export default function Certificate() {
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
                   <img 
-                    src="/assets/images/certificate/iso_2.png"
+                    src="/assets/images/certificate/iso-9001-2015.png"
                     alt=""
                     className="certificate_iso_imge"
                   />
@@ -65,7 +65,7 @@ export default function Certificate() {
               <div className="countre2-boxarea certificate-box text-center">
                 <div className="counter-box">
                   <img 
-                    src="/assets/images/certificate/iso_3.png"
+                    src="/assets/images/certificate/iso-20000-2018.png"
                     alt=""
                     className="certificate_iso_imge"
                   />
@@ -80,6 +80,6 @@ export default function Certificate() {
           className="elementor-3 aniamtion-key-2"
         />
       </div>
-    </>
+   </>
   );
 }

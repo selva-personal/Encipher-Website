@@ -7,43 +7,7 @@ export default function About2() {
       <div className="about2-section-area ">
         <div className="container">
           <div className="column align-items-center">
-            {/* <div className="col-lg-6">
-              <div className="about2-author-images">
-                <div
-                  className="about2-scetion-images"
-                  data-aos="zoom-out"
-                  data-aos-duration={1200}
-                >
-                  <img src="/assets/images/sectionimg/about3-img.png" alt="" />
-                </div>
-                <div className="row">
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-up"
-                    data-aos-duration={1400}
-                  >
-                    <div className="about-2-authr1">
-                      <img
-                        src="/assets/images/sectionimg/about4-img.png"
-                        alt=""
-                      />
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-up"
-                    data-aos-duration={1600}
-                  >
-                    <div className="about-2-authr1">
-                      <img
-                        src="/assets/images/sectionimg/about5-img.png"
-                        alt=""
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div> */}
+          
             <div
               className="col-lg-12"
               data-aos="fade-center"
@@ -52,9 +16,7 @@ export default function About2() {
               
 
               <div className="about-2-textarea" style={{ textAlign: 'center',marginBottom:"70px", marginTop:"70px" }}>
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  About Us
-                </span> */}
+               
                 <h1
                   className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
                   data-aos="fade-left"
@@ -79,28 +41,7 @@ export default function About2() {
                     measurable coding success.
                   </p>
                 </div>
-                {/* <p className="font-outfit font-16 lineh-26 colorp weight-400">
-                  Our team brings years of experience across various
-                  industries, allowing us to offer insights and strategies that
-                  are tailored to your specific business needs. Results-Driven
-                  Approach: We are committed to delivering tangible results and
-                  measurable outcomes for our clients.
-                </p> */}
-                {/* <div
-                  className="theme-btn4 margin-t32 d-inline-block margn-left"
-                  data-aos="fade-up"
-                  data-aos-duration={1400}
-                >
-                  <Link
-                    href="/servicev1"
-                    className="theme-btn5 font-outfit font-16  weight-700 "
-                  >
-                    Meet Our Team{" "}
-                    <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span>
-                  </Link>
-                </div> */}
+                
               </div>
             </div>
           </div>

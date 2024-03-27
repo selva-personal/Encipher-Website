@@ -9,12 +9,10 @@ export default function Welcome2() {
             <div className="col-lg-5">
               <div
                 className="welcome2-textarea"
-                data-aos="fade-right"
-                data-aos-duration={1000}
+                // data-aos="fade-right"
+                // data-aos-duration={1000}
               >
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b24 d-inline-block">
-                  Maximize Your Potential with Expert Consultation
-                </span> */}
+               
                 <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24 bg-color-voilet" >
                    
                    Maximize Your Potential with Expert Consultation
@@ -29,7 +27,7 @@ export default function Welcome2() {
                 <div
                   className="theme-btn4 margin-t32 d-inline-block margn-left"
                   data-aos="fade-up"
-                  data-aos-duration={1200}
+                  data-aos-duration={800}
                 >
                   <Link
                     href="/contact"
@@ -37,18 +35,14 @@ export default function Welcome2() {
                     style={{marginRight:"10px"}}
                   >
                     Get Start{" "}
-                    {/* <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span> */}
+                    
                   </Link>
                   <Link
                     href="#videowork"
                     className="theme-btn5 font-outfit font-14  weight-700 "
                   >
                   Watch Now  {" "}
-                    {/* <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span> */}
+                   
                   </Link>
                 </div>
               </div>
@@ -63,8 +57,8 @@ export default function Welcome2() {
                 <div className="welcome-imgs-area">
                   <div className="main-img">
                  
-                    <img loading="lazy"
-                    tabIndex="-1"
+                    <img 
+            
                       src="/assets/images/welcome/welcome-encipher.png"
                       alt=""
                       height='auto'
@@ -73,12 +67,12 @@ export default function Welcome2() {
                     />
                   <div className="ecommer ecommer-img" >
                     <img loading="lazy"
-                    tabIndex="-1"
+                    
                       src="/assets/images/welcome/Cogentai-Dashboard.png"
                       alt=""
                       className=" aniamtion-key-2 img-welcome1"
-                      data-aos="fade-left"
-                      data-aos-duration={1400}
+                      // data-aos="fade-left"
+                      // data-aos-duration={1400}
                       width={350}
                       // min-height='auto'  
                       style={{borderRadius:"10px"}}

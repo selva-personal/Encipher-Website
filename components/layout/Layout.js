@@ -6,9 +6,7 @@ import BackToTop from '../elements/BackToTop'
 import Breadcrumb from './Breadcrumb'
 import MobileMenu from './MobileMenu'
 
-// import Footer2 from './footer/Footer2'
 
-// import Header2 from './header/Header2'
 import Script from 'next/script'
 import Head from 'next/head'
 

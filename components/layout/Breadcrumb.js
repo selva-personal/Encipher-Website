@@ -63,20 +63,10 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                className=" font-outfit font-16  weight-700 theme-btn57"
              >
                 TALK TO AN EXPERT{" "}
-               {/* <span>
-                 <i className="fa-solid fa-arrow-right-long" />
-               </span> */}
+              
              </Link>
              </div>
-         {/* <div className=" d-inline-block margin-left service-center" style={{marginTop:'-40px'}}>
-           <Link
-             href="/contact2"
-             className="theme-btn54 font-outfit font-16  weight-700 margin-t32"
-           >
-              Talk to an expert{" "}
-            
-           </Link>
-         </div> */}
+        
        </div>
                
                </div>
@@ -117,20 +107,10 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                     className=" font-outfit font-16  weight-700 theme-btn57"
                   >
                      TALK TO AN EXPERT{" "}
-                    {/* <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span> */}
+                    
                   </Link>
                   </div>
-              {/* <div className=" d-inline-block margin-left service-center" style={{marginTop:'-40px'}}>
-                <Link
-                  href="/contact2"
-                  className="theme-btn54 font-outfit font-16  weight-700 margin-t32"
-                >
-                   Talk to an expert{" "}
-                 
-                </Link>
-              </div> */}
+             
             </div>
                     
                     </div>
@@ -140,7 +120,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                  
                 </div>
               ) : null}
-              {/* <p className="font-20 weight-500 font-ks lineh-20 color"><Link href="/" className="color">Home</Link><span><i className="fa-solid fa-angle-right" /></span>{breadcrumbTitle}</p> */}
+              
             </div>
           </div>
         </div>

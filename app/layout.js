@@ -57,43 +57,43 @@ export default function RootLayout({ children }) {
         <meta name="keywords" content={metadata.keywords} />
         <link rel="stylesheet" href="../public/assets/css/master.css"></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/bootstrap.min.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/font-awesome-pro.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/nice-select.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/swiper.bundle.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/icon/font-awesome/css/all.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/modal-video.min.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/mobile.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/plugins/aos.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import"
           href="../public/assets/css/typography.css"
         ></link>
         <link
-          rel="stylesheet"
+          rel="import "
           href="../public/assets/css/plugins/responsive.css"
         ></link>
       </Head>

@@ -7,10 +7,7 @@ import { usePathname } from "next/navigation";
 
 export default function Header2({
   scroll,
-  isMobileMenu,
-  handleMobileMenu,
-  color,
-  img,
+ 
 }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -19,7 +16,7 @@ export default function Header2({
       "https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements",
       "_blank"
     );
-    // router.push("ScheduleEvents")
+
   };
 
   console.log(scroll, "scroll");
@@ -28,7 +25,7 @@ export default function Header2({
 
   useEffect(() => {
     if (pathname === "/demo") {
-      // setIsModalOpen(true)
+     
 
       if (window.innerWidth < 992) {
         setIsModalOpenMobile(true);
@@ -65,6 +62,7 @@ export default function Header2({
                         >
                           <div className="withlarg" style={{ width: "163px" }}>
                             <img
+                            loading="lazy"
                               src="/assets/images/icons1/ELogo2.png"
                               alt=""
                             />
@@ -260,7 +258,7 @@ export default function Header2({
                               className="font-outfit font-16 weight-500 color"
                             >
                               Infographics{" "}
-                              {/* <i className="fa-solid fa-angle-right" /> */}
+                            
                             </Link>
                           </li>
                         </ul>
@@ -272,8 +270,8 @@ export default function Header2({
                           className={`font-outfit font-18 weight-500 hov color-1 ${
                             pathname === "/about-us" ? " havlink" : ""
                           }`}
-                          style={{}}
-                          // style={{ color: scroll || color ? "black" : "white" }}
+                        
+                         
                         >
                           About Us
                         </Link>
@@ -284,13 +282,11 @@ export default function Header2({
                           className={`font-outfit font-18 weight-500 color-1 hov ${
                             pathname === "/contact" ? " havlink" : ""
                           }`}
-                          // style={{ color: scroll || color ? "black" : "white" }}
+                         
                           style={{}}
                         >
                           Contact{" "}
-                          <span>
-                            {/* <i className="fa-solid fa-angle-down" /> */}
-                          </span>
+                         
                         </Link>
                       </li>
                     </ul>
@@ -303,7 +299,7 @@ export default function Header2({
                       <div
                         className="theme-btn4  d-inline-block margn-left"
                         data-aos="fade-up"
-                        data-aos-duration={1200}
+                        data-aos-duration={1000}
                       >
                         <div
                           style={{ display: "flex", alignItems: "center" }}
@@ -317,9 +313,7 @@ export default function Header2({
                             style={{ fontSize: "14px" }}
                           >
                             Schedule a Demo{" "}
-                            {/* <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span> */}
+                            
                           </Link>
                         </div>
                       </div>

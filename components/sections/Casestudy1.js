@@ -5,11 +5,7 @@ export default function Casestudy1() {
    
    
       <div className=" " style={{ display:'flex' ,justifyContent:'center',backgroundColor: "#F5F6FE",}}>
-        {/* <img
-          src="/assets/images/icons2/halfcircle.png"
-          alt=""
-          className="elementor-5 aniamtion-key-1"
-        /> */}
+      
         <div className="container " >
           <div className="row">
             <div
@@ -19,9 +15,7 @@ export default function Casestudy1() {
               style={{}}
             >
               <div className="case-study-header text-center margin-b60">
-                {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                
                 <h1 className="font-outfit font-44 weight-600 lineh-52 color-17" style={{marginTop:"70px"}}>
                   View Our Blogs 
                 </h1>
@@ -142,19 +136,13 @@ export default function Casestudy1() {
                   className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
                 >
                   View More{" "}
-                  {/* <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span> */}
+                
                 </Link>
               </div>
             </div>
           </div>
         </div>
-        {/* <img
-          src="/assets/images/icons2/line4.png"
-          alt=""
-          className="elementor-11"
-        /> */}
+       
       </div>
   
   );

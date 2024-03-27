@@ -1,12 +1,11 @@
-"use client"
-import Script from 'next/script';
-
+"use client";
+import Script from "next/script";
 
 export default function CalendlyButton() {
-  const calendlyLink = 'https://calendly.com/foo/bar';
+  const calendlyLink = "https://calendly.com/foo/bar";
 
   function handleClick() {
-    window.open(calendlyLink, '_blank');
+    window.open(calendlyLink, "_blank");
   }
 
   return (
@@ -22,7 +21,9 @@ export default function CalendlyButton() {
       />
 
       <button onClick={handleClick}>Schedule</button>
-      <p>Click <a href={calendlyLink}>here</a> to schedule a meeting.</p>
+      <p>
+        Click <a href={calendlyLink}>here</a> to schedule a meeting.
+      </p>
     </>
   );
 }

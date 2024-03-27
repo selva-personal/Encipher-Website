@@ -268,291 +268,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* <div className="servicebenefites11-section-area section1-padding5 ">
-            <div className="container">
-              <div className="row align-items-center">
-                <div
-                  className="col-lg-5"
-                  data-aos="fade-left"
-                  data-aos-duration={800}
-                  data-aos-easing="linear"
-                >
-                  <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24">
-                   
-                    Benefits
-                  </span>
-                  <h1
-                    className="font-outfit font-40 lineh-52 weight-600 color text-capitalize margin-b20"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                    data-aos-easing="linear"
-                    style={{color:"black"}}
-                  >
-                    Utilizing Technology for Efficient HCC Inspection
-                  </h1>
-                  <p className="font-outfit font-16 lineh-26 weight-400 color-21 margin-b" style={{color:"gray"}}>
-                   Efficient HCC code inspection. AI, OCR, and NLP simplify chart validation, reducing complexity and time spent. Access a searchable database for past inspections. Automate chart validation for precision.
-
-                  </p>
-                  <p className="font-outfit font-16 lineh-26 weight-400 color-21">
-                    Our dedicated team of experienced to immigration experts is
-                    here to guide in so you through every step of the process.
-                  </p>
-                  <Link
-                    href="/servicemiddle"
-                    className="font-outfit font-16 lineh-16 weight-700 color themebtn11 d-inline-block margin-t32"
-                  >
-                    Immigration Guidance
-                  </Link>
-                </div>
-                <div className="col-lg-7">
-                  <div className="immigritation-listarea">
-                    <div className="column">
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={800}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                          <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          >
-<div style={{display:"flex",flexDirection:"row"}}>
-
-                         <div>   <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                       <div>     Minimize the time span of HCC code inspection in the
-                            patient’s chart.</div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={1000}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                        <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          >
-
-<div style={{display:"flex",flexDirection:"row"}}>
-                          <div>  <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                          <div>  Tackle coding complexities with precision, leveraging OCR, AI,ML, and NLP.</div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={1200}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                        <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          > <div style={{display:"flex",flexDirection:"row"}}>
-                          
-                          <div>  <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                           <div> Provides a searchable database of all past inspections.</div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={1400}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                          
-                        <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          >
-                          <div style={{display:"flex",flexDirection:"row"}}>
-                        <div>  <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                          <div>  Provides an automated platform for the coders to validate the patient’s charts.</div>
-                          </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <img
-              src="/assets/images/elementor/elementor77.png"
-              alt=""
-              className="elementors77"
-            />
-          </div> */}
-
-          {/* <div className="servicebenefites11-section-area  ">
-            <div className="container">
-            <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{marginTop:"30px"}}
-            >
-              <div className="case-study-header text-center margin-b60">
-                <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span>
-                <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Why Choose Cogent AI
-                </h1>
-              </div>
-            </div>
-          </div>
-              <div className="row align-items-center"  style={{marginBottom:'70px'}}>
-              <div className="work11-header text-center margin-b60">
-                          
-                               
-                                <h1 className="font-outfit font-40 lineh-52 weight-600 colorhp11 text-capitalize"> Why Choose Cogent AI</h1>
-                            </div>
-                <div
-                  className="col-lg-5"
-                  data-aos="fade-left"
-                  data-aos-duration={800}
-                  data-aos-easing="linear"
-                >
-                    <span className="font-outfit font-16 lineh-16 weight-500 color-h11 aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
-                   
-                   Benefits
-                 </span>
-                  <h1
-                    className="font-outfit font-40 lineh-52 weight-600 color text-capitalize margin-b20"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                    data-aos-easing="linear"
-                    style={{color:"black"}}
-                  >
-                    Utilizing Technology for Efficient HCC Inspection
-                  </h1>
-                  <p className="font-outfit font-16 lineh-26 weight-400 color-21 margin-b" style={{color:"gray"}}>
-                   Efficient HCC code inspection. AI, OCR, and NLP simplify chart validation, reducing complexity and time spent. Access a searchable database for past inspections. Automate chart validation for precision.
-
-                  </p>
-                  <p className="font-outfit font-16 lineh-26 weight-400 color-21">
-                    Our dedicated team of experienced to immigration experts is
-                    here to guide in so you through every step of the process.
-                  </p>
-                  <Link
-                    href="/servicemiddle"
-                    className="font-outfit font-16 lineh-16 weight-700 color themebtn11 d-inline-block margin-t32"
-                  >
-                    Immigration Guidance
-                  </Link>
-                </div>
-                <div className="col-lg-7">
-                  <div className="immigritation-listarea">
-                    <div className="column">
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={800}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                          <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          >
-<div style={{display:"flex",flexDirection:"row"}}>
-
-                         <div>   <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                       <div>     Minimize the time span of HCC code inspection in the
-                            patient’s chart.</div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={1000}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                        <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          >
-
-<div style={{display:"flex",flexDirection:"row"}}>
-                          <div>  <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                          <div>  Tackle coding complexities with precision, leveraging OCR, AI,ML, and NLP.</div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={1200}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                        <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          > <div style={{display:"flex",flexDirection:"row"}}>
-                          
-                          <div>  <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                           <div> Provides a searchable database of all past inspections.</div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        className="col-lg-6"
-                        data-aos="zoom-in"
-                        data-aos-duration={1400}
-                      >
-                        <div className="immigrationarea immigrationarea2">
-                          
-                        <div
-                            className="font-16 font-outfit lineh-16 weight-600 color ts"
-                            style={{color:"black"}}
-                          >
-                          <div style={{display:"flex",flexDirection:"row"}}>
-                        <div>  <span className="ts">
-                              <i className="fa-solid fa-check" />
-                            </span></div>
-                          <div>  Provides an automated platform for the coders to validate the patient’s charts.</div>
-                          </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <img
-              src="/assets/images/elementor/elementor77.png"
-              alt=""
-              className="elementors77"
-            />
-          </div> */}
+      
 
           <div
             className="works11-section-area "
@@ -570,9 +286,7 @@ export default function Home() {
                     className="case-study-header text-center margin-b60"
                     style={{ marginBottom: "23px" }}
                   >
-                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                   
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Why Choose Cogent AI
                     </h1>
@@ -590,9 +304,7 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "61px" }}
                   >
-                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                    
                     <p
                       className="font-outfit  lineh-52 color-17"
                       style={{
@@ -636,8 +348,7 @@ export default function Home() {
                     >
                       <img src="/assets/images/cogentai/time-span.svg" alt="" />
                     </div>
-                    {/* <div className="work-border keyframe5">
-                                </div> */}
+                 
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         1
@@ -677,8 +388,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                    {/* <div className="work-border keyframe5">
-                                </div> */}
+                   
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         2
@@ -715,8 +425,7 @@ export default function Home() {
                     >
                       <img loading="lazy" src="/assets/images/cogentai/validate-patients-charts.svg" alt="" />
                     </div>
-                    {/* <div className="work-border keyframe5">
-                                </div> */}
+                  
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         3
@@ -761,8 +470,7 @@ export default function Home() {
                         }}
                       />
                     </div>
-                    {/* <div className="work-border keyframe5">
-                                </div> */}
+                   
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         4
@@ -804,9 +512,7 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "23px" }}
                   >
-                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                  
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       How does Cogent AI functions
                     </h1>
@@ -824,9 +530,7 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "61px" }}
                   >
-                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                  
                     <p
                       className="font-outfit  lineh-52 color-17"
                       style={{
@@ -846,26 +550,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              {/* <div className="row">
-            <div
-              className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
-              style={{}}
-            >
-              <div className="case-study-header text-center margin-b60" style={{marginBottom:'61px'}}>
-                <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span>
-                <p className="font-outfit  lineh-52 color-17" 
-                style={{
-                  fontSize:'20px'
-                }}>
-                The finest means to facilitate in-house technology application
-                </p>
-              </div>
-            </div>
-          </div> */}
+             
               <div className="row">
                 <div
                   className="col-lg-3 col-md-6 horizintal-view"
@@ -873,16 +558,7 @@ export default function Home() {
                   data-aos-duration={800}
                 >
                   <div className="teamconnection-area">
-                    {/* <img
-                      src="/assets/images/icons/teamconnection1.svg"
-                      alt=""
-                    />
-                    <div className="teamconnection-text">
-                      <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={1023} /></h1>
-                      <p className="font-nunito font-18 lineh-18 color-27 ">
-                        Enhanced risk adjustment precision
-                      </p>
-                    </div> */}
+                   
                     <img loading="lazy"
                       src="/assets/images/cogentai/risk-adjusment-precision.gif"
                       alt=""
@@ -897,14 +573,7 @@ export default function Home() {
                   data-aos-duration={1000}
                 >
                   <div className="teamconnection-area">
-                    {/* <img src="/assets/images/icons/briefcase1.png" alt="" />
-                    <div className="teamconnection-text">
-                      <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={450} /></h1>
-                      <p className="font-nunito font-18 lineh-18 color-27 ">
-                        {" "}
-                        Accurate diagnosis documentation
-                      </p>
-                    </div> */}
+                   
                     <img loading="lazy"
                       src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
                       alt=""
@@ -919,13 +588,7 @@ export default function Home() {
                   data-aos-duration={1200}
                 >
                   <div className="teamconnection-area">
-                    {/* <img src="/assets/images/icons/seller1.svg" alt="" />
-                    <div className="teamconnection-text">
-                      <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={30} /></h1>
-                      <p className="font-nunito font-18 lineh-18 color-27 ">
-                        Patient-centric care
-                      </p>
-                    </div> */}
+                   
                     <img loading="lazy"
                       src="/assets/images/cogentai/patient-centric-care.gif"
                       alt=""
@@ -940,16 +603,7 @@ export default function Home() {
                   data-aos-duration={1400}
                 >
                   <div className="teamconnection-area">
-                    {/* <img
-                      src="/assets/images/icons/teamconnection2.svg"
-                      alt=""
-                    />
-                    <div className="teamconnection-text">
-                      <h1 className="font-38 font-lora lineh-38 color weight-600 margin-b"><CounterUp count={45} /></h1>
-                      <p className="font-nunito font-18 lineh-18 color-27 ">
-                        Enhanced data acquisition process
-                      </p>
-                    </div> */}
+                    
                     <img loading="lazy"
                       src="/assets/images/cogentai/data-acquision-process.gif"
                       alt=""
@@ -966,11 +620,7 @@ export default function Home() {
             className="case-study-scetion-area "
             style={{ backgroundImage: "none" }}
           >
-            {/* <img
-          src="/assets/images/icons2/halfcircle.png"
-          alt=""
-          className="elementor-5 aniamtion-key-1"
-        /> */}
+            
             <div className="container">
               <div className="row">
                 <div
@@ -980,9 +630,7 @@ export default function Home() {
                   style={{ marginTop: "70px" }}
                 >
                   <div className="case-study-header text-center margin-b60">
-                    {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                    
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Related Blogs
                     </h1>
@@ -1104,583 +752,11 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            {/* <img
-          src="/assets/images/icons2/line4.png"
-          alt=""
-          className="elementor-11"
-        /> */}
-          </div>
-
-          {/* <Service13/> */}
-          {/* <div className="servicev1-section-area section-padding5">
-            <div className="container">
-              <div className="row">
-                <div className="col-lg-7 m-auto">
-                  <div className="servicev1-textarea margin-b60 text-center">
-                    <h1 className="font-40 font-lora weight-600 color-29 lineh-56 margin-b20">
-                      HCC risk adjustment coding services
-                    </h1>
-                    <p>
-                      {" "}
-                      The Hierarchical Condition Category coding (HCC) process
-                      plays a vital role in ensuring accurate payments for
-                      health plans. HCC codes are employed by Medicare Advantage
-                      plans to categorize health status using diagnostic codes
-                      found in medical records. This constitutes a crucial step
-                      in enhancing risk adjustment and increasing payment
-                      accuracy.
-                    </p>
-                  </div>
-                </div>
-                
-              </div>
-              <div className="row">
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Precision HCC code detection
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Thoroughly abstracting medical records for all
-                            Hierarchical Condition Category (HCC) conditions is
-                            a meticulous process. It involves extracting and
-                            validating relevant diagnostic codes, ensuring
-                            accurate risk adjustment. Adhering to coding
-                            standards and regular audits enhance payment
-                            accuracy, optimizing reimbursement strategies for
-                            improved patient care and financial outcomes in the
-                            healthcare system.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img1.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Diligence in RAF Score
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            The RAF score is calculated by assigning different
-                            weights to each HCC based on the expected cost of
-                            caring for a patient with that condition. The more
-                            severe or complex the condition, the higher the
-                            weight assigned. The RAF score is the sum of these
-                            weights. The precision of RAF scores hinges on the
-                            meticulous documentation of chronic conditions that
-                            align with Hierarchical Condition Categories (HCCs).
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img2.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Error Scrutiny
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Vigilant scrutiny of medical records is paramount to
-                            identify missing diagnoses or potential errors.
-                            Healthcare professionals meticulously cross-check
-                            documentation, collaborate with providers, and
-                            utilize decision support tools. Regular audits and
-                            ongoing education ensure accuracy, enabling improved
-                            patient care and compliance with coding standards.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-nunito font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img3.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Proactive Health Assessment
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Enciphercare Apperception is an analytics solution
-                            designed to assist health plans and providers in
-                            identifying critical patient health insights. Our
-                            technology uncovers actionable data while also
-                            assessing the performance impact of your program.
-                            Enciphercare Pre-arrival is a workflow solution that
-                            provides a comprehensive view of a patient's medical
-                            record and identifies risk-adjustable health
-                            conditions. These actionable insights are integrated
-                            into clinical workflows prior to a patient
-                            encounter. Enciphercare Post-arrival is an
-                            EHR-integrated solution that enhances the concurrent
-                            workflow by identifying high-confidence diagnoses
-                            for acceptance, ensuring comprehensive diagnosis
-                            capture and accurate documentation before claims
-                            submission.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img4.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Estate Planning
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Our team comprises certified financial experts with
-                            years of experience in diverse areas of finance.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img5.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Invesment Managment
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Our team comprises certified financial experts with
-                            years of experience in diverse areas of finance.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img6.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Regulatory Consulting
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Our team comprises certified financial experts with
-                            years of experience in diverse areas of finance.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img7.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="col-lg-6 col-md-6">
-                  <div className="service3-boxarea margin-b30 bgservice2">
-                    <div className="row">
-                      <div className="col-lg-6 ">
-                        <div className="service3-text2">
-                          <Link href="/servicemiddle">
-                            <h1 className="font-lora font-22 lineh-24 color-29 weight-600 margin-b">
-                              Real Estate Consulting
-                            </h1>
-                          </Link>
-                          <p className="font-ks font-16 lineh-26 weight-500 color-30">
-                            Our team comprises certified financial experts with
-                            years of experience in diverse areas of finance.
-                          </p>
-                          <Link
-                            href="/servicemiddle"
-                            className="font-ks font-16 lineh-16 color-29 weight-700 margin-t d-inline-block laearnmore2"
-                          >
-                            Learn More{" "}
-                            <span>
-                              <i className="fa-solid fa-arrow-right-long" />
-                            </span>
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="service3-imag1">
-                          <img
-                            src="/assets/images/sectionimg/servicev1img8.png"
-                            alt=""
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="row">
-                  <div className="col-lg-12 text-center">
-                    <nav aria-label="Page navigation example">
-                      <ul className="pagination">
-                        <li className="page-item">
-                          <Link
-                            className="page-link"
-                            href="#"
-                            aria-label="Previous"
-                          >
-                            <span aria-hidden="true">«</span>
-                          </Link>
-                        </li>
-                        <li className="page-item pagecolor">
-                          <Link className="page-link" href="#">
-                            1
-                          </Link>
-                        </li>
-                        <li className="page-item">
-                          <Link className="page-link" href="#">
-                            2
-                          </Link>
-                        </li>
-                        <li className="page-item">
-                          <Link className="page-link" href="#">
-                            3
-                          </Link>
-                        </li>
-                        <li className="page-item">
-                          <Link className="page-link" href="#">
-                            ...
-                          </Link>
-                        </li>
-                        <li className="page-item">
-                          <Link className="page-link" href="#">
-                            12
-                          </Link>
-                        </li>
-                        <li className="page-item">
-                          <Link
-                            className="page-link"
-                            href="#"
-                            aria-label="Next"
-                          >
-                            <span aria-hidden="true">»</span>
-                          </Link>
-                        </li>
-                      </ul>
-                    </nav>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div> */}
-          {/*===== SERVCEV2 END=======*/}
-          {/*===== CTA STARST=======*/}
-
-          <div>
-            <div>
-              {/* <div className="contcatinner2-scetio-area section-padding5">
            
-          </div> */}
-              {/*===== CONTACT  END=======*/}
-              {/*===== FAQ STARTS=======*/}
-              {/* <div className="faq-section-area section-padding5">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
-                        <div className="container">
-                            <div className="row">
-                                <div className="col-lg-7 m-auto">
-                                    <div className="faq-textarea margin-b60">
-                                        <h1 className="font-lora font-48 lineh-52 color-29 weight-600 margin-b">Frequently Asked Questions</h1>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="row">
-                                <div className="col-lg-12">
-                                    <div className="accordian-area accourbutton">
-                                        <div className="accordion accordian4" id="accordionExample">
-                                            <div className="row">
-                                                <div className="col-lg-6">
-                                                    <div className="accordion-item bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(1)}>
-                                                            <button className={isActive.key == 1 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                                                What types of consulting services do you offer?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseOne" className={isActive.key == 1 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-22 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div className="accordion-item bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(2)}>
-                                                            <button className={isActive.key == 2 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                                                How does your consulting process work?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseTwo" className={isActive.key == 2 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div className="accordion-item bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(3)}>
-                                                            <button className={isActive.key == 3 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                                                What industries do you specialize in?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseThree" className={isActive.key == 3 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                    <div className="accordion-item m-0 bordernone">
-                                                        <h2 className="accordion-header" onClick={() => handleClick(4)}>
-                                                            <button className={isActive.key == 4 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                                                                What sets your consulting firm apart from others?
-                                                            </button>
-                                                        </h2>
-                                                        <div id="collapseFour" className={isActive.key == 4 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                            <div className="accordion-body">
-                                                                <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Our consulting process involves four key steps: Discovery, Strategy, Implementation, and Sustainment. We start by understanding your challenges and goals, then craft a customized strategy.</p>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6">
-                                                    <div className="accordian-area accourbutton">
-                                                        <div className="accordion accordian4">
-                                                            <div className="accordion-item bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(5)}>
-                                                                    <button className={isActive.key == 5 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
-                                                                        What can I expect during an initial consultation?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseFive" className={isActive.key == 5 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-22 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div className="accordion-item bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(6)}>
-                                                                    <button className={isActive.key == 6 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                                                                        What is the first step in your consulting ?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseSix" className={isActive.key == 6 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div className="accordion-item bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(7)}>
-                                                                    <button className={isActive.key == 7 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
-                                                                        Consulting services help with crisis management?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseSeven" className={isActive.key == 7 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                            <div className="accordion-item m-0 bordernone">
-                                                                <h2 className="accordion-header" onClick={() => handleClick(8)}>
-                                                                    <button className={isActive.key == 8 ? "accordion-button" : "accordion-button collapsed"} type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
-                                                                        Data and analytics play your consulting approach?
-                                                                    </button>
-                                                                </h2>
-                                                                <div id="collapseEight" className={isActive.key == 8 ? "accordion-collapse collapse show" : "accordion-collapse collapse"} data-bs-parent="#accordionExample">
-                                                                    <div className="accordion-body">
-                                                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Yes, we offer expertise in talent acquisition and team building to your strategies. We understand that a strong team is essential for business success and can provide guidance on hiring the right talent </p>
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
-                    </div> */}
-              {/*===== FAQ END=======*/}
-              {/*===== CTA STARST=======*/}
-              {/* <div className="cta5-section-area section-padding4">
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors72" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="cta5-auhtor6-area">
-                                        <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">Get expert Law advice on criminal strategies</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-21">We believe that informed clients make better Law decisions. As part of our service, we'll provide educational resources and workshops to help.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-2" />
-                                <div className="col-lg-4">
-                                    <div className="cta5-btn5-sexction">
-                                        <Link href="/contact1" className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16">
-                                            Get Law Advice
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
-                                        <Link href="/contact2" className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16">
-                                            Contact Us
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor72.png" alt="" className="elementors73" />
-                    </div> */}
-            </div>
           </div>
+
+          
+    
 
           <div
             className="contact2-section-area "
@@ -1833,9 +909,7 @@ export default function Home() {
                                     onClick={() => formSubmit()}
                                   >
                                     {btnTitle}
-                                    {/* <span className="ml-10">
-                                      <i className="fa-solid fa-arrow-right-long" />
-                                    </span> */}
+                                   
                                   </button>
                                 </div>
                               </div>
@@ -1924,57 +998,7 @@ export default function Home() {
             />
           </div>
 
-          {/* <div className="cta5-section-area section-padding4">
-            <img
-              src="/assets/images/elementor/elementor72.png"
-              alt=""
-              className="elementors72"
-            />
-            <div className="container">
-              <div className="row align-items-center">
-                <div className="col-lg-6">
-                  <div className="cta5-auhtor6-area">
-                    <h1 className="font-lora font-48 lineh-52 color weight-600 margin-b text-capitalize">
-                      Get expert Law advice on criminal strategies
-                    </h1>
-                    <p className="font-ks font-16 lineh-26 weight-500 color-21">
-                      We believe that informed clients make better Law
-                      decisions. As part of our service, we'll provide
-                      educational resources and workshops to help.
-                    </p>
-                  </div>
-                </div>
-                <div className="col-lg-2" />
-                <div className="col-lg-4">
-                  <div className="cta5-btn5-sexction">
-                    <Link
-                      href="/contact1"
-                      className="theme6-btn6 bakgrnd5 font-ks lineh-16 weight-700 color font-16"
-                    >
-                      Get Law Advice
-                      <span>
-                        <i className="fa-solid fa-arrow-right" />
-                      </span>
-                    </Link>
-                    <Link
-                      href="/contact2"
-                      className="theme6-btn6 backgrnd6 font-ks lineh-16 weight-700 color-29 font-16"
-                    >
-                      Contact Us
-                      <span>
-                        <i className="fa-solid fa-arrow-right" />
-                      </span>
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <img
-              src="/assets/images/elementor/elementor72.png"
-              alt=""
-              className="elementors73"
-            />
-          </div> */}
+       
           <Cta3 />
           <div
             className="events_main_container  case-study-scetion-area "
@@ -1984,14 +1008,7 @@ export default function Home() {
               backgroundImage: "none",
             }}
           >
-            {/* <div className="container"> */}
-
-            {/* </div> */}
-            {/* <img
-          src="/assets/images/elementor/elementor13.png"
-          alt=""
-          className="elementor-13"
-        /> */}
+            
           </div>
         </div>
       </Layout>

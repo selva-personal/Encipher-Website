@@ -18,11 +18,7 @@ export default function Video() {
       className="client2-scetion-area service2-section-areas"
       style={{ paddingBottom: "50px", paddingTop: "70px" }}
     >
-      {/* <img
-          src="/assets/images/icons2/line2.png"
-          alt=""
-          className="elementoe5"
-        /> */}
+     
       <div className="container">
         <div
           className="row align-items-center    "
@@ -59,21 +55,14 @@ export default function Video() {
                     className="theme-btn5 font-outfit font-14  weight-700 margin-t10"
                   >
                     Start Now{" "}
-                    {/* <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span> */}
+                  
                   </Link>
                 </div>
               </div>
             </div>
           </div>
           <div className="col-lg-6 ">
-            {/* <video width="100%" height="100%" className="zoomefect"  poster="/assets/images/video/videoposter.jpg" controls  >
-                  <source
-                    src="/assets/images/video/EncipherHealthvideo.mp4"
-                    type="video/mp4"
-                  />
-                </video> */}
+         
             <div>
               <div className="containermain">
                 {!isPlaying ? (
@@ -83,7 +72,7 @@ export default function Video() {
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>
-                      {/* <PlayCircleOutlined /> */}
+                    
                       <img loading="lazy" src="/assets/images/video/buttonPause.png" alt="" style={{height:"60px"}}></img>
                     </button>
                   </>
@@ -113,11 +102,7 @@ export default function Video() {
           </div>
         </div>
       </div>
-      {/* <img
-          src="/assets/images/icons2/halfcircle.png"
-          alt=""
-          className="elementor-7 aniamtion-key-2"
-        /> */}
+     
     </div>
   );
 }

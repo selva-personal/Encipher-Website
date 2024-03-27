@@ -10,11 +10,7 @@ export default function Certificate() {
       className="elementor-10"
     />
     <div className="container ">
-     {/* <div className="certified_head">
-        <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>                   
-        Our Certifications
-                </span>
-        </div> */}
+   
       <div className="row">
         <div
           className="col-lg-3 col-md-6"

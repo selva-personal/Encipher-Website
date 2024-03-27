@@ -113,16 +113,10 @@ export const eventSchedulePost = async (data) => {
       const response = await axios.get(
         `${API_ENDPOINT}/getleaveareply?blogName=${blogidentify}`,
       );
-      // Swal.fire({
-      //   icon: "success",
-      //   title: "Subscribed Sucessfully!",
-      // });
+   
       return response;
     } catch (err) {
-      // Swal.fire({
-      //   icon: "error",
-      //   title: "Subscribed failed!",
-      // });
+    
     }
   };
   

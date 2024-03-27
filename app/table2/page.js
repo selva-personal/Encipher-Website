@@ -1,10 +1,9 @@
-import Layout from "@/components/layout/Layout";
-import Link from "next/link";
+
 import "./styles.css";
 
 export default function Tables2() {
   return (
-    <>
+   
       <table>
         <thead>
           <tr>
@@ -54,6 +53,6 @@ export default function Tables2() {
           </tr>
         </tbody>
       </table>
-    </>
+    
   );
 }

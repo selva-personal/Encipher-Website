@@ -40,36 +40,65 @@ const lora = Lora({
 });
 
 export const metadata = {
- 
   description: "AI Transforming Healthcare Reimbursements",
-  keywords: "raf, hcc coding, risk adjustment, cms hcc, hcc medical coding, hcc coding examples, hcc coding meaning, hcc meaning in coding, raf page, raf score, hcc coding for risk adjustment, risk adjustment search tool, importance of risk adjustment, risk adjustment solution, hcc assistant for better coding, Hierarchical Condition Category Coding,encipher,encipher health,encipherhealth"
+  keywords:
+    "raf, hcc coding, risk adjustment, cms hcc, hcc medical coding, hcc coding examples, hcc coding meaning, hcc meaning in coding, raf page, raf score, hcc coding for risk adjustment, risk adjustment search tool, importance of risk adjustment, risk adjustment solution, hcc assistant for better coding, Hierarchical Condition Category Coding,encipher,encipher health,encipherhealth",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <Head>
-
         <meta
           name="google-site-verification"
           content="S69gmgYqbHa32qMpypFn6yQ1N21KI8yuBvJvXpgLyKQ"
         />
-       
+
         <meta name="keywords" content={metadata.keywords} />
-      <link rel="stylesheet" href="../public/assets/css/master.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/bootstrap.min.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/font-awesome-pro.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/nice-select.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/swiper.bundle.css"></link>
-      <link rel="stylesheet" href="../public/assets/icon/font-awesome/css/all.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/modal-video.min.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/mobile.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/aos.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/typography.css"></link>
-      <link rel="stylesheet" href="../public/assets/css/plugins/responsive.css"></link>
+        <link rel="stylesheet" href="../public/assets/css/master.css"></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/bootstrap.min.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/font-awesome-pro.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/nice-select.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/swiper.bundle.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/icon/font-awesome/css/all.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/modal-video.min.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/mobile.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/aos.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/typography.css"
+        ></link>
+        <link
+          rel="stylesheet"
+          href="../public/assets/css/plugins/responsive.css"
+        ></link>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload"> 
+      <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
@@ -97,6 +126,6 @@ export default function RootLayout({ children }) {
         </noscript>
         {children}
       </body>
-    </html> 
+    </html>
   );
 }

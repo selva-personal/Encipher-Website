@@ -60,7 +60,8 @@ export default function Header2({
                       <div className="withlarg" style={{width:"163px"}}>
                       <img
                      
-                        src="/assets/images/icons1/ELogo2.png"
+                        // src="/assets/images/icons1/ELogo2.png"
+                        src="/assets/images/header/encipherlogo.webp"
                         alt=""
                       />
                       </div>

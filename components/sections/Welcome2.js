@@ -65,7 +65,8 @@ export default function Welcome2() {
                  
                     <img loading="lazy"
                     tabIndex="-1"
-                      src="/assets/images/welcome/welcome-encipher.png"
+                      // src="/assets/images/welcome/welcome-encipher.png"
+                      src="/assets/images/welcome/welcome-encipher.webp"
                       alt=""
                       height='auto'
 
@@ -74,7 +75,8 @@ export default function Welcome2() {
                   <div className="ecommer ecommer-img" >
                     <img loading="lazy"
                     tabIndex="-1"
-                      src="/assets/images/welcome/Cogentai-Dashboard.png"
+                      // src="/assets/images/welcome/Cogentai-Dashboard.png"
+                      src="/assets/images/welcome/Cogentai-Dashboard.webp"
                       alt=""
                       className=" aniamtion-key-2 img-welcome1"
                       data-aos="fade-left"
@@ -87,13 +89,15 @@ export default function Welcome2() {
                   </div>
                   <img
                   tabIndex="-1"
-                    src="/assets/images/icons2/round.png"
+                    // src="/assets/images/icons2/round.png"
+                    src="/assets/images/welcome/round.webp"
                     alt=""
                     className="elementor-8 aniamtion-key-1"
                   />
                   <img
                   tabIndex="-1"
-                    src="/assets/images/icons2/halfcircle.png"
+                    // src="/assets/images/icons2/halfcircle.png"
+                    src="/assets/images/welcome/halfcircle.webp"
                     alt=""
                     className="elementor9 aniamtion-key-2"
                   />

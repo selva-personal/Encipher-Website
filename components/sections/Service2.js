@@ -55,7 +55,8 @@ export default function Service2() {
                 <div className="service2-icon">
                   <img loading="lazy"
                     width={60}
-                    src="/assets/images/al-driven/cogentai-logo.png"
+                    // src="/assets/images/al-driven/cogentai-logo.png"
+                    src="/assets/images/al-driven/cogentai-logo.webp"
                     alt=""
                   />
                 </div>
@@ -92,7 +93,8 @@ export default function Service2() {
                 <div className="service2-icon">
                   <img loading="lazy"
                     width={60}
-                    src="/assets/images/al-driven/Sedateai-logo.png"
+                    // src="/assets/images/al-driven/Sedateai-logo.png"
+                    src="/assets/images/al-driven/Sedateai-logo.webp"
                     alt=""
                   />
                 </div>

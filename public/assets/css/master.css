@@ -1763,7 +1763,9 @@ img.elementor-2 {
 
 /* homepage2-welcome starts */
 .welcome2-section-area {
-  background-image: url(../images/welcome/welcome-background-image.png);
+  /* background-image: url(../images/welcome/welcome-background-image.png); */
+  background-image: url(../images/welcome/welcome-background-image.webp);
+
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;

@@ -219,7 +219,10 @@ export default function WhoWeServe() {
                     <div className="about7-images" style={{marginTop:"30px", marginBottom:"30px"}}>
                       <img
                       tabIndex="-1"
-                        src="/assets/images/serve/healthplans.png"
+
+
+                      // src="/assets/images/serve/healthplans.png"
+                        src="/assets/images/serve/healthplans.webp"
                         alt=""
                         className="about7images"
                       />

@@ -49,13 +49,24 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <Head>
+
         <meta
           name="google-site-verification"
           content="S69gmgYqbHa32qMpypFn6yQ1N21KI8yuBvJvXpgLyKQ"
         />
        
         <meta name="keywords" content={metadata.keywords} />
-      
+      <link rel="stylesheet" href="../public/assets/css/master.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/bootstrap.min.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/font-awesome-pro.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/nice-select.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/swiper.bundle.css"></link>
+      <link rel="stylesheet" href="../public/assets/icon/font-awesome/css/all.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/modal-video.min.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/mobile.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/aos.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/typography.css"></link>
+      <link rel="stylesheet" href="../public/assets/css/plugins/responsive.css"></link>
       </Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload"> 

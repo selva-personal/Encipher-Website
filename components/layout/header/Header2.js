@@ -737,9 +737,8 @@ export default function Header2({
                     
                       <li>
                         <a
-                          className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/blogs" ||pathname === "/casestudy" ||  pathname === "/infographics" ||pathname === "/blog/1" ||pathname === "/blog/2"||pathname === "/blog/3" ||pathname === "/blog/4" ||pathname === "/blog/5" ||pathname === "/blog/6"? ' havlink' : ''}`}
-                          // style={{ color: scroll || color ? "black" : "white" }}
-                          style={{}}
+                          className={`font-outfit font-18 weight-500 color-1 hov ${  pathname === "/blogs" ||pathname === "/casestudy" ||  pathname === "/infographics" ||pathname === "/blog/ai-advancements-in-revenue-cycle-management" ||pathname === "/blog/icd-10-what-medical-coders-need-to-know"||pathname === "/blog/how-encipher-ai-ensures-healthcare-law-compliance" ||pathname === "/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions" ||pathname === "/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans" ||pathname === "/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing" ||pathname === "/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare" ||pathname === "/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans" ||pathname === "/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies" ? ' havlink' : ''}`}
+                         
                         >
                           {" "}
                           Resources{" "}

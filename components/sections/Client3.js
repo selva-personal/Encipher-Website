@@ -17,9 +17,7 @@ export default function Client3() {
               // data-aos-duration={1000}
             >
               <div className="client2-textarea">
-                {/* <span className="finance1 font-16 font-nunito lineh-16 weight-600 color-25 margin-b24">
-                  Practice Areas
-                </span> */}
+                
                 <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
                   Healthcare Data Integration: Enhancing Information Management{" "}
                   <span className="success font-44 lineh-54 color-25" 
@@ -36,31 +34,14 @@ export default function Client3() {
                   compliance with regulatory requirements, helping providers
                   understand their patient population's risk distribution and
                   areas for improvement.
-                  {/* We believe that informed clients make
-                  better financial decisions. As <br /> part of our service,
-                  we'll provide educational resources and <br /> workshops to
-                  help you enhance your financial knowledge. */}
+                  
                 </p>
                 <p className="font-outfit font-16 lineh-26 color-26 weight-500">
                   By employing algorithms and analytics, healthcare providers
                   can efficiently identify patients at risk for chronic
                   conditions or high-risk medical issues. 
-{/*                   
-                  After gaining insights
-                  into your goals, we'll conduct a thorough <br /> analysis of
-                  your current financial statusto go any consultants. */}
                 </p>
-                {/* <Link
-                  href="/casestudy1"
-                  className="font-16 lineh-16 font-outfit weight-700 color unlock-btn margin-t32"
-                  style={{ background:" linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)"}}
-                 
-                >
-                  Discover Our Solutions{" "}
-                  <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span>
-                </Link> */}
+                
                
                 <div
               className="col-lg-12 text-start"
@@ -73,9 +54,6 @@ export default function Client3() {
                   className="theme-btn5 font-outfit font-14  weight-700 margin-t32"
                 >
                    Discover Our Solutions{" "}
-                  {/* <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span> */}
                 </Link>
               </div>
             </div>

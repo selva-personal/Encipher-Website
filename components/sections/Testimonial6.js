@@ -51,7 +51,7 @@ const swiperOptions = {
                     },
         }
     };
-import Link from "next/link"
+
 
 export default function Testimonial6() {
     return (
@@ -125,122 +125,7 @@ export default function Testimonial6() {
                                         </div>
                                     </div>
                                 </SwiperSlide>
-                                {/* <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-nunito font-18 lineh-28 weight-600 color37 margin-b24 margin-t">“Business
-                                        Consultant to legal entity filing, the marketing setup, automation, on the legal
-                                        bookkeeping, technology, in person of an networking, online sales, permits and user
-                                        console consult.”</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial3.png" alt="" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
-                                                Wilkinson</h1>
-                                            <p className="font-14 weight-500 color-26 font-nunito ">CEO, Wingree Ltd</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-nunito font-18 lineh-28 weight-600 color37 margin-b24 margin-t">“Business
-                                        Consultant to legal entity filing, the marketing setup, automation, on the legal
-                                        bookkeeping, technology, in person of an networking, online sales, permits and user
-                                        console consult.”</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testomonial1.png" alt="" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
-                                                Wilkinson</h1>
-                                            <p className="font-14 weight-500 color-26 font-nunito ">CEO, Wingree Ltd</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-nunito font-18 lineh-28 weight-600 color37 margin-b24 margin-t">“Business
-                                        Consultant to legal entity filing, the marketing setup, automation, on the legal
-                                        bookkeeping, technology, in person of an networking, online sales, permits and user
-                                        console consult.”</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial2.png" alt="" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11 ">Tina
-                                                Wilkinson</h1>
-                                            <p className="font-14 weight-500 color-26 font-nunito ">CEO, Wingree Ltd</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide>
-                                <SwiperSlide className="testimonial-autor-area">
-                                    <div className="qutio1 margin-b">
-                                        <img src="/assets/images/icons/quito12.png" alt="" />
-                                    </div>
-                                    <div className="star-list">
-                                        <ul>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color-24"><i className="fa-solid fa-star" /></span></li>
-                                            <li><span className="color33"><i className="fa-solid fa-star" /></span></li>
-                                        </ul>
-                                    </div>
-                                    <p className="font-nunito font-18 lineh-28 weight-600 color37 margin-b24 margin-t">“Business
-                                        Consultant to legal entity filing, the marketing setup, automation, on the legal
-                                        bookkeeping, technology, in person of an networking, online sales, permits and user
-                                        console consult.”</p>
-                                    <div className="border-4 margin-b24" />
-                                    <div className="mans-author">
-                                        <div className="mans">
-                                            <img src="/assets/images/sectionimg/testimonial3.png" alt="" />
-                                        </div>
-                                        <div className="names-text">
-                                            <h1 className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11">Tina
-                                                Wilkinson</h1>
-                                            <p className="font-14 weight-500 color-26 font-nunito ">CEO, Wingree Ltd</p>
-                                        </div>
-                                    </div>
-                                </SwiperSlide> */}
+                                
                             </Swiper>
                         </div>
                     </div>

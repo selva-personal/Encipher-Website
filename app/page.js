@@ -88,6 +88,7 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      <Script key="unwantedChunk" src="/_next/static/chunks/app/layout.js" defer={true}></Script>
      
 
    

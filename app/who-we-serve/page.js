@@ -24,8 +24,8 @@ export default function WhoWeServe() {
         <div className="about-2-textarea" style={{ textAlign: "center" }}>
           <h1
             className="font-outfit font-44 weight-600 lineh-52 color-17 whomweservebottom"
-            data-aos="fade-left"
-            data-aos-duration={1000}
+            // data-aos="fade-left"
+            // data-aos-duration={1000}
             style={{ paddingTop: "50px"}}
           >
             Whom We Serve
@@ -226,11 +226,7 @@ export default function WhoWeServe() {
                         alt=""
                         className="about7images"
                       />
-                      {/* <img
-                      src="/assets/images/elementor/elementor44.png"
-                      alt=""
-                      className="elementors10 keyframe3"
-                    /> */}
+                     
                     </div>
                   </div>
                 </div>

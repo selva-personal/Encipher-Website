@@ -237,9 +237,7 @@ export default function Home() {
                 style={{}}
               >
                 <div className="case-study-header text-center ">
-                  {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                
                   <p
                     className="font-outfit  lineh-52 color-17"
                     style={{
@@ -248,12 +246,7 @@ export default function Home() {
                   >
                     <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                       {" "}
-                      {/* <b
-                        style={{ display: "inline-block", marginRight: "3px" }}
-                      >
-                        {" "}
-                        Utilizing Technology for Efficient HCC Inspection:
-                      </b> */}
+                     
                       Streamlining Healthcare Processes: From Retrospective to Prospective Reviews, RADV Audits, and Specialty Surgical Services to Remote Patient Monitoring and Revenue Cycle Management.
                     </p>
                   </p>
@@ -482,19 +475,7 @@ export default function Home() {
                     >
                       Sub Type
                     </span>
-                    {/* <h1 className="font-lora font-44 weight-600 color-ni lineh-54">
-               We'll help you create a customized
-               <span className="success1 font-44 lineh-54 color-25">
-                 financial
-               </span>{" "}
-               plan.
-             </h1> */}
-                    {/* <p className="font-nunito font-16 lineh-26 weight-500 color-26 margin-t">
-               Maximize your business's financial potential with our expert
-               advice. <br /> From financial analysis to risk management,
-               we'll assist you in making <br /> well. We'll help you
-               create a customized financial plan, manage{" "}
-             </p> */}
+                    
                     <div className="about3-listarea">
                       <div className="row">
                         <div
@@ -566,7 +547,7 @@ export default function Home() {
 
         {value === "two" && (
           <div   
-          //  id="hcc-services" 
+         
           className="about3-section-area section-padding5" style={{marginBottom:"86px"}}>
             <div className="container">
               <div className="row align-items">
@@ -620,19 +601,7 @@ export default function Home() {
                     >
                       Sub Type
                     </span>
-                    {/* <h1 className="font-lora font-44 weight-600 color-ni lineh-54">
-                    We'll help you create a customized
-                    <span className="success1 font-44 lineh-54 color-25">
-                      financial
-                    </span>{" "}
-                    plan.
-                  </h1> */}
-                    {/* <p className="font-nunito font-16 lineh-26 weight-500 color-26 margin-t">
-                    Maximize your business's financial potential with our expert
-                    advice. <br /> From financial analysis to risk management,
-                    we'll assist you in making <br /> well. We'll help you
-                    create a customized financial plan, manage{" "}
-                  </p> */}
+                   
 
                     <div className="about3-listarea">
                       <div className="row">
@@ -851,19 +820,7 @@ export default function Home() {
                     >
                       Sub Type
                     </span>
-                    {/* <h1 className="font-lora font-44 weight-600 color-ni lineh-54">
-                    We'll help you create a customized
-                    <span className="success1 font-44 lineh-54 color-25">
-                      financial
-                    </span>{" "}
-                    plan.
-                  </h1> */}
-                    {/* <p className="font-nunito font-16 lineh-26 weight-500 color-26 margin-t">
-                    Maximize your business's financial potential with our expert
-                    advice. <br /> From financial analysis to risk management,
-                    we'll assist you in making <br /> well. We'll help you
-                    create a customized financial plan, manage{" "}
-                  </p> */}
+                    
                     <div className="about3-listarea">
                       <div className="row">
                         <div
@@ -989,19 +946,7 @@ export default function Home() {
                     >
                       Sub Type
                     </span>
-                    {/* <h1 className="font-lora font-44 weight-600 color-ni lineh-54">
-                    We'll help you create a customized
-                    <span className="success1 font-44 lineh-54 color-25">
-                      financial
-                    </span>{" "}
-                    plan.
-                  </h1> */}
-                    {/* <p className="font-nunito font-16 lineh-26 weight-500 color-26 margin-t">
-                    Maximize your business's financial potential with our expert
-                    advice. <br /> From financial analysis to risk management,
-                    we'll assist you in making <br /> well. We'll help you
-                    create a customized financial plan, manage{" "}
-                  </p> */}
+                    
 
                     <div className="about3-listarea">
                       <div className="row">
@@ -1195,23 +1140,7 @@ export default function Home() {
               className="elementor14 aniamtion-key-1"
             />
             <div className="container">
-              {/* <div className="row">
-                <div
-                  className="col-lg-12"
-                  data-aos="fade-down"
-                  data-aos-duration={800}
-                >
-                  <div className="contact2-header text-center margin-b60">
-                  <span className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24" style={{color:'#0D1FCF'}}>
-                  Contuct Us
-                 </span>
-                   
-                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                    Get In Touch With Us Today
-                    </h1>
-                  </div>
-                </div>
-              </div> */}
+              
               <div className="row">
                 <div className="col-lg-12" style={{ marginBottom: "90px" }}>
                   <div className="contact2-all-contact contact2inner">
@@ -1380,9 +1309,7 @@ export default function Home() {
                                     onClick={() => formSubmit()}
                                   >
                                     {btnTitle}
-                                    {/* <span className="ml-10">
-                                      <i className="fa-solid fa-arrow-right-long" />
-                                    </span> */}
+                                    
                                   </button>
                                 </div>
                               </div>

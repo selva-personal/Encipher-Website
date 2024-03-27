@@ -1,103 +1,103 @@
-// "use client"
-// import { useEffect, useState } from "react";
-// import { Modal, Select } from "antd";
-// import moment from "moment";
-// import DatePicker from "react-datepicker";
-// import { Button, Form, Input, Space } from "antd";
-// import { ArrowLeftOutlined } from "@ant-design/icons";
-// import styles from "./style.module.css";
-// import "react-datepicker/dist/react-datepicker.css";
-// import { eventSchedulePost } from "../ApiService/apiservice";
-// import  Toaster  from "../../components/toaster/page";
+"use client"
+import { useEffect, useState } from "react";
+import { Modal, Select,Button, Form, Input, Space } from "antd";
+import moment from "moment";
+import DatePicker from "react-datepicker";
 
-// const { TextArea } = Input;
+import { ArrowLeftOutlined } from "@ant-design/icons";
+import styles from "./style.module.css";
+import "react-datepicker/dist/react-datepicker.css";
+import { eventSchedulePost } from "../ApiService/apiservice";
+
+
+const { TextArea } = Input;
 
 const ScheduleEventss = ({ open, setOpen }) => {
-  // const [allTimeZones, setAllTimeZones] = useState([]);
-  // const [selectedItems,setSelectedItems]=useState()
-  // const [form] = Form.useForm();
-  // const [isTimeSelect, setIsTimeSelect] = useState(null);
-  // const [isFormEnable, setIsFormEnable] = useState(false);
-  // const [isTimeShow, setIsTimeShow] = useState(false);
-  // const [selectDate, setSelectDate] = useState(null);
-  // const [toasterOpen, setToasterOpen] = useState(false);
-  // const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  // const [toasterMessage, setToasterMessage] = useState("Schedule demo Sucessfully");
-  // const [btnTitle, setBtnTitle] = useState("Submit");
+  const [allTimeZones, setAllTimeZones] = useState([]);
+  const [selectedItems,setSelectedItems]=useState()
+  const [form] = Form.useForm();
+  const [isTimeSelect, setIsTimeSelect] = useState(null);
+  const [isFormEnable, setIsFormEnable] = useState(false);
+  const [isTimeShow, setIsTimeShow] = useState(false);
+  const [selectDate, setSelectDate] = useState(null);
+  const [toasterOpen, setToasterOpen] = useState(false);
+  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
+  const [toasterMessage, setToasterMessage] = useState("Schedule demo Sucessfully");
+  const [btnTitle, setBtnTitle] = useState("Submit");
 
-  // const timeList = [
-  //   { label: "11:00 AM",value: "11:00"},
-  //   { label: "12:00 PM",value: "12:00" },
-  //   { label: "01:00 PM",value: "13:00" },
-  //   { label: "02:00 PM",value: "14:00" },
-  //   { label: "03:00 PM",value: "15:00" },
-  //   { label: "04:00 PM",value: "16:00" },
-  //   { label: "05:00 PM",value: "17:00" },
-  //   { label: "06:00 PM",value: "18:00" },
-  //   { label: "07:00 PM",value: "19:00" },
-  //   { label: "08:00 PM",value: "20:00" },
-  // ];
-  // const selectTime = (value) => {
-  //   setIsTimeSelect(value);
-  // };
-  // const handilservice=(item)=>{
-  //   setSelectedItems(item)
+  const timeList = [
+    { label: "11:00 AM",value: "11:00"},
+    { label: "12:00 PM",value: "12:00" },
+    { label: "01:00 PM",value: "13:00" },
+    { label: "02:00 PM",value: "14:00" },
+    { label: "03:00 PM",value: "15:00" },
+    { label: "04:00 PM",value: "16:00" },
+    { label: "05:00 PM",value: "17:00" },
+    { label: "06:00 PM",value: "18:00" },
+    { label: "07:00 PM",value: "19:00" },
+    { label: "08:00 PM",value: "20:00" },
+  ];
+  const selectTime = (value) => {
+    setIsTimeSelect(value);
+  };
+  const handilservice=(item)=>{
+    setSelectedItems(item)
 
-  // }
-  // const onFinish = async (form) => {
-  //   setBtnTitle("Loading...")
-  //   var inputDateTime = selectDate + "T" + isTimeSelect+":00.000Z";
-  //   const gmtDateTime = moment.tz(inputDateTime, selectedItems).utc().format('YYYY-MM-DD HH:mm:ss');
-  //   console.log(gmtDateTime,"")
-  //   const outputDateTime = moment(gmtDateTime).toISOString(); 
-  //   form.datetime = outputDateTime;
-  //   var result = await eventSchedulePost(form);
-  //   if(result?.status == 200){
-  //     setOpen(false);
+  }
+  const onFinish = async (form) => {
+    setBtnTitle("Loading...")
+    const inputDateTime = selectDate + "T" + isTimeSelect+":00.000Z";
+    const gmtDateTime = moment.tz(inputDateTime, selectedItems).utc().format('YYYY-MM-DD HH:mm:ss');
+    console.log(gmtDateTime,"")
+    const outputDateTime = moment(gmtDateTime).toISOString(); 
+    form.datetime = outputDateTime;
+    const result = await eventSchedulePost(form);
+    if(result?.status == 200){
+      setOpen(false);
 
-  //     setBtnTitle("Submit")
-  //     setToasterOpen(true)
-  //     setToasterCondition("SUCCESS");
-  //     setToasterMessage("Schedule Demo Sucessfully");
-  //     setSelectedItems("Select Timezone")
-  //   }else{
-  //     setBtnTitle("Submit")
-  //     setToasterOpen(true)
-  //     setToasterCondition("FAILURE");
-  //     setToasterMessage("Schedule Demo Sucessfully");
-  //   }
-  // };
-  // const onFinishFailed = (form) => {
-  // };
-  // const gotoForm = (form) => {
-  //   setIsFormEnable(true)
-  // };
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Schedule Demo Sucessfully");
+      setSelectedItems("Select Timezone")
+    }else{
+      setBtnTitle("Submit")
+      setToasterOpen(true)
+      setToasterCondition("FAILURE");
+      setToasterMessage("Schedule Demo Sucessfully");
+    }
+  };
+  const onFinishFailed = (form) => {
+  };
+  const gotoForm = (form) => {
+    setIsFormEnable(true)
+  };
 
-  // const handleOnChangePicker =(date)=>{
-  //   console.log(date);
-  //   var dateForamt = moment(date).format("YYYY-MM-DD");
-  //   setSelectDate(dateForamt)
-  //   setIsTimeShow(true);
-  // }
+  const handleOnChangePicker =(date)=>{
+    console.log(date);
+    const dateForamt = moment(date).format("YYYY-MM-DD");
+    setSelectDate(dateForamt)
+    setIsTimeShow(true);
+  }
 
-  // useEffect(() => {
-  //   setIsFormEnable(false)
-  //   setIsTimeShow(false);
-  //   setIsTimeSelect(null); 
-  //  }, [open]);
-  //  useEffect(() => {
-  //   // const fetchTimeZones = () => {
-  //   //   const timeZones = moment.tz.names();
-  //   //   setAllTimeZones(timeZones);
-  //   // };
+  useEffect(() => {
+    setIsFormEnable(false)
+    setIsTimeShow(false);
+    setIsTimeSelect(null); 
+   }, [open]);
+   useEffect(() => {
+    // const fetchTimeZones = () => {
+    //   const timeZones = moment.tz.names();
+    //   setAllTimeZones(timeZones);
+    // };
 
-  //   // fetchTimeZones();
-  // }, []);
+    // fetchTimeZones();
+  }, []);
 
   return (
-    <>
+   
 
-      {/* <Modal open={open} centered className="scheduleEventMobile" onCancel={() => setOpen(false)} footer={false}>
+      <Modal open={open} centered className="scheduleEventMobile" onCancel={() => setOpen(false)} footer={false}>
         <div className="row">
           {!isFormEnable ?
           <> 
@@ -307,10 +307,9 @@ const ScheduleEventss = ({ open, setOpen }) => {
             </div>
           </div>}
         </div>
-      </Modal> */}
+      </Modal>
       
 
-    </>
   );
 };
 

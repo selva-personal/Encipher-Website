@@ -56,11 +56,7 @@ export default function Location() {
         />
       </GoogleMapReact>
     </div> 
-                        {/* <iframe
-                          className="gmap_iframe"
-                           src="https://www.google.com/maps/place/Encipher+Health/@12.4455562,80.499449,8.07z/data=!4m14!1m7!3m6!1s0x3a525dc501d68601:0xb59cc36e10278386!2sEncipher+Health!8m2!3d12.9445615!4d80.2384494!16s%2Fg%2F11vs27w701!3m5!1s0x3a525dc501d68601:0xb59cc36e10278386!8m2!3d12.9445615!4d80.2384494!16s%2Fg%2F11vs27w701?entry=ttu"
-                         
-                        ></iframe> */}
+                       
                       </div>
                     </div>
                   </div>

@@ -1,7 +1,7 @@
 "use client";
 import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
-import { ArrowLeftOutlined, ArrowRightOutlined } from "@ant-design/icons";
+
 
 const swiperOptions = {
   // modules: [Autoplay, Pagination, Navigation],
@@ -116,7 +116,7 @@ export default function Testimonial2() {
           alignItems: "center",
         }}
       >
-        {/* <img src="/assets/images/elementor/elementor8.png" alt="" className="elementor-5 aniamtion-key-1" /> */}
+       
         <div className="container">
           {/* <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
@@ -235,6 +235,7 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
+                    loading="lazy"
                       src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -306,6 +307,7 @@ export default function Testimonial2() {
                     style={{ width: "270px", marginBottom: "10px" }}
                   >
                     <img
+                    loading="lazy"
                       src="/assets/images/clients/healthmedpro.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -325,6 +327,7 @@ export default function Testimonial2() {
                     }}
                   >
                     <img
+                    loading="lazy"
                       src="/assets/images/clients/TBD-health-logo.png"
                       alt=""
                       style={{ width: "100%" }}
@@ -339,7 +342,7 @@ export default function Testimonial2() {
                      </div> */}
           </div>
         </div>
-        {/* <img src="/assets/images/elementor/elementor11.png" alt="" className="elementor-11" /> */}
+     
       </div>
   
   );

@@ -38,8 +38,8 @@ export default function Client6() {
             <div className="row" style={{marginTop:'42px',marginBottom:'36px'}}>
             <div
               className="col-lg-12"
-              data-aos="fade-down"
-              data-aos-duration={800}
+              // data-aos="fade-down"
+              // data-aos-duration={800}
               style={{marginTop:"30px"}}
             >
               <div className="case-study-header text-center ">

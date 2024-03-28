@@ -1,0 +1,99 @@
+{
+  "../app/page.js -> ../app/who-we-serve/page": {
+    "id": "../app/page.js -> ../app/who-we-serve/page",
+    "files": [
+      "static/chunks/_app-pages-browser_app_who-we-serve_page_js.js"
+    ]
+  },
+  "../app/page.js -> ../app/workflow/page": {
+    "id": "../app/page.js -> ../app/workflow/page",
+    "files": [
+      "static/chunks/_app-pages-browser_app_workflow_page_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/About2": {
+    "id": "../app/page.js -> @/components/sections/About2",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_About2_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Casestudy1": {
+    "id": "../app/page.js -> @/components/sections/Casestudy1",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Casestudy1_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Certificate": {
+    "id": "../app/page.js -> @/components/sections/Certificate",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Certificate_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Client3": {
+    "id": "../app/page.js -> @/components/sections/Client3",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Client3_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Client6": {
+    "id": "../app/page.js -> @/components/sections/Client6",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Client6_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Counter1": {
+    "id": "../app/page.js -> @/components/sections/Counter1",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Counter1_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Cta3": {
+    "id": "../app/page.js -> @/components/sections/Cta3",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Cta3_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Service2": {
+    "id": "../app/page.js -> @/components/sections/Service2",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Service2_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Testimonial2": {
+    "id": "../app/page.js -> @/components/sections/Testimonial2",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Testimonial2_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Testimonial6": {
+    "id": "../app/page.js -> @/components/sections/Testimonial6",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Testimonial6_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Video": {
+    "id": "../app/page.js -> @/components/sections/Video",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Video_js.js"
+    ]
+  },
+  "../app/page.js -> @/components/sections/Welcome2": {
+    "id": "../app/page.js -> @/components/sections/Welcome2",
+    "files": [
+      "static/chunks/_app-pages-browser_components_sections_Welcome2_js.js"
+    ]
+  },
+  "../components/layout/Layout.js -> ./footer/Footer2": {
+    "id": "../components/layout/Layout.js -> ./footer/Footer2",
+    "files": [
+      "static/chunks/_app-pages-browser_components_layout_footer_Footer2_js.js"
+    ]
+  },
+  "../components/layout/Layout.js -> ./header/Header2": {
+    "id": "../components/layout/Layout.js -> ./header/Header2",
+    "files": [
+      "static/css/_app-pages-browser_components_layout_header_Header2_js.css",
+      "static/chunks/_app-pages-browser_components_layout_header_Header2_js.js"
+    ]
+  }
+}

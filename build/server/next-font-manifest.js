@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/home/harivendhan/hari/enchiper/encipherwebsite/app/layout\":[\"static/media/ee6c08fec32e762d-s.p.woff2\",\"static/media/3a8dc5763a8ae4b2-s.p.woff2\",\"static/media/21ed5661b47f7f6d-s.p.woff2\",\"static/media/07a54048a9278940-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"

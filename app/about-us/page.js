@@ -9,6 +9,10 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
 export default function Home() {
+  const ourmissionimage="/assets/images/about-us/our-mission-image.png"
+  const elementor17="/assets/images/elementor/elementor17.png"
+  const check1="/assets/images/icons/check1.png"
+
 
   return (
     <>
@@ -41,148 +45,19 @@ export default function Home() {
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
-          {/*===== ABOUT STARTS=======*/}
-          {/* <div className="about3-section-area section-padding5">
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="about3-images1">
-                                        <img src="/assets/images/sectionimg/about3-img1.png" alt="" />
-                                        <img src="/assets/images/elementor/elementor17.png" alt="" className="elementor-9 keyframe3" />
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="about3-textarea1">
-                                        <span className="about3span font-ks lineh-16 font-16 weight-600 color-29 d-inline-block margin-b24">About Us</span>
-                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Mission Values Of Your Law Consult Firm</h1>
-                                        <p className="font-ks font-16 lineh-26 weight-500 color-30 ">Provide professional advice and guidance on legal matters, helping clients understand their rights, obligations, and potential courses.</p>
-                                        <div className="counter3-area3">
-                                            <div className="row">
-                                                <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center margin-b20 margin-t32">
-                                                        <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={959} />+
-                                                            </h1>
-                                                            <p className="font-ks font-16 lineh-16 weight-500 color-30">Case Settlement</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center margin-b20 margin-t32">
-                                                        <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={250} />+
-                                                            </h1>
-                                                            <p className="font-ks font-16 lineh-16 weight-500 color-30">Insurance Settlment</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center">
-                                                        <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={388} />+
-                                                            </h1>
-                                                            <p className="font-ks font-16 lineh-16 weight-500 color-30">Personal Injury</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                                <div className="col-lg-6 col-md-6">
-                                                    <div className="counter3-boxarea4 text-center">
-                                                        <div className="counter4-boxarea4">
-                                                            <h1 className="font-lora font-40 lineh-40 color-29 margin-b weight-600">
-                                                                <CounterUp count={400} />+
-                                                            </h1>
-                                                            <p className="font-ks font-16 lineh-16 weight-500 color-30">Divorce Case</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <Link href="/about" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32">
-                                            About Us{" "}
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div> */}
-          {/*===== ABOUT END=======*/}
-          {/*===== LAW PROVIDE STARTS =======*/}
-          {/* <div className="lawprovide-section-area section-padding5">
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor24" />
-                        <div className="container">
-                            <div className="row align-items-center">
-                                <div className="col-lg-6">
-                                    <div className="lawprovide-textarea">
-                                        <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">Our Team Provide Customer Centric Advice to Corporations</h1>
-                                        <p className="font-ks font-16 weight-500 lineh-26 margin-b20 color-30">Business Law Consulting: Detailed information about your business law services, including entity formation, contracts, mergers, acquisitions, and more. ntellectual Property.</p>
-                                        <p className="font-ks font-16 weight-500 lineh-26 color-30">Our team of seasoned legal professionals brings a wealth of experience across various practice areas. You can trust us to provide accurate, up-to-date, and effective legal advice.</p>
-                                        <Link href="/team" className="theme6-btn6 font-ks lineh-16 weight-700 color font-16 margin-t32">
-                                            Meet Our Attorneys
-                                            <span>
-                                                <i className="fa-solid fa-arrow-right" />
-                                            </span>
-                                        </Link>
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="lawprovide-boaxrea margin-b30">
-                                        <div className="guidiance-boxarea">
-                                            <img src="/assets/images/icons/gudeiance1.svg" alt="" className="ts" />
-                                        </div>
-                                        <div className="lax-conultingprovide">
-                                            <Link href="/servicemiddle" className="color-29">
-                                                <h1 className="font-lora font-24 lineh-24 weight-600 color-29 margin-b14 ts">Personal Legal Guidance</h1>
-                                            </Link>
-                                            <p className="font-ks lineh-26 weight-500 color-30 font-16 ts">The first and most crucial step is understanding your unique financial aspirations and challenges.</p>
-                                        </div>
-                                    </div>
-                                    <div className="lawprovide-boaxrea margin-b30">
-                                        <div className="guidiance-boxarea">
-                                            <img src="/assets/images/icons/consulting1.svg" alt="" className="ts" />
-                                        </div>
-                                        <div className="lax-conultingprovide">
-                                            <Link href="/servicemiddle" className="color-29">
-                                                <h1 className="font-lora font-24 lineh-24 weight-600 color-29 margin-b14 ts">Business Strategy Consulting</h1>
-                                            </Link>
-                                            <p className="font-ks lineh-26 weight-500 color-30 font-16 ts">The first and most crucial step is understanding your unique financial aspirations and challenges.</p>
-                                        </div>
-                                    </div>
-                                    <div className="lawprovide-boaxrea">
-                                        <div className="guidiance-boxarea">
-                                            <img src="/assets/images/icons/support1.svg" alt="" className="ts" />
-                                        </div>
-                                        <div className="lax-conultingprovide">
-                                            <Link href="/servicemiddle" className="color-29">
-                                                <h1 className="font-lora font-24 lineh-24 weight-600 color-29 margin-b14 ts">Litigation Support</h1>
-                                            </Link>
-                                            <p className="font-ks lineh-26 weight-500 color-30 font-16 ts">The first and most crucial step is understanding your unique financial aspirations and challenges.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <img src="/assets/images/elementor/elementor23.png" alt="" className="elementor25" />
-                    </div> */}
-          {/*===== LAW PROVIDE END=======*/}
-          {/*===== MISSION STARTS=======*/}
+         
           <div className="mission-area-starts section-padding5 margin-b30">
             <div className="container">
               <div className="row align-items-center">
                 <div className="col-lg-6">
                   <div className="missionimg">
                     <img loading="lazy"
-                      src="/assets/images/about-us/our-mission-image.png"
+                      src={ourmissionimage}
                       alt=""
                       className="missionimg2"
                     />
                     <img loading="lazy"
-                      src="/assets/images/elementor/elementor17.png"
+                      src={elementor17}
                       alt=""
                       className="elementor-9 keyframe3"
                     />
@@ -213,7 +88,7 @@ export default function Home() {
                     <ul style={{ paddingLeft: "2rem" }}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img loading="lazy" src="/assets/images/icons/check1.png" alt="" />
+                          <img loading="lazy" src={check1} alt="" />
                         </span>
                         Precise
                       </li>

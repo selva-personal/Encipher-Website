@@ -57,7 +57,7 @@ export default function Welcome2() {
                 <div className="welcome-imgs-area">
                   <div className="main-img">
                  
-                    <img loading="lazy"
+                    <img 
                     tabIndex="-1"
                       // src="/assets/images/welcome/welcome-encipher.png"
                       src="/assets/images/welcome/welcome-encipher.webp"

@@ -49,6 +49,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <Head>
+        <title>Encipher Health</title>
         <meta
           name="google-site-verification"
           content="S69gmgYqbHa32qMpypFn6yQ1N21KI8yuBvJvXpgLyKQ"

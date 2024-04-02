@@ -311,6 +311,10 @@ Description:
     width: 100% !important;
   }
 }
+.welcome2-textarea h1{
+  font-size: 56px;
+  line-height: 70px;
+}
 @media screen and (min-width: 768px) and (max-width: 991px) {
   .ant-modal {
     width: 464px !important;
@@ -465,8 +469,8 @@ Description:
   }
 
   .welcome2-textarea h1 {
-    font-size: 54px;
-    line-height: 50px;
+    font-size: 50px;
+    line-height: 57px;
   }
 
   .welcome2-textarea {

@@ -16,9 +16,10 @@ export default function WhoWeServe() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-      <div>
+      <div style={{ backgroundColor: "#F5F6FE"}} >
       
       <div
+      className="container"
         style={{ width: "100%", height: "auto", backgroundColor: "#F5F6FE" }}
       >
         <div className="about-2-textarea" style={{ textAlign: "center" }}>
@@ -33,12 +34,13 @@ export default function WhoWeServe() {
         </div>
       </div>
       <div
-       className="serve-mobile-view"
+       className="container serve-mobile-view"
         style={{
           width: "100%",
           height: "auto",
           display: "flex",
           backgroundColor: "#F5F6FE",
+          paddingBottom:"30px"
         }}
       >
         <div

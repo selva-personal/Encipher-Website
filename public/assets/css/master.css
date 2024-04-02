@@ -6698,6 +6698,8 @@ a.thmbtn12::after {
   background: #0c104c;
 }
 
+
+
 .themebtn11.thmbtn12 {
   background: #49357F;
 }
@@ -7601,11 +7603,11 @@ h1.point {
   transition: all .4s ease-in-out;
 }
 
-.work-iimigrationarea:hover .work-textarea p {
+/* .work-iimigrationarea:hover .work-textarea p {
   color: #fff;
   transition: all .4s ease-in-out;
   font-weight: bold !important;
-}
+} */
 
 .work-iimigrationarea:hover .plygon1 {
   filter: none;
@@ -14911,23 +14913,23 @@ a.solutions2 span i {
   box-shadow: 0 1px 8px 0 rgb(0 0 0/8%);
 }
 
-.work-iimigrationarea.backhav5:hover .work-textarea {
+/* .work-iimigrationarea.backhav5:hover .work-textarea {
 
   background: #0c104c;  
-    color: #ffffff !important;
-}
+    color: black !important;
+} */
 
-.work-iimigrationarea:hover .work-textarea  .service-vectorarea {
+/* .work-iimigrationarea:hover .work-textarea  .service-vectorarea {
   background: white;
  
   transition: all .4s ease-in-out;
-}
+} */
 
-.work-iimigrationarea:hover .work-textarea  .service-vectorarea img{
+/* .work-iimigrationarea:hover .work-textarea  .service-vectorarea img{
 
   filter: brightness(1) invert(0);
   transition: all .4s ease-in-out;
-}
+} */
 .schedules-cal .datepicker-days .picker-switch {
   font-size: 15px;
   font-weight: 500;

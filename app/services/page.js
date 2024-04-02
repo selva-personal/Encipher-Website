@@ -169,6 +169,15 @@ export default function Home() {
 
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
+ 
+
+
+
+  const handleClick= (value) =>{
+    
+    setValue(value);
+    
+  }
 
   useEffect(() => {
     const queryString = window.location.search;
@@ -220,9 +229,7 @@ export default function Home() {
                   className="case-study-header text-center margin-b60"
                   style={{ marginBottom: "23px" }}
                 >
-                  {/* <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">
-                  Case Study
-                </span> */}
+                 
                   <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                   Healthcare Process Optimization Services
                   </h1>
@@ -257,25 +264,28 @@ export default function Home() {
               className="row"
               style={{ display: "flex", justifyContent: "space-between" }}
             >
+            
               <a
               href="#hcc-services"
                 className="col-lg-3 col-md-5"
                 data-aos="fade-up"
                 data-aos-duration={1000}
                 data-aos-easing="linear"
-                onClick={() => setValue("one")}
-                style={{cursor:"pointer"}}
+                onClick={() => {handleClick("one")
+              }}
+                style={{cursor:"pointer" }}
               >
-                <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                <div className="work-iimigrationarea workimmigration backhav5 text-center" >
                   <div
                     className="work-textarea "
-                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center'}}
+                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center', backgroundColor: value==="one" ? "#0c104c":"white", }}
                   >
                     <p
                       className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
                       style={{
                         fontSize: "20px",
                         marginBottom: "0px",
+                        color: value==="one" ? "white":"gray"
                       
                       }}
                     >
@@ -283,7 +293,7 @@ export default function Home() {
                       Risk Adjustment Coding
                     </p>
 
-                    <div className="service-vectorarea servicevector ts">
+                    <div className="service-vectorarea servicevector ts"      >
                   <img
                     src="/assets/images/services/RiskAdjustment-coding-icon.png"
                     alt=""
@@ -304,19 +314,22 @@ export default function Home() {
                 data-aos="fade-up"
                 data-aos-duration={1200}
                 data-aos-easing="linear"
-                onClick={() => setValue("two")}
+                onClick={() => {handleClick("two")
+              }}
+                
                 style={{cursor:"pointer"}}
               >
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center' }}
+                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center', backgroundColor: value==="two" ? "#0c104c":"white" }}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                       style={{
                         fontSize: "20px",
                         marginBottom: "0px",
+                        color: value==="two" ? "white":"gray"
                         
                       }}
                     >
@@ -342,19 +355,23 @@ export default function Home() {
                 data-aos="fade-up"
                 data-aos-duration={1000}
                 data-aos-easing="linear"
-                onClick={() => setValue("three")}
+                
+                onClick={() => {handleClick("three")
+              }}
+                
                 style={{cursor:"pointer"}}
               >
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center' }}
+                    style={{ height: "143px", padding: "0px",display:'flex',justifyContent:'center', backgroundColor: value==="three" ? "#0c104c":"white" }}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                       style={{
                         fontSize: "20px",
                         marginBottom: "0px",
+                        color: value==="three" ? "white":"gray"
                       
                       }}
                     >
@@ -380,19 +397,22 @@ export default function Home() {
                 data-aos="fade-up"
                 data-aos-duration={1400}
                 data-aos-easing="linear"
-                onClick={() => setValue("four")}
+                
+                onClick={() => {handleClick("four")
+              }}
                 style={{cursor:"pointer"}}
               >
                 <div className="work-iimigrationarea workimmigration backhav5 text-center">
                   <div
                     className="work-textarea"
-                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center'}}
+                    style={{ height: "143px", padding: "0px" ,display:'flex',justifyContent:'center', backgroundColor: value==="four" ? "#0c104c":"white"}}
                   >
                     <p
                       className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                       style={{
                         fontSize: "20px",
                         marginBottom: "0px",
+                        color: value==="four" ? "white":"gray"
                        
                       }}
                     >

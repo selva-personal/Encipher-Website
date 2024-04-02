@@ -274,93 +274,134 @@ export default function BlogDetails() {
                             </Link>
                           </div>
                         </div>
-          
+
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.paragraph}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog9head}
+                        </h2>
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question1}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer1}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question2}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer2}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question3}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer3}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question4}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer4}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.subhead2}
+                        </h2>
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question5}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer5}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question6}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer6}
                         </p>
-                        <h12 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h12 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question7}
                         </h12>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer7}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.subhead3}
+                        </h2>
+
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question8}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer8}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question9}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer9}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question10}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer10}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question11}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer11}
                         </p>
-                        <h2 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question12}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer12}
+                          
+                        </p>
+                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.subhead4}
+                        </h2>
+                        {blogPost.id === "strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment" && (
+  <ul style={{ paddingLeft: "21px" }}>
+    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+      {blogPost.bullentPoints1}
+    </li>
+    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+      {blogPost.bullentPoints2}
+    </li>
+    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+      {blogPost.bullentPoints3}
+    </li>
+    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+      {blogPost.bullentPoints4}
+    </li>
+    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+      {blogPost.bullentPoints5}
+    </li>
+  </ul>
+)}
+  <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {blogPost.conclusion}
+                          
                         </p>
 
                         <div className="border30" />
@@ -702,7 +743,7 @@ export default function BlogDetails() {
                                 </span>
                               </div>
                             </div>
-                     
+
                             <div className="col-lg-12">
                               <div
                                 className="theme-btn4 margin-t32 margn-left"
@@ -714,7 +755,6 @@ export default function BlogDetails() {
                                   className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
                                 >
                                   {btnTitle}
-                             
                                 </button>
                               </div>
                             </div>
@@ -725,7 +765,7 @@ export default function BlogDetails() {
                   </div>
                 </div>
               </div>
-             
+
               <noscript>
                 <iframe
                   src="https://www.googletagmanager.com/ns.html?id=GTM-592TFMH6"

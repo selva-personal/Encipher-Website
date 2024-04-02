@@ -144,7 +144,7 @@ const ScheduleEvents = ({ open, setOpen }) => {
             <div className={styles.detailsContainer}>
               <div className={styles.logoheader}>
                 <div className="imgsizeschudel" style={{ width: "70%" }}>
-                  <img  loading="lazy"src="/assets/images/icons1/Untitled design 6.png" alt="" />
+                  {/* <img  loading="lazy"src="/assets/images/icons1/Untitled design 6.png" alt="" /> */}
                 </div>
               </div>
             </div>

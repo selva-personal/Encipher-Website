@@ -109,10 +109,10 @@ const ScheduleEventss = ({ open, setOpen }) => {
               <div className={styles.calenderContainer2}>
               <div className={styles.logoheader}> 
                <div className="logoimg" style={{width:"55%"}}>
-                      <img
+                      {/* <img
                         src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
-                      />
+                      /> */}
               </div>
               </div>
                 <h4 className="fontsizemobile">Select a Date</h4>
@@ -147,10 +147,10 @@ const ScheduleEventss = ({ open, setOpen }) => {
             <ArrowLeftOutlined className={styles.backArrowBtn} />
             </div>:null}
                <div className="logoimg2" style={{width:"59%",marginRight:"39px"}}>
-                      <img
+                      {/* <img
                         src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
-                      />
+                      /> */}
               </div>
               </div>
               <h4 className="fontsizemobile">Select a Time</h4>
@@ -223,10 +223,10 @@ const ScheduleEventss = ({ open, setOpen }) => {
             <ArrowLeftOutlined className={styles.backArrowBtn} />
             </div>:null}
                <div className="logoimg2" style={{width:"55%",marginRight:"35px"}}>
-                      <img
+                      {/* <img
                         src="/assets/images/icons1/Untitled design 6.png"
                         alt=""
-                      />
+                      /> */}
               </div>
               </div>
                 <h4>Enter Details</h4></div>

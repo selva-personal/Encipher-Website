@@ -15,7 +15,8 @@ export default function Footer2() {
                         <img loading="lazy"
                         
 
-                          src="/assets/images/icons1/Untitled design 6.png "
+                          // src="/assets/images/footer/footer-logo.png"
+                          src="/assets/images/footer/footer-logo.webp"
                           alt=""
                         />
                       </div>
@@ -121,7 +122,8 @@ export default function Footer2() {
                           <li>
                             <div className="email4">
                               <img loading="lazy"
-                                src="/assets/images/icons/email4.svg"
+                                // src="/assets/images/icons/email4.svg"
+                                src="/assets/images/icons/email4.webp"
                                 alt=""
                               />
                               <div
@@ -168,7 +170,8 @@ export default function Footer2() {
                           <li>
                             <div className="email4 margin-t">
                               <img loading="lazy"
-                                src="/assets/images/icons/phone5.svg"
+                                // src="/assets/images/icons/phone5.svg"
+                                src="/assets/images/icons/phone5.webp"
                                 alt=""
                               />
                               <div

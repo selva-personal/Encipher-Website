@@ -1,27 +1,26 @@
-
 import Head from "next/head";
 import Link from "next/link";
 import Script from "next/script";
 import dynamic from "next/dynamic";
 
-
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
 export default function Home() {
-  const ourmissionimage="/assets/images/about-us/our-mission-image.png"
-  const elementor17="/assets/images/elementor/elementor17.png"
-  const check1="/assets/images/icons/check1.png"
-
+  const ourmissionimage = "/assets/images/about-us/our-mission-image.png";
+  const elementor17 = "/assets/images/elementor/elementor17.png";
+  const check1 = "/assets/images/icons/check1.png";
 
   return (
     <>
       <Head>
-        <title>About Us | Encipher Health</title>
+        <title>
+          About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+        </title>
         <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
         <meta
           property="og:title"
-          content="About Us | Encipher Health 
+          content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements 
 "
         ></meta>
         <meta
@@ -45,18 +44,19 @@ export default function Home() {
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
-         
           <div className="mission-area-starts section-padding5 margin-b30">
             <div className="container">
               <div className="row align-items-center">
                 <div className="col-lg-6">
                   <div className="missionimg">
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src={ourmissionimage}
                       alt=""
                       className="missionimg2"
                     />
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src={elementor17}
                       alt=""
                       className="elementor-9 keyframe3"
@@ -94,13 +94,21 @@ export default function Home() {
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img loading="lazy" src="/assets/images/icons/check1.png" alt="" />
+                          <img
+                            loading="lazy"
+                            src="/assets/images/icons/check1.png"
+                            alt=""
+                          />
                         </span>
                         Real-time information
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img loading="lazy" src="/assets/images/icons/check1.png" alt="" />
+                          <img
+                            loading="lazy"
+                            src="/assets/images/icons/check1.png"
+                            alt=""
+                          />
                         </span>
                         Identify risks promptly
                       </li>
@@ -108,7 +116,8 @@ export default function Home() {
                         <div style={{ display: "flex" }}>
                           <div>
                             <span>
-                              <img loading="lazy"
+                              <img
+                                loading="lazy"
                                 src="/assets/images/icons/check1.png"
                                 alt=""
                               />
@@ -164,14 +173,14 @@ export default function Home() {
                       safeguarding this invaluable data.
                     </p>
                     <Link
-                  href="/contact"
-                  className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t12 d-inline-block learn-more"
-                >
-                  LEARN MORE{" "}
-                  <span>
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span>
-                </Link>
+                      href="/contact"
+                      className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t12 d-inline-block learn-more"
+                    >
+                      LEARN MORE{" "}
+                      <span>
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </Link>
                   </div>
                 </div>
               </div>
@@ -206,7 +215,8 @@ export default function Home() {
                         alignItems: "center",
                       }}
                     >
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/about-us/hippaImage.png"
                         alt=""
                         width={250}
@@ -214,7 +224,10 @@ export default function Home() {
                       />
                     </div>
                     <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
-                    HIPAA Compliant
+                      <a href="/cogentai" style={{ color: "#091693" }}>
+                        HIPAA
+                      </a>{" "}
+                      Compliant
                     </p>
 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
@@ -247,7 +260,8 @@ export default function Home() {
                         marginBottom: "20px",
                       }}
                     >
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/about-us/microsoft.png"
                         alt=""
                         width={250}
@@ -255,7 +269,7 @@ export default function Home() {
                       />
                     </div>
                     <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
-                    Microsoft Azure
+                      Microsoft Azure
                     </p>
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure's robust compliance certifications,
@@ -273,8 +287,8 @@ export default function Home() {
           <div
             className="about2-section-area "
             style={{
-             
-                background:" linear-gradient(130deg, #1252DE 0%, rgba(109, 15, 221, 0.53) 100%)"
+              background:
+                " linear-gradient(130deg, #1252DE 0%, rgba(109, 15, 221, 0.53) 100%)",
             }}
           >
             <div className="container">
@@ -294,25 +308,31 @@ export default function Home() {
                         paddingBottom: "25px",
                         paddingTop: "25px",
                         color: "white",
-                       
                       }}
                     >
-                     <p style={{marginTop:"10px", marginBottom:"10px" }}> Interested in ENCIPHER HEALTH'S Secure Solutions &
-                      Services?{" "}</p>
-                    
-        <a href="https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements" target="_blank" rel="noopener noreferrer" style={{
-          marginLeft: "10px",
-          padding: "10px",
-          paddingTop:"12px",
-          backgroundColor: "white",
-          borderRadius: "10px",
-          fontSize:"16px",
-          
-          cursor: "pointer", // Add cursor pointer for better UX
-        }}>
-          SPEAK TO AN EXPERT
-        </a>
-      
+                      <p style={{ marginTop: "10px", marginBottom: "10px" }}>
+                        {" "}
+                        Interested in ENCIPHER HEALTH'S Secure Solutions &
+                        Services?{" "}
+                      </p>
+
+                      <a
+                        href="https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{
+                          marginLeft: "10px",
+                          padding: "10px",
+                          paddingTop: "12px",
+                          backgroundColor: "white",
+                          borderRadius: "10px",
+                          fontSize: "16px",
+
+                          cursor: "pointer", // Add cursor pointer for better UX
+                        }}
+                      >
+                        SPEAK TO AN EXPERT
+                      </a>
                     </h1>
                   </div>
                 </div>
@@ -325,7 +345,6 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-12">
                   <div className="team-section-textarea text-center margin-b60">
-                  
                     <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                       Meet Our Core Team
                     </h1>
@@ -357,7 +376,11 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img  loading="lazy" src="/assets/images/about-us/Prem-kumar.jpg" alt="" />
+                        <img
+                          loading="lazy"
+                          src="/assets/images/about-us/Prem-kumar.jpg"
+                          alt=""
+                        />
                       </div>
                       <div
                         className="team11-social-links"
@@ -376,7 +399,6 @@ export default function Home() {
                               <i className="fa-brands fa-linkedin" />
                             </Link>
                           </li>
-                        
                         </ul>
                       </div>
                     </div>
@@ -390,7 +412,6 @@ export default function Home() {
                           Chairman/Co-Founder
                         </p>
                       </div>
-                  
                     </div>
                   </div>
                 </div>
@@ -410,7 +431,8 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img  loading="lazy"
+                        <img
+                          loading="lazy"
                           src="/assets/images/about-us/Sanjeeth-Jayabalan.png"
                           alt=""
                           style={{ width: "88.7%", height: "476px" }}
@@ -433,7 +455,6 @@ export default function Home() {
                               <i className="fa-brands fa-linkedin" />
                             </Link>
                           </li>
-                      
                         </ul>
                       </div>
                     </div>
@@ -453,7 +474,6 @@ export default function Home() {
                           CEO/Co-Founder
                         </p>
                       </div>
-                    
                     </div>
                   </div>
                 </div>
@@ -473,7 +493,11 @@ export default function Home() {
                           alignItems: "center",
                         }}
                       >
-                        <img loading="lazy" src="/assets/images/about-us/Mike-Lazar.png" alt="" />
+                        <img
+                          loading="lazy"
+                          src="/assets/images/about-us/Mike-Lazar.png"
+                          alt=""
+                        />
                       </div>
                       <div className="team11-social-links">
                         <ul>
@@ -485,7 +509,6 @@ export default function Home() {
                               <i className="fa-brands fa-linkedin" />
                             </Link>
                           </li>
-                        
                         </ul>
                       </div>
                     </div>
@@ -498,17 +521,13 @@ export default function Home() {
                           CFO/Co-Founder
                         </p>
                       </div>
-                    
                     </div>
                   </div>
                 </div>
-
               </div>
             </div>
           </div>
-       
         </div>
-     
       </Layout>
       <noscript>
         <iframe

@@ -4,18 +4,28 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    <Head>
-    <link rel="canonical" href="https://encipherhealth.com/key-features-of-hcc"></link>
+      <Head>
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/key-features-of-hcc"
+        ></link>
 
-<title>Key Benefits of Risk Adjustment | Encipher Health
-</title>
-<meta property="og:title" content="Key Benefits of Risk Adjustment
-"></meta>
-  <meta property="og:description" content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."/>
-  <meta property="og:url" content="https://encipherhealth.com/key-features-of-hcc"></meta>
-
-    </Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <title>Key Benefits of Risk Adjustment | Encipher Health</title>
+        <meta
+          property="og:title"
+          content="Key Benefits of Risk Adjustment
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/key-features-of-hcc"
+        ></meta>
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -24,10 +34,10 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-   
+
       <Layout
-       headerStyle={2}
-       footerStyle={2}
+        headerStyle={2}
+        footerStyle={2}
         breadcrumbTitle="Key Features of HCCcoding"
       >
         <div>
@@ -45,16 +55,22 @@ export default function Home() {
                     HCC excellence!
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
-                  <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img loading="lazy"
-                      src="/assets/images/infographics/key-features-of-hcc.png"
-                      alt=""
-                      style={{marginBottom:"20px"}}
-                    />
+                    <div style={{ display: "flex", justifyContent: "center" }}>
+                      <img
+                        loading="lazy"
+                        src="/assets/images/infographics/key-features-of-hcc.png"
+                        alt=""
+                        style={{ marginBottom: "20px" }}
+                      />
                     </div>
-                    
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Discover the transformative potential of HCC coding!
+                      Discover the transformative potential of{" "}
+                      <a
+                        href="/sedateai"
+                        style={{ color: "#091693", marginRight: "3px" }}
+                      >
+                        HCC coding!
+                      </a>
                       Implement precise risk stratification techniques to
                       effectively gauge patient populations' healthcare needs.
                       Capture comprehensive health data to maximize
@@ -73,9 +89,6 @@ export default function Home() {
                       fostering improved outcomes for both patients and
                       organizations alike.
                     </p>{" "}
-                    
-
-
                     <div
                       className="postsocial-area"
                       style={{ marginBottom: "86px" }}
@@ -91,12 +104,13 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            HCC Coding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              HCC Coding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Risk Stratification&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Risk Stratification&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
@@ -106,7 +120,8 @@ export default function Home() {
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Reimbursement&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Reimbursement&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
@@ -114,24 +129,15 @@ export default function Home() {
                               Compliance&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
-                            
-                           
                           </div>
-
-                   
                         </div>
                       </div>
-                   
                     </div>
-
-
-                   
                   </div>
                 </div>
               </div>
             </div>
           </div>
-         
         </div>
       </Layout>
     </>

@@ -4,17 +4,28 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    <Head>
-    <link rel="canonical" href="https://encipherhealth.com/how-i-helps-in-risk-management"></link>
+      <Head>
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/how-i-helps-in-risk-management"
+        ></link>
 
-<title>How AI helps in Risk Management | Encipher Health
-</title>
-<meta property="og:title" content="How AI helps in Risk Management
-"></meta>
-  <meta property="og:description" content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation. "/>
-  <meta property="og:url" content="https://encipherhealth.com/how-i-helps-in-risk-management"></meta>
-    </Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <title>How AI helps in Risk Management | Encipher Health</title>
+        <meta
+          property="og:title"
+          content="How AI helps in Risk Management
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation. "
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/how-i-helps-in-risk-management"
+        ></meta>
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -23,11 +34,10 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-   
 
       <Layout
-   headerStyle={2}
-   footerStyle={2}
+        headerStyle={2}
+        footerStyle={2}
         breadcrumbTitle="How AI helps in Risk Management"
       >
         <div>
@@ -44,34 +54,38 @@ export default function Home() {
                     safeguard your future.
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34 ">
-                  <div style={{display:"flex", justifyContent:"center"}}> 
-                  <img  loading="lazy"
-                      src="/assets/images/infographics/how-i-helps-in-risk-management.png"
-                      alt=""
-                      style={{marginBottom:"20px"}}
-                    />
-                  </div>
-                  
+                    <div style={{ display: "flex", justifyContent: "center" }}>
+                      <img
+                        loading="lazy"
+                        src="/assets/images/infographics/how-i-helps-in-risk-management.png"
+                        alt=""
+                        style={{ marginBottom: "20px" }}
+                      />
+                    </div>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Revolutionize risk management with AI! Employ predictive
-                      analytics for proactive threat detection, enabling swift
-                      response to potential risks. Leverage real-time insights
-                      to enhance decision-making, ensuring agile adaptation to
-                      evolving scenarios. Boost efficiency and accuracy in risk
-                      assessment, mitigating vulnerabilities effectively.
-                      Embrace AI as your strategic ally in safeguarding your
-                      organization's future. By harnessing the power of
-                      artificial intelligence, you can stay ahead of threats,
-                      optimize operations, and maintain resilience in the face
-                      of uncertainty.
+                      Revolutionize{" "}
+                      <a
+                        href="/cogentai"
+                        style={{ color: "#091693", marginRight: "3px" }}
+                      >
+                        risk management
+                      </a>
+                      with AI! Employ predictive analytics for proactive threat
+                      detection, enabling swift response to potential risks.
+                      Leverage real-time insights to enhance decision-making,
+                      ensuring agile adaptation to evolving scenarios. Boost
+                      efficiency and accuracy in risk assessment, mitigating
+                      vulnerabilities effectively. Embrace AI as your strategic
+                      ally in safeguarding your organization's future. By
+                      harnessing the power of artificial intelligence, you can
+                      stay ahead of threats, optimize operations, and maintain
+                      resilience in the face of uncertainty.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       Embrace this transformative technology to elevate your
                       risk management capabilities and fortify your organization
                       against emerging challenges.
                     </p>{" "}
-                  
-
                     <div
                       className="postsocial-area"
                       style={{ marginBottom: "86px" }}
@@ -87,39 +101,31 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            Risk Adjustment&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Risk Adjustment&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Coding Accuracy&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Coding Accuracy&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Data Integration&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Data Integration&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
-                           
                           </div>
-
-                   
                         </div>
                       </div>
-                   
                     </div>
-
-
-
-                    
-                  
                   </div>
                 </div>
               </div>
             </div>
           </div>
-         
-          
         </div>
       </Layout>
     </>

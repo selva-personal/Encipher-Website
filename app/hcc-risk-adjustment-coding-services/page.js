@@ -4,21 +4,33 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    <Head>
-    <link rel="canonical" href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"></link>
+      <Head>
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
+        ></link>
 
-<title> 
-
-HCC Risk Adjustment Coding: Enhancing Payment Accuracy | Encipher Health
-</title>
-<meta property="og:title" content=" 
+        <title>
+          HCC Risk Adjustment Coding: Enhancing Payment Accuracy | Encipher
+          Health
+        </title>
+        <meta
+          property="og:title"
+          content=" 
 
 HCC Risk Adjustment Coding: Enhancing Payment Accuracy
-"></meta>
-  <meta property="og:description" content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."/>
-  <meta property="og:url" content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"></meta>
-    </Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
+        ></meta>
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -27,11 +39,10 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-  
 
       <Layout
-      headerStyle={2}
-      footerStyle={2}
+        headerStyle={2}
+        footerStyle={2}
         breadcrumbTitle="HCC risk adjustment coding services"
       >
         <div>
@@ -52,22 +63,24 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
                     conditions.
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34">
-                  <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img
-                      src="/assets/images/infographics/hcc-risk-adjustment-coding-services.png"
-                      alt=""
-                      style={{marginBottom:"20px"}}
-                    />
+                    <div style={{ display: "flex", justifyContent: "center" }}>
+                      <img
+                        src="/assets/images/infographics/hcc-risk-adjustment-coding-services.png"
+                        alt=""
+                        style={{ marginBottom: "20px" }}
+                      />
                     </div>
-                    
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       HCC codes play a pivotal role in precisely categorizing
                       health statuses by utilizing diagnostic codes extracted
                       from medical records. This crucial procedure greatly
                       improves risk adjustment methodologies, resulting in
                       heightened payment accuracy. For healthcare providers and
-                      payers alike, mastering HCC coding is indispensable for
-                      optimizing reimbursement strategies.
+                      payers alike, mastering{" "}
+                      <a href="/services" style={{ color: "#091693" }}>
+                        HCC coding
+                      </a>{" "}
+                      is indispensable for optimizing reimbursement strategies.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       It ensures that payments align with the genuine complexity
@@ -78,7 +91,6 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
                       ultimately leading to enhanced quality of care and
                       resource allocation within the healthcare ecosystem.
                     </p>{" "}
-
                     <div
                       className="postsocial-area"
                       style={{ marginBottom: "86px" }}
@@ -94,12 +106,13 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            Hcc codes&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Hcc codes&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Precision Code&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Precision Code&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
@@ -109,32 +122,25 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Risk
-                      Adjustment&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Risk Adjustment&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Error Scrutiny&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Error Scrutiny&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
-                            
-                           
                           </div>
-
-                   
                         </div>
                       </div>
-                   
                     </div>
-                   
                   </div>
                 </div>
               </div>
             </div>
           </div>
-         
-         
         </div>
       </Layout>
     </>

@@ -175,7 +175,10 @@ export default function BlogDetails() {
 
     setComentssetup(true);
   }, [id]);
-
+  // const modifiedQuestion1 = blogPost.question1.replace(
+  //   /Enhanced Accuracy/,
+  //   "<a href='/about-us' style='color: red;'>Enhanced Accuracy</a>"
+  // );
   return (
     <>
       {blogPost && (
@@ -276,7 +279,12 @@ export default function BlogDetails() {
                         </div>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.paragraph}
+                          {/* {blogPost.paragraph} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.paragraph,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
@@ -285,16 +293,42 @@ export default function BlogDetails() {
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question1}
+                          {/* <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.question1.replace(
+                                /<a\s.*?>(.*?)<\/a>/,
+                                '<a href="/about-us" style="color: #091693;">$1</a>'
+                              ),
+                            }}
+                          ></pre> */}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer1}
+                          {/* {blogPost.answer1} */}
+                          {/* <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer1.replace(
+                                /<a\s.*?>(.*?)<\/a>/,
+                                '<a href="/about-us" style="color: #091693;">$1</a>'
+                              ),
+                            }}
+                          ></pre> */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer1,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question2}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer2}
+                          {/* {blogPost.answer2} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer2,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
@@ -302,13 +336,23 @@ export default function BlogDetails() {
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer3}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer3,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question4}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer4}
+                          {/* {blogPost.answer4} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer4,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
@@ -319,21 +363,36 @@ export default function BlogDetails() {
                           {blogPost.question5}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer5}
+                          {/* {blogPost.answer5} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer5,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question6}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer6}
+                          {/* {blogPost.answer6} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer6,
+                            }}
+                          ></pre>
                         </p>
                         <h12 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question7}
                         </h12>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer7}
+                          {/* {blogPost.answer7} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer7,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
@@ -345,63 +404,88 @@ export default function BlogDetails() {
                           {blogPost.question8}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer8}
+                          {/* {blogPost.answer8}
+                           */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer8,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question9}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer9}
+                          {/* {blogPost.answer9} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer9,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question10}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer10}
+                          {/* {blogPost.answer10} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer10,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question11}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer11}
+                          {/* {blogPost.answer11} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer11,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question12}
                         </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer12}
-                          
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer12,
+                            }}
+                          ></pre>
                         </p>
                         <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.subhead4}
                         </h2>
-                        {blogPost.id === "strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment" && (
-  <ul style={{ paddingLeft: "21px" }}>
-    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-      {blogPost.bullentPoints1}
-    </li>
-    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-      {blogPost.bullentPoints2}
-    </li>
-    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-      {blogPost.bullentPoints3}
-    </li>
-    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-      {blogPost.bullentPoints4}
-    </li>
-    <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-      {blogPost.bullentPoints5}
-    </li>
-  </ul>
-)}
-  <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                        {blogPost.id ===
+                          "strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints2}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints3}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints4}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints5}
+                            </li>
+                          </ul>
+                        )}
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.conclusion}
-                          
                         </p>
 
                         <div className="border30" />

@@ -3,39 +3,30 @@ import { useState } from "react";
 
 import { subscribePost } from "../../app/ApiService/apiservice";
 
-
 export default function Cta3() {
   const [inputValue, setInputValue] = useState({
     email: "",
   });
-  const [error,setError]=useState(false)
-  const [errormsg,setErrormsg]=useState("")
-  const [toasterOpen, setToasterOpen] = useState(false);
-  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  const [toasterMessage, setToasterMessage] = useState(
-    "Subscribed Sucessfully"
-  );
+  const [error, setError] = useState(false);
+  const [errormsg, setErrormsg] = useState("");
+
   const [btnTitle, setBtnTitle] = useState("Subscribe");
 
   const handleChange = async (e) => {
-    setError(false)
+    setError(false);
     const key = e.target.name;
     const value = e.target.value;
     setInputValue({ ...inputValue, [key]: value });
   };
 
   const formSubmit = async (event) => {
-    
-    console.log(inputValue)
+    console.log(inputValue);
     event.preventDefault();
-    if(inputValue.email!=""){
-     
+    if (inputValue.email != "") {
       const regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
-      if(regex.test(inputValue.email))
-      {
-        
-        setError(false)
-      
+      if (regex.test(inputValue.email)) {
+        setError(false);
+
         setBtnTitle("Loading...");
         const result = await subscribePost(inputValue);
         if (result?.status == 200) {
@@ -52,83 +43,87 @@ export default function Cta3() {
           setToasterCondition("FAILURE");
           setToasterMessage("Subscribed Failed");
         }
+      } else {
+        setErrormsg("Place enter the valid email address");
+        setError(true);
       }
-      else{
-        setErrormsg("Place enter the valid email address")
-        setError(true)
-      }
-     
-    }else{
-      console.log(inputValue.email)
-      setErrormsg("Place enter the email address")
-      setError(true)
-      
+    } else {
+      console.log(inputValue.email);
+      setErrormsg("Place enter the email address");
+      setError(true);
     }
-
   };
 
   return (
-   
-      <div className="events_main_container   " style={{ display:'flex' ,justifyContent:'center'}}>
-   
-          <div className="row container" style={{padding:'10px 0px', display:'flex' ,justifyContent:'center'}}>
-          <div className="col-lg-6 sub_container"
-                
-                
-                >
-                   <div className="cta2-textarea">
-                <h1 className="font-outfit font-26  color weight-600 margin-b" style={{textAlign:'center',lineHeight:'36px'}}>
-                  Don't Miss Out on Important News and Insights
-                </h1>
-                <p className="font-outfit font-16 lineh-26 weight-400 color"  style={{textAlign:'center'}}>
-                  Unlock the future of healthcare coding with our AI-Driven Risk
-                  Adjustment Solutions. Let us simplify your ICD-10 and HCC
-                  coding challenges!
-                </p>
-              </div>
-                  
-                </div>
-            <div
-              className="col-lg-6 sub_container"
-            
-              style={{display:'flex',flexDirection:'column',alignItems:'center'}}
+    <div
+      className="events_main_container   "
+      style={{ display: "flex", justifyContent: "center" }}
+    >
+      <div
+        className="row container"
+        style={{
+          padding: "10px 0px",
+          display: "flex",
+          justifyContent: "center",
+        }}
+      >
+        <div className="col-lg-6 sub_container">
+          <div className="cta2-textarea">
+            <h1
+              className="font-outfit font-26  color weight-600 margin-b"
+              style={{ textAlign: "center", lineHeight: "36px" }}
             >
-           
-              <div className="cta2-from-area form-align-cta" style={{display:'flex',flexDirection:'column'}}>
-                <form onSubmit={formSubmit}>
-                  <div className="input1-area">
-                    <input
-                    required
-                      type="email"
-                      placeholder="Email Address"
-                     
-                      value={inputValue.email}
-                      id="email"
-                      name="email"
-                      onChange={handleChange}
-                    />
-                  </div>
-                  <div
-                    className="theme5-btn"
-                    style={{ display: "flex", height: "46px" }}
-                  >
-                    <button className="font-16 weight-700 lineh-16 color font-outfit" >
-                      {btnTitle}
-                      <span className="ml-10">
-                        <i className="fa-solid fa-arrow-right-long" />
-                      </span>
-                    </button>
-                  </div>
-                </form>
-               
-              </div>
-              
-            </div>
-           
+              Don't Miss Out on Important News and Insights
+            </h1>
+            <p
+              className="font-outfit font-16 lineh-26 weight-400 color"
+              style={{ textAlign: "center" }}
+            >
+              Unlock the future of healthcare coding with our AI-Driven Risk
+              Adjustment Solutions. Let us simplify your ICD-10 and HCC coding
+              challenges!
+            </p>
           </div>
-        
+        </div>
+        <div
+          className="col-lg-6 sub_container"
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+          }}
+        >
+          <div
+            className="cta2-from-area form-align-cta"
+            style={{ display: "flex", flexDirection: "column" }}
+          >
+            <form onSubmit={formSubmit}>
+              <div className="input1-area">
+                <input
+                  required
+                  type="email"
+                  placeholder="Email Address"
+                  value={inputValue.email}
+                  id="email"
+                  name="email"
+                  onChange={handleChange}
+                />
+              </div>
+              <div
+                className="theme5-btn"
+                style={{ display: "flex", height: "46px" }}
+              >
+                <button className="font-16 weight-700 lineh-16 color font-outfit">
+                  {btnTitle}
+                  <span className="ml-10">
+                    <i className="fa-solid fa-arrow-right-long" />
+                  </span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
       </div>
-    
-    
+    </div>
   );
 }

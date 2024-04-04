@@ -89,7 +89,7 @@ export default function Home() {
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
                           <img loading="lazy" src={check1} alt="" />
-                        </span>
+                        </span>{" "}
                         Precise
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
@@ -99,7 +99,7 @@ export default function Home() {
                             src="/assets/images/icons/check1.png"
                             alt=""
                           />
-                        </span>
+                        </span>{" "}
                         Real-time information
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
@@ -109,7 +109,7 @@ export default function Home() {
                             src="/assets/images/icons/check1.png"
                             alt=""
                           />
-                        </span>
+                        </span>{" "}
                         Identify risks promptly
                       </li>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17">

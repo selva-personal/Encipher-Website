@@ -5414,7 +5414,8 @@ img.elementor-18 {
 }
 
 .service-3-section-area {
-  background-image: url(../images/background/practice4-background.png);
+  /* background-image: url(../images/background/practice4-background.png); */
+  background-color: #f5f6fe;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -5422,7 +5423,7 @@ img.elementor-18 {
 }
 
 .service5-icons {
-  background: #6083a9;
+  background: #1a237e;
   width: 70px;
   height: 70px;
   text-align: center;
@@ -5434,19 +5435,20 @@ img.elementor-18 {
 
 .service4-boxarea5 {
   background: #fff;
-  min-width: 275px;
+  min-width: 252px;
   min-height: 175px;
   display: flex;
   line-height: 50px;
   text-align: center;
   justify-content: center;
   align-items: center;
+  border-radius: 15px;
   transition: all 0.4s ease-in-out;
 }
 
 .service4-boxarea5:hover {
-  border-radius: 2px;
-  background: var(--main-color, #1d2940);
+  border-radius: 15px;
+  background: var(--main-color, #1a237e);
   transition: all 0.4s ease-in-out;
 }
 
@@ -5456,7 +5458,8 @@ img.elementor-18 {
 }
 
 .service4-boxarea5:hover .service5-icons img {
-  filter: brightness(0);
+  filter: brightness(1) invert(1);
+  /* background: #000; */
   transition: all 0.4s ease-in-out;
 }
 
@@ -5477,7 +5480,9 @@ img.elementor25 {
 }
 
 .service4-boxarea5 {
-  box-shadow: 0px 0px 49px 0px rgba(0, 0, 0, 0.09);
+  /* box-shadow: 0px 0px 49px 0px rgba(0, 0, 0, 0.09);
+   */
+  box-shadow: 0px 0px 9px 4px #888888;
 }
 
 .service3-boxarea.bgservice2 {

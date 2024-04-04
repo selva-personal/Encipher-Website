@@ -792,6 +792,7 @@ export default function Home() {
                         height={55}
                         src="/assets/images/solutions/nlp.png"
                         alt=""
+                        style={{ marginBottom: "8px", marginLeft:"8px" }}
                       />
                     </div>
                     <Link href="/servicemiddle">

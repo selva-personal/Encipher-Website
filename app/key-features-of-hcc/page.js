@@ -70,7 +70,7 @@ export default function Home() {
                         style={{ color: "#091693", marginRight: "3px" }}
                       >
                         HCC coding!
-                      </a>
+                      </a>{" "}
                       Implement precise risk stratification techniques to
                       effectively gauge patient populations' healthcare needs.
                       Capture comprehensive health data to maximize

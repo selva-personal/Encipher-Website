@@ -1,4 +1,4 @@
-.detailsContainer{
+.detailsContainer {
   height: 226px;
   text-align: center;
   display: flex;
@@ -6,43 +6,41 @@
   align-items: center;
   border-bottom: 1px solid #efeaea;
 }
-.detailsContainer3{
+.detailsContainer3 {
   height: 200px;
   text-align: center;
   display: flex;
   justify-content: center;
   align-items: center;
- 
 }
 
-.detailsContainer2{
+.detailsContainer2 {
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.calenderContainer{
+.calenderContainer {
   border-left: 1px solid #efeaea;
   height: 650px;
   margin-left: -25px;
   padding-top: 25px;
-
 }
-.title2{
+.title2 {
   margin: 20px 0 0 20px;
 }
-.detailsContainer2 h4{
+.detailsContainer2 h4 {
   margin: 10px;
   text-align: center;
   border-bottom: 1px solid #efeaea;
 }
-.calenderMain{
+.calenderMain {
   margin-top: 20px;
 }
-.calenderContainer2{
+.calenderContainer2 {
   margin-left: 8px;
 }
 
-.timesContainer{
+.timesContainer {
   margin-left: -10px;
   padding-top: 95px;
   padding-right: 18px;
@@ -64,7 +62,7 @@
   background: #0069ff;
   color: #fff;
 }
-.timeClickBtn{
+.timeClickBtn {
   background: #666666 !important;
   border: 1px solid #666666;
   margin-bottom: 10px;
@@ -91,34 +89,37 @@
   width: -webkit-fill-available;
   background: #0069ff;
   margin-left: 5px;
-
 }
 .nextBtn:hover {
   border: 2px solid #0069ff;
 }
-.formControl{
+.formControl {
   height: 45px;
 }
-.formContainer{
+.formContainer {
   margin: 30px 0px 0px 20px;
 }
-.submitBtn{
-  background: linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%) !important;
+.submitBtn {
+  background: linear-gradient(
+    90deg,
+    rgba(28, 8, 139, 254) 0%,
+    rgba(0, 94, 224, 238) 100%
+  ) !important;
   font-weight: 700;
   height: 45px;
   border-radius: 10px;
 }
-.resetBtn{
+.resetBtn {
   height: 45px;
   border-radius: 10px;
 }
-.backArrow{
-  margin-left:20px;
+.backArrow {
+  margin-left: 20px;
   position: relative;
   top: 20px;
   left: 10px;
 }
-.backArrowBtn{
+.backArrowBtn {
   color: #fff;
   background: #0069ff;
   padding: 10px;
@@ -126,39 +127,36 @@
   font-weight: bold !important;
   font-size: 15px;
   cursor: pointer;
-
 }
-.logoheader{
+.logoheader {
   display: flex;
   justify-content: center;
 }
-.PickerStyle{
-  width:100px !important;
-  border:1px solid red !important;
- }
-
- @media (min-width: 1200px){
-.clickwith {
-   
-    width: 46.666667% !important;
+.PickerStyle {
+  width: 100px !important;
+  border: 1px solid red !important;
 }
- }
 
- @media screen and (min-width:992px) and (max-width:1200px){
-  .textaignsechduel{
+@media (min-width: 1200px) {
+  .clickwith {
+    width: 46.666667% !important;
+  }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  .textaignsechduel {
     text-align: center;
   }
-  .calenderContainer{
-    border-left:none ;
+  .calenderContainer {
+    border-left: none;
     height: 796px !important;
     margin-left: -25px;
     padding-top: 25px;
-
   }
-  .timeschudel{
-width: 24% !important;
+  .timeschudel {
+    width: 24% !important;
   }
-  .detailsContainer{
+  .detailsContainer {
     height: 190px;
     text-align: center;
     display: flex;
@@ -166,17 +164,15 @@ width: 24% !important;
     align-items: center;
     border-bottom: 1px solid #efeaea;
   }
-  .detailsContainer3{
-    height: 140px !important;
-  }
-  .detailsContainer3{
+
+  .detailsContainer3 {
     border-bottom: 1px solid #efeaea !important;
-    height: 200px;
+    height: 140px !important;
+
     text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
-   
   }
   .backArrowBtn {
     color: #fff;
@@ -190,5 +186,4 @@ width: 24% !important;
     top: -4px;
     left: -13px;
   }
- }
- 
+}

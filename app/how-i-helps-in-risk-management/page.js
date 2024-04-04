@@ -69,7 +69,7 @@ export default function Home() {
                         style={{ color: "#091693", marginRight: "3px" }}
                       >
                         risk management
-                      </a>
+                      </a>{" "}
                       with AI! Employ predictive analytics for proactive threat
                       detection, enabling swift response to potential risks.
                       Leverage real-time insights to enhance decision-making,

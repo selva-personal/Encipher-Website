@@ -1,7 +1,6 @@
 "use client";
-import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
+import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
-
 
 const swiperOptions = {
   // modules: [Autoplay, Pagination, Navigation],
@@ -102,23 +101,19 @@ const swiperOptionsMobile = {
   },
 };
 export default function Testimonial2() {
-  const swiper = useSwiper();
-
   return (
-    
-      <div
-        className="testimonial2-scetion-area  "
-        style={{
-          marginBottom: "0px",
-          background: "#F5F6FE",
-          height: "204px",
-          display: "flex",
-          alignItems: "center",
-        }}
-      >
-       
-        <div className="container">
-          {/* <div className="row">
+    <div
+      className="testimonial2-scetion-area  "
+      style={{
+        marginBottom: "0px",
+        background: "#F5F6FE",
+        height: "204px",
+        display: "flex",
+        alignItems: "center",
+      }}
+    >
+      <div className="container">
+        {/* <div className="row">
                         <div className="col-lg-12" data-aos="fade-down" data-aos-duration={800}>
                             <div className="testimonial2-header text-center margin-b60">
                                 <span className="maximum font-outfit font-16 lineh-16 color-12 weight-500 margin-b20 d-inline-block">Our
@@ -126,224 +121,222 @@ export default function Testimonial2() {
                             </div>
                         </div>
                     </div> */}
-          <div className="row clinet-desktop reswith testomonial2-carousel-area23">
-            {/* <div className="col-lg-1 testomoniaBtn">
+        <div className="row clinet-desktop reswith testomonial2-carousel-area23">
+          {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
                      </div> */}
-            <div
-              className="col-lg-12 testomonial2-carousel-area23"
-              data-aos="fade-down"
-              data-aos-duration={1200}
+          <div
+            className="col-lg-12 testomonial2-carousel-area23"
+            data-aos="fade-down"
+            data-aos-duration={1200}
+          >
+            <Swiper
+              {...swiperOptions}
+              className="testomonial2-carousel-area testomonial2-carousel-area23 owl-carousel mySwiper row"
+              style={{ display: "flex", justifyContent: "center" }}
             >
-              <Swiper
-                {...swiperOptions}
-                className="testomonial2-carousel-area testomonial2-carousel-area23 owl-carousel mySwiper row"
-                style={{ display: "flex", justifyContent: "center" }}
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                style={{
+                  width: "340.2px",
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                  height: "167px",
+                  background: "none",
+                }}
               >
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                <div
+                  className="qutio1  clinet_logo"
                   style={{
-                    width: "340.2px",
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                    height: "167px",
-                    background: "none",
+                    width: "186px",
                   }}
                 >
-                  <div
-                    className="qutio1  clinet_logo"
-                    style={{
-                      width: "186px",
-                    }}
-                  >
-                    <img
-                      src="/assets/images/clients/alpine-pro-health-logo.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
-                <SwiperSlide
-                  className="testimonial-autor-area col-sm-12"
+                  <img
+                    src="/assets/images/clients/alpine-pro-health-logo.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide
+                className="testimonial-autor-area col-sm-12"
+                style={{
+                  width: "340.2px",
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                  height: "167px",
+                  background: "none",
+                }}
+              >
+                <div
+                  className="qutio1  clinet_logo"
                   style={{
-                    width: "340.2px",
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                    height: "167px",
-                    background: "none",
+                    width: "167px",
+                    marginTop: "15px",
                   }}
                 >
-                  <div
-                    className="qutio1  clinet_logo"
-                    style={{
-                      width: "167px",
-                      marginTop: "15px",
-                    }}
-                  >
-                    <img loading="lazy"
-                      src="/assets/images/clients/TBD-health-logo.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
-                {/* <SwiperSlide className="testimonial-autor-area col-sm-12">
+                  <img
+                    loading="lazy"
+                    src="/assets/images/clients/TBD-health-logo.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
+              {/* <SwiperSlide className="testimonial-autor-area col-sm-12">
                                     <div className="qutio1 margin-b clinet_logo" style={{
                                         width:'158px'}}>
                                         <img src="/assets/images/clients/clientlogo.png" alt=""  style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide> */}
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                style={{
+                  width: "340.2px",
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                  height: "167px",
+                  background: "none",
+                }}
+              >
+                <div
+                  className="qutio1 margin-b clinet_logo"
                   style={{
-                    width: "340.2px",
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                    height: "167px",
-                    background: "none",
+                    width: "160px",
+                    marginTop: "20px",
                   }}
                 >
-                  <div
-                    className="qutio1 margin-b clinet_logo"
-                    style={{
-                      width: "160px",
-                      marginTop: "20px",
-                    }}
-                  >
-                    <img loading="lazy" src="/assets/images/clients/healthmedpro.png" alt="" />
-                  </div>
-                </SwiperSlide>
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
-                  style={{
-                    width: "340.2px",
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                    height: "167px",
-                    background: "none",
-                  }}
-                >
-                  <div
-                    className="qutio1 margin-b clinet_logo"
-                    style={{
-                      width: "179px",
-                      marginTop: "19px",
-                    }}
-                  >
-                    <img
+                  <img
                     loading="lazy"
-                      src="/assets/images/clients/TBD-health-logo.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
-              </Swiper>
-            </div>
-            {/* <div className="col-lg-1 testomoniaBtn">
+                    src="/assets/images/clients/healthmedpro.png"
+                    alt=""
+                  />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                style={{
+                  width: "340.2px",
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                  height: "167px",
+                  background: "none",
+                }}
+              >
+                <div
+                  className="qutio1 margin-b clinet_logo"
+                  style={{
+                    width: "179px",
+                    marginTop: "19px",
+                  }}
+                >
+                  <img
+                    loading="lazy"
+                    src="/assets/images/clients/TBD-health-logo.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
+            </Swiper>
+          </div>
+          {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm next-slide testomoniaPrvBtn"><ArrowRightOutlined /></button>
 
                      </div> */}
-          </div>
-          <div className="row clinet-mobile">
-            {/* <div className="col-lg-1 testomoniaBtn">
+        </div>
+        <div className="row clinet-mobile">
+          {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm prev-slide testomoniaPrvBtn"> <ArrowLeftOutlined /></button>
                      </div> */}
-            <div
-              className="col-lg-12 mobile"
-              data-aos="fade-down"
-              data-aos-duration={1200}
+          <div
+            className="col-lg-12 mobile"
+            data-aos="fade-down"
+            data-aos-duration={1200}
+          >
+            <Swiper
+              {...swiperOptionsMobile}
+              className="testomonial2-carousel-area owl-carousel mySwiper row"
             >
-              <Swiper
-                {...swiperOptionsMobile}
-                className="testomonial2-carousel-area owl-carousel mySwiper row"
-              >
-                {/* <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',}}>
+              {/* <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',}}>
                                     <div className="qutio1 margin-b clinet_logo">
                                         <img src="/assets/images/clients/clientlogo.png" alt="" />
                                     </div>                                 
                                 </SwiperSlide> */}
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
-                  style={{ width: "340.2px", background: "none" }}
-                >
-                  <div
-                    className="qutio1 clinet_logo"
-                    style={{ width: "200px" }}
-                  >
-                    <img loading="lazy"
-                      src="/assets/images/clients/alpine-pro-health-logo.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
-                  style={{ width: "340.2px", background: "none" }}
-                >
-                  <div
-                    className="qutio1  clinet_logo"
-                    style={{ width: "200px" }}
-                  >
-                    <img
-                      src="/assets/images/clients/TBD-health-logo.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                style={{ width: "340.2px", background: "none" }}
+              >
+                <div className="qutio1 clinet_logo" style={{ width: "200px" }}>
+                  <img
+                    loading="lazy"
+                    src="/assets/images/clients/alpine-pro-health-logo.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                style={{ width: "340.2px", background: "none" }}
+              >
+                <div className="qutio1  clinet_logo" style={{ width: "200px" }}>
+                  <img
+                    src="/assets/images/clients/TBD-health-logo.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
 
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
-                  style={{ width: "340.2px", background: "none" }}
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6 col-sm-12"
+                style={{ width: "340.2px", background: "none" }}
+              >
+                <div
+                  className="qutio1 clinet_logo"
+                  style={{ width: "270px", marginBottom: "10px" }}
                 >
-                  <div
-                    className="qutio1 clinet_logo"
-                    style={{ width: "270px", marginBottom: "10px" }}
-                  >
-                    <img
+                  <img
                     loading="lazy"
-                      src="/assets/images/clients/healthmedpro.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
-                <SwiperSlide
-                  className="testimonial-autor-area testimonial-autor-area6   col-sm-12"
-                  style={{ width: "340.2px", background: "none" }}
+                    src="/assets/images/clients/healthmedpro.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
+              <SwiperSlide
+                className="testimonial-autor-area testimonial-autor-area6   col-sm-12"
+                style={{ width: "340.2px", background: "none" }}
+              >
+                <div
+                  className="qutio1  clinet_logo"
+                  style={{
+                    paddingTop: "10px",
+                    width: "200px",
+                    marginBottom: "10px",
+                  }}
                 >
-                  <div
-                    className="qutio1  clinet_logo"
-                    style={{
-                      paddingTop: "10px",
-                      width: "200px",
-                      marginBottom: "10px",
-                    }}
-                  >
-                    <img
+                  <img
                     loading="lazy"
-                      src="/assets/images/clients/TBD-health-logo.png"
-                      alt=""
-                      style={{ width: "100%" }}
-                    />
-                  </div>
-                </SwiperSlide>
-              </Swiper>
-            </div>
-            {/* <div className="col-lg-1 testomoniaBtn">
+                    src="/assets/images/clients/TBD-health-logo.png"
+                    alt=""
+                    style={{ width: "100%" }}
+                  />
+                </div>
+              </SwiperSlide>
+            </Swiper>
+          </div>
+          {/* <div className="col-lg-1 testomoniaBtn">
                      <button type="button" class="btn btn-default btn-sm next-slide testomoniaPrvBtn"><ArrowRightOutlined /></button>
 
                      </div> */}
-          </div>
         </div>
-     
       </div>
-  
+    </div>
   );
 }

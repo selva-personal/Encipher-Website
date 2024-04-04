@@ -49,11 +49,7 @@ export default function Home() {
     email: "",
     message: "",
   });
-  const [toasterOpen, setToasterOpen] = useState(false);
-  const [toasterCondition, setToasterCondition] = useState("SUCCESS");
-  const [toasterMessage, setToasterMessage] = useState(
-    "Send message Sucessfully"
-  );
+
   const [suberror, setSuberror] = useState(false);
   const [btnTitle, setBtnTitle] = useState("Submit");
   const handilservice = (selectedItems) => {

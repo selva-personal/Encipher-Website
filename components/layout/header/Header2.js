@@ -5,10 +5,7 @@ import ScheduleEvents from "../../../app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 import { usePathname } from "next/navigation";
 
-export default function Header2({
-  scroll,
- 
-}) {
+export default function Header2({ scroll }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const openEventScdule = () => {
@@ -16,7 +13,6 @@ export default function Header2({
       "https://calendly.com/encipher-demo/ai-transforming-healthcare-reimbursements",
       "_blank"
     );
-
   };
 
   console.log(scroll, "scroll");
@@ -25,8 +21,6 @@ export default function Header2({
 
   useEffect(() => {
     if (pathname === "/demo") {
-     
-
       if (window.innerWidth < 992) {
         setIsModalOpenMobile(true);
       } else {
@@ -62,7 +56,7 @@ export default function Header2({
                         >
                           <div className="withlarg" style={{ width: "163px" }}>
                             <img
-                            loading="lazy"
+                              loading="lazy"
                               // src="/assets/images/icons1/ELogo2.png"
                               src="/assets/images/header/encipherlogo.webp"
                               alt=""
@@ -116,7 +110,6 @@ export default function Header2({
                               className="font-ks font-16 weight-500 color"
                               style={{ cursor: "pointer" }}
                             >
-                              {" "}
                               Risk Adjustment{" "}
                               <span>
                                 <i
@@ -259,7 +252,6 @@ export default function Header2({
                               className="font-outfit font-16 weight-500 color"
                             >
                               Infographics{" "}
-                            
                             </Link>
                           </li>
                         </ul>
@@ -271,8 +263,6 @@ export default function Header2({
                           className={`font-outfit font-18 weight-500 hov color-1 ${
                             pathname === "/about-us" ? " havlink" : ""
                           }`}
-                        
-                         
                         >
                           About Us
                         </Link>
@@ -283,11 +273,9 @@ export default function Header2({
                           className={`font-outfit font-18 weight-500 color-1 hov ${
                             pathname === "/contact" ? " havlink" : ""
                           }`}
-                         
                           style={{}}
                         >
                           Contact{" "}
-                         
                         </Link>
                       </li>
                     </ul>
@@ -314,7 +302,6 @@ export default function Header2({
                             style={{ fontSize: "14px" }}
                           >
                             Schedule a Demo{" "}
-                            
                           </Link>
                         </div>
                       </div>

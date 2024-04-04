@@ -966,8 +966,6 @@ body {
   margin-bottom: 18px;
 }
 
-
-
 .margin-b17 {
   margin-bottom: 17px;
 }
@@ -1041,7 +1039,7 @@ body {
     }
   }
 
-  /* @keyframes animation-3 {
+  @keyframes animation-3 {
     0% {
       transform: rotate(0);
     }
@@ -1049,9 +1047,9 @@ body {
     100% {
       transform: rotate(1000deg);
     }
-  } */
+  }
 
-  /* @keyframes animation-6 {
+  @keyframes animation-6 {
     0% {
       transform: rotate(0);
     }
@@ -1059,9 +1057,9 @@ body {
     100% {
       transform: rotate(-1000deg);
     }
-  } */
+  }
 
-  /* @keyframes animation-7 {
+  @keyframes animation-7 {
     0% {
       transform: rotate(0);
     }
@@ -1069,7 +1067,7 @@ body {
     100% {
       transform: rotate(-1000deg);
     }
-  } */
+  }
 
   @keyframes animation-2 {
     0% {
@@ -1081,7 +1079,7 @@ body {
     }
   }
 
-  /* @keyframes animation-4 {
+  @keyframes animation-4 {
     0% {
       transform: scale(1);
       margin-left: 0;
@@ -1091,9 +1089,9 @@ body {
       transform: scale(1);
       margin-left: 40px;
     }
-  } */
+  }
 
-  /* @keyframes animation-5 {
+  @keyframes animation-5 {
     0% {
       transform: scale(1);
       margin-left: 0;
@@ -1103,7 +1101,7 @@ body {
       transform: scale(1);
       margin-left: 100px;
     }
-  } */
+  }
 
   .aniamtion-key-1 {
     position: relative;
@@ -1129,54 +1127,54 @@ body {
     animation-direction: infinite;
   }
 
-  /* .keyframe4 {
+  .keyframe4 {
     position: relative;
     animation-name: animation-6;
     animation-duration: 300s;
     animation-iteration-count: alternate;
     animation-direction: infinite;
-  } */
+  }
 
-  /* .keyframe5 {
+  .keyframe5 {
     position: relative;
     animation-name: animation-7;
     animation-duration: 92s;
     animation-iteration-count: alternate;
     animation-direction: infinite;
-  } */
+  }
 
-  /* .aniamtion-key-3 {
+  .aniamtion-key-3 {
     position: relative;
     animation-name: animation-4;
     animation-duration: 2s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
-  } */
+  }
 
-  /* .aniamtion-key-4 {
+  .aniamtion-key-4 {
     position: relative;
     animation-name: animation-5;
     animation-duration: 2s;
     animation-iteration-count: infinite;
     animation-direction: alternate;
-  } */
+  }
 }
 
 .ts {
   transition: all 0.4s ease-in-out;
 }
 
-/* .opacity1 {
+.opacity1 {
   opacity: 0.8;
-} */
+}
 
-/* .opacity2 {
+.opacity2 {
   opacity: 0.9;
-} */
+}
 
-/* .backgroundall {
+.backgroundall {
   background: #f6f6f6;
-} */
+}
 
 button.accordion-button.collapsed {
   font-family: var(--outfit-font-family);
@@ -1257,47 +1255,47 @@ button.ant-btn {
   background: transparent !important;
 }
 
-/* .mtop-3 {
+.mtop-3 {
   margin-top: 3px;
-} */
-/* .service10-boxarea::after {
+}
+.service10-boxarea::after {
   background: linear-gradient(
     90deg,
     hsl(35deg 79% 68% / 51%) 0%,
     hsl(286deg 44% 49% / 54%) 100%
   ) !important;
   border-radius: 30px !important;
-} */
+}
 
-/* .about5-authorarea:hover {
+.about5-authorarea:hover {
   background-color: #ffffff;
-} */
+}
 
-/* .textStart {
+.textStart {
   text-align: start;
 }
 .textStart::marker {
   width: 100px !important;
   color: #8cccd6;
   font-size: 20px;
-} */
+}
 
-/* .works9-boxarea::after {
+.works9-boxarea::after {
   background: linear-gradient(
     90deg,
     rgba(28, 8, 139, 254) 0%,
     rgba(0, 94, 224, 238) 100%
   ) !important;
-} */
-/* .works-author-icon::after {
+}
+.works-author-icon::after {
   display: none !important;
-} */
-/* .works9-boxarea {
+}
+.works9-boxarea {
   border-radius: 30px !important;
-} */
-/* .works9-boxarea::after {
+}
+.works9-boxarea::after {
   background: transparent !important;
-} */
+}
 
 .top-head {
   text-align: center;
@@ -1373,11 +1371,11 @@ button.ant-btn {
   .main-content-area {
     width: 100%;
   }
-  /* .main-content-area2 {
+  .main-content-area2 {
     margin-left: 0px;
-  } */
+  }
 
-  /* a.theme-btn54 {
+  a.theme-btn54 {
     border-radius: 30px;
 
     background: linear-gradient(
@@ -1395,11 +1393,11 @@ button.ant-btn {
     overflow: hidden;
     border: 1px solid #860dcc;
     font-size: 11;
-  } */
+  }
 
-  /* .immigrationarea2 {
+  .immigrationarea2 {
     width: 330px !important;
-  } */
+  }
 
   .about-pages2-area {
     margin-left: 10px;
@@ -1441,13 +1439,6 @@ button.ant-btn {
   justify-content: center;
 }
 
-/* .testomoniaBtnestomoniaBtn {
-  align-items: center;
-  text-align: center;
-  justify-content: center;
-  display: flex;
-} */
-
 .testomoniaPrvBtn {
   background: #c5bebe;
   width: 50px;
@@ -1457,18 +1448,10 @@ button.ant-btn {
 .clinet_logo {
   width: 60%;
 }
-/* .clinet_logo1 {
-  width: 60%;
-} */
-/* .clinet_logo2 {
-  width: 60%;
-} */
+
 .clinet_logo3 {
   width: 60%;
 }
-/* .clinet_logo4 {
-  width: 60%;
-} */
 
 .events-container {
   background-color: #f3f3f3;
@@ -1476,21 +1459,21 @@ button.ant-btn {
 .events-container2 {
   background-color: #30345c;
 }
-/* .subscribeForm{
-    width: 70%;
-    float: right;
-    position: relative;
-    top: 50px;
-} */
-/* .events-2{
-    margin-top: 20px;
-} */
-/* .color-events-address{
-    color: #262626;
-} */
-/* .events-header{
-    margin-left: 10px;
-} */
+.subscribeForm {
+  width: 70%;
+  float: right;
+  position: relative;
+  top: 50px;
+}
+.events-2 {
+  margin-top: 20px;
+}
+.color-events-address {
+  color: #262626;
+}
+.events-header {
+  margin-left: 10px;
+}
 .events-visit {
   color: #acadcc;
 }
@@ -1503,48 +1486,45 @@ img.certificate_iso_imge {
 .certificate-box:hover {
   background: #d2d3df !important;
 }
-/* .certified_head{
-    display: flex;
-    justify-content: center;
-    position: relative;
-    bottom: 30px;
-
-} */
-/* .events_dot_logo{
-    width: 30px;
-    margin-right: 10px;
-    margin-top: 7px;
-} */
-/* .events_container{
-
-    padding: 80px !important;
-
-} */
+.certified_head {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  bottom: 30px;
+}
+.events_dot_logo {
+  width: 30px;
+  margin-right: 10px;
+  margin-top: 7px;
+}
+.events_container {
+  padding: 80px !important;
+}
 .sub_container {
   background-color: #1a237e;
   padding: 80px !important;
 }
-/* .events-title{
-    color: #30345C;
-} */
+.events-title {
+  color: #30345c;
+}
 
-/* .events-heading{
-    color: #6667AB;
-} */
-/* .events_container_contact{
-    margin-top: -50px;
-    margin-bottom: 20px;
-} */
-/* .events_container_2{
-    background-color: #F3F3F3;
-    padding: 20px 20px 30px 30px;
-} */
+.events-heading {
+  color: #6667ab;
+}
+.events_container_contact {
+  margin-top: -50px;
+  margin-bottom: 20px;
+}
+.events_container_2 {
+  background-color: #f3f3f3;
+  padding: 20px 20px 30px 30px;
+}
 .justify-content-center {
   justify-content: center;
 }
-/* .events_1{
-        border-right:2px solid #b5aeae;
-    } */
+.events_1 {
+  border-right: 2px solid #b5aeae;
+}
 .form-align-cta {
   display: flex;
   justify-content: center;
@@ -1560,17 +1540,17 @@ img.certificate_iso_imge {
 
   width: 410px;
 }
-/* .hypen-color-events{
-    color:purple;;
-} */
-/* .events_dot_logo2{
-    width: 30px;
-    margin-right: 10px;
-    margin-top: 7px;
-} */
-/* .lineheight_38{
-    line-height: 38px !important;
-} */
+.hypen-color-events {
+  color: purple;
+}
+.events_dot_logo2 {
+  width: 30px;
+  margin-right: 10px;
+  margin-top: 7px;
+}
+.lineheight_38 {
+  line-height: 38px !important;
+}
 
 @media only screen and (max-width: 900px) {
   .sub_container {
@@ -1583,21 +1563,21 @@ img.certificate_iso_imge {
   .form-align-cta form {
     width: 100%;
   }
-  /* .events_container{
-        padding: 50px !important;
-    } */
-  /* .events_1{
-        border: none;
-    } */
-  /* .events_2{
-        margin-top: 10px;
-    } */
-  /* .events_container_2 {
-        padding: 10px;
-    } */
-  /* .events_dot_logo2{
-        width: 40px;
-    } */
+  .events_container {
+    padding: 50px !important;
+  }
+  .events_1 {
+    border: none;
+  }
+  .events_2 {
+    margin-top: 10px;
+  }
+  .events_container_2 {
+    padding: 10px;
+  }
+  .events_dot_logo2 {
+    width: 40px;
+  }
   .toasterGrid_cust {
     top: 15% !important;
     width: 85% !important;
@@ -1609,17 +1589,17 @@ img.certificate_iso_imge {
     width: 17% !important;
   }
 }
-/* .clinet-mobile-logo{
-    position: relative;
-    top: 125px;
-} */
-/* .events_lottifile{
-    position: absolute;
-    top: 10%;
-    width: 80%;
-    left: 20%;
-    z-index: 99999;
-} */
+.clinet-mobile-logo {
+  position: relative;
+  top: 125px;
+}
+.events_lottifile {
+  position: absolute;
+  top: 10%;
+  width: 80%;
+  left: 20%;
+  z-index: 99999;
+}
 
 .schedule_events > .ant-modal-content {
   min-width: 900px;

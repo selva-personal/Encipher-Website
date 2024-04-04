@@ -4,19 +4,28 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    <Head>
-  
-    <link rel="canonical" href="https://encipherhealth.com/meat-validation"></link>
+      <Head>
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/meat-validation"
+        ></link>
 
-      <title>MEAT Validation: Ensure Maximum Validity
-</title>
-      <meta property="og:title" content="MEAT Validation: Ensure Maximum Validity
-"></meta>
-        <meta property="og:description" content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence.  "/>
-  <meta property="og:url" content="https://encipherhealth.com/meat-validation"></meta>
-
-    </Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <title>MEAT Validation: Ensure Maximum Validity</title>
+        <meta
+          property="og:title"
+          content="MEAT Validation: Ensure Maximum Validity
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence.  "
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/meat-validation"
+        ></meta>
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -25,7 +34,6 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="MEAT Criteria">
         <div>
@@ -50,18 +58,21 @@ export default function Home() {
                         style={{ marginBottom: "20px" }}
                       />
                     </div>
-                  
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Unlock the potential of MEAT Validation! Ensure maximum
-                      validity by meticulously scrutinizing clinical indicators
-                      through Monitoring, Evaluating, Assessing, and Treating.
-                      Validate critical data to uphold accuracy in documentation
-                      and coding, bolstering compliance and mitigating risks in
-                      healthcare operations. Elevate precision by transforming
-                      your validation process with MEAT excellence. By adhering
-                      to MEAT principles, healthcare providers can optimize
-                      validation practices, enhancing patient care quality and
-                      financial stability.
+                      Unlock the potential of{"  "}
+                      <a href="/" style={{ color: "#091693" }}>
+                        MEAT Validation!
+                      </a>
+                      {"  "}
+                      Ensure maximum validity by meticulously scrutinizing
+                      clinical indicators through Monitoring, Evaluating,
+                      Assessing, and Treating. Validate critical data to uphold
+                      accuracy in documentation and coding, bolstering
+                      compliance and mitigating risks in healthcare operations.
+                      Elevate precision by transforming your validation process
+                      with MEAT excellence. By adhering to MEAT principles,
+                      healthcare providers can optimize validation practices,
+                      enhancing patient care quality and financial stability.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       Embrace this comprehensive approach to validation to drive
@@ -70,8 +81,6 @@ export default function Home() {
                       MEAT Validation is the cornerstone of precision and
                       excellence in healthcare documentation and coding.
                     </p>{" "}
-                   
-                   
                     <div
                       className="postsocial-area"
                       style={{ marginBottom: "86px" }}
@@ -87,7 +96,7 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            MEAT&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              MEAT&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
@@ -97,36 +106,31 @@ export default function Home() {
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Meat Criteria&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Meat Criteria&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Clinical Validation&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Clinical Validation&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Clinical Indicators&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Clinical Indicators&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
-                            
-                           
                           </div>
-
-                   
                         </div>
                       </div>
-                   
                     </div>
-
-                  
                   </div>
                 </div>
               </div>
             </div>
           </div>
-         
         </div>
       </Layout>
     </>

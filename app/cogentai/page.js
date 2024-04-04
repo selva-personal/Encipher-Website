@@ -1,9 +1,8 @@
 "use client";
-import {  useState } from "react";
+import { useState } from "react";
 import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
-
 
 import Link from "next/link";
 import { sendMessagePost } from "../ApiService/apiservice";
@@ -35,8 +34,6 @@ export default function Home() {
   );
   const [btnTitle, setBtnTitle] = useState("submit");
 
-
-
   const handleChange = async (e) => {
     const key = e.target.name;
     const value = e.target.value;
@@ -51,7 +48,6 @@ export default function Home() {
     let formValid = true;
     const newErrors = { ...errors };
 
- 
     Object.keys(inputValue).forEach((key) => {
       if (key !== "phone_number" && !inputValue[key]) {
         formValid = false;
@@ -64,7 +60,7 @@ export default function Home() {
           newErrors[key] = "*invalid email address";
         }
       }
-    
+
       const clientname = /^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/;
       if (key === "first_name" && inputValue[key]) {
         if (inputValue[key].length <= 20) {
@@ -104,7 +100,6 @@ export default function Home() {
       }
     });
 
-
     if (formValid) {
       setBtnTitle("Loading...");
       const result = await sendMessagePost(inputValue);
@@ -116,7 +111,6 @@ export default function Home() {
           phone_number: "",
           message: "",
         });
-
 
         setBtnTitle("Submit");
         setToasterOpen(true);
@@ -133,17 +127,13 @@ export default function Home() {
     setErrors(newErrors);
   };
 
-
-
-
-
-
-
   return (
     <>
       <Head>
         <link rel="canonical" href="https://encipherhealth.com/cogentai"></link>
-        <title>Cogent AI | Encipher Health</title>
+        <title>
+          Efficient Healthcare Coding Enabled by Real-Time Documentation
+          </title>
         <meta
           property="og:title"
           content="Efficient Healthcare Coding Enabled by Real-Time Documentation
@@ -268,8 +258,6 @@ export default function Home() {
             </div>
           </div>
 
-      
-
           <div
             className="works11-section-area "
             style={{ padding: "70px 0px" }}
@@ -286,7 +274,6 @@ export default function Home() {
                     className="case-study-header text-center margin-b60"
                     style={{ marginBottom: "23px" }}
                   >
-                   
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Why Choose Cogent AI
                     </h1>
@@ -304,7 +291,6 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "61px" }}
                   >
-                    
                     <p
                       className="font-outfit  lineh-52 color-17"
                       style={{
@@ -316,7 +302,6 @@ export default function Home() {
                         <b
                           style={{
                             display: "inline-block",
-                            
                           }}
                         >
                           {" "}
@@ -348,7 +333,7 @@ export default function Home() {
                     >
                       <img src="/assets/images/cogentai/time-span.svg" alt="" />
                     </div>
-                 
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         1
@@ -383,19 +368,21 @@ export default function Home() {
                       className="work-iconarea"
                       style={{ background: "#860DCC" }}
                     >
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/tackle-coding-complexities.svg"
                         alt=""
                       />
                     </div>
-                   
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         2
                       </h1>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/Polygon24.png"
                         alt=""
                         className="plygon1 ts"
@@ -423,16 +410,21 @@ export default function Home() {
                       className="work-iconarea"
                       style={{ background: "#2736FF" }}
                     >
-                      <img loading="lazy" src="/assets/images/cogentai/validate-patients-charts.svg" alt="" />
+                      <img
+                        loading="lazy"
+                        src="/assets/images/cogentai/validate-patients-charts.svg"
+                        alt=""
+                      />
                     </div>
-                  
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         3
                       </h1>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/Polygon21.png"
                         alt=""
                         className="plygon1 ts"
@@ -460,7 +452,8 @@ export default function Home() {
                       className="work-iconarea"
                       style={{ background: "#360182" }}
                     >
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/past-inspections-database.svg"
                         alt=""
                         style={{
@@ -470,14 +463,15 @@ export default function Home() {
                         }}
                       />
                     </div>
-                   
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         4
                       </h1>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/Polygon22.png"
                         alt=""
                         className="plygon1 ts"
@@ -512,7 +506,6 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "23px" }}
                   >
-                  
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       How does Cogent AI functions
                     </h1>
@@ -530,7 +523,6 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "61px" }}
                   >
-                  
                     <p
                       className="font-outfit  lineh-52 color-17"
                       style={{
@@ -550,7 +542,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-             
+
               <div className="row">
                 <div
                   className="col-lg-3 col-md-6 horizintal-view"
@@ -558,8 +550,8 @@ export default function Home() {
                   data-aos-duration={800}
                 >
                   <div className="teamconnection-area">
-                   
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src="/assets/images/cogentai/risk-adjusment-precision.gif"
                       alt=""
                       className="imghover w-100 h-100"
@@ -573,8 +565,8 @@ export default function Home() {
                   data-aos-duration={1000}
                 >
                   <div className="teamconnection-area">
-                   
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
                       alt=""
                       className="imghover w-100 h-100"
@@ -588,8 +580,8 @@ export default function Home() {
                   data-aos-duration={1200}
                 >
                   <div className="teamconnection-area">
-                   
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src="/assets/images/cogentai/patient-centric-care.gif"
                       alt=""
                       className="imghover w-100 h-100"
@@ -603,8 +595,8 @@ export default function Home() {
                   data-aos-duration={1400}
                 >
                   <div className="teamconnection-area">
-                    
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src="/assets/images/cogentai/data-acquision-process.gif"
                       alt=""
                       className="imghover w-100 h-100"
@@ -620,7 +612,6 @@ export default function Home() {
             className="case-study-scetion-area "
             style={{ backgroundImage: "none" }}
           >
-            
             <div className="container">
               <div className="row">
                 <div
@@ -630,7 +621,6 @@ export default function Home() {
                   style={{ marginTop: "70px" }}
                 >
                   <div className="case-study-header text-center margin-b60">
-                    
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Related Blogs
                     </h1>
@@ -641,7 +631,8 @@ export default function Home() {
                 <div className="col-lg-4">
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/Navigating-the-Benifits.png"
                         alt=""
                       />
@@ -678,7 +669,8 @@ export default function Home() {
                 <div className="col-lg-4">
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/Decoding-Reimbursement.png"
                         alt=""
                       />
@@ -716,7 +708,8 @@ export default function Home() {
                 <div className="col-lg-4">
                   <div className="single-portfolio singlecase">
                     <div className="portfolio-images singleportfolio">
-                      <img loading="lazy"
+                      <img
+                        loading="lazy"
                         src="/assets/images/cogentai/Elevating-Healthcare.png"
                         alt=""
                       />
@@ -752,17 +745,14 @@ export default function Home() {
                 </div>
               </div>
             </div>
-           
           </div>
-
-          
-    
 
           <div
             className="contact2-section-area "
             style={{ paddingTop: "70px" }}
           >
-            <img loading="lazy" 
+            <img
+              loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
               alt=""
               className="elementor14 aniamtion-key-1"
@@ -909,7 +899,6 @@ export default function Home() {
                                     onClick={() => formSubmit()}
                                   >
                                     {btnTitle}
-                                   
                                   </button>
                                 </div>
                               </div>
@@ -921,7 +910,8 @@ export default function Home() {
                         <div className="contact-padding">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img
+                                loading="lazy"
                                 src="assets/images/icons/clock1.svg"
                                 alt=""
                               />
@@ -950,7 +940,8 @@ export default function Home() {
                         <div className="contact-padding margin-t">
                           <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img
+                                loading="lazy"
                                 src="assets/images/icons/phone4.svg"
                                 alt=""
                               />
@@ -968,7 +959,8 @@ export default function Home() {
                         <div className="contact-padding margin-t ">
                           <div className="contact2-auhtor-section contacrtblogbg">
                             <div className="clock-area">
-                              <img loading="lazy"
+                              <img
+                                loading="lazy"
                                 src="assets/images/icons/email3.svg"
                                 alt=""
                               />
@@ -998,7 +990,6 @@ export default function Home() {
             />
           </div>
 
-       
           <Cta3 />
           <div
             className="events_main_container  case-study-scetion-area "
@@ -1007,9 +998,7 @@ export default function Home() {
               justifyContent: "center",
               backgroundImage: "none",
             }}
-          >
-            
-          </div>
+          ></div>
         </div>
       </Layout>
       <Toaster
@@ -1021,4 +1010,3 @@ export default function Home() {
     </>
   );
 }
-

@@ -4,21 +4,32 @@ import Script from "next/script";
 export default function Home() {
   return (
     <>
-    <Head>
-    <link rel="canonical" href="https://encipherhealth.com/solution-of-encipherhealth"></link>
-      <title> 
- 	
-   Encipherhealth Solutions: Comprehensive Healthcare Solutions | Encipher Health
-</title>
-      <meta property="og:title" content=" 
+      <Head>
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/solution-of-encipherhealth"
+        ></link>
+        <title>
+          Encipherhealth Solutions: Comprehensive Healthcare Solutions |
+          Encipher Health
+        </title>
+        <meta
+          property="og:title"
+          content=" 
  	
    Encipherhealth Solutions: Comprehensive Healthcare Solutions
-"></meta>
-        <meta property="og:description" content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."/>
-        <meta property="og:url" content="https://encipherhealth.com/solution-of-encipherhealth"></meta>
-
-    </Head>
-    <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+"
+        ></meta>
+        <meta
+          property="og:description"
+          content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."
+        />
+        <meta
+          property="og:url"
+          content="https://encipherhealth.com/solution-of-encipherhealth"
+        ></meta>
+      </Head>
+      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -27,11 +38,11 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
-     
+
       <Layout
-       headerStyle={2}
-       footerStyle={2}
-        breadcrumbTitle="Solution of Encipherhealth" 
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle="Solution of Encipherhealth"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -40,7 +51,10 @@ export default function Home() {
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
-                    Addressing the challenges related to data integration,
+                    Addressing the challenges related to{" "}
+                    <a href="/solutions" style={{ color: "#091693" }}>
+                      data integration,
+                    </a>{" "}
                     aggregation, risk identification, coding accuracy,
                     predictive analytics, and documentation improvements in
                     healthcare requires a comprehensive approach involving
@@ -48,14 +62,14 @@ export default function Home() {
                     framework for each of these areas:
                   </p>{" "}
                   <div className="serviceauthior-area p-0 serviceauthior-area34 ">
-                  <div style={{display:"flex", justifyContent:"center"}}> 
-                    <img loading="lazy"
-                      src="/assets/images/infographics/solution-of-encipherhealth.png"
-                      alt=""
-                      style={{marginBottom:"20px"}}
-                    />
+                    <div style={{ display: "flex", justifyContent: "center" }}>
+                      <img
+                        loading="lazy"
+                        src="/assets/images/infographics/solution-of-encipherhealth.png"
+                        alt=""
+                        style={{ marginBottom: "20px" }}
+                      />
                     </div>
-                    
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       Addressing the multifaceted challenges of data
                       integration, aggregation, risk identification, coding
@@ -81,7 +95,6 @@ export default function Home() {
                       organizations can overcome obstacles, drive efficiency,
                       and enhance patient care outcomes.
                     </p>{" "}
-                   
                     <div
                       className="postsocial-area"
                       style={{ marginBottom: "86px" }}
@@ -97,7 +110,7 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                            Solutions&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Solutions&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
@@ -107,36 +120,31 @@ export default function Home() {
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Data Integration&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Data Integration&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Coding
-                      Accuracy&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Coding Accuracy&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Predictive Analysis&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Predictive Analysis&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
-                            
-                           
                           </div>
-
-                   
                         </div>
                       </div>
-                   
                     </div>
-                  
                   </div>
                 </div>
               </div>
             </div>
           </div>
-         
         </div>
       </Layout>
     </>

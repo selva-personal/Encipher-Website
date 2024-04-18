@@ -5248,7 +5248,7 @@ a.learn-more span {
 .service-after-before:hover::after {
   border-radius: 5px;
   opacity: 0.88;
-  background: #141b2c;
+  background-color: rgb(12, 16, 76);;
   z-index: 1;
   transition: all 0.4s ease-in-out;
 }
@@ -5691,6 +5691,11 @@ button.quitobtn:hover {
 
 .serviceauthior-area img {
   height: 165vh;
+  object-fit: cover;
+}
+
+.serviceauthiors-area img {
+  width: 100%;
   object-fit: cover;
 }
 .serviceauthior-area34 img {
@@ -6520,7 +6525,8 @@ img.elementors77 {
 }
 
 .immigrationarea {
-  background: #f4f8ff;
+  /* background: #f4f8ff; */
+  background-color: rgb(12, 16, 76);
   padding: 16px;
   border-radius: 4px;
   position: relative;
@@ -6542,42 +6548,42 @@ img.elementors77 {
   color: #1ea5af;
 }
 
-.immigrationarea:hover {
+/* .immigrationarea:hover {
   transition: all 0.4s ease-in-out;
   transform: translateY(-5px);
-  width: 650px;
+  width: 517px;
   color: white;
-}
+} */
 
-.immigrationarea:hover::after {
+/* .immigrationarea:hover::after {
   width: 100%;
   transition: all 0.4s ease-in-out;
   z-index: -1;
   color: "white";
-}
+} */
 
-.immigrationarea:hover a {
+/* .immigrationarea:hover a {
   color: #fff;
   transition: all 0.4s ease-in-out;
-}
+} */
 
-.immigrationarea:hover span {
+/* .immigrationarea:hover span {
   transition: all 0.4s ease-in-out;
-}
+} */
 
-.immigrationarea:hover span {
+/* .immigrationarea:hover span {
   color: #fff;
   background: #c879f6;
   transition: all 0.4s ease-in-out;
-}
+} */
 
 .immigrationarea {
   margin-bottom: 16px;
-  width: 650px;
+  width: auto;
 }
 
 .immigritation-listarea {
-  padding: 0 0 0 70px;
+  padding: 0 0 0 0;
 }
 
 span.aropaln2 img {

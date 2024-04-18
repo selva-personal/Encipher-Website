@@ -65,6 +65,7 @@ export default function Home() {
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
+          
         `}
       </Script>
 
@@ -747,11 +748,11 @@ export default function Home() {
                         style={{ marginBottom: "4px" }}
                       />
                     </div>
-                    <Link href="/servicemiddle">
+                    <div>
                       <p className="font-lora font-20 lineh-26 weight-600 color-31">
                         AI
                       </p>
-                    </Link>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -771,11 +772,11 @@ export default function Home() {
                         style={{ marginLeft: "8px", marginBottom: "13px" }}
                       />
                     </div>
-                    <Link href="/servicemiddle">
+                    <div>
                       <p className="font-lora font-20 lineh-26 weight-600 color-31">
                         OCR
                       </p>
-                    </Link>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -792,14 +793,14 @@ export default function Home() {
                         height={55}
                         src="/assets/images/solutions/nlp.png"
                         alt=""
-                        style={{ marginBottom: "8px", marginLeft:"8px" }}
+                        style={{ marginBottom: "8px", marginLeft: "8px" }}
                       />
                     </div>
-                    <Link href="/servicemiddle">
+                    <div>
                       <p className="font-lora font-20 lineh-26 weight-600 color-31">
                         NLP
                       </p>
-                    </Link>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -819,11 +820,11 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                    <Link href="/servicemiddle">
+                    <div>
                       <p className="font-lora font-20 lineh-26 weight-600 color-31">
                         ML/DL
                       </p>
-                    </Link>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -842,11 +843,11 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                    <Link href="/servicemiddle">
+                    <div>
                       <p className="font-lora font-20 lineh-26 weight-600 color-31">
                         KG
                       </p>
-                    </Link>
+                    </div>
                   </div>
                 </div>
               </div>

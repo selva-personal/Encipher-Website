@@ -5790,7 +5790,8 @@ img.approahimages {
 
 .checkservice-area p span {
   border-radius: 160px;
-  background: #141b2c;
+  /* background: #141b2c; */
+  background-color: rgb(12, 16, 76)   ;
   height: 20px;
   width: 20px;
   display: inline-block;

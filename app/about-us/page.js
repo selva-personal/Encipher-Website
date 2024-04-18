@@ -137,7 +137,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="about2-section-area ">
+          <div className="about2-section-area " style={{backgroundColor:"rgb(245, 246, 254)", paddingTop:"5px  "}}>
             <div className="container">
               <div className="column align-items-center">
                 <div
@@ -149,8 +149,8 @@ export default function Home() {
                     className="about-2-textarea"
                     style={{
                       textAlign: "center",
-                      marginBottom: "70px",
-                      marginTop: "70px",
+                   
+                      marginTop: "30px",
                     }}
                   >
                     <h1
@@ -172,15 +172,24 @@ export default function Home() {
                       solutions and services that exceed industry standards,
                       safeguarding this invaluable data.
                     </p>
-                    <Link
-                      href="/contact"
-                      className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t12 d-inline-block learn-more"
-                    >
-                      LEARN MORE{" "}
-                      <span>
-                        <i className="fa-solid fa-arrow-right-long" />
-                      </span>
-                    </Link>
+                    <div className="row">
+            <div
+              className="col-lg-12 text-center"
+              data-aos="fade-up"
+              data-aos-duration={1200}
+              style={{}}
+            >
+              <div className="theme-btn4  d-inline-block margin-left service-center" style={{marginBottom:"61px"}}>
+                <Link
+                  href="/contact"
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                >
+                  Learn More{" "}
+                
+                </Link>
+              </div>
+            </div>
+          </div>
                   </div>
                 </div>
               </div>
@@ -191,7 +200,7 @@ export default function Home() {
             className="client2-scetion-area service2-section-areas-first "
             style={{
               paddingBottom: "10px",
-              paddingTop: "86px",
+              // paddingTop: "86px",
               backgroundColor: "rgb(245, 246, 254)",
             }}
           >

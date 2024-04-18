@@ -17,7 +17,7 @@ export default function ServicePage() {
           >
             <div className="service-haeder-text text-center margin-b60">
               <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
-              Healthcare Process Optimization Services
+              Healthcare Optimization Services
               </h1>
               <h1 className="font-outfit font-16 weight-400 lineh-26 colorhp12 margin-b20">
               Improving healthcare processes involves transitioning from retrospective to prospective reviews, RADV audits, specialty surgical services, remote patient monitoring, and revenue cycle management

@@ -187,7 +187,7 @@ export default function Home() {
 
                   <div className="border30" />
                   <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">
-                    Enhancing Healthcare Operations Efficiently
+                  Discovering the Hidden Benefits of Multi-Specialty Coding
                   </h1>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                     Improving Healthcare Operations to Ensure precise

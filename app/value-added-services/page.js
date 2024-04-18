@@ -43,20 +43,19 @@ export default function Home() {
                     className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 "
                     style={{ marginTop: "20px" }}
                   >
-                    <a
+                    {/* <a
                       href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
                       style={{ color: "#091693" }}
                     >
                       Multi-Specialty Coding
-                    </a>{" "}
-                    is a practice that ensures accurate assignment of medical
-                    codes across a broad spectrum of specialties, including E/M,
-                    Gastroenterology Surgery, Anesthesia, Orthopedic Surgery,
-                    Radiology, SDS, ED Professional & Facility, Pediatric,
-                    Cardiology Surgery, Vascular Surgery, and Pulmonology
-                    Surgery. By precisely allocating codes for various medical
-                    procedures, Multi-Specialty Coding maintains documentation
-                    accuracy and compliance with regulatory standards.
+                    </a>{" "} */}
+                    Predictive Risk Analysis utilizes data to forecast future
+                    events, aiding in risk mitigation and informed
+                    decision-making. Remote Patient Monitoring (RPM) technology
+                    allows healthcare providers to remotely monitor patients,
+                    improving care and reducing clinic visits. Chronic Care
+                    Management (CCM) coordinates care, plans, and manages
+                    medications to enhance outcomes for chronic patients.
                   </p>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30">
                     Encipher Health employs Predictive Risk Analysis, RPM, and
@@ -121,14 +120,14 @@ export default function Home() {
 
                   <div className="border30" />
                   <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">
-                    Enhancing Healthcare Operations Efficiently
+                  Discovering the Hidden Benefits of Value Added Services
                   </h1>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                    benefit content for Improving Healthcare Through Data for
-                    Predictive Risk Analysis forecasts future events, aiding
-                    risk mitigation. Remote Patient Monitoring (RPM) improves
-                    care remotely, reducing clinic visits. Chronic Care
-                    Management (CCM) enhances chronic patient outcomes.
+                    Improving Healthcare Through Data for Predictive Risk
+                    Analysis forecasts future events, aiding risk mitigation.
+                    Remote Patient Monitoring (RPM) improves care remotely,
+                    reducing clinic visits. Chronic Careq Management (CCM)
+                    enhances chronic patient outcomes.
                   </p>
                   <div
                     className="servicebenefites11-section-area "
@@ -152,7 +151,13 @@ export default function Home() {
                                           <i className="fa-solid fa-check" />
                                         </span>
                                       </div>
-                                      <div style={{display:"flex",justifyContent:"center", alignItems:"center"}}>
+                                      <div
+                                        style={{
+                                          display: "flex",
+                                          justifyContent: "center",
+                                          alignItems: "center",
+                                        }}
+                                      >
                                         Improved Outcomes of Predictive Risk
                                         Analysis
                                       </div>
@@ -173,7 +178,13 @@ export default function Home() {
                                           <i className="fa-solid fa-check" />
                                         </span>
                                       </div>
-                                      <div style={{display:"flex",justifyContent:"center", alignItems:"center"}}>
+                                      <div
+                                        style={{
+                                          display: "flex",
+                                          justifyContent: "center",
+                                          alignItems: "center",
+                                        }}
+                                      >
                                         Personalized Plans for Chronic Care
                                       </div>
                                     </div>
@@ -193,7 +204,13 @@ export default function Home() {
                                           <i className="fa-solid fa-check" />
                                         </span>
                                       </div>
-                                      <div style={{display:"flex",justifyContent:"center", alignItems:"center"}}>
+                                      <div
+                                        style={{
+                                          display: "flex",
+                                          justifyContent: "center",
+                                          alignItems: "center",
+                                        }}
+                                      >
                                         Risk Prevention in Predictive Analysis
                                       </div>
                                     </div>
@@ -213,7 +230,13 @@ export default function Home() {
                                           <i className="fa-solid fa-check" />
                                         </span>
                                       </div>
-                                      <div style={{display:"flex",justifyContent:"center", alignItems:"center"}}>
+                                      <div
+                                        style={{
+                                          display: "flex",
+                                          justifyContent: "center",
+                                          alignItems: "center",
+                                        }}
+                                      >
                                         Efficient Resource of Patient Monitoring
                                       </div>
                                     </div>
@@ -233,7 +256,13 @@ export default function Home() {
                                           <i className="fa-solid fa-check" />
                                         </span>
                                       </div>
-                                      <div style={{display:"flex",justifyContent:"center", alignItems:"center"}}>
+                                      <div
+                                        style={{
+                                          display: "flex",
+                                          justifyContent: "center",
+                                          alignItems: "center",
+                                        }}
+                                      >
                                         Value Analysis of Data-Informed
                                         Decisions
                                       </div>
@@ -254,7 +283,16 @@ export default function Home() {
                                           <i className="fa-solid fa-check" />
                                         </span>
                                       </div>
-                                      <div style={{display:"flex",justifyContent:"center", alignItems:"center"}}> Improved Patient Monitoring</div>
+                                      <div
+                                        style={{
+                                          display: "flex",
+                                          justifyContent: "center",
+                                          alignItems: "center",
+                                        }}
+                                      >
+                                        {" "}
+                                        Improved Patient Monitoring
+                                      </div>
                                     </div>
                                   </p>
                                 </div>

@@ -13,6 +13,10 @@ import dynamic from "next/dynamic";
 import Service2 from "@/components/sections/Service2";
 import ServicePage from "@/components/sections/service";
 import Testimonial6 from "@/components/sections/Testimonial6";
+import ServiceOne from "@/components/sections/serviceone";
+import ServiceTwo from "@/components/sections/servicetwo";
+import ServiceThree from "@/components/sections/servicethree";
+import ServiceFour from "@/components/sections/servicefour";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -208,251 +212,228 @@ export default function Home() {
       </Script>
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
-      
-   <ServicePage/>
-   <Testimonial6 />
-        
+        {/* <ServicePage /> */}
+        {/* <Testimonial6 /> */}
 
-        <div
-          id="form_details"
-          className="contact2-section-area section-padding5"
-        >
-          <img
-            src="/assets/images/icons2/halfcircle.png"
-            alt=""
-            className="elementor14 aniamtion-key-1"
-          />
-          <div className="container">
-            <div className="row">
-              <div className="col-lg-12" style={{ marginBottom: "90px" }}>
-                <div className="contact2-all-contact contact2inner">
-                  <div className="row align-items-center">
-                    <div className="col-lg-6">
-                      <div className="contact2-maincontact">
-                        <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
-                          Send Us A Message
-                        </h1>
-                        <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
-                          Our response time is within 30 minutes during business
-                          hours
-                        </p>
-                        <div className="contact-from-area">
-                          <div className="row">
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="text"
-                                  placeholder="First Name"
-                                  value={inputValue.first_name}
-                                  id="first_name"
-                                  name="first_name"
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.first_name}
-                                </span>
-                              </div>
+        <ServiceOne />
+        <ServiceTwo />
+        <ServiceThree />
+        <ServiceFour />
+        <div className="container">
+          <div className="row">
+            <div className="col-lg-12" style={{ marginBottom: "90px" }}>
+              <div className="contact2-all-contact contact2inner">
+                <div className="row align-items-center">
+                  <div className="col-lg-6">
+                    <div className="contact2-maincontact">
+                      <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
+                        Send Us A Message
+                      </h1>
+                      <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
+                        Our response time is within 30 minutes during business
+                        hours
+                      </p>
+                      <div className="contact-from-area">
+                        <div className="row">
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <input
+                                type="text"
+                                placeholder="First Name"
+                                value={inputValue.first_name}
+                                id="first_name"
+                                name="first_name"
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.first_name}
+                              </span>
                             </div>
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="text"
-                                  placeholder="Last Name"
-                                  id="last_name"
-                                  name="last_name"
-                                  value={inputValue.last_name}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.last_name}
-                                </span>
-                              </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <input
+                                type="text"
+                                placeholder="Last Name"
+                                id="last_name"
+                                name="last_name"
+                                value={inputValue.last_name}
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.last_name}
+                              </span>
                             </div>
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="number"
-                                  placeholder=" Phone Number"
-                                  id="phone_number"
-                                  name="phone_number"
-                                  value={inputValue.phone_number}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.phone_number}
-                                </span>
-                              </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <input
+                                type="number"
+                                placeholder=" Phone Number"
+                                id="phone_number"
+                                name="phone_number"
+                                value={inputValue.phone_number}
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.phone_number}
+                              </span>
                             </div>
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="email"
-                                  placeholder="Email Address"
-                                  id="email"
-                                  name="email"
-                                  value={inputValue.email}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.email}
-                                </span>
-                              </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <input
+                                type="email"
+                                placeholder="Email Address"
+                                id="email"
+                                name="email"
+                                value={inputValue.email}
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.email}
+                              </span>
                             </div>
-                            <div className="col-lg-12">
-                              <div
-                                className="textarea"
-                                style={{ marginTop: "25px" }}
-                              >
-                                <Select
-                                  mode="multiple"
-                                  maxTagCount={2}
-                                  allowClear
-                                  placeholder={
-                                    <div
-                                      style={{
-                                        /* Add your custom placeholder styles here */
-                                        // fontStyle: 'italic',
-                                        color: "#727272",
-                                        // fontWeight:"600px",
-                                        fontSize: "16px",
-                                        // color: #727272;
-                                        // font-size: 15.6px;
-                                        paddingLeft: "7px",
-                                      }}
-                                    >
-                                      Select Service
-                                    </div>
-                                  }
-                                  // placeholder="Inserted are removed"
-                                  value={selectedItems}
-                                  onChange={(selectedItems) =>
-                                    handilservice(selectedItems)
-                                  }
-                                  style={{ width: "100%" }}
-                                  options={OPTIONS.map((item) => ({
-                                    value: item,
-                                    label: item,
-                                  }))}
-                                />
-                                {suberror === true ? (
-                                  <span
-                                    style={{ color: "red" }}
-                                    className="error"
+                          </div>
+                          <div className="col-lg-12">
+                            <div
+                              className="textarea"
+                              style={{ marginTop: "25px" }}
+                            >
+                              <Select
+                                mode="multiple"
+                                maxTagCount={2}
+                                allowClear
+                                placeholder={
+                                  <div
+                                    style={{
+                                      /* Add your custom placeholder styles here */
+                                      // fontStyle: 'italic',
+                                      color: "#727272",
+                                      // fontWeight:"600px",
+                                      fontSize: "16px",
+                                      // color: #727272;
+                                      // font-size: 15.6px;
+                                      paddingLeft: "7px",
+                                    }}
                                   >
-                                    *service is required
-                                  </span>
-                                ) : (
-                                  ""
-                                )}
-                              </div>
-                            </div>
-
-                            <div className="col-lg-12">
-                              <div className="textarea">
-                                <textarea
-                                  value={inputValue.message}
-                                  cols={30}
-                                  rows={10}
-                                  id="message"
-                                  name="message"
-                                  placeholder="Message"
-                                  onChange={handleChange}
-                                />
+                                    Select Service
+                                  </div>
+                                }
+                                // placeholder="Inserted are removed"
+                                value={selectedItems}
+                                onChange={(selectedItems) =>
+                                  handilservice(selectedItems)
+                                }
+                                style={{ width: "100%", height: "52px" }}
+                                options={OPTIONS.map((item) => ({
+                                  value: item,
+                                  label: item,
+                                }))}
+                              />
+                              {suberror === true ? (
                                 <span
                                   style={{ color: "red" }}
                                   className="error"
                                 >
-                                  {errors.message}
+                                  *service is required
                                 </span>
-                              </div>
+                              ) : (
+                                ""
+                              )}
                             </div>
+                          </div>
 
-                            <div className="col-lg-12">
-                              <div className="contact5-btn5 margin-t32 text-left">
-                                <button
-                                  className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
-                                  type="submit"
-                                  style={{
-                                    background:
-                                      "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
-                                  }}
-                                  onClick={() => formSubmit()}
-                                >
-                                  {btnTitle}
-                                </button>
-                              </div>
+                          <div className="col-lg-12">
+                            <div className="textarea">
+                              <textarea
+                                value={inputValue.message}
+                                cols={30}
+                                rows={10}
+                                id="message"
+                                name="message"
+                                placeholder="Message"
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.message}
+                              </span>
+                            </div>
+                          </div>
+
+                          <div className="col-lg-12">
+                            <div className="contact5-btn5 margin-t32 text-left">
+                              <button
+                                className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                type="submit"
+                                style={{
+                                  background:
+                                    "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
+                                }}
+                                onClick={() => formSubmit()}
+                              >
+                                {btnTitle}
+                              </button>
                             </div>
                           </div>
                         </div>
                       </div>
                     </div>
-                    <div className="col-lg-6">
-                      <div className="contact-padding">
-                        <div className="contact2-auhtor-section contacrtblogbg">
-                          <div className="clock-area">
-                            <img src="assets/images/icons/clock1.svg" alt="" />
-                          </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="contact-padding">
+                      <div className="contact2-auhtor-section contacrtblogbg">
+                        <div className="clock-area">
+                          <img src="assets/images/icons/clock1.svg" alt="" />
+                        </div>
 
-                          <div className="contact-location">
-                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
-                              Contact us
-                            </h1>
-                            <p>USA Address</p>
-                            <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
-                              1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
-                              <br /> New Castle, DE- 19801
-                            </p>
-                            <p>India Address</p>
-                            <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                              No 11, Ground Floor, Tek Tower, OMR, Thoraipakkam,
-                              <br />
-                              Chennai, TN- 600097
-                            </p>
-                          </div>
+                        <div className="contact-location">
+                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                            Contact us
+                          </h1>
+                          <p>USA Address</p>
+                          <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
+                            1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
+                            <br /> New Castle, DE- 19801
+                          </p>
+                          <p>India Address</p>
+                          <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                            No 11, Ground Floor, Tek Tower, OMR, Thoraipakkam,
+                            <br />
+                            Chennai, TN- 600097
+                          </p>
                         </div>
                       </div>
-                      <div className="contact-padding margin-t">
-                        <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
-                          <div className="clock-area">
-                            <img src="assets/images/icons/phone4.svg" alt="" />
-                          </div>
-                          <div className="contact-location">
-                            <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
-                              Call or text
-                            </h1>
-                            <p className="font-ks font-16 lineh-26 color weight-400 ">
-                              <p className="color">+1 (302) 956-4566</p>
-                            </p>
-                          </div>
+                    </div>
+                    <div className="contact-padding margin-t">
+                      <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
+                        <div className="clock-area">
+                          <img src="assets/images/icons/phone4.svg" alt="" />
+                        </div>
+                        <div className="contact-location">
+                          <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                            Call or text
+                          </h1>
+                          <p className="font-ks font-16 lineh-26 color weight-400 ">
+                            <p className="color">+1 (302) 956-4566</p>
+                          </p>
                         </div>
                       </div>
-                      <div className="contact-padding margin-t ">
-                        <div className="contact2-auhtor-section contacrtblogbg">
-                          <div className="clock-area">
-                            <img src="assets/images/icons/email3.svg" alt="" />
-                          </div>
-                          <div className="contact-location">
-                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
-                              Email us today
-                            </h1>
-                            <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                              <p className="color-17">
-                                contact@encipherhealth.com
-                              </p>
+                    </div>
+                    <div className="contact-padding margin-t ">
+                      <div className="contact2-auhtor-section contacrtblogbg">
+                        <div className="clock-area">
+                          <img src="assets/images/icons/email3.svg" alt="" />
+                        </div>
+                        <div className="contact-location">
+                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                            Email us today
+                          </h1>
+                          <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
+                            <p className="color-17">
+                              contact@encipherhealth.com
                             </p>
-                          </div>
+                          </p>
                         </div>
                       </div>
                     </div>
@@ -461,11 +442,6 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <img
-            src="/assets/images/icons2/line1(1).png"
-            className="elementor13"
-            alt=""
-          />
         </div>
       </Layout>
 

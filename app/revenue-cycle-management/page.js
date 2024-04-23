@@ -745,9 +745,9 @@ export default function Home() {
                   </p>
                   <Link
                     href="/risk-adjustment-coding"
-                    className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                    className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
                   >
-                    LEARN MORE{" "}
+                   Learn More{" "}
                     <span>
                       <i className="fa-solid fa-arrow-right-long" />
                     </span>
@@ -780,9 +780,9 @@ export default function Home() {
                   </p>
                   <Link
                     href="/multi-specialty-coding"
-                    className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                    className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
                   >
-                    LEARN MORE{" "}
+                   Learn More{" "}
                     <span>
                       <i className="fa-solid fa-arrow-right-long" />
                     </span>
@@ -815,9 +815,9 @@ export default function Home() {
                     </p>
                     <Link
                       href="/value-added-services"
-                      className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                      className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
                     >
-                      LEARN MORE{" "}
+                      Learn More{" "}
                       <span>
                         <i className="fa-solid fa-arrow-right-long" />
                       </span>

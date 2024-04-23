@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { Select } from "antd";
+import { Carousel, Select } from "antd";
 import { servicemassage } from "../ApiService/apiservice";
 
 import Link from "next/link";
@@ -10,6 +10,13 @@ import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+
+import {
+  BackwardOutlined,
+  ForwardOutlined,
+  LeftCircleOutlined,
+  RightCircleOutlined,
+} from "@ant-design/icons";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -31,9 +38,17 @@ const OPTIONS = [
   "Risk Adjustment Coding: For Physicians",
   "RADV Audits both Medicare and commercial payers",
 ];
+const contentStyle = {
+  height: "160px",
+  color: "#fff",
+  lineHeight: "160px",
+  textAlign: "center",
+  background: "#364d79",
+};
+
 export default function Home() {
   const [selectedItems, setSelectedItems] = useState([]);
-  const [value, setValue] = useState("one");
+  const [value, setValue] = useState(1);
 
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -52,6 +67,12 @@ export default function Home() {
 
   const [suberror, setSuberror] = useState(false);
   const [btnTitle, setBtnTitle] = useState("Submit");
+  const [valueCard, setValueCard] = useState("one"); // Assuming this is your active value for the carousel items
+
+  const handleClickCard = (newValue) => {
+    setValueCard(newValue);
+  };
+
   const handilservice = (selectedItems) => {
     setSuberror(false);
     setSelectedItems(selectedItems); // Update selectedItems state
@@ -162,6 +183,13 @@ export default function Home() {
     setValue(value);
   };
 
+  const handleIncrement = () => {
+    setValue(value + 1);
+  };
+
+  const handleDecrement = () => {
+    setValue(value - 1);
+  };
   useEffect(() => {
     const queryString = window.location.search;
     const urlParams = new URLSearchParams(queryString);
@@ -249,932 +277,1185 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <div
-              className="row"
-              style={{ display: "flex", justifyContent: "space-between" }}
-            >
-              <a
-                href="#hcc-services"
-                className="col-lg-3 col-md-5"
-                data-aos="fade-up"
-                data-aos-duration={1000}
-                data-aos-easing="linear"
-                onClick={() => {
-                  handleClick("one");
-                }}
-                style={{ cursor: "pointer" }}
-              >
-                <div className="work-iimigrationarea workimmigration backhav5 text-center">
-                  <div
-                    className="work-textarea "
-                    style={{
-                      height: "143px",
-                      padding: "0px",
-                      display: "flex",
-                      justifyContent: "center",
-                      backgroundColor: value === "one" ? "#0c104c" : "white",
-                    }}
-                  >
-                    <p
-                      className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
-                      style={{
-                        fontSize: "20px",
-                        marginBottom: "0px",
-                        color: value === "one" ? "white" : "gray",
-                      }}
-                    >
-                      {" "}
-                      Risk Adjustment Coding
-                    </p>
 
-                    <div className="service-vectorarea servicevector ts">
-                      <img
-                        src="/assets/images/services/RiskAdjustment-coding-icon.png"
-                        alt=""
-                        className="ts "
-                        height={40}
-                        width={40}
-                        style={{ marginTop: "8px" }}
-                      />
-                    </div>
-                  </div>
+            <div className="curoselCard">
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                }}
+              >
+                <div>
+                  <LeftCircleOutlined
+                    style={{ fontSize: "40px" }}
+                    onClick={() => {
+                      handleDecrement();
+                    }}
+                    disabled={value <= 1 ? true : false}
+                  />
                 </div>
-              </a>
+                <div>
+                  {" "}
+                  <RightCircleOutlined
+                    style={{ fontSize: "40px" }}
+                    onClick={() => {
+                      handleIncrement();
+                    }}
+                    disabled={value >= 4 ? true : false}
+                  />
+                </div>
+              </div>
+              {value === 1 && (
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(1);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea "
+                      style={{
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor: value === "one" ? "#0c104c" : "white",
+                      }}
+                    >
+                      <p
+                        className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "one" ? "white" : "gray",
+                        }}
+                      >
+                        {" "}
+                        Risk Adjustment Coding
+                      </p>
 
-              <a
-                href="#hcc-services"
-                className="col-lg-3 col-md-5"
-                data-aos="fade-up"
-                data-aos-duration={1200}
-                data-aos-easing="linear"
-                onClick={() => {
-                  handleClick("two");
-                }}
-                style={{ cursor: "pointer" }}
-              >
-                <div className="work-iimigrationarea workimmigration backhav5 text-center">
-                  <div
-                    className="work-textarea"
-                    style={{
-                      height: "143px",
-                      padding: "0px",
-                      display: "flex",
-                      justifyContent: "center",
-                      backgroundColor: value === "two" ? "#0c104c" : "white",
-                    }}
-                  >
-                    <p
-                      className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
-                      style={{
-                        fontSize: "20px",
-                        marginBottom: "0px",
-                        color: value === "two" ? "white" : "gray",
-                      }}
-                    >
-                      {" "}
-                      Multi-Specialty Coding
-                    </p>
-                    <div className="service-vectorarea servicevector ts">
-                      <img
-                        src="/assets/images/services/multispeciality-coding-icon.png"
-                        alt=""
-                        className="ts"
-                        height={40}
-                        width={40}
-                        style={{ marginTop: "8px" }}
-                      />
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/RiskAdjustment-coding-icon.png"
+                          alt=""
+                          className="ts "
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
                     </div>
                   </div>
-                </div>
-              </a>
-              <a
-                href="#hcc-services"
-                className="col-lg-3 col-md-5"
-                data-aos="fade-up"
-                data-aos-duration={1000}
-                data-aos-easing="linear"
-                onClick={() => {
-                  handleClick("three");
-                }}
-                style={{ cursor: "pointer" }}
-              >
-                <div className="work-iimigrationarea workimmigration backhav5 text-center">
-                  <div
-                    className="work-textarea"
-                    style={{
-                      height: "143px",
-                      padding: "0px",
-                      display: "flex",
-                      justifyContent: "center",
-                      backgroundColor: value === "three" ? "#0c104c" : "white",
-                    }}
-                  >
-                    <p
-                      className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                </a>
+              )}
+              {value === 2 && (
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(2);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea"
                       style={{
-                        fontSize: "20px",
-                        marginBottom: "0px",
-                        color: value === "three" ? "white" : "gray",
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor: value === "two" ? "#0c104c" : "white",
                       }}
                     >
-                      {" "}
-                      Value Added Services
-                    </p>
-                    <div className="service-vectorarea servicevector ts">
-                      <img
-                        src="/assets/images/services/Valueaddedservices-icon.png"
-                        alt=""
-                        className="ts"
-                        height={40}
-                        width={40}
-                        style={{ marginTop: "8px" }}
-                      />
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "two" ? "white" : "gray",
+                        }}
+                      >
+                        {" "}
+                        Multi-Specialty Coding
+                      </p>
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/multispeciality-coding-icon.png"
+                          alt=""
+                          className="ts"
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
                     </div>
                   </div>
-                </div>
-              </a>
-              <a
-                href="#hcc-services"
-                className="col-lg-3 col-md-5"
-                data-aos="fade-up"
-                data-aos-duration={1400}
-                data-aos-easing="linear"
-                onClick={() => {
-                  handleClick("four");
-                }}
-                style={{ cursor: "pointer" }}
-              >
-                <div className="work-iimigrationarea workimmigration backhav5 text-center">
-                  <div
-                    className="work-textarea"
-                    style={{
-                      height: "143px",
-                      padding: "0px",
-                      display: "flex",
-                      justifyContent: "center",
-                      backgroundColor: value === "four" ? "#0c104c" : "white",
-                    }}
-                  >
-                    <p
-                      className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                </a>
+              )}
+              {value === 3 && (
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(3);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea"
                       style={{
-                        fontSize: "20px",
-                        marginBottom: "0px",
-                        color: value === "four" ? "white" : "gray",
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor:
+                          value === "three" ? "#0c104c" : "white",
                       }}
                     >
-                      Revenue Cycle Management
-                    </p>
-                    <div className="service-vectorarea servicevector ts">
-                      <img
-                        src="/assets/images/services/Revenuecyclemanagement-icon.png"
-                        alt=""
-                        className="ts"
-                        height={40}
-                        width={40}
-                        style={{ marginTop: "8px" }}
-                      />
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "three" ? "white" : "gray",
+                        }}
+                      >
+                        {" "}
+                        Value Added Services
+                      </p>
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/Valueaddedservices-icon.png"
+                          alt=""
+                          className="ts"
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
                     </div>
                   </div>
-                </div>
-              </a>
+                </a>
+              )}
+              {value === 4 && (
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1400}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(4);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea"
+                      style={{
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor: value === "four" ? "#0c104c" : "white",
+                      }}
+                    >
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "four" ? "white" : "gray",
+                        }}
+                      >
+                        Revenue Cycle Management
+                      </p>
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/Revenuecyclemanagement-icon.png"
+                          alt=""
+                          className="ts"
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              )}
+            </div>
+            <div className="nocurosel">
+              <div
+                className="row "
+                style={{ display: "flex", justifyContent: "space-between" }}
+              >
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(1);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea "
+                      style={{
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor: value === "one" ? "#0c104c" : "white",
+                      }}
+                    >
+                      <p
+                        className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "one" ? "white" : "gray",
+                        }}
+                      >
+                        {" "}
+                        Risk Adjustment Coding
+                      </p>
+
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/RiskAdjustment-coding-icon.png"
+                          alt=""
+                          className="ts "
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </a>
+
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(2);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea"
+                      style={{
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor: value === "two" ? "#0c104c" : "white",
+                      }}
+                    >
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "two" ? "white" : "gray",
+                        }}
+                      >
+                        {" "}
+                        Multi-Specialty Coding
+                      </p>
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/multispeciality-coding-icon.png"
+                          alt=""
+                          className="ts"
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </a>
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(3);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea"
+                      style={{
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor:
+                          value === "three" ? "#0c104c" : "white",
+                      }}
+                    >
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "three" ? "white" : "gray",
+                        }}
+                      >
+                        {" "}
+                        Value Added Services
+                      </p>
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/Valueaddedservices-icon.png"
+                          alt=""
+                          className="ts"
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </a>
+                <a
+                  // href="#hcc-services"
+                  className="col-lg-3 col-md-5"
+                  data-aos="fade-up"
+                  data-aos-duration={1400}
+                  data-aos-easing="linear"
+                  onClick={() => {
+                    handleClick(4);
+                  }}
+                  style={{ cursor: "pointer" }}
+                >
+                  <div className="work-iimigrationarea workimmigration backhav5 text-center">
+                    <div
+                      className="work-textarea"
+                      style={{
+                        height: "143px",
+                        padding: "0px",
+                        display: "flex",
+                        justifyContent: "center",
+                        backgroundColor: value === "four" ? "#0c104c" : "white",
+                      }}
+                    >
+                      <p
+                        className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
+                        style={{
+                          fontSize: "20px",
+                          marginBottom: "0px",
+                          color: value === "four" ? "white" : "gray",
+                        }}
+                      >
+                        Revenue Cycle Management
+                      </p>
+                      <div className="service-vectorarea servicevector ts">
+                        <img
+                          src="/assets/images/services/Revenuecyclemanagement-icon.png"
+                          alt=""
+                          className="ts"
+                          height={40}
+                          width={40}
+                          style={{ marginTop: "8px" }}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <div
+                style={{
+                  position: "relative",
+                  left:
+                    value === 1
+                      ? "11%"
+                      : value === 2
+                      ? "35%"
+                      : value === 3
+                      ? " 60%"
+                      : " 86%",
+                }}
+              >
+                <img src="/assets/images/services/uparrow.svg" alt="image" />
+              </div>
+              <div
+                style={{
+                  border: "2px solid rgb(12, 16, 76)",
+                  borderRadius: "60px",
+                }}
+
+                // id="hcc-services"
+              >
+                {value === 1 && (
+                  <div
+                    // id="hcc-services"
+                    className="about3-section-area s"
+                    style={{ marginBottom: "40px", marginTop: "40px" }}
+                  >
+                    <div className="container">
+                      <div className="row align-items">
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-right"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about-3-images">
+                            <div>
+                              <h3
+                                className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                                style={{ color: "black" }}
+                              >
+                                Risk Adjustment Coding
+                              </h3>
+                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
+                                <a
+                                  href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                                  style={{ color: "#091693" }}
+                                >
+                                  Risk Adjustment Coding
+                                </a>{" "}
+                                and RADV Audits are integral for precise patient
+                                documentation, revenue optimization, and
+                                compliance risk reduction. They guarantee
+                                Medicare Advantage data precision, minimizing
+                                overpayments and ensuring adherence to CMS
+                                standards, thus enhancing healthcare quality.
+                              </p>
+                              <div
+                                className="about-3-afterbefore"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                              >
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                  Encipher Health offers crucial Risk Adjustment
+                                  Coding and RADV Audit services for accurate
+                                  documentation, revenue optimization, and
+                                  compliance risk mitigation.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-textarea">
+                            <span
+                              className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
+                              style={{ color: "#0D1FCF" }}
+                            >
+                              Sub Type
+                            </span>
+
+                            <div className="about3-listarea">
+                              <div className="row">
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list margin-t32">
+                                    <ul>
+                                      <li>
+                                        <span className="check3-icon margin-b">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Retrospective Reviews
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span className="check3-icon">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Prospective Reviews
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list  subtypechhange">
+                                    <ul>
+                                      <li>
+                                        <span className="check3-icon margin-b">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Concurrent Reviews
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span className="check3-icon">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          RADV Audits
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <Link
+                              href="#form_details"
+                              className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                            >
+                              Inquire Now
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {value === 2 && (
+                  <div
+                    className="about3-section-area "
+                    style={{ marginBottom: "40px", marginTop: "40px" }}
+                  >
+                    <div className="container">
+                      <div className="row align-items">
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-right"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about-3-images">
+                            <div>
+                              <h3
+                                className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                                style={{ color: "black" }}
+                              >
+                                Multi-Specialty Coding
+                              </h3>
+                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
+                                <a
+                                  href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                                  style={{ color: "#091693" }}
+                                >
+                                  Multi-Specialty Coding
+                                </a>{" "}
+                                guarantees precise medical code allocation for a
+                                wide range of medical procedures across diverse
+                                specialties such as E/M and General Surgery.
+                                This ensures accuracy and compliance in
+                                documenting various medical services.
+                              </p>
+                              <div
+                                className="about-3-afterbefore"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                              >
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                  Encipher Health ensures precise medical code
+                                  allocation across various specialties like E/M
+                                  and General Surgery, guaranteeing accuracy and
+                                  compliance in documenting medical services.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-textarea">
+                            <span
+                              className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
+                              style={{ color: "#0D1FCF" }}
+                            >
+                              Sub Type
+                            </span>
+
+                            <div className="about3-listarea">
+                              <div className="row">
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list margin-t32">
+                                    <ul>
+                                      <li>
+                                        <span
+                                          className="check3-icon "
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          E/M (IP/OP)
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Gastroenterology Surgery
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Anesthesia
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Orthopedic Surgery
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Radiology
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          SDS
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list subtypechhange">
+                                    <ul>
+                                      <li>
+                                        <span
+                                          className="check3-icon "
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          ED Professional & Facility
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Pediatric
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Cardiology Surgery
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Vascular Surgery
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Pulmonology Surgery
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <Link
+                              href="#form_details"
+                              className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                            >
+                              Inquire Now
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {value === 3 && (
+                  <div
+                    // id="hcc-services"
+                    className="about3-section-area "
+                    style={{ marginBottom: "40px", marginTop: "40px" }}
+                  >
+                    <div className="container">
+                      <div className="row align-items">
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-right"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about-3-images">
+                            <div>
+                              <h3
+                                className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                                style={{ color: "black" }}
+                              >
+                                Value Added Services
+                              </h3>
+                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
+                                <a
+                                  href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                                  style={{ color: "#091693" }}
+                                >
+                                  Predictive Risk Analysis
+                                </a>{" "}
+                                employs data for future event forecasting,
+                                aiding risk mitigation and informed
+                                decision-making. Remote Patient Monitoring (RPM)
+                                technology enables healthcare providers to
+                                monitor patients remotely, improving care and
+                                reducing clinic visits. Chronic Care Management
+                                (CCM) coordinates care, plans, and manages
+                                medications to enhance outcomes for chronic
+                                patients.
+                              </p>
+                              <div
+                                className="about-3-afterbefore"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                              >
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                  Encipher Health uses Predictive Risk Analysis,
+                                  Remote Patient Monitoring (RPM), and Chronic
+                                  Care Management (CCM) for enhanced healthcare
+                                  outcomes.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-textarea">
+                            <span
+                              className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
+                              style={{ color: "#0D1FCF" }}
+                            >
+                              Sub Type
+                            </span>
+
+                            <div className="about3-listarea">
+                              <div className="row">
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list margin-t32">
+                                    <ul>
+                                      <li>
+                                        <span className="check3-icon margin-b">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Remote Patient Monitoring
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span className="check3-icon">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Chronic Care Management
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list subtypechhange">
+                                    <ul>
+                                      <li>
+                                        <span className="check3-icon margin-b">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Principle Care Management
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span className="check3-icon">
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Annual Wellness Visit
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <Link
+                              href="#form_details"
+                              className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                            >
+                              Inquire Now
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+                {value === 4 && (
+                  <div
+                    className="about3-section-area "
+                    style={{ marginBottom: "40px", marginTop: "40px" }}
+                  >
+                    <div className="container">
+                      <div className="row align-items">
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-right"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about-3-images">
+                            <div>
+                              <h3
+                                className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                                style={{ color: "black" }}
+                              >
+                                Revenue Cycle Management
+                              </h3>
+                              <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
+                                <a
+                                  href="/blog/ai-advancements-in-revenue-cycle-management"
+                                  style={{ color: "#091693" }}
+                                >
+                                  Predictive Risk Analysis
+                                </a>{" "}
+                                optimizes cash flow, reduces balances, and
+                                ensures timely payments, enhancing financial
+                                performance. CDI implementation improves
+                                documentation for higher reimbursement, reduced
+                                claim denials, and better quality scores. Denial
+                                management addresses claim denials effectively.
+                              </p>
+                              <div
+                                className="about-3-afterbefore"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                              >
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                  Encipher Health offers crucial Risk Adjustment
+                                  Coding and RADV Audit services for accurate
+                                  documentation, revenue optimization, and
+                                  compliance risk mitigation.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-textarea">
+                            <span
+                              className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
+                              style={{ color: "#0D1FCF" }}
+                            >
+                              Sub Type
+                            </span>
+
+                            <div className="about3-listarea">
+                              <div className="row">
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list margin-t32">
+                                    <ul>
+                                      <li>
+                                        <span
+                                          className="check3-icon "
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Patient Pre-registration
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Insurance Verification
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Patient Registration
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Charge Capture
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Claim Submission
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Claim Adjudication
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Compliance and Auditing
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                                <div
+                                  className="col-lg-6"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1000}
+                                >
+                                  <div className="about3-author-list subtypechhange">
+                                    <ul>
+                                      <li>
+                                        <span
+                                          className="check3-icon "
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Payment Posting
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Denial Management
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Accounts Receivable Follow-up
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Patient Statement Processing
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Patient Payment Collection
+                                        </span>
+                                      </li>
+                                      <li>
+                                        <span
+                                          className="check3-icon"
+                                          style={{ marginBottom: "10px" }}
+                                        >
+                                          <i className="fa-solid fa-check" />
+                                        </span>
+                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                          Revenue Analysis
+                                          {/* and Reporting */}
+                                        </span>
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <Link
+                              href="#form_details"
+                              className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
+                            >
+                              Inquire Now
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+              </div>
             </div>
           </div>
-        </div>
-
-        <div id="hcc-services">
-          {value === "one" && (
-            <div
-              // id="hcc-services"
-              className="about3-section-area section-padding5"
-              style={{ marginBottom: "86px" }}
-            >
-              <div className="container">
-                <div className="row align-items">
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about-3-images">
-                      <div>
-                        <h3
-                          className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                          style={{ color: "black" }}
-                        >
-                          Risk Adjustment Coding
-                        </h3>
-                        <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
-                          <a
-                            href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
-                            style={{ color: "#091693" }}
-                          >
-                            Risk Adjustment Coding
-                          </a>{" "}
-                          and RADV Audits are integral for precise patient
-                          documentation, revenue optimization, and compliance
-                          risk reduction. They guarantee Medicare Advantage data
-                          precision, minimizing overpayments and ensuring
-                          adherence to CMS standards, thus enhancing healthcare
-                          quality.
-                        </p>
-                        <div
-                          className="about-3-afterbefore"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                        >
-                          <p className="font-nunito font-16 lineh-26 color-ni weight-600">
-                            Encipher Health offers crucial Risk Adjustment
-                            Coding and RADV Audit services for accurate
-                            documentation, revenue optimization, and compliance
-                            risk mitigation.
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about3-textarea">
-                      <span
-                        className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
-                        style={{ color: "#0D1FCF" }}
-                      >
-                        Sub Type
-                      </span>
-
-                      <div className="about3-listarea">
-                        <div className="row">
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list margin-t32">
-                              <ul>
-                                <li>
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Retrospective Reviews
-                                  </span>
-                                </li>
-                                <li>
-                                  <span className="check3-icon">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Prospective Reviews
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list  subtypechhange">
-                              <ul>
-                                <li>
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Concurrent Reviews
-                                  </span>
-                                </li>
-                                <li>
-                                  <span className="check3-icon">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    RADV Audits
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {value === "two" && (
-            <div
-              className="about3-section-area section-padding5"
-              style={{ marginBottom: "86px" }}
-            >
-              <div className="container">
-                <div className="row align-items">
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about-3-images">
-                      <div>
-                        <h3
-                          className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                          style={{ color: "black" }}
-                        >
-                          Multi-Specialty Coding
-                        </h3>
-                        <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
-                          <a
-                            href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
-                            style={{ color: "#091693" }}
-                          >
-                            Multi-Specialty Coding
-                          </a>{" "}
-                          guarantees precise medical code allocation for a wide
-                          range of medical procedures across diverse specialties
-                          such as E/M and General Surgery. This ensures accuracy
-                          and compliance in documenting various medical
-                          services.
-                        </p>
-                        <div
-                          className="about-3-afterbefore"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                        >
-                          <p className="font-nunito font-16 lineh-26 color-ni weight-600">
-                            Encipher Health ensures precise medical code
-                            allocation across various specialties like E/M and
-                            General Surgery, guaranteeing accuracy and
-                            compliance in documenting medical services.
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about3-textarea">
-                      <span
-                        className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
-                        style={{ color: "#0D1FCF" }}
-                      >
-                        Sub Type
-                      </span>
-
-                      <div className="about3-listarea">
-                        <div className="row">
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list margin-t32">
-                              <ul>
-                                <li>
-                                  <span
-                                    className="check3-icon "
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    E/M (IP/OP)
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Gastroenterology Surgery
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Anesthesia
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Orthopedic Surgery
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Radiology
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    SDS
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list subtypechhange">
-                              <ul>
-                                <li>
-                                  <span
-                                    className="check3-icon "
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    ED Professional & Facility
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Pediatric
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Cardiology Surgery
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Vascular Surgery
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Pulmonology Surgery
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {value === "three" && (
-            <div
-              // id="hcc-services"
-              className="about3-section-area section-padding5"
-              style={{ marginBottom: "86px" }}
-            >
-              <div className="container">
-                <div className="row align-items">
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about-3-images">
-                      <div>
-                        <h3
-                          className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                          style={{ color: "black" }}
-                        >
-                          Value Added Services
-                        </h3>
-                        <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
-                          <a
-                            href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
-                            style={{ color: "#091693" }}
-                          >
-                            Predictive Risk Analysis
-                          </a>{" "}
-                          employs data for future event forecasting, aiding risk
-                          mitigation and informed decision-making. Remote
-                          Patient Monitoring (RPM) technology enables healthcare
-                          providers to monitor patients remotely, improving care
-                          and reducing clinic visits. Chronic Care Management
-                          (CCM) coordinates care, plans, and manages medications
-                          to enhance outcomes for chronic patients.
-                        </p>
-                        <div
-                          className="about-3-afterbefore"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                        >
-                          <p className="font-nunito font-16 lineh-26 color-ni weight-600">
-                            Encipher Health uses Predictive Risk Analysis,
-                            Remote Patient Monitoring (RPM), and Chronic Care
-                            Management (CCM) for enhanced healthcare outcomes.
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about3-textarea">
-                      <span
-                        className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
-                        style={{ color: "#0D1FCF" }}
-                      >
-                        Sub Type
-                      </span>
-
-                      <div className="about3-listarea">
-                        <div className="row">
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list margin-t32">
-                              <ul>
-                                <li>
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Remote Patient Monitoring
-                                  </span>
-                                </li>
-                                <li>
-                                  <span className="check3-icon">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Chronic Care Management
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list subtypechhange">
-                              <ul>
-                                <li>
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Principle Care Management
-                                  </span>
-                                </li>
-                                <li>
-                                  <span className="check3-icon">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Annual Wellness Visit
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-          {value === "four" && (
-            <div
-              className="about3-section-area section-padding5"
-              style={{ marginBottom: "86px", marginTop: "86px" }}
-            >
-              <div className="container">
-                <div className="row align-items">
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-right"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about-3-images">
-                      <div>
-                        <h3
-                          className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                          style={{ color: "black" }}
-                        >
-                          Revenue Cycle Management
-                        </h3>
-                        <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
-                          <a
-                            href="/blog/ai-advancements-in-revenue-cycle-management"
-                            style={{ color: "#091693" }}
-                          >
-                            Predictive Risk Analysis
-                          </a>{" "}
-                          optimizes cash flow, reduces balances, and ensures
-                          timely payments, enhancing financial performance. CDI
-                          implementation improves documentation for higher
-                          reimbursement, reduced claim denials, and better
-                          quality scores. Denial management addresses claim
-                          denials effectively.
-                        </p>
-                        <div
-                          className="about-3-afterbefore"
-                          data-aos="fade-left"
-                          data-aos-duration={1200}
-                        >
-                          <p className="font-nunito font-16 lineh-26 color-ni weight-600">
-                            Encipher Health offers crucial Risk Adjustment
-                            Coding and RADV Audit services for accurate
-                            documentation, revenue optimization, and compliance
-                            risk mitigation.
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="col-lg-6"
-                    data-aos="fade-left"
-                    data-aos-duration={1000}
-                  >
-                    <div className="about3-textarea">
-                      <span
-                        className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block "
-                        style={{ color: "#0D1FCF" }}
-                      >
-                        Sub Type
-                      </span>
-
-                      <div className="about3-listarea">
-                        <div className="row">
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list margin-t32">
-                              <ul>
-                                <li>
-                                  <span
-                                    className="check3-icon "
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Patient Pre-registration
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Insurance Verification
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Patient Registration
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Charge Capture
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Claim Submission
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Claim Adjudication
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Compliance and Auditing
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <div
-                            className="col-lg-6"
-                            data-aos="fade-left"
-                            data-aos-duration={1000}
-                          >
-                            <div className="about3-author-list subtypechhange">
-                              <ul>
-                                <li>
-                                  <span
-                                    className="check3-icon "
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Payment Posting
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Denial Management
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Accounts Receivable Follow-up
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Patient Statement Processing
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Patient Payment Collection
-                                  </span>
-                                </li>
-                                <li>
-                                  <span
-                                    className="check3-icon"
-                                    style={{ marginBottom: "10px" }}
-                                  >
-                                    <i className="fa-solid fa-check" />
-                                  </span>
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Revenue Analysis
-                                    {/* and Reporting */}
-                                  </span>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <Link
-                        href="#form_details"
-                        className="font-16 lineh-16 font-nunit weight-700 color unlock-btn"
-                      >
-                        Inquire Now
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
         </div>
 
         <div

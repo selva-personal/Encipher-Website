@@ -269,7 +269,6 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "20px" }}
                   >
-                   
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Why Choose Sedate AI
                     </h1>
@@ -287,7 +286,6 @@ export default function Home() {
                     className="case-study-header text-center margin-b60"
                     style={{ marginBottom: "61px" }}
                   >
-                   
                     <p
                       className="font-outfit  lineh-52 color-17"
                       style={{
@@ -335,7 +333,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                   
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         1
@@ -375,7 +373,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                  
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         2
@@ -413,7 +411,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                   
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         3
@@ -453,7 +451,7 @@ export default function Home() {
                         alt=""
                       />
                     </div>
-                  
+
                     <div className="points">
                       <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         4
@@ -479,10 +477,6 @@ export default function Home() {
             </div>
           </div>
 
-         
-
-         
-
           <div
             className="counter3-area section-padding7  "
             style={{ padding: "70px 0px" }}
@@ -499,7 +493,6 @@ export default function Home() {
                     className="case-study-header text-center"
                     style={{ marginBottom: "23px" }}
                   >
-                   
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       How does Sedate AI functions
                     </h1>
@@ -518,7 +511,6 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "61px" }}
                   >
-                   
                     <p
                       className="font-outfit  lineh-52 color-17"
                       style={{
@@ -546,7 +538,6 @@ export default function Home() {
                   data-aos-duration={800}
                 >
                   <div className="teamconnection-area">
-                    
                     <img
                       src="/assets/images/sedateai/precise-asa-code.gif"
                       alt=""
@@ -561,7 +552,6 @@ export default function Home() {
                   data-aos-duration={1000}
                 >
                   <div className="teamconnection-area">
-                    
                     <img
                       loading="lazy"
                       src="/assets/images/sedateai/proficient-component-identification.gif"
@@ -577,7 +567,6 @@ export default function Home() {
                   data-aos-duration={1200}
                 >
                   <div className="teamconnection-area">
-                    
                     <img
                       loading="lazy"
                       src="/assets/images/sedateai/customizable-rule-adherence.gif"
@@ -593,7 +582,6 @@ export default function Home() {
                   data-aos-duration={1400}
                 >
                   <div className="teamconnection-area">
-                    
                     <img
                       src="/assets/images/sedateai/integrated-functionality.gif"
                       alt=""
@@ -611,7 +599,6 @@ export default function Home() {
             className="case-study-scetion-area "
             style={{ backgroundImage: "none", marginBottom: "60px" }}
           >
-            
             <div className="container">
               <div className="row">
                 <div
@@ -621,7 +608,6 @@ export default function Home() {
                   style={{ marginTop: "70px" }}
                 >
                   <div className="case-study-header text-center margin-b60">
-                    
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Related Blogs
                     </h1>
@@ -741,7 +727,6 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            
           </div>
 
           <div>
@@ -895,7 +880,6 @@ export default function Home() {
                                       onClick={() => formSubmit()}
                                     >
                                       {btnTitle}
-                                      
                                     </button>
                                   </div>
                                 </div>
@@ -985,8 +969,6 @@ export default function Home() {
             </div>
           </div>
 
-          
-          
           <Cta3 />
         </div>
       </Layout>

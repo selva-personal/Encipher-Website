@@ -87,9 +87,8 @@ Description:
   .withlarg {
     width: 245px !important;
   }
- 
+
   .form-align-cta form {
- 
     width: 445px !important;
   }
 }
@@ -189,11 +188,10 @@ Description:
   }
   .team11imges img {
     width: 94%;
-    
+
     object-fit: cover;
     border-radius: 5px;
   }
-
 }
 
 @media screen and (min-width: 992px) and (max-width: 1200px) {
@@ -311,7 +309,7 @@ Description:
     width: 100% !important;
   }
 }
-.welcome2-textarea h1{
+.welcome2-textarea h1 {
   font-size: 56px;
   line-height: 70px;
 }
@@ -476,7 +474,6 @@ Description:
   .welcome2-textarea {
     margin-bottom: 30px;
   }
- 
 
   .ecommer {
     left: 0;
@@ -513,14 +510,14 @@ Description:
     font-size: 44px;
     line-height: 50px;
   }
- 
+
   .countre2-boxarea {
     margin-bottom: 30px;
   }
   .countre22-boxarea {
     margin-bottom: 30px;
   }
- 
+
   .counter2-section-area {
     padding: 40px 10px;
   }
@@ -638,7 +635,7 @@ Description:
     font-size: 35px;
     line-height: 45px;
   }
- 
+
   .teamconnection-area {
     margin-top: 30px;
   }
@@ -896,8 +893,6 @@ Description:
     margin-top: 79px;
   }
 
-  
-
   .ellipsarea1 {
     left: 300px;
   }
@@ -1129,7 +1124,6 @@ Description:
     font-size: 33px;
     line-height: 45px;
   }
- 
 
   .single-portfolio.singlecase:hover .portfolio-textarea {
     height: 247px;
@@ -1151,7 +1145,6 @@ Description:
     margin-top: 20px;
   }
 
-  
   .welcome4-positionalarea {
     left: 0;
   }
@@ -1648,7 +1641,6 @@ Description:
     justify-content: center;
     flex-direction: column;
   }
-  
 }
 @media screen and (min-width: 768px) and (max-width: 992px) {
   .speaktoanexpert {
@@ -1713,7 +1705,7 @@ Description:
     margin-top: 0px;
     margin-bottom: 40px;
   }
- 
+
   .hippafont {
     font-size: 35px;
     line-height: 45px;
@@ -1724,7 +1716,6 @@ Description:
 }
 
 @media screen and (min-width: 469px) and (max-width: 767px) {
-  
   .ant-modal {
     width: 394px !important;
   }
@@ -1765,8 +1756,6 @@ Description:
   }
 }
 
-
-
 @media screen and (min-width: 320px) and (max-width: 469px) {
   .ant-modal {
     /* flex: 1; */
@@ -1777,6 +1766,31 @@ Description:
     width: 55% !important;
   }
 }
+
+.curoselCard {
+  display: none;
+}
+.nocurosel {
+  display: none;
+}
+
+@media screen and (min-width: 320px) and (max-width: 991px) {
+  .curoselCard {
+    display: block;
+  }
+  .nocurosel {
+    display: none;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 2500px) {
+  .curoselCard {
+    display: none;
+  }
+  .nocurosel {
+    display: inline;
+  }
+}
+
 @media screen and (min-width: 425px) and (max-width: 767px) {
   .logoimg2 {
     width: 40% !important;
@@ -1969,7 +1983,7 @@ Description:
   .welcome2-textarea {
     margin-bottom: 30px;
   }
- 
+
   .ecommer {
     left: 0;
     position: relative;
@@ -2173,8 +2187,6 @@ Description:
     line-height: 45px;
   }
 
- 
-
   .contact3-textarea3 {
     padding: 0 0 0 0;
   }
@@ -2307,25 +2319,20 @@ Description:
     margin-top: 30px;
     margin-bottom: 30px;
   }
-  
+
   .blog5-header5 h1 {
     font-size: 35px;
     line-height: 45px;
   }
 
-
   .blog5-author5 {
     margin: 0;
   }
-
-
 
   .contcat5-textarea5 h1 {
     font-size: 35px;
     line-height: 45px;
   }
-
-
 
   .contcat5-textarea5 {
     padding: 0;
@@ -2555,8 +2562,6 @@ Description:
     margin-top: 20px;
   }
 
- 
-
   .welcome3-section-area1.headerh5bg {
     padding: 120px 0 50px;
   }
@@ -2582,8 +2587,6 @@ Description:
     font-size: 35px;
     line-height: 45px;
   }
-
- 
 
   .about6-second-txetxarea {
     margin-bottom: 30px;
@@ -2730,8 +2733,6 @@ Description:
     position: relative;
   }
 
-
-
   .servicve-8-header h1 {
     font-size: 35px;
     line-height: 45px;
@@ -2740,8 +2741,6 @@ Description:
   .counter8-box-area {
     margin-bottom: 30px;
   }
-
-
 
   .servicebenifites8 h1 {
     font-size: 35px;
@@ -2757,7 +2756,6 @@ Description:
     font-size: 35px;
     line-height: 45px;
   }
-
 
   .contact8-from-area h1 {
     font-size: 35px;
@@ -2787,8 +2785,6 @@ Description:
     font-size: 45px;
     line-height: 55px;
   }
-
-
 
   img.welcome9 {
     left: 0;
@@ -2908,7 +2904,6 @@ Description:
     margin-top: 79px;
   }
 
- 
   .ellipsarea1 {
     left: 125px;
   }
@@ -2933,13 +2928,10 @@ Description:
   }
 
   .experiance-area {
- 
     position: relative;
     width: 100%;
     left: 0;
   }
-
-
 
   .about10-textarea h1 {
     font-size: 35px;
@@ -2986,7 +2978,6 @@ Description:
     padding-left: 61px;
   }
 
-
   .all-center {
     text-align: start !important;
   }
@@ -3028,8 +3019,6 @@ Description:
   .blogsection-divided {
     padding: 0;
   }
-
-
 
   .contact10-header h1 {
     font-size: 35px;
@@ -3161,7 +3150,6 @@ Description:
   a.cta5btn5 {
     margin-top: 20px;
   }
-
 
   .about10-textarea {
     padding: 0;
@@ -3433,7 +3421,6 @@ Description:
   }
 }
 
-
 @media screen and (max-width: 424px) {
   .mobile-section {
     width: 100% !important;
@@ -3529,7 +3516,6 @@ Description:
   .testimonial-header h1 {
     padding: 0;
     font-size: 35px;
-
   }
   .blog1-header-text h1 {
     padding: 0;
@@ -3671,7 +3657,6 @@ Description:
   }
   .cta2-textarea h1 {
     font-size: 35px;
-   
   }
   .our-service-area {
     margin-top: 30px;
@@ -3858,7 +3843,6 @@ Description:
     margin: 0;
   }
 
-
   .contcat5-textarea5 h1 {
     font-size: 35px;
     line-height: 45px;
@@ -3884,10 +3868,9 @@ Description:
   .countre2-boxarea {
     margin-bottom: 30px;
   }
- 
+
   .counterCenter {
     text-align: left;
-   
   }
   .counterCenter1 {
     text-align: left;
@@ -4139,7 +4122,6 @@ Description:
     font-size: 35px;
     line-height: 45px;
   }
-  
 
   a.theme6-btn6.backgrnd6 {
     margin-top: 20px;
@@ -4276,7 +4258,6 @@ Description:
 
   .about-7textarea {
     padding: 0;
-  
   }
 
   .about-7textarea h1 {
@@ -4292,8 +4273,6 @@ Description:
     font-size: 30px;
     line-height: 40px;
   }
-
-
 
   .tax-consulttext1 {
     padding: 0;
@@ -4358,8 +4337,6 @@ Description:
     margin-bottom: 30px;
   }
 
-
-
   .servicebenifites8 h1 {
     font-size: 35px;
     line-height: 45px;
@@ -4399,8 +4376,6 @@ Description:
     line-height: 45px;
   }
 
- 
-
   a.solutions2 {
     display: inline-block;
     margin-left: 0;
@@ -4410,8 +4385,6 @@ Description:
     font-size: 45px;
     line-height: 55px;
   }
-
-
 
   img.welcome9 {
     left: 0;
@@ -4531,8 +4504,6 @@ Description:
     margin-top: 79px;
   }
 
-
-
   .ellipsarea1 {
     left: 125px;
   }
@@ -4611,7 +4582,6 @@ Description:
     padding-left: 61px;
   }
 
- 
   .all-center {
     text-align: start !important;
   }
@@ -4653,8 +4623,6 @@ Description:
   .blogsection-divided {
     padding: 0;
   }
-
- 
 
   .contact10-header h1 {
     font-size: 35px;
@@ -4830,12 +4798,9 @@ Description:
     transition: all 0.4s ease-in-out;
   }
 
-
-
   .single-portfolio.singlecase .portfolio-textarea a.learn-more {
     margin-top: 0px;
   }
-
 
   .welcome4-positionalarea {
     left: 0px;
@@ -4892,7 +4857,7 @@ Description:
   }
   .tags-area ul li {
     display: block;
-   
+
     margin-left: 0;
     margin-top: 10px;
   }
@@ -5147,7 +5112,6 @@ Description:
     color: #fff;
     font-size: 11px;
     font-family: "Outfit", sans-serif;
- 
   }
 
   .theme5-btn button span {
@@ -5180,14 +5144,12 @@ Description:
     left: 0;
   }
   .immigrationarea2 {
-   
     width: 297px !important;
   }
 
   .service-vectorarea {
     top: 30%;
   }
-
 
   .post-boxarea:hover .postiocns {
     height: 278px;
@@ -5363,7 +5325,6 @@ Description:
 
   .phonearea-contact9 {
     height: 160px;
-   
   }
   .buttnocontact1 {
     position: absolute;
@@ -5404,8 +5365,6 @@ Description:
     width: 100%;
   }
 
-
-
   .service11-boxtext.service12box {
     left: 0;
     width: 100%;
@@ -5435,8 +5394,6 @@ Description:
   margin-block: 8px;
   text-align: center;
 }
-
-
 
 /*
 ================+/+/+/+/+/+/+/+/+/=================

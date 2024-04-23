@@ -709,41 +709,64 @@ export default function Home() {
 
         <div
           className="service-3-section-area "
-          style={{ paddingBottom: "70px", paddingTop: "70px" }}
+          style={{
+            paddingBottom: "70px",
+            paddingTop: "70px",
+            backgroundColor: "rgb(12, 16, 76)",
+          }}
         >
           <div className="container">
-            <div className="row">
+            {/* <div className="row">
               <div
                 className="col-lg-12"
                 data-aos="fade-up"
                 data-aos-duration={800}
               >
                 <div className="service-4-textarea4 text-center margin-b60">
-                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29">
+                  <h1 className="font-lora font-48 lineh-56 weight-600 " style={{color:"white"}}>
                     Our Expertise
                   </h1>
                 </div>
               </div>
-            </div>
+            </div> */}
             <div
               className="row"
               style={{
                 alignContent: "center",
-                justifyContent: "space-between",
+                // justifyContent: "space-between",
               }}
             >
               <div
                 className="col-lg-2 col-md-6"
                 data-aos="fade-up"
                 data-aos-duration={800}
+                style={{
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
+                }}
               >
-                <div className="service4-boxarea5 text-center margin-b24">
+                <div className="service-4-textarea4 text-center ">
+                  <h1
+                    className="font-lora font-31 lineh-56 weight-600 "
+                    style={{ color: "white" }}
+                  >
+                    Our Expertise
+                  </h1>
+                </div>
+              </div>
+              <div
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={800}
+              >
+                <div className="service4-boxarea5 text-center ">
                   <div className="service5-boxarea5">
-                    <div className="service5-icons margin-b20">
+                    <div className=" margin-b20">
                       <img
-                        width={70}
-                        height={70}
-                        src="/assets/images/solutions/ai.png"
+                        width={60}
+                        height={60}
+                        src="/assets/images/services/ai.png"
                         alt=""
                         style={{ marginBottom: "4px" }}
                       />
@@ -761,13 +784,13 @@ export default function Home() {
                 data-aos="fade-up"
                 data-aos-duration={1000}
               >
-                <div className="service4-boxarea5 text-center margin-b24">
+                <div className="service4-boxarea5 text-center ">
                   <div className="service5-boxarea5">
-                    <div className="service5-icons margin-b20">
+                    <div className=" margin-b20">
                       <img
                         width={60}
                         height={60}
-                        src="/assets/images/solutions/ocr.png"
+                        src="/assets/images/services/ocr.png"
                         alt=""
                         style={{ marginLeft: "8px", marginBottom: "13px" }}
                       />
@@ -785,13 +808,13 @@ export default function Home() {
                 data-aos="fade-up"
                 data-aos-duration={1200}
               >
-                <div className="service4-boxarea5 text-center margin-b24">
+                <div className="service4-boxarea5 text-center ">
                   <div className="service5-boxarea5">
-                    <div className="service5-icons margin-b20">
+                    <div className=" margin-b20">
                       <img
                         width={55}
                         height={55}
-                        src="/assets/images/solutions/nlp.png"
+                        src="/assets/images/services/nlp.png"
                         alt=""
                         style={{ marginBottom: "8px", marginLeft: "8px" }}
                       />
@@ -809,14 +832,14 @@ export default function Home() {
                 data-aos="fade-up"
                 data-aos-duration={1400}
               >
-                <div className="service4-boxarea5 text-center margin-b24">
+                <div className="service4-boxarea5 text-center ">
                   <div className="service5-boxarea5">
-                    <div className="service5-icons margin-b20">
+                    <div className=" margin-b20">
                       <img
                         width={60}
                         height={60}
                         style={{ marginLeft: "8px", marginBottom: "8px" }}
-                        src="/assets/images/solutions/machine learning.png"
+                        src="/assets/images/services/mldl.png"
                         alt=""
                       />
                     </div>
@@ -835,11 +858,11 @@ export default function Home() {
               >
                 <div className="service4-boxarea5 text-center">
                   <div className="service5-boxarea5">
-                    <div className="service5-icons margin-b20">
+                    <div className=" margin-b20">
                       <img
                         width={60}
                         height={60}
-                        src="/assets/images/solutions/kg.png"
+                        src="/assets/images/services/kg.png"
                         alt=""
                       />
                     </div>

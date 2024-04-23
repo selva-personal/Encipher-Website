@@ -17,10 +17,13 @@ export default function ServicePage() {
           >
             <div className="service-haeder-text text-center margin-b60">
               <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
-              Healthcare Optimization Services
+                Healthcare Optimization Services
               </h1>
               <h1 className="font-outfit font-16 weight-400 lineh-26 colorhp12 margin-b20">
-              Improving healthcare processes involves transitioning from retrospective to prospective reviews, RADV audits, specialty surgical services, remote patient monitoring, and revenue cycle management
+                Improving healthcare processes involves transitioning from
+                retrospective to prospective reviews, RADV audits, specialty
+                surgical services, remote patient monitoring, and revenue cycle
+                management
               </h1>
             </div>
           </div>
@@ -33,22 +36,28 @@ export default function ServicePage() {
           >
             <div className="service-after-before">
               <div className="service2-icon">
-              <img src="/assets/images/services/RiskAdjustment-coding-icon.png" width={40} height={40} alt="" />
+                <img
+                  src="/assets/images/services/RiskAdjustment-coding-icon.png"
+                  width={40}
+                  height={40}
+                  alt=""
+                />
               </div>
 
               <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-              Risk Adjustment Coding
+                Risk Adjustment Coding
               </h1>
 
               <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-              Encipher Health provides vital Risk Adjustment Coding and RADV Audit services, ensuring accurate documentation, revenue optimization, and compliance.
-
+                Encipher Health provides vital Risk Adjustment Coding and RADV
+                Audit services, ensuring accurate documentation, revenue
+                optimization, and compliance.
               </p>
               <Link
                 href="/risk-adjustment-coding"
-                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
               >
-                LEARN MORE{" "}
+                Learn More{" "}
                 <span>
                   <i className="fa-solid fa-arrow-right-long" />
                 </span>
@@ -62,21 +71,27 @@ export default function ServicePage() {
           >
             <div className="service-after-before">
               <div className="service2-icon">
-                <img src="/assets/images/services/multispeciality-coding-icon.png" width={40} height={40} alt="" />
+                <img
+                  src="/assets/images/services/multispeciality-coding-icon.png"
+                  width={40}
+                  height={40}
+                  alt=""
+                />
               </div>
 
               <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-              Multi-Specialty Coding
+                Multi-Specialty Coding
               </h1>
 
               <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-              Encipher Health ensures accurate medical code allocation across specialties like E/M and General Surgery, ensuring compliance.
+                Encipher Health ensures accurate medical code allocation across
+                specialties like E/M and General Surgery, ensuring compliance.
               </p>
               <Link
                 href="/multi-specialty-coding"
-                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
               >
-                LEARN MORE{" "}
+                Learn More{" "}
                 <span>
                   <i className="fa-solid fa-arrow-right-long" />
                 </span>
@@ -90,22 +105,27 @@ export default function ServicePage() {
           >
             <div className="service-after-before">
               <div className="service2-icon">
-                <img src="/assets/images/services/Valueaddedservices-icon.png" width={40} height={40} alt="" />
+                <img
+                  src="/assets/images/services/Valueaddedservices-icon.png"
+                  width={40}
+                  height={40}
+                  alt=""
+                />
               </div>
 
               <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-              Value Added Services
+                Value Added Services
               </h1>
 
               <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-              Encipher Health employs Predictive Risk Analysis, RPM technology, and CCM to improve healthcare outcomes effectively.
-
+                Encipher Health employs Predictive Risk Analysis, RPM
+                technology, and CCM to improve healthcare outcomes effectively.
               </p>
               <Link
                 href="/value-added-services"
-                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
               >
-                LEARN MORE{" "}
+                Learn More{" "}
                 <span>
                   <i className="fa-solid fa-arrow-right-long" />
                 </span>
@@ -120,22 +140,28 @@ export default function ServicePage() {
           >
             <div className="service-after-before">
               <div className="service2-icon">
-                <img src="/assets/images/services/Revenuecyclemanagement-icon.png" width={40} height={40} alt="" />
+                <img
+                  src="/assets/images/services/Revenuecyclemanagement-icon.png"
+                  width={40}
+                  height={40}
+                  alt=""
+                />
               </div>
 
               <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-              Revenue Cycle Management
+                Revenue Cycle Management
               </h1>
 
               <p className="font-outfit font-16 lineh-26 weight-400 color-15">
-              Encipher Health enhances financial performance through Predictive Risk Analysis, CDI implementation, and denial management services.
-
+                Encipher Health enhances financial performance through
+                Predictive Risk Analysis, CDI implementation, and denial
+                management services.
               </p>
               <Link
                 href="/revenue-cycle-management"
-                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
               >
-                LEARN MORE{" "}
+                Learn More{" "}
                 <span>
                   <i className="fa-solid fa-arrow-right-long" />
                 </span>

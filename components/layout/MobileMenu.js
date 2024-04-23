@@ -34,11 +34,12 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
             <div className="mobile-header-elements">
               <div className="mobile-logo">
                 <Link href="/">
-                  <div style={{ width: "129px" }}>
-                    {/* <img loading="lazy"
-                      src="/assets/images/icons1/Untitled design 6.png"
+                  <div style={{ width: "100px" }}>
+                    <img
+                      loading="lazy"
+                      src="/assets/images/footer/footer-logo.png"
                       alt=""
-                    /> */}
+                    />
                   </div>
                 </Link>
               </div>

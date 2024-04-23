@@ -4030,6 +4030,7 @@ span.freedom {
 
 .about-3-images {
   position: relative;
+  margin-left: 20px;
 }
 
 img.elementor-17 {
@@ -4677,6 +4678,9 @@ span.about1-span {
 .about-7textarea {
   padding: 0 0 0 50px;
 }
+.about-77textarea {
+  padding: 0 50px 0 0;
+}
 
 .pera-background1 {
   position: relative;
@@ -4881,7 +4885,11 @@ span.about10span {
 }
 
 span.aropaln2 {
-  background: #9fa7f9;
+  /* background: #9fa7f9; */
+  background: var(
+    --button-linner,
+    linear-gradient(130deg, #1252de 0%, rgba(109, 15, 221, 0.53) 100%)
+  );
   padding: 10px 16px;
   border-radius: 4px;
 }
@@ -5170,6 +5178,7 @@ span.tax-palnning {
 
 .service2-icon {
   background: #e8edf1;
+
   height: 70px;
   display: inline-block;
   width: 70px;
@@ -5187,8 +5196,10 @@ span.tax-palnning {
 }
 
 .service-after-before::after {
-  border-radius: 5px;
+  border-radius: 40px;
   background: #fff;
+  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+  box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 9px;
   content: "";
   position: absolute;
   height: 100%;
@@ -5225,7 +5236,7 @@ a.learn-more span {
   width: 100%;
   left: 0;
   top: 0;
-  background-image: url(../images/sectionimg/servicebg.png);
+  /* background-image: url(../images/sectionimg/servicebg.png); */
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -5235,9 +5246,9 @@ a.learn-more span {
 }
 
 .service-after-before:hover::before {
-  border-radius: 5px;
+  border-radius: 40px;
   opacity: 0.88;
-  background-image: url(../images/sectionimg/sedateproduct.png);
+  /* background-image: url(../images/sectionimg/sedateproduct.png); */
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -5246,9 +5257,9 @@ a.learn-more span {
 }
 
 .service-after-before:hover::after {
-  border-radius: 5px;
+  border-radius: 40px;
   opacity: 0.88;
-  background-color: rgb(12, 16, 76);;
+  background-color: rgb(12, 16, 76);
   z-index: 1;
   transition: all 0.4s ease-in-out;
 }
@@ -5435,8 +5446,8 @@ img.elementor-18 {
 
 .service4-boxarea5 {
   background: #fff;
-  min-width: 252px;
-  min-height: 175px;
+  min-width: 200px;
+  min-height: 140px;
   display: flex;
   line-height: 50px;
   text-align: center;
@@ -5448,23 +5459,23 @@ img.elementor-18 {
 
 .service4-boxarea5:hover {
   border-radius: 15px;
-  background: var(--main-color, #1a237e);
+  /* background: var(--main-color, #1a237e); */
   transition: all 0.4s ease-in-out;
 }
 
-.service4-boxarea5:hover .service5-icons {
+/* .service4-boxarea5:hover .service5-icons {
   background: #fff;
   transition: all 0.4s ease-in-out;
 }
 
 .service4-boxarea5:hover .service5-icons img {
   filter: brightness(1) invert(1);
-  /* background: #000; */
+  background: #000;
   transition: all 0.4s ease-in-out;
-}
+} */
 
 .service4-boxarea5:hover p {
-  color: #fff;
+  /* color: #fff; */
   transition: all 0.4s ease-in-out;
 }
 
@@ -5479,11 +5490,11 @@ img.elementor25 {
   right: 0;
 }
 
-.service4-boxarea5 {
-  /* box-shadow: 0px 0px 49px 0px rgba(0, 0, 0, 0.09);
-   */
+/* .service4-boxarea5 {
+  box-shadow: 0px 0px 49px 0px rgba(0, 0, 0, 0.09);
+  
   box-shadow: 0px 0px 9px 4px #888888;
-}
+} */
 
 .service3-boxarea.bgservice2 {
   box-shadow: 0px 0px 49px 0px rgba(0, 0, 0, 0.09);
@@ -5791,7 +5802,7 @@ img.approahimages {
 .checkservice-area p span {
   border-radius: 160px;
   /* background: #141b2c; */
-  background-color: rgb(12, 16, 76)   ;
+  background-color: rgb(12, 16, 76);
   height: 20px;
   width: 20px;
   display: inline-block;
@@ -7629,6 +7640,20 @@ h1.point {
   transition: all 0.3s ease-in-out;
 
   box-shadow: 6px 11px 14px -8px #888888;
+
+  display: flex;
+  align-items: center;
+}
+
+.work-textarea1 {
+  border-radius: 22px;
+  /* background: #fff; */
+  position: relative;
+  padding: 32px 24px;
+  margin-top: 80px;
+  transition: all 0.3s ease-in-out;
+
+  /* box-shadow: 6px 11px 14px -8px #888888; */
 
   display: flex;
   align-items: center;
@@ -11116,6 +11141,12 @@ button.theme-get-tex:hover::after {
   background-size: cover;
   position: relative;
 }
+.contact2-section-area2 {
+  /* background-image: url(../images/background2/background2.png); */
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
 
 .contact2-auhtor-section {
   position: relative;
@@ -11188,11 +11219,11 @@ img.elementor13 {
   left: 0;
 }
 
-img.elementor14 {
+/* img.elementor14 {
   position: absolute;
   top: -65px;
   right: -100px;
-}
+} */
 
 /* homepage2 contact */
 .contact3-image3 {

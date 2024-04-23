@@ -137,7 +137,183 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="about2-section-area " style={{backgroundColor:"rgb(245, 246, 254)", paddingTop:"5px  "}}>
+          <div
+            className="service-3-section-area "
+            style={{
+              paddingBottom: "70px",
+              paddingTop: "70px",
+              backgroundColor: "rgb(12, 16, 76)",
+            }}
+          >
+            <div className="container">
+              {/* <div className="row">
+              <div
+                className="col-lg-12"
+                data-aos="fade-up"
+                data-aos-duration={800}
+              >
+                <div className="service-4-textarea4 text-center margin-b60">
+                  <h1 className="font-lora font-48 lineh-56 weight-600 " style={{color:"white"}}>
+                    Our Expertise
+                  </h1>
+                </div>
+              </div>
+            </div> */}
+              <div
+                className="row"
+                style={{
+                  alignContent: "center",
+                  // justifyContent: "space-between",
+                }}
+              >
+                <div
+                  className="col-lg-2 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={800}
+                  style={{
+                    display: "flex",
+                    justifyContent: "center",
+                    alignItems: "center",
+                  }}
+                >
+                  <div className="service-4-textarea4 text-center ">
+                    <h1
+                      className="font-lora font-31 lineh-56 weight-600 "
+                      style={{ color: "white" }}
+                    >
+                      Our Expertise
+                    </h1>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-2 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={800}
+                >
+                  <div className="service4-boxarea5 text-center ">
+                    <div className="service5-boxarea5">
+                      <div className=" margin-b20">
+                        <img
+                          width={60}
+                          height={60}
+                          src="/assets/images/services/ai.png"
+                          alt=""
+                          // style={{ marginBottom: "4px" }}
+                        />
+                      </div>
+                      <div>
+                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                          AI
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-2 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                >
+                  <div className="service4-boxarea5 text-center ">
+                    <div className="service5-boxarea5">
+                      <div className=" margin-b20">
+                        <img
+                          width={60}
+                          height={60}
+                          src="/assets/images/services/ocr.png"
+                          alt=""
+                          // style={{ marginLeft: "8px", marginBottom: "13px" }}
+                        />
+                      </div>
+                      <div>
+                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                          OCR
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-2 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <div className="service4-boxarea5 text-center ">
+                    <div className="service5-boxarea5">
+                      <div className=" margin-b20">
+                        <img
+                          width={55}
+                          height={55}
+                          src="/assets/images/services/nlp.png"
+                          alt=""
+                          // style={{ marginBottom: "8px", marginLeft: "8px" }}
+                        />
+                      </div>
+                      <div>
+                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                          NLP
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-2 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1400}
+                >
+                  <div className="service4-boxarea5 text-center ">
+                    <div className="service5-boxarea5">
+                      <div className=" margin-b20">
+                        <img
+                          width={60}
+                          height={60}
+                          // style={{ marginLeft: "8px", marginBottom: "8px" }}
+                          src="/assets/images/services/mldl.png"
+                          alt=""
+                        />
+                      </div>
+                      <div>
+                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                          ML/DL
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-2 col-md-6"
+                  data-aos="fade-up"
+                  data-aos-duration={1000}
+                >
+                  <div className="service4-boxarea5 text-center">
+                    <div className="service5-boxarea5">
+                      <div className=" margin-b20">
+                        <img
+                          width={60}
+                          height={60}
+                          src="/assets/images/services/kg.png"
+                          alt=""
+                        />
+                      </div>
+                      <div>
+                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                          KG
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            className="about2-section-area "
+            style={{
+              backgroundColor: "rgb(245, 246, 254)",
+              paddingTop: "5px  ",
+            }}
+          >
             <div className="container">
               <div className="column align-items-center">
                 <div
@@ -149,7 +325,7 @@ export default function Home() {
                     className="about-2-textarea"
                     style={{
                       textAlign: "center",
-                   
+
                       marginTop: "30px",
                     }}
                   >
@@ -173,23 +349,25 @@ export default function Home() {
                       safeguarding this invaluable data.
                     </p>
                     <div className="row">
-            <div
-              className="col-lg-12 text-center"
-              data-aos="fade-up"
-              data-aos-duration={1200}
-              style={{}}
-            >
-              <div className="theme-btn4  d-inline-block margin-left service-center" style={{marginBottom:"61px"}}>
-                <Link
-                  href="/contact"
-                  className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
-                >
-                  Learn More{" "}
-                
-                </Link>
-              </div>
-            </div>
-          </div>
+                      <div
+                        className="col-lg-12 text-center"
+                        data-aos="fade-up"
+                        data-aos-duration={1200}
+                        style={{}}
+                      >
+                        <div
+                          className="theme-btn4  d-inline-block margin-left service-center"
+                          style={{ marginBottom: "61px" }}
+                        >
+                          <Link
+                            href="/contact"
+                            className="theme-btn5 font-outfit font-16  weight-700 margin-t32"
+                          >
+                            Learn More{" "}
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>

@@ -3894,6 +3894,13 @@ span.financila {
   padding: 16px 24px;
   margin-bottom: 20px;
 }
+.pera-background13 {
+  border-radius: 20px;
+  background: #002147;
+  padding: 16px 24px;
+  margin-bottom: 20px;
+  color: white;
+}
 
 .pera-background:hover p {
   color: #fff;
@@ -4885,11 +4892,14 @@ span.about10span {
 }
 
 span.aropaln2 {
+  background: #9fa7f9;
+  /* background-color: rgb(12, 16, 76); */
+  padding: 10px 16px;
+  border-radius: 4px;
+}
+span.aropaln22 {
   /* background: #9fa7f9; */
-  background: var(
-    --button-linner,
-    linear-gradient(130deg, #1252de 0%, rgba(109, 15, 221, 0.53) 100%)
-  );
+  background-color: rgb(12, 16, 76);
   padding: 10px 16px;
   border-radius: 4px;
 }
@@ -5392,6 +5402,10 @@ img.elementor-18 {
 }
 
 .service3-boxarea1:hover .service3-icon {
+  background: #fff;
+  transition: all 0.4s ease-in-out;
+}
+.service3-boxarea1:hover .service33-icon {
   background: #fff;
   transition: all 0.4s ease-in-out;
 }
@@ -6419,7 +6433,8 @@ img.elmentors66 {
 
 .service-vectorarea {
   border-radius: 70px;
-  background: #22bfca;
+  /* background: #22bfca; */
+  /* background-color: red; */
   display: inline-block;
   height: 70px;
   width: 70px;
@@ -6428,7 +6443,7 @@ img.elmentors66 {
 }
 
 .service-vectorarea img {
-  filter: brightness(0) invert(1);
+  filter: brightness(1) invert(0);
 }
 
 .service11-boxtext {
@@ -6476,6 +6491,8 @@ img.elmentors66 {
 
 .service11-boxarea:hover .service11-boxtext {
   width: 100%;
+  transition: all 0.4s ease-in-out;
+  left: 0;
   transition: all 0.4s ease-in-out;
   left: 0;
   padding: 64px 60px 24px 60px;
@@ -6718,7 +6735,7 @@ a.thmbtn12::after {
 }
 
 .service-vectorarea.servicevector {
-  background: #0c104c;
+  /* background: #0c104c; */
 }
 
 .themebtn11.thmbtn12 {
@@ -12277,10 +12294,30 @@ span.current {
   border-radius: 50%;
 }
 
+.service33-icon {
+  /* background: #dce7f2; */
+  display: inline-block;
+  height: 64px;
+  width: 64px;
+  text-align: center;
+  line-height: 64px;
+  border-radius: 50%;
+}
+.service33-icon {
+  position: absolute;
+}
+
 .service3-boxarea1 {
   border-radius: 2px;
   background: #f4f8ff;
   padding: 28px 20px;
+  position: relative;
+}
+
+.service3-boxarea11 {
+  border-radius: 2px;
+  /* background: #f4f8ff; */
+  /* padding: 28px 20px; */
   position: relative;
 }
 

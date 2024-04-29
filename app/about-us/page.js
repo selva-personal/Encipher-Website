@@ -179,7 +179,7 @@ export default function Home() {
                   <div className="service-4-textarea4 text-center ">
                     <h1
                       className="font-lora font-31 lineh-56 weight-600 "
-                      style={{ color: "white" }}
+                      style={{ color: "white", marginBottom: "30px" }}
                     >
                       Our Expertise
                     </h1>
@@ -307,6 +307,7 @@ export default function Home() {
               </div>
             </div>
           </div>
+
           <div
             className="about2-section-area "
             style={{
@@ -378,7 +379,7 @@ export default function Home() {
             className="client2-scetion-area service2-section-areas-first "
             style={{
               paddingBottom: "10px",
-              // paddingTop: "86px",
+
               backgroundColor: "rgb(245, 246, 254)",
             }}
           >
@@ -386,16 +387,23 @@ export default function Home() {
               <div className="row  " style={{ marginBottom: "25px" }}>
                 <div
                   className="col-lg-6"
-                  data-aos="fade-left"
-                  data-aos-duration={1000}
+                  // data-aos="fade-left"
+                  // data-aos-duration={1000}
                   style={{ padding: "20px" }}
                 >
-                  <div className="client2-textarea">
-                    <h1 className="font-lora  weight-600 color-ni  hippafont ">
+                  <div
+                    className="client2-textarea"
+                    style={{
+                      boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
+                      borderRadius: "20px",
+                      padding: "90px 0px 20px 19px",
+                    }}
+                  >
+                    <h1 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
                       Next-Generation Security Solutions for Superior Data
                       Protection{" "}
                     </h1>
-                    <div
+                    {/* <div
                       style={{
                         display: "flex",
                         justifyContent: "center",
@@ -409,12 +417,9 @@ export default function Home() {
                         width={250}
                         height={200}
                       />
-                    </div>
+                    </div> */}
                     <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
-                      <a href="/cogentai" style={{ color: "#091693" }}>
-                        HIPAA
-                      </a>{" "}
-                      Compliant
+                      HIPAA Compliant
                     </p>
 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
@@ -423,38 +428,39 @@ export default function Home() {
                       for robust security measures to safeguard patient data
                       against unauthorized access, breaches, or cyberattacks.
                       The Health Insurance Portability and Accountability Act
-                      (HIPAA) furnishes guidelines for establishing safeguards
-                      and controls to ensure the confidentiality, integrity, and
+                      <a href="/cogentai" style={{ color: "#091693" }}>
+                        (HIPAA)
+                      </a>{" "}
+                      furnishes guidelines for establishing safeguards and
+                      controls to ensure the confidentiality, integrity, and
                       availability of electronic PHI.
                     </p>
+                    <div style={{ width: "100%", display: "flex" }}>
+                      <div
+                        className="service-vectorare-about1 servicevector ts  "
+                        style={{ backgroundColor: "rgb(245, 246, 254)" }}
+                      >
+                        <img
+                          src="/assets/images/about-us/Untitleddesign.png"
+                          alt=""
+                          className="ts"
+                        />
+                      </div>
+                    </div>
                   </div>
                 </div>
+
                 <div
                   className="col-lg-6"
-                  data-aos="fade-left"
-                  data-aos-duration={1000}
+                  // data-aos="fade-left"
+                  // data-aos-duration={1000}
                   style={{ padding: "20px" }}
                 >
-                  <div className="client2-textarea">
+                  <div className="client2-textarea rectanglebox">
                     <h1 className="font-lora  weight-600 color-ni  bottomspaceremove hippafont ">
                       Our Partners in Patient Data Protection Platform{" "}
                     </h1>
-                    <div
-                      style={{
-                        display: "flex",
-                        justifyContent: "center",
-                        alignItems: "center",
-                        marginBottom: "20px",
-                      }}
-                    >
-                      <img
-                        loading="lazy"
-                        src="/assets/images/about-us/microsoft.png"
-                        alt=""
-                        width={250}
-                        height={150}
-                      />
-                    </div>
+
                     <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure
                     </p>
@@ -466,6 +472,18 @@ export default function Home() {
                       organizations in navigating compliance requirements by
                       offering compliance tools and resources.
                     </p>
+                    <div style={{ width: "100%" }}>
+                      <div
+                        className="service-vectorare-about servicevector ts circlehippa"
+                        style={{ backgroundColor: "rgb(245, 246, 254)" }}
+                      >
+                        <img
+                          src="/assets/images/about-us/microsoft-image.png"
+                          alt=""
+                          className="ts"
+                        />
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -474,8 +492,7 @@ export default function Home() {
           <div
             className="about2-section-area "
             style={{
-              background:
-                " linear-gradient(130deg, #1252DE 0%, rgba(109, 15, 221, 0.53) 100%)",
+              background: "#002147",
             }}
           >
             <div className="container">
@@ -488,7 +505,7 @@ export default function Home() {
                     }}
                   >
                     <h1
-                      className="font-outfit font-20 weight-400  color-17 margin-b20 speaktoanexpert"
+                      className="font-outfit font-30 weight-400  color-17 margin-b20 speaktoanexpert"
                       data-aos="fade-left"
                       data-aos-duration={1000}
                       style={{
@@ -508,8 +525,8 @@ export default function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{
-                          marginLeft: "10px",
-                          padding: "10px",
+                          marginLeft: "47px",
+                          padding: "18px",
                           paddingTop: "12px",
                           backgroundColor: "white",
                           borderRadius: "10px",

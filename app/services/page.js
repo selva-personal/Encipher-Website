@@ -336,7 +336,7 @@ export default function Home() {
                     <div
                       className="work-textarea "
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -346,7 +346,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
                         style={{
-                          fontSize: "24px",
+                          fontSize: "22px",
                           marginBottom: "0px",
                           color: value === "one" ? "white" : "#002147",
                         }}
@@ -390,7 +390,7 @@ export default function Home() {
                     <div
                       className="work-textarea"
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -400,7 +400,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
-                          fontSize: "25px",
+                          fontSize: "22px",
                           marginBottom: "0px",
                           color: value === "two" ? "white" : "#002147",
                         }}
@@ -443,7 +443,7 @@ export default function Home() {
                     <div
                       className="work-textarea"
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -454,7 +454,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
-                          fontSize: "25px",
+                          fontSize: "22px",
                           marginBottom: "0px",
                           color: value === "three" ? "white" : "#002147",
                         }}
@@ -497,7 +497,7 @@ export default function Home() {
                     <div
                       className="work-textarea"
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -507,7 +507,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
-                          fontSize: "25px",
+                          fontSize: "22px",
                           marginBottom: "0px",
                           color: value === "four" ? "white" : "#002147",
                         }}
@@ -534,6 +534,7 @@ export default function Home() {
                 </a>
               )}
             </div>
+
             <div className="nocurosel">
               <div
                 className="row "
@@ -554,7 +555,7 @@ export default function Home() {
                     <div
                       className="work-textarea "
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -564,7 +565,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
                         style={{
-                          fontSize: "20px",
+                          fontSize: "25px",
                           marginBottom: "0px",
                           color: value === 1 ? "white" : "#002147",
                         }}
@@ -580,12 +581,18 @@ export default function Home() {
                         }}
                       >
                         <img
-                          src="/assets/images/services/RiskAdjustment-coding-icon.png"
+                          src="/assets/images/services/crisis-management.svg"
                           alt=""
                           className="ts "
                           height={40}
                           width={40}
-                          style={{ marginTop: "8px" }}
+                          style={{
+                            marginTop: "8px",
+                            filter:
+                              value === 1
+                                ? " brightness(0) invert(0)"
+                                : "brightness(0) invert(1)",
+                          }}
                         />
                       </div>
                     </div>
@@ -607,7 +614,7 @@ export default function Home() {
                     <div
                       className="work-textarea"
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -617,7 +624,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
-                          fontSize: "20px",
+                          fontSize: "25px",
                           marginBottom: "0px",
                           color: value === 2 ? "white" : "#002147",
                         }}
@@ -632,12 +639,18 @@ export default function Home() {
                         }}
                       >
                         <img
-                          src="/assets/images/services/multispeciality-coding-icon.png"
+                          src="/assets/images/services/Multi-Specialty-Coding.svg"
                           alt=""
                           className="ts"
                           height={40}
                           width={40}
-                          style={{ marginTop: "8px" }}
+                          style={{
+                            marginTop: "8px",
+                            filter:
+                              value === 2
+                                ? " brightness(0) invert(0)"
+                                : "brightness(0) invert(1)",
+                          }}
                         />
                       </div>
                     </div>
@@ -658,7 +671,7 @@ export default function Home() {
                     <div
                       className="work-textarea"
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -668,7 +681,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
-                          fontSize: "20px",
+                          fontSize: "25px",
                           marginBottom: "0px",
                           color: value === 3 ? "white" : "#002147",
                         }}
@@ -683,12 +696,18 @@ export default function Home() {
                         }}
                       >
                         <img
-                          src="/assets/images/services/Valueaddedservices-icon.png"
+                          src="/assets/images/services/Value-Added-Services.svg"
                           alt=""
                           className="ts"
                           height={40}
                           width={40}
-                          style={{ marginTop: "8px" }}
+                          style={{
+                            marginTop: "8px",
+                            filter:
+                              value === 3
+                                ? " brightness(0) invert(0)"
+                                : "brightness(0) invert(1)",
+                          }}
                         />
                       </div>
                     </div>
@@ -709,7 +728,7 @@ export default function Home() {
                     <div
                       className="work-textarea"
                       style={{
-                        height: "143px",
+                        height: "117px",
                         padding: "0px",
                         display: "flex",
                         justifyContent: "center",
@@ -719,7 +738,7 @@ export default function Home() {
                       <p
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
-                          fontSize: "20px",
+                          fontSize: "25px",
                           marginBottom: "0px",
                           color: value === 4 ? "white" : "#002147",
                         }}
@@ -733,12 +752,18 @@ export default function Home() {
                         }}
                       >
                         <img
-                          src="/assets/images/services/Revenuecyclemanagement-icon.png"
+                          src="/assets/images/services/Revenue-Cycle-Management.svg"
                           alt=""
                           className="ts"
                           height={40}
                           width={40}
-                          style={{ marginTop: "8px" }}
+                          style={{
+                            marginTop: "8px",
+                            filter:
+                              value === 4
+                                ? " brightness(0) invert(0)"
+                                : "brightness(0) invert(1)",
+                          }}
                         />
                       </div>
                     </div>
@@ -755,18 +780,23 @@ export default function Home() {
                     value === 1
                       ? "11%"
                       : value === 2
-                      ? "38%"
+                      ? "37%"
                       : value === 3
-                      ? " 63%"
-                      : " 88%",
+                      ? " 62%"
+                      : " 87%",
                 }}
                 className="uparrowsvg"
               >
                 <img src="/assets/images/services/downarrow.svg" alt="image" />
               </div>
               <div
+                style={{
+                  boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
+                  borderRadius: "20px",
+                  padding: "6px 0",
+                }}
 
-              // id="hcc-services"
+                // id="hcc-services"
               >
                 {value === 1 && (
                   <div

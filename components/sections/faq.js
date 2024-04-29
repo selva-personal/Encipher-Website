@@ -7,7 +7,7 @@ export default function FaQuestion() {
       style={{ paddingTop: "86px" }}
     >
       <div className="container">
-        <div className="row">
+        <div className="row margin-b20">
           <div
             className="col-lg-12"
             data-aos="fade-down"
@@ -18,13 +18,13 @@ export default function FaQuestion() {
               className="case-study-header text-center margin-b60"
               style={{ marginBottom: "23px" }}
             >
-              <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                Healthcare Optimization Services
+              <h1 className="font-outfit font-40 weight-600 lineh-52 color-17 ">
+                Frequently Asked Questions
               </h1>
             </div>
           </div>
         </div>
-        <div className="row">
+        {/* <div className="row">
           <div
             className="col-lg-12"
             data-aos="fade-down"
@@ -48,11 +48,8 @@ export default function FaQuestion() {
               </p>
             </div>
           </div>
-        </div>
-        <div
-          className="row align-items-center "
-          style={{ marginBottom: "25px" }}
-        >
+        </div> */}
+        <div className="row  " style={{ marginBottom: "25px" }}>
           <div
             className="col-lg-6"
             // data-aos="fade-left"
@@ -68,13 +65,13 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/management-solution/Data-Integration.png"
+                    src="/assets/images/FAQ-IMAGE/Risk-Adjustment-Coding.jpeg"
                     alt=""
                   />
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-600 color-ni margin-b">
                       How does Encipher Health support healthcare organizations
                       with Risk Adjustment Coding and RADV Audit services?
                     </h1>
@@ -100,13 +97,13 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/management-solution/Risk -dentification.png"
+                    src="/assets/images/FAQ-IMAGE/RADV-Audit-services.jpeg"
                     alt=""
                   />
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-600 color-ni margin-b">
                       What benefits do healthcare organizations gain from
                       partnering with Encipher Health for Risk Adjustment Coding
                       and RADV Audit services?
@@ -133,13 +130,13 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/management-solution/Coding-Accuracy.png"
+                    src="/assets/images/FAQ-IMAGE/Multi-Specialty-Coding.jpeg"
                     alt=""
                   />
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-lora font-20 lineh-30 weight-600 color-ni margin-b">
                       How does accurate Multi-Specialty Coding contribute to
                       healthcare compliance?
                     </h1>
@@ -166,7 +163,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/management-solution/Data-Integration.png"
+                    src="/assets/images/FAQ-IMAGE/revenue-optimization.jpeg"
                     alt=""
                   />
                 </div>
@@ -198,13 +195,13 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/management-solution/Risk -dentification.png"
+                    src="/assets/images/FAQ-IMAGE/Predictive-Risk-Analysis.jpeg"
                     alt=""
                   />
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-600 color-ni margin-b">
                       How does Encipher Health utilize Predictive Risk Analysis,
                       RPM, and CCM for enhanced healthcare outcomes?
                     </h1>
@@ -230,13 +227,13 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/management-solution/Coding-Accuracy.png"
+                    src="/assets/images/FAQ-IMAGE/revenue-cycle-management.jpeg"
                     alt=""
                   />
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-lora font-20 lineh-30 weight-600 color-ni margin-b">
                       What role does denial management play in healthcare
                       revenue cycle management?
                     </h1>
@@ -272,17 +269,9 @@ export default function FaQuestion() {
                   data-aos="fade-left"
                   data-aos-duration={1200}
                 >
-                  <div style={{ display: "flex", width: "100%" }}>
-                    <div
-                      style={{
-                        color: "white",
-                        width: "50%",
-                      }}
-                    >
-                      <h1
-                        className="font-lora font-24 lineh-30 weight-600  margin-b"
-                        style={{ color: "white", textAlign: "start" }}
-                      >
+                  <div className="morequestion">
+                    <div className="secondcards">
+                      <h1 className="font-lora font-30 lineh-30 weight-600  margin-b howstart">
                         Have More Questions?
                       </h1>
                       <p
@@ -292,16 +281,8 @@ export default function FaQuestion() {
                         Drop us a note and we’ll get back to you soon
                       </p>
                     </div>
-                    <div
-                      style={{
-                        color: "white",
-                        width: "50%",
-                        display: "flex",
-                        justifyContent: "end",
-                        alignItems: "center",
-                      }}
-                    >
-                      <div>
+                    <div className="thirdcards">
+                      <div className="getintouch">
                         <Link
                           href="/contact"
                           className="theme-btn5 font-outfit font-14  weight-700 "

@@ -6441,8 +6441,35 @@ img.elmentors66 {
   transition: all 0.4s ease-in-out;
   line-height: 60px;
 }
+.service-vectorare-about {
+  border-radius: 20px;
+  /* background: #22bfca; */
+  /* background-color: red; */
+  display: inline-block;
+  height: 114px;
+  width: 284px;
+  transition: all 0.4s ease-in-out;
+  line-height: 60px;
+}
+.service-vectorare-about1 {
+  border-radius: 20px;
+  /* background: #22bfca; */
+  /* background-color: red; */
+  display: inline-block;
+  height: 114px;
+  width: 284px;
+  transition: all 0.4s ease-in-out;
+  line-height: 60px;
+}
 
 .service-vectorarea img {
+  filter: brightness(1) invert(0);
+}
+
+.service-vectorare-about {
+  filter: brightness(1) invert(0);
+}
+.service-vectorare-about1 {
   filter: brightness(1) invert(0);
 }
 
@@ -6466,6 +6493,23 @@ img.elmentors66 {
   position: absolute;
   top: -28%;
   left: 8%;
+  text-align: center;
+  vertical-align: middle;
+  z-index: 2;
+}
+
+.service-vectorare-about {
+  position: absolute;
+  top: -7%;
+  left: 53%;
+  text-align: center;
+  vertical-align: middle;
+  z-index: 2;
+}
+.service-vectorare-about1 {
+  position: absolute;
+  top: -7%;
+  left: 19%;
   text-align: center;
   vertical-align: middle;
   z-index: 2;
@@ -7619,6 +7663,10 @@ img.elementors78 {
   position: relative;
 }
 
+.work-iimigrationareaabout {
+  position: relative;
+}
+
 .work-border {
   border: none;
   height: 110px;
@@ -7649,6 +7697,20 @@ h1.point {
 }
 
 .work-textarea {
+  border-radius: 22px;
+  background: #fff;
+  position: relative;
+  padding: 32px 24px;
+  margin-top: 80px;
+  transition: all 0.3s ease-in-out;
+
+  box-shadow: 6px 11px 14px -8px #888888;
+
+  display: flex;
+  align-items: center;
+}
+
+.work-textareaconduct {
   border-radius: 22px;
   background: #fff;
   position: relative;
@@ -7694,7 +7756,15 @@ h1.point {
   transition: all 0.4s ease-in-out;
   margin-bottom: 30px;
 }
+.work-iimigrationareaabout {
+  transition: all 0.4s ease-in-out;
+  margin-bottom: 30px;
+}
 
+.work-iimigrationarea:hover .work-textarea {
+  background: #22bfca;
+  transition: all 0.4s ease-in-out;
+}
 .work-iimigrationarea:hover .work-textarea {
   background: #22bfca;
   transition: all 0.4s ease-in-out;

@@ -1779,15 +1779,182 @@ Description:
 
 .leftarrow {
   position: relative;
-  top: 212px;
+  top: 187px;
   z-index: 1000;
   right: 20px;
 }
 .rightarrow {
   position: relative;
-  top: 212px;
+  top: 187px;
   z-index: 1000;
   left: 20px;
+}
+.morequestion {
+  display: flex;
+  width: 100%;
+}
+.howstart {
+  text-align: start;
+  color: white;
+}
+.secondcards {
+  color: white;
+  width: 50%;
+}
+.thirdcards {
+  color: white;
+  width: 50%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.getintouch {
+  margin-top: 0px;
+}
+
+.rectanglebox {
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  padding: 90px 0px 20px 19px;
+  border-radius: 20px;
+  height: 436px;
+}
+
+.circlehippa {
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+@media screen and (min-width: 320px) and (max-width: 550px) {
+  /* .service-vectorare-about1 {
+    top: -2%;
+    left: 12%;
+  }
+
+  .service-vectorare-about {
+    top: 53%;
+    left: 13%;
+  } */
+
+  .service-vectorare-about1 {
+    height: 114px;
+    width: 210px;
+  }
+  .service-vectorare-about {
+    height: 114px;
+    width: 210px;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 380px) {
+  .service-vectorare-about1 {
+    top: -2%;
+    left: 12%;
+  }
+
+  .service-vectorare-about {
+    top: 53%;
+    left: 13%;
+  }
+}
+
+@media screen and (min-width: 381px) and (max-width: 480px) {
+  .service-vectorare-about1 {
+    top: -2%;
+    left: 13%;
+  }
+
+  .service-vectorare-about {
+    top: 52%;
+    left: 13%;
+  }
+}
+@media screen and (min-width: 481px) and (max-width: 600px) {
+  .service-vectorare-about1 {
+    top: -2%;
+    left: 13%;
+  }
+
+  .service-vectorare-about {
+    top: 50%;
+    left: 13%;
+  }
+}
+@media screen and (min-width: 601px) and (max-width: 768px) {
+  .service-vectorare-about1 {
+    top: -2%;
+    left: 23%;
+  }
+
+  .service-vectorare-about {
+    top: 50%;
+    left: 23%;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 782px) {
+  .service-vectorare-about1 {
+    top: -2%;
+    left: 11%;
+  }
+
+  .service-vectorare-about {
+    top: 45%;
+    left: 11%;
+  }
+}
+
+@media screen and (min-width: 782px) and (max-width: 992px) {
+  .service-vectorare-about1 {
+    top: -2%;
+    left: 19%;
+  }
+
+  .service-vectorare-about {
+    top: 45%;
+    left: 19%;
+  }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1025px) {
+  .service-vectorare-about1 {
+    top: -5%;
+    left: 9%;
+  }
+
+  .service-vectorare-about {
+    top: -5%;
+    left: 57%;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 479px) {
+  .rectanglebox {
+    height: auto;
+  }
+}
+@media screen and (min-width: 992px) and (max-width: 1399px) {
+  .rectanglebox {
+    height: 513px;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 479px) {
+  .morequestion {
+    display: flex;
+    flex-direction: column;
+  }
+  .howstart {
+    text-align: start;
+  }
+  .secondcards {
+    width: auto;
+  }
+  .thirdcards {
+    justify-content: center;
+    width: auto;
+  }
+  .getintouch {
+    margin-top: 25px;
+  }
 }
 
 @media screen and (min-width: 501px) and (max-width: 991px) {

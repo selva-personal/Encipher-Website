@@ -776,6 +776,7 @@ export default function Home() {
               <div
                 style={{
                   position: "relative",
+                  top: "-13px",
                   left:
                     value === 1
                       ? "11%"

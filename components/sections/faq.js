@@ -71,7 +71,7 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       How does Encipher Health support healthcare organizations
                       with Risk Adjustment Coding and RADV Audit services?
                     </h1>
@@ -103,7 +103,7 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       What benefits do healthcare organizations gain from
                       partnering with Encipher Health for Risk Adjustment Coding
                       and RADV Audit services?
@@ -136,7 +136,7 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-lora font-20 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       How does accurate Multi-Specialty Coding contribute to
                       healthcare compliance?
                     </h1>
@@ -169,7 +169,7 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       What services does Encipher Health offer to support
                       accurate documentation and revenue optimization?
                     </h1>
@@ -201,7 +201,7 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       How does Encipher Health utilize Predictive Risk Analysis,
                       RPM, and CCM for enhanced healthcare outcomes?
                     </h1>
@@ -233,7 +233,7 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-lora font-20 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       What role does denial management play in healthcare
                       revenue cycle management?
                     </h1>
@@ -271,7 +271,10 @@ export default function FaQuestion() {
                 >
                   <div className="morequestion">
                     <div className="secondcards">
-                      <h1 className="font-lora font-30 lineh-30 weight-600  margin-b howstart">
+                      <h1
+                        className="font-lora font-30 lineh-30 weight-600   howstart"
+                        style={{ marginBottom: "10px" }}
+                      >
                         Have More Questions?
                       </h1>
                       <p

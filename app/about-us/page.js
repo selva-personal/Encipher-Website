@@ -526,11 +526,12 @@ export default function Home() {
                         rel="noopener noreferrer"
                         style={{
                           marginLeft: "47px",
-                          padding: "18px",
-                          paddingTop: "12px",
-                          backgroundColor: "white",
+                          padding: "19px",
+                          background:
+                            "linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%)",
                           borderRadius: "10px",
                           fontSize: "16px",
+                          color: "white",
 
                           cursor: "pointer", // Add cursor pointer for better UX
                         }}

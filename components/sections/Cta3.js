@@ -60,7 +60,7 @@ export default function Cta3() {
       style={{ display: "flex", justifyContent: "center" }}
     >
       <div
-        className="row container"
+        className="row "
         style={{
           padding: "10px 0px",
           display: "flex",

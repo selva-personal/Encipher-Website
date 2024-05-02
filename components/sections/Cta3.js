@@ -55,14 +55,11 @@ export default function Cta3() {
   };
 
   return (
-    <div
-      className="events_main_container   "
-      style={{ display: "flex", justifyContent: "center" }}
-    >
+    <div className="  ">
       <div
         className="row "
         style={{
-          padding: "10px 0px",
+          // padding: "10px 0px",
           display: "flex",
           justifyContent: "center",
         }}

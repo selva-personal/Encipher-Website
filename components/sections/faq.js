@@ -18,7 +18,10 @@ export default function FaQuestion() {
               className="case-study-header text-center margin-b60"
               style={{ marginBottom: "23px" }}
             >
-              <h1 className="font-outfit font-40 weight-600 lineh-52 color-17 ">
+              <h1
+                className="font-outfit font-40 weight-600 lineh-52  "
+                style={{ color: "#002147" }}
+              >
                 Frequently Asked Questions
               </h1>
             </div>

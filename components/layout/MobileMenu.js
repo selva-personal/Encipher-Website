@@ -180,7 +180,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     href="/blogs"
                     className="font-ks font-16 weight-500 color-1"
                   >
-                    Our Blog
+                    Our Blogs
                   </Link>
                 </li>
                 <li>

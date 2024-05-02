@@ -235,7 +235,7 @@ export default function Header2({ scroll }) {
                               href="/blogs"
                               className="font-outfit font-16 weight-500 color"
                             >
-                              Our Blog
+                              Our Blogs
                             </Link>
                           </li>
                           <li>

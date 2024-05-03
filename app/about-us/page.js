@@ -435,7 +435,7 @@ export default function Home() {
                       controls to ensure the confidentiality, integrity, and
                       availability of electronic PHI.
                     </p>
-                    <div style={{ width: "100%", display: "flex" }}>
+                    <div style={{ width: "100%" }}>
                       <div
                         className="service-vectorare-about1 servicevector ts  "
                         style={{ backgroundColor: "rgb(245, 246, 254)" }}
@@ -443,7 +443,7 @@ export default function Home() {
                         <img
                           src="/assets/images/about-us/Untitleddesign.png"
                           alt=""
-                          className="ts"
+                          // className="ts"
                         />
                       </div>
                     </div>
@@ -472,15 +472,15 @@ export default function Home() {
                       organizations in navigating compliance requirements by
                       offering compliance tools and resources.
                     </p>
-                    <div style={{ width: "100%" }}>
+                    <div className="w-100" style={{ width: "100%" }}>
                       <div
-                        className="service-vectorare-about servicevector ts circlehippa"
+                        className="service-vectorare-about servicevector ts "
                         style={{ backgroundColor: "rgb(245, 246, 254)" }}
                       >
                         <img
-                          src="/assets/images/about-us/microsoft-image.png"
+                          src="/assets/images/about-us/azure.png"
                           alt=""
-                          className="ts"
+                          // className="ts"
                         />
                       </div>
                     </div>

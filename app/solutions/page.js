@@ -87,7 +87,10 @@ export default function Home() {
                     {" "}
                     Integrated Digital Health Data Acquisition
                   </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                  <p
+                    className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 "
+                    style={{ paddingTop: "1rem" }}
+                  >
                     Acquire essential data swiftly with adaptable EHR data
                     services, tailored to your organization and healthcare
                     partners' needs for seamless collaboration and efficient
@@ -132,7 +135,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Integrate data from multiple sources, such as
                               Electronic Health Records (EHRs), claims data, lab
                               results and other relevant healthcare systems.
@@ -174,7 +177,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Utilize algorithms and analytics to identify
                               patients with potential chronic conditions or
                               high-risk medical conditions.
@@ -216,7 +219,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               AI driven capability to assign appropriate codes
                               to patients based on their health status and
                               medical conditions.
@@ -258,7 +261,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Support proactive interventions and care
                               management strategies based on{" "}
                               <a
@@ -305,7 +308,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Facilitate better documentation practices to
                               capture all relevant information for risk
                               adjustment.
@@ -347,7 +350,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Features that support compliance with regulatory
                               requirements and guidelines ,such as those set by
                               CMS.
@@ -389,7 +392,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Help providers understand their patient
                               population's risk distribution and potential areas
                               for improvement.
@@ -503,7 +506,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Encipher's HCC Indicator is a platform designed
                               for retrospective risk adjustment coding and
                               quality assurance. It utilizes established
@@ -547,7 +550,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Encipher's HCC scrutinizer is a cloud-based
                               platform for risk adjustment auditing,
                               incorporating state-of-the-art AI algorithms to
@@ -592,7 +595,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               HCC Comprehensive is a platform for risk
                               adjustment coding and auditing that empowers teams
                               to conduct comprehensive chart reviews
@@ -633,7 +636,7 @@ export default function Home() {
                   <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                     Interoperability
                   </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 solutionmarging">
                     Obtaining timely access to healthcare data and insights has
                     remained a persistent challenge for both payers and
                     providers.
@@ -674,7 +677,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging">
                               Encipher Data Factory is a healthcare data
                               interoperability platform that effectively and
                               securely acquires both structured and unstructured
@@ -708,15 +711,15 @@ export default function Home() {
         </div>
 
         <div
-            className="service-3-section-area "
-            style={{
-              paddingBottom: "70px",
-              paddingTop: "70px",
-              backgroundColor: "rgb(12, 16, 76)",
-            }}
-          >
-            <div className="container">
-              {/* <div className="row">
+          className="service-3-section-area "
+          style={{
+            paddingBottom: "70px",
+            paddingTop: "70px",
+            backgroundColor: "rgb(12, 16, 76)",
+          }}
+        >
+          <div className="container">
+            {/* <div className="row">
               <div
                 className="col-lg-12"
                 data-aos="fade-up"
@@ -729,154 +732,154 @@ export default function Home() {
                 </div>
               </div>
             </div> */}
+            <div
+              className="row"
+              style={{
+                alignContent: "center",
+                // justifyContent: "space-between",
+              }}
+            >
               <div
-                className="row"
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={800}
                 style={{
-                  alignContent: "center",
-                  // justifyContent: "space-between",
+                  display: "flex",
+                  justifyContent: "center",
+                  alignItems: "center",
                 }}
               >
-                <div
-                  className="col-lg-2 col-md-6"
-                  data-aos="fade-up"
-                  data-aos-duration={800}
-                  style={{
-                    display: "flex",
-                    justifyContent: "center",
-                    alignItems: "center",
-                  }}
-                >
-                  <div className="service-4-textarea4 text-center ">
-                    <h1
-                      className="font-lora font-31 lineh-56 weight-600 "
-                      style={{ color: "white", marginBottom: "30px" }}
-                    >
-                      Our Expertise
-                    </h1>
-                  </div>
+                <div className="service-4-textarea4 text-center ">
+                  <h1
+                    className="font-lora font-31 lineh-56 weight-600 "
+                    style={{ color: "white", marginBottom: "30px" }}
+                  >
+                    Our Expertise
+                  </h1>
                 </div>
-                <div
-                  className="col-lg-2 col-md-6"
-                  data-aos="fade-up"
-                  data-aos-duration={800}
-                >
-                  <div className="service4-boxarea5 text-center ">
-                    <div className="service5-boxarea5">
-                      <div className=" margin-b20">
-                        <img
-                          width={60}
-                          height={60}
-                          src="/assets/images/services/ai.png"
-                          alt=""
-                          // style={{ marginBottom: "4px" }}
-                        />
-                      </div>
-                      <div>
-                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
-                          AI
-                        </p>
-                      </div>
+              </div>
+              <div
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={800}
+              >
+                <div className="service4-boxarea5 text-center ">
+                  <div className="service5-boxarea5">
+                    <div className=" margin-b20">
+                      <img
+                        width={60}
+                        height={60}
+                        src="/assets/images/services/ai.png"
+                        alt=""
+                        // style={{ marginBottom: "4px" }}
+                      />
+                    </div>
+                    <div>
+                      <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                        AI
+                      </p>
                     </div>
                   </div>
                 </div>
-                <div
-                  className="col-lg-2 col-md-6"
-                  data-aos="fade-up"
-                  data-aos-duration={1000}
-                >
-                  <div className="service4-boxarea5 text-center ">
-                    <div className="service5-boxarea5">
-                      <div className=" margin-b20">
-                        <img
-                          width={60}
-                          height={60}
-                          src="/assets/images/services/ocr.png"
-                          alt=""
-                          // style={{ marginLeft: "8px", marginBottom: "13px" }}
-                        />
-                      </div>
-                      <div>
-                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
-                          OCR
-                        </p>
-                      </div>
+              </div>
+              <div
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={1000}
+              >
+                <div className="service4-boxarea5 text-center ">
+                  <div className="service5-boxarea5">
+                    <div className=" margin-b20">
+                      <img
+                        width={60}
+                        height={60}
+                        src="/assets/images/services/ocr.png"
+                        alt=""
+                        // style={{ marginLeft: "8px", marginBottom: "13px" }}
+                      />
+                    </div>
+                    <div>
+                      <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                        OCR
+                      </p>
                     </div>
                   </div>
                 </div>
-                <div
-                  className="col-lg-2 col-md-6"
-                  data-aos="fade-up"
-                  data-aos-duration={1200}
-                >
-                  <div className="service4-boxarea5 text-center ">
-                    <div className="service5-boxarea5">
-                      <div className=" margin-b20">
-                        <img
-                          width={55}
-                          height={55}
-                          src="/assets/images/services/nlp.png"
-                          alt=""
-                          // style={{ marginBottom: "8px", marginLeft: "8px" }}
-                        />
-                      </div>
-                      <div>
-                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
-                          NLP
-                        </p>
-                      </div>
+              </div>
+              <div
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={1200}
+              >
+                <div className="service4-boxarea5 text-center ">
+                  <div className="service5-boxarea5">
+                    <div className=" margin-b20">
+                      <img
+                        width={55}
+                        height={55}
+                        src="/assets/images/services/nlp.png"
+                        alt=""
+                        // style={{ marginBottom: "8px", marginLeft: "8px" }}
+                      />
+                    </div>
+                    <div>
+                      <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                        NLP
+                      </p>
                     </div>
                   </div>
                 </div>
-                <div
-                  className="col-lg-2 col-md-6"
-                  data-aos="fade-up"
-                  data-aos-duration={1400}
-                >
-                  <div className="service4-boxarea5 text-center ">
-                    <div className="service5-boxarea5">
-                      <div className=" margin-b20">
-                        <img
-                          width={60}
-                          height={60}
-                          // style={{ marginLeft: "8px", marginBottom: "8px" }}
-                          src="/assets/images/services/mldl.png"
-                          alt=""
-                        />
-                      </div>
-                      <div>
-                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
-                          ML/DL
-                        </p>
-                      </div>
+              </div>
+              <div
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={1400}
+              >
+                <div className="service4-boxarea5 text-center ">
+                  <div className="service5-boxarea5">
+                    <div className=" margin-b20">
+                      <img
+                        width={60}
+                        height={60}
+                        // style={{ marginLeft: "8px", marginBottom: "8px" }}
+                        src="/assets/images/services/mldl.png"
+                        alt=""
+                      />
+                    </div>
+                    <div>
+                      <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                        ML/DL
+                      </p>
                     </div>
                   </div>
                 </div>
-                <div
-                  className="col-lg-2 col-md-6"
-                  data-aos="fade-up"
-                  data-aos-duration={1000}
-                >
-                  <div className="service4-boxarea5 text-center">
-                    <div className="service5-boxarea5">
-                      <div className=" margin-b20">
-                        <img
-                          width={60}
-                          height={60}
-                          src="/assets/images/services/kg.png"
-                          alt=""
-                        />
-                      </div>
-                      <div>
-                        <p className="font-lora font-20 lineh-26 weight-600 color-31">
-                          KG
-                        </p>
-                      </div>
+              </div>
+              <div
+                className="col-lg-2 col-md-6"
+                data-aos="fade-up"
+                data-aos-duration={1000}
+              >
+                <div className="service4-boxarea5 text-center">
+                  <div className="service5-boxarea5">
+                    <div className=" margin-b20">
+                      <img
+                        width={60}
+                        height={60}
+                        src="/assets/images/services/kg.png"
+                        alt=""
+                      />
+                    </div>
+                    <div>
+                      <p className="font-lora font-20 lineh-26 weight-600 color-31">
+                        KG
+                      </p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
+        </div>
 
         <div className="client10-section-area ">
           <div className="container">

@@ -1914,7 +1914,7 @@ Description:
   }
 }
 
-@media screen and (min-width: 992px) and (max-width: 1025px) {
+@media screen and (min-width: 992px) and (max-width: 1030px) {
   .service-vectorare-about1 {
     top: -5%;
     left: 9%;
@@ -1923,6 +1923,54 @@ Description:
   .service-vectorare-about {
     top: -5%;
     left: 57%;
+  }
+}
+@media only screen and (min-width: 1280px) and (max-width: 1440px) {
+  /* Your styles for Mac laptops here */
+  .service-vectorare-about1 {
+    top: -5%;
+    left: 8%;
+  }
+
+  .service-vectorare-about {
+    top: -5%;
+    left: 53%;
+  }
+}
+
+@media screen and(min-width: 1030px) and (max-width: 1440px) {
+  .service-vectorare-about1 {
+    top: -5%;
+    left: 8%;
+  }
+
+  .service-vectorare-about {
+    top: -5%;
+    left: 53%;
+  }
+}
+@media screen and(min-width: 1760px) and (max-width: 1770px) {
+  .service-vectorare-about1 {
+    top: -5%;
+    left: 16% !important;
+  }
+}
+@media only screen and (min-width: 1771px) and (max-width: 1800px) {
+  .service-vectorare-about1 {
+    top: -5%;
+    left: 16% !important;
+  }
+}
+
+@media only screen and (min-width: 1800px) and (max-width: 2000px) {
+  .service-vectorare-about1 {
+    top: -5%;
+    left: 18%;
+  }
+
+  .service-vectorare-about {
+    top: -5%;
+    left: 52%;
   }
 }
 

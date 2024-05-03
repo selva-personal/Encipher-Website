@@ -10888,7 +10888,7 @@ img.elementors15 {
 }
 
 .accordion-body p {
-  opacity: 0.8;
+  /* opacity: 0.8; */
 }
 
 .autherblog-textarea {
@@ -15409,4 +15409,8 @@ pre {
   font-size: 16px;
   white-space: pre-wrap;
   font-family: var(--outfit-font-family);
+}
+.solutionmarging {
+  margin-bottom: 0px !important;
+  /* padding-top: 1rem; */
 }

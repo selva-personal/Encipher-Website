@@ -68,7 +68,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/FAQ-IMAGE/Risk-Adjustment-Coding.jpeg"
+                    src="/assets/images/FAQ-IMAGE/Risk-Adjustment-Coding.svg"
                     alt=""
                   />
                 </div>
@@ -100,7 +100,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/FAQ-IMAGE/RADV-Audit-services.jpeg"
+                    src="/assets/images/FAQ-IMAGE/RADV-Audit-services.svg"
                     alt=""
                   />
                 </div>
@@ -133,7 +133,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/FAQ-IMAGE/Multi-Specialty-Coding.jpeg"
+                    src="/assets/images/FAQ-IMAGE/Multi-Specialty-Coding.svg"
                     alt=""
                   />
                 </div>
@@ -166,7 +166,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/FAQ-IMAGE/revenue-optimization.jpeg"
+                    src="/assets/images/FAQ-IMAGE/revenue-optimization.svg"
                     alt=""
                   />
                 </div>
@@ -198,7 +198,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/FAQ-IMAGE/Predictive-Risk-Analysis.jpeg"
+                    src="/assets/images/FAQ-IMAGE/Predictive-Risk-Analysis.svg"
                     alt=""
                   />
                 </div>
@@ -230,7 +230,7 @@ export default function FaQuestion() {
                   <img
                     loading="lazy"
                     width={40}
-                    src="/assets/images/FAQ-IMAGE/revenue-cycle-management.jpeg"
+                    src="/assets/images/FAQ-IMAGE/revenue-cycle-management.svg"
                     alt=""
                   />
                 </div>

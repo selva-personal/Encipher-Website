@@ -556,7 +556,7 @@ export default function Home() {
                                   Net{" "}
                                   <a
                                     href="/cogentai"
-                                    style={{ color: "black" }}
+                                    style={{ color: "#6bbdcb" }}
                                   >
                                     {" "}
                                     Risk Adjustment Factor{" "}

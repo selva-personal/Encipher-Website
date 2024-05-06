@@ -6826,6 +6826,19 @@ a.thmbtn12::after {
 
   color: #000 !important;
 }
+
+.work-iimigrationarea.backhav1:hover .work-textarea p {
+  color: white !important;
+}
+.work-iimigrationarea.backhav2:hover .work-textarea p {
+  color: white !important;
+}
+.work-iimigrationarea.backhav3:hover .work-textarea p {
+  color: white !important;
+}
+.work-iimigrationarea.backhav4:hover .work-textarea p {
+  color: white !important;
+}
 .work-iimigrationarea.backhav2:hover .work-textarea {
   background: linear-gradient(90deg, rgba(134, 13, 204) 0%, #cf9eeb 100%);
 

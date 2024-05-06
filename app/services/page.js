@@ -358,17 +358,32 @@ export default function Home() {
                       <div
                         className="service-vectorarea servicevector     ts"
                         style={{
-                          backgroundColor: value === 1 ? "white" : "#002147",
+                          backgroundColor: value === 1 ? "#002147" : "white",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/RiskAdjustment-coding-icon.png"
-                          alt=""
-                          className="ts "
-                          height={40}
-                          width={40}
-                          style={{ marginTop: "8px" }}
-                        />
+                        {value === 1 ? (
+                          <img
+                            src="/assets/images/services/crisis-management.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/crisis-management-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -411,17 +426,32 @@ export default function Home() {
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
-                          backgroundColor: value === 2 ? "white" : "#002147",
+                          backgroundColor: value === 2 ? "#002147" : "white",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/multispeciality-coding-icon.png"
-                          alt=""
-                          className="ts"
-                          height={40}
-                          width={40}
-                          style={{ marginTop: "8px" }}
-                        />
+                        {value === 2 ? (
+                          <img
+                            src="/assets/images/services/Multi-Specialty-Coding.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="  /assets/images/services/Multi-Specialty-Coding-color.svg "
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -465,17 +495,35 @@ export default function Home() {
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
-                          backgroundColor: value === 4 ? "white" : "#002147",
+                          backgroundColor: value === 3 ? "#002147" : "white",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/Valueaddedservices-icon.png"
-                          alt=""
-                          className="ts"
-                          height={40}
-                          width={40}
-                          style={{ marginTop: "8px" }}
-                        />
+                        {value === 3 ? (
+                          <img
+                            src="
+                            /assets/images/services/Value-Added-Services.svg
+                            
+                           "
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/Value-Added-Services-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -517,17 +565,35 @@ export default function Home() {
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
-                          backgroundColor: value === 4 ? "white" : "#002147",
+                          backgroundColor: value === 4 ? "#002147" : "white",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/Revenuecyclemanagement-icon.png"
-                          alt=""
-                          className="ts"
-                          height={40}
-                          width={40}
-                          style={{ marginTop: "8px" }}
-                        />
+                        {value === 4 ? (
+                          <img
+                            src="
+                            /assets/images/services/Revenue-Cycle-Management.svg
+                            
+                            "
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/Revenue-Cycle-Management-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -580,20 +646,29 @@ export default function Home() {
                           backgroundColor: value === 1 ? "white" : "#002147",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/crisis-management.svg"
-                          alt=""
-                          className="ts "
-                          height={40}
-                          width={40}
-                          style={{
-                            marginTop: "8px",
-                            filter:
-                              value === 1
-                                ? " brightness(0) invert(0)"
-                                : "brightness(0) invert(1)",
-                          }}
-                        />
+                        {value === 1 ? (
+                          <img
+                            src="/assets/images/services/crisis-management-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/crisis-management.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -638,20 +713,29 @@ export default function Home() {
                           backgroundColor: value === 2 ? "white" : "#002147",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/Multi-Specialty-Coding.svg"
-                          alt=""
-                          className="ts"
-                          height={40}
-                          width={40}
-                          style={{
-                            marginTop: "8px",
-                            filter:
-                              value === 2
-                                ? " brightness(0) invert(0)"
-                                : "brightness(0) invert(1)",
-                          }}
-                        />
+                        {value === 2 ? (
+                          <img
+                            src="/assets/images/services/Multi-Specialty-Coding-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/Multi-Specialty-Coding.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -695,20 +779,29 @@ export default function Home() {
                           backgroundColor: value === 3 ? "white" : "#002147",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/Value-Added-Services.svg"
-                          alt=""
-                          className="ts"
-                          height={40}
-                          width={40}
-                          style={{
-                            marginTop: "8px",
-                            filter:
-                              value === 3
-                                ? " brightness(0) invert(0)"
-                                : "brightness(0) invert(1)",
-                          }}
-                        />
+                        {value === 3 ? (
+                          <img
+                            src="/assets/images/services/Value-Added-Services-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/Value-Added-Services.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -751,20 +844,29 @@ export default function Home() {
                           backgroundColor: value === 4 ? "white" : "#002147",
                         }}
                       >
-                        <img
-                          src="/assets/images/services/Revenue-Cycle-Management.svg"
-                          alt=""
-                          className="ts"
-                          height={40}
-                          width={40}
-                          style={{
-                            marginTop: "8px",
-                            filter:
-                              value === 4
-                                ? " brightness(0) invert(0)"
-                                : "brightness(0) invert(1)",
-                          }}
-                        />
+                        {value === 4 ? (
+                          <img
+                            src="/assets/images/services/Revenue-Cycle-Management-color.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        ) : (
+                          <img
+                            src="/assets/images/services/Revenue-Cycle-Management.svg"
+                            alt=""
+                            className="ts"
+                            height={40}
+                            width={40}
+                            style={{
+                              marginTop: "8px",
+                            }}
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
@@ -841,7 +943,7 @@ export default function Home() {
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                               >
-                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600 solutionmarging">
                                   Encipher Health offers crucial Risk Adjustment
                                   Coding and RADV Audit services for accurate
                                   documentation, revenue optimization, and
@@ -973,7 +1075,7 @@ export default function Home() {
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                               >
-                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600 solutionmarging">
                                   Encipher Health ensures precise medical code
                                   allocation across various specialties like E/M
                                   and General Surgery, guaranteeing accuracy and
@@ -1178,32 +1280,32 @@ export default function Home() {
                                 Value Added Services
                               </h3>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
+                                Utilizing data for forecasting future events,{" "}
                                 <a
                                   href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
                                   style={{ color: "#091693" }}
                                 >
-                                  Predictive Risk Analysis
+                                  Value-added service
                                 </a>{" "}
-                                employs data for future event forecasting,
-                                aiding risk mitigation and informed
+                                aids in risk mitigation and informed
                                 decision-making. Remote Patient Monitoring (RPM)
-                                technology enables healthcare providers to
-                                monitor patients remotely, improving care and
-                                reducing clinic visits. Chronic Care Management
-                                (CCM) coordinates care, plans, and manages
-                                medications to enhance outcomes for chronic
-                                patients.
+                                technology allows healthcare providers to
+                                remotely monitor patients, enhancing care and
+                                decreasing clinic visits. Chronic Care
+                                Management (CCM) organizes care, plans, and
+                                administers medications to improve outcomes for
+                                chronic patients.
                               </p>
                               <div
                                 className="about-3-afterbefore"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                               >
-                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
-                                  Encipher Health uses Predictive Risk Analysis,
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600 solutionmarging">
+                                  Encipher Health employs Value-based service,
                                   Remote Patient Monitoring (RPM), and Chronic
-                                  Care Management (CCM) for enhanced healthcare
-                                  outcomes.
+                                  Care Management (CCM) for improved healthcare
+                                  outcomes
                                 </p>
                               </div>
                             </div>
@@ -1332,7 +1434,7 @@ export default function Home() {
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                               >
-                                <p className="font-nunito font-16 lineh-26 color-ni weight-600">
+                                <p className="font-nunito font-16 lineh-26 color-ni weight-600 solutionmarging">
                                   Encipher Health offers crucial Risk Adjustment
                                   Coding and RADV Audit services for accurate
                                   documentation, revenue optimization, and
@@ -1474,15 +1576,23 @@ export default function Home() {
                                         </span>
                                       </li>
                                       <li>
-                                        <span
-                                          className="check3-icon"
-                                          style={{ marginBottom: "10px" }}
-                                        >
-                                          <i className="fa-solid fa-check" />
-                                        </span>
-                                        <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                          Accounts Receivable Follow-up
-                                        </span>
+                                        <div style={{ display: "flex" }}>
+                                          <div>
+                                            {" "}
+                                            <span
+                                              className="check3-icon"
+                                              style={{ marginBottom: "10px" }}
+                                            >
+                                              <i className="fa-solid fa-check" />
+                                            </span>
+                                          </div>
+                                          <div>
+                                            {" "}
+                                            <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                              Accounts Receivable Follow-up
+                                            </span>
+                                          </div>
+                                        </div>
                                       </li>
                                       <li>
                                         <span

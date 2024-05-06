@@ -56,10 +56,10 @@ export default function Cta3() {
 
   return (
     <div className="  ">
-      <div
+      {/* <div
         className="row "
         style={{
-          // padding: "10px 0px",
+        
           display: "flex",
           justifyContent: "center",
         }}
@@ -68,13 +68,13 @@ export default function Cta3() {
           <div className="cta2-textarea">
             <h1
               className="font-outfit font-26  color weight-600 margin-b"
-              style={{ textAlign: "center", lineHeight: "36px" }}
+              style={{ lineHeight: "36px" }}
             >
               Don't Miss Out on Important News and Insights
             </h1>
             <p
               className="font-outfit font-16 lineh-26 weight-400 color"
-              style={{ textAlign: "center" }}
+             
             >
               Unlock the future of healthcare coding with our AI-Driven Risk
               Adjustment Solutions. Let us simplify your ICD-10 and HCC coding
@@ -120,6 +120,73 @@ export default function Cta3() {
             </form>
           </div>
         </div>
+      </div> */}
+
+      <div className="cta2-section-area section-padding7">
+        <div className="container">
+          <div className="row align-items-center">
+            <div
+              className="col-lg-6"
+              data-aos="fade-right"
+              data-aos-duration={1000}
+            >
+              <div className="cta2-textarea">
+                <h1
+                  className="font-outfit font-26  color weight-600 margin-b"
+                  style={{ lineHeight: "36px" }}
+                >
+                  Don't Miss Out on Important News and Insights
+                </h1>
+                <p
+                  className="font-outfit font-16 lineh-26 weight-400 color"
+                  // style={{ textAlign: "center" }}
+                >
+                  Unlock the future of healthcare coding with our AI-Driven Risk
+                  Adjustment Solutions. Let us simplify your ICD-10 and HCC
+                  coding challenges!
+                </p>
+              </div>
+            </div>
+            <div className="col-lg-2" />
+            <div
+              className="col-lg-4"
+              data-aos="fade-left"
+              data-aos-duration={1000}
+            >
+              <div className="cta2-from-area">
+                <form onSubmit={formSubmit}>
+                  <div className="input1-area">
+                    <input
+                      required
+                      type="email"
+                      placeholder="Email Address"
+                      value={inputValue.email}
+                      id="email"
+                      name="email"
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div
+                    className="theme5-btn"
+                    style={{ display: "flex", height: "46px" }}
+                  >
+                    <button className="font-16 weight-700 lineh-16 color font-outfit">
+                      {btnTitle}
+                      <span className="ml-10">
+                        <i className="fa-solid fa-arrow-right-long" />
+                      </span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        {/* <img
+          src="/assets/images/elementor/elementor13.png"
+          alt=""
+          className="elementor-13"
+        /> */}
       </div>
     </div>
   );

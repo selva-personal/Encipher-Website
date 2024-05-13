@@ -31,9 +31,6 @@ export default function Home() {
   );
   const [btnTitle, setBtnTitle] = useState("Submit");
 
-
-
-
   const handleChange = (e) => {
     const { name, value } = e.target;
     setInputValue({
@@ -168,7 +165,7 @@ export default function Home() {
         <div>
           <div
             className="contcatinner2-scetio-area "
-            style={{ padding: "50px 0px 90px" }}
+            style={{ padding: "90px 0px 90px" }}
           >
             <div className="container">
               <div className="row ">
@@ -258,7 +255,7 @@ export default function Home() {
                                   </span>
                                 </div>
                               </div>
-                           
+
                               <div className="col-lg-12">
                                 <div className="textarea">
                                   <textarea
@@ -290,7 +287,6 @@ export default function Home() {
                                     onClick={() => formSubmit()}
                                   >
                                     {btnTitle}
-                                  
                                   </button>
                                 </div>
                               </div>
@@ -371,10 +367,8 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-
             </div>
           </div>
-         
         </div>
       </Layout>
       <noscript>

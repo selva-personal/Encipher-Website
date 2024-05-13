@@ -122,7 +122,7 @@ export default function Cta3() {
         </div>
       </div> */}
 
-      <div className="cta2-section-area section-padding7">
+      <div className="cta2-section-area " style={{ padding: "50px 0 50px" }}>
         <div className="container">
           <div className="row align-items-center">
             <div

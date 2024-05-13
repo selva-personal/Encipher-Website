@@ -6822,7 +6822,8 @@ a.thmbtn12::after {
 }
 
 .work-iimigrationarea.backhav1:hover .work-textarea {
-  background: linear-gradient(90deg, #068a9f 0%, #c4e5ea 100%);
+  /* background: linear-gradient(90deg, #068a9f 0%, #c4e5ea 100%); */
+  background: rgb(79, 186, 205);
 
   color: #000 !important;
 }
@@ -6840,17 +6841,21 @@ a.thmbtn12::after {
   color: white !important;
 }
 .work-iimigrationarea.backhav2:hover .work-textarea {
-  background: linear-gradient(90deg, rgba(134, 13, 204) 0%, #cf9eeb 100%);
+  /* background: linear-gradient(90deg, rgba(134, 13, 204) 0%, #cf9eeb 100%); */
+  background: rgb(134, 13, 204);
 
   color: #000 !important;
 }
 .work-iimigrationarea.backhav3:hover .work-textarea {
-  background: linear-gradient(90deg, #360182 0%, #af99cd 100%);
+  /* background: linear-gradient(90deg, #360182 0%, #af99cd 100%); */
+  background: rgb(54, 1, 130);
 
   color: #000 !important;
 }
 .work-iimigrationarea.backhav4:hover .work-textarea {
-  background: linear-gradient(90deg, rgba(39, 54, 255) 0%, #939bff 100%);
+  /* background: linear-gradient(90deg, rgba(39, 54, 255) 0%, #939bff 100%); */
+
+  background: rgb(39, 54, 255);
 
   color: #000 !important;
 }

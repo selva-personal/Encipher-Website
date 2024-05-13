@@ -348,7 +348,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
                         Minimize the time span of HCC code inspection in the
@@ -390,7 +390,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
                         Tackle coding complexities with precision, leveraging
@@ -432,7 +432,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
-                        style={{ fontSize: "14px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
                         Provides an automated platform for the coders to
@@ -479,7 +479,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         Provides a searchable database of all past inspections
                       </p>

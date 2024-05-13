@@ -348,7 +348,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts  hoverbenifit"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
                         Efficiency reduces file processing time
@@ -388,7 +388,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         Secure channels fortify data protection
                       </p>
@@ -426,7 +426,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
                         Efficient tracking streamlines file oversight
@@ -466,7 +466,7 @@ export default function Home() {
 
                       <p
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
-                        style={{ fontSize: "15px", marginBottom: "0px" }}
+                        style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         Holistic overview fosters proactive management
                       </p>

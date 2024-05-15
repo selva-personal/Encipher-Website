@@ -315,6 +315,7 @@ export default function Home() {
                                 data-aos="fade-left"
                                 // data-aos-duration={1200}
                                 // style={{ color: "black" }}
+                                style={{ color: "black" }}
                               >
                                 Title
                               </h3>
@@ -654,8 +655,8 @@ export default function Home() {
                       >
                         <div
                           className="col-lg-4 col-md-8"
-                          data-aos="fade-down"
-                          data-aos-duration={1000}
+                          // data-aos="fade-down"
+                          // data-aos-duration={1000}
                         >
                           <div
                             className="service-after-before"
@@ -683,8 +684,8 @@ export default function Home() {
                         </div>
                         <div
                           className="col-lg-4 col-md-8"
-                          data-aos="fade-down"
-                          data-aos-duration={1200}
+                          // data-aos="fade-down"
+                          // data-aos-duration={1200}
                         >
                           <div
                             className="service-after-before"
@@ -712,8 +713,8 @@ export default function Home() {
                         </div>
                         <div
                           className="col-lg-4 col-md-8"
-                          data-aos="fade-down"
-                          data-aos-duration={1200}
+                          // data-aos="fade-down"
+                          // data-aos-duration={1200}
                         >
                           <div
                             className="service-after-before"
@@ -746,21 +747,25 @@ export default function Home() {
                         className="row"
                         style={{ display: "flex", justifyContent: "center" }}
                       >
+                        <div className="service-haeder-text text-center margin-b60">
+                          <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                            Net Impact
+                          </h1>
+                        </div>
                         <div
-                          className="col-lg-12"
+                          className="col-lg-6"
                           // data-aos="fade-down"
                           // data-aos-duration={800}
                         >
-                          <div className="service-haeder-text text-center margin-b60">
-                            <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                              Net Impact
-                            </h1>
-                          </div>
                           <div className="features9 ">
                             <ul>
                               <li className="font-ks font-16 lineh-16 weigth-600 color-h9 margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/sparkler_7711276.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p className="font-ks font-16 lineh-16 weigth-500 color-h9">
                                   Real-Time Risk Adjustment
@@ -768,43 +773,81 @@ export default function Home() {
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/check-mark_5290594.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>Accurate ICD-10/HCC Mapping</p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>M.E.A.T Compliance</p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/right-arrows_12325407.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>Coder Assist</p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/arrow-right_8286937.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>3X+ Increase in Coder Productivity</p>
                               </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          // data-aos="fade-down"
+                          // data-aos-duration={800}
+                        >
+                          <div className="features9 ">
+                            <ul>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/next_6399624.png"
+                                    alt="icon"
+                                  />
                                 </span>
                                 <p>Provider Revenue Impact</p>
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/right-arrow_7846890.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>Elimination of Provider Abrasion</p>
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/bullets-points.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>
                                   Less than 10 Minutes per Member per Year to
@@ -813,7 +856,11 @@ export default function Home() {
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/spark_10239087.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>
                                   Agnostic In-App Concurrent to Patient
@@ -822,7 +869,11 @@ export default function Home() {
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  <i className="fa-solid fa-check" />
+                                  {/* <i className="fa-solid fa-check" /> */}
+                                  <img
+                                    src="/assets/images/caseStudy/important_11763289.png"
+                                    alt="icons"
+                                  />
                                 </span>
                                 <p>
                                   {" "}

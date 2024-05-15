@@ -643,7 +643,7 @@ export default function Home() {
                       </div>
                     </div> */}
 
-                    <div className="container">
+                    <div className="container" style={{ marginBottom: "30px" }}>
                       <div className="service-haeder-text text-center margin-b40">
                         <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                           Key Benefits

@@ -525,7 +525,7 @@ export default function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{
-                          marginLeft: "47px",
+                          marginLeft: "4px",
                           padding: "19px",
                           background:
                             "linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%)",

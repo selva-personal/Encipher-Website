@@ -6,6 +6,7 @@ import { InfoCircleOutlined } from "@ant-design/icons";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -91,7 +92,8 @@ export default function Home() {
                                 Customer
                               </h1>
                               <p className="font-outfit font-16 lineh-16 color-15 weight-400 counterCenter ">
-                                US Healthcare Providers & Medical Coders
+                                US Healthcare Providers<br></br> & Medical
+                                Coders
                               </p>
                             </div>
                           </div>
@@ -378,7 +380,10 @@ export default function Home() {
                     <div style={{ marginBottom: "30px" }}>
                       <Tables2 />
                     </div>
-                    <div className="about2-section-area ">
+                    <div
+                      className="about2-section-area "
+                      style={{ marginBottom: "30px" }}
+                    >
                       <div className="container">
                         <div className="column align-items-center">
                           <div
@@ -424,7 +429,7 @@ export default function Home() {
                       </div>
                     </div>
 
-                    <div
+                    {/* <div
                       className="about7-section-area "
                       style={{ marginBottom: "30px" }}
                     >
@@ -632,6 +637,207 @@ export default function Home() {
                                 </li>
                               </ul>
                             </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div> */}
+
+                    <div className="container">
+                      <div className="service-haeder-text text-center margin-b40">
+                        <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                          Key Benefits
+                        </h1>
+                      </div>
+                      <div
+                        className="row"
+                        style={{ display: "flex", justifyContent: "center" }}
+                      >
+                        <div
+                          className="col-lg-4 col-md-8"
+                          data-aos="fade-down"
+                          data-aos-duration={1000}
+                        >
+                          <div
+                            className="service-after-before"
+                            // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
+                          >
+                            <div className="service2-icon">
+                              <img
+                                loading="lazy"
+                                // src="/assets/images/al-driven/cogentai-logo.png"
+                                src="/assets/images/caseStudy/Precise-Diagnostic-Code.png"
+                                alt=""
+                                style={{ width: "55%" }}
+                              />
+                            </div>
+                            <div>
+                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                                Precise Diagnostic Code
+                              </h1>
+                            </div>
+                            <p className="font-outfit font-16 lineh-26 weight-400 color-15">
+                              Automated coding ensures accurate ICD-10 code
+                              mapping, enhancing RAF score accuracy.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-4 col-md-8"
+                          data-aos="fade-down"
+                          data-aos-duration={1200}
+                        >
+                          <div
+                            className="service-after-before"
+                            // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
+                          >
+                            <div className="service2-icon">
+                              <img
+                                loading="lazy"
+                                style={{ width: "60%" }}
+                                // src="/assets/images/al-driven/Sedateai-logo.png"
+                                src="/assets/images/caseStudy/Efficiency-Gains.png"
+                                alt=""
+                              />
+                            </div>
+                            <div>
+                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                                Efficiency Gains
+                              </h1>
+                            </div>
+                            <p className="font-outfit font-16 lineh-26 weight-400 color-15">
+                              Significant reduction in manual coding time and
+                              effort, improving operational efficiency.
+                            </p>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-4 col-md-8"
+                          data-aos="fade-down"
+                          data-aos-duration={1200}
+                        >
+                          <div
+                            className="service-after-before"
+                            // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
+                          >
+                            <div className="service2-icon">
+                              <img
+                                loading="lazy"
+                                style={{ width: "55%" }}
+                                // src="/assets/images/al-driven/Sedateai-logo.png"
+                                src="/assets/images/caseStudy/Revenue-Optimization.png"
+                                alt=""
+                              />
+                            </div>
+                            <div>
+                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                                Revenue Optimization
+                              </h1>
+                            </div>
+                            <p className="font-outfit font-16 lineh-26 weight-400 color-15">
+                              Accurate RAF scores result in enhanced revenue
+                              generation and improved financial outcomes.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="container">
+                      <div
+                        className="row"
+                        style={{ display: "flex", justifyContent: "center" }}
+                      >
+                        <div
+                          className="col-lg-12"
+                          // data-aos="fade-down"
+                          // data-aos-duration={800}
+                        >
+                          <div className="service-haeder-text text-center margin-b60">
+                            <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                              Net Impact
+                            </h1>
+                          </div>
+                          <div className="features9 ">
+                            <ul>
+                              <li className="font-ks font-16 lineh-16 weigth-600 color-h9 margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p className="font-ks font-16 lineh-16 weigth-500 color-h9">
+                                  Real-Time Risk Adjustment
+                                </p>
+                              </li>
+                              <li className="margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>Accurate ICD-10/HCC Mapping</p>
+                              </li>
+                              <li className="margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>M.E.A.T Compliance</p>
+                              </li>
+                              <li className="margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>Coder Assist</p>
+                              </li>
+                              <li className="margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>3X+ Increase in Coder Productivity</p>
+                              </li>
+                              <li className=" margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>Provider Revenue Impact</p>
+                              </li>
+                              <li className=" margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>Elimination of Provider Abrasion</p>
+                              </li>
+                              <li className=" margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>
+                                  Less than 10 Minutes per Member per Year to
+                                  Close Gaps in EHR
+                                </p>
+                              </li>
+                              <li className=" margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>
+                                  Agnostic In-App Concurrent to Patient
+                                  Encounter
+                                </p>
+                              </li>
+                              <li className="margin-b24 ts">
+                                <span>
+                                  <i className="fa-solid fa-check" />
+                                </span>
+                                <p>
+                                  {" "}
+                                  Net{" "}
+                                  <a
+                                    href="/cogentai"
+                                    style={{ color: "rgb(9, 22, 147)" }}
+                                  >
+                                    {" "}
+                                    Risk Adjustment Factor{" "}
+                                  </a>
+                                  ~$10K per Patient
+                                </p>
+                              </li>
+                            </ul>
                           </div>
                         </div>
                       </div>

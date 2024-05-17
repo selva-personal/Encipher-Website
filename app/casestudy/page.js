@@ -644,11 +644,19 @@ export default function Home() {
                     </div> */}
 
                     <div className="container" style={{ marginBottom: "30px" }}>
-                      <div className="service-haeder-text text-center margin-b40">
+                      {/* <div className="service-haeder-text text-center margin-b40">
                         <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                           Key Benefits
                         </h1>
-                      </div>
+                      </div> */}
+                      <h3
+                        className="font-lora  lineh-42 weight-500 color-h7 margin-b20"
+                        // data-aos="fade-left"
+                        // data-aos-duration={1200}
+                        style={{ color: "black" }}
+                      >
+                        Key Benefits
+                      </h3>
                       <div
                         className="row"
                         style={{ display: "flex", justifyContent: "center" }}
@@ -745,13 +753,16 @@ export default function Home() {
                     <div className="container">
                       <div
                         className="row"
-                        style={{ display: "flex", justifyContent: "center" }}
+                        // style={{ display: "flex", justifyContent: "start" }}
                       >
-                        <div className="service-haeder-text text-center margin-b60">
-                          <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                            Net Impact
-                          </h1>
-                        </div>
+                        <h3
+                          className="font-lora  lineh-42 weight-500 color-h7 margin-b20"
+                          // data-aos="fade-left"
+                          // data-aos-duration={1200}
+                          style={{ color: "black" }}
+                        >
+                          Net Impact
+                        </h3>
                         <div
                           className="col-lg-6"
                           // data-aos="fade-down"
@@ -763,11 +774,11 @@ export default function Home() {
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/sparkler_7711276.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p className="font-ks font-16 lineh-16 weigth-500 color-h9">
+                                <p className="font-ks font-16 lineh-16 weigth-500 color-h9 solutionmarging">
                                   Real-Time Risk Adjustment
                                 </p>
                               </li>
@@ -775,11 +786,13 @@ export default function Home() {
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/check-mark_5290594.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>Accurate ICD-10/HCC Mapping</p>
+                                <p className="solutionmarging">
+                                  Accurate ICD-10/HCC Mapping
+                                </p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
@@ -795,21 +808,23 @@ export default function Home() {
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/right-arrows_12325407.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>Coder Assist</p>
+                                <p className="solutionmarging">Coder Assist</p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/arrow-right_8286937.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>3X+ Increase in Coder Productivity</p>
+                                <p className="solutionmarging">
+                                  3X+ Increase in Coder Productivity
+                                </p>
                               </li>
                             </ul>
                           </div>
@@ -825,31 +840,35 @@ export default function Home() {
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/next_6399624.png"
-                                    alt="icon"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
+                                    alt="icons"
                                   />
                                 </span>
-                                <p>Provider Revenue Impact</p>
+                                <p className="solutionmarging">
+                                  Provider Revenue Impact
+                                </p>
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/right-arrow_7846890.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>Elimination of Provider Abrasion</p>
+                                <p className="solutionmarging">
+                                  Elimination of Provider Abrasion
+                                </p>
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/bullets-points.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>
+                                <p className="solutionmarging">
                                   Less than 10 Minutes per Member per Year to
                                   Close Gaps in EHR
                                 </p>
@@ -858,11 +877,11 @@ export default function Home() {
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/spark_10239087.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>
+                                <p className="solutionmarging">
                                   Agnostic In-App Concurrent to Patient
                                   Encounter
                                 </p>
@@ -871,11 +890,11 @@ export default function Home() {
                                 <span>
                                   {/* <i className="fa-solid fa-check" /> */}
                                   <img
-                                    src="/assets/images/caseStudy/important_11763289.png"
+                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
                                     alt="icons"
                                   />
                                 </span>
-                                <p>
+                                <p className="solutionmarging">
                                   {" "}
                                   Net{" "}
                                   <a

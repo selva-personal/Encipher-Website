@@ -15426,7 +15426,7 @@ pre {
   /* overflow: auto; */
   font-size: 16px;
   white-space: pre-wrap;
-  font-family: var(--outfit-font-family);
+  font-family: var(--outfit-font-family) !important;
 }
 .solutionmarging {
   margin-bottom: 0px !important;

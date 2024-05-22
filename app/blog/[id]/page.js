@@ -286,11 +286,11 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.blog9head}
                         </h2>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question1}
                           {/* <pre
@@ -302,7 +302,12 @@ export default function BlogDetails() {
                             }}
                           ></pre> */}
                         </h2>
-                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question11010}
+                        </h3>
+
+                        <p className="font-ks  weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer1} */}
                           {/* <pre
                             dangerouslySetInnerHTML={{
@@ -318,10 +323,31 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question2}
                         </h2>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question21010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question2888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question2666}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question2555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question2222}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer2} */}
                           <pre
@@ -330,10 +356,31 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question3}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question3666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question31010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question3555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question3888}
+                        </h3>
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question3333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.answer3}
                           <pre
@@ -342,10 +389,30 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question4}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question4666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question4555}
+                        </h3>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question41010}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question4888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question4333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer4} */}
                           <pre
@@ -354,14 +421,38 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.subhead2}
                         </h2>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question5}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question5666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question5888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question51010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question5888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question5555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question5333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer5} */}
                           <pre
@@ -370,10 +461,34 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question6}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question6666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question6555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question61010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question6888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question6444}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question666}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer6} */}
                           <pre
@@ -382,10 +497,35 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h12 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question7}
-                        </h12>
+                        </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question7666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question7555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question71010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question7888}
+                        </h3>
+                        {/* <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question7333}
+                        </h3> */}
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question777}
+                        </h3>
+
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer7} */}
                           <pre
@@ -394,15 +534,35 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-35 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.subhead3}
                         </h2>
 
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question8}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question8666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question8555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question81010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question8888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question8333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer8}
                            */}
@@ -412,10 +572,30 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question9}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question9666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question9555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question9888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question91010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question9333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer9} */}
                           <pre
@@ -424,10 +604,26 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question10}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question10666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question10555}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question101010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question10333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer10} */}
                           <pre
@@ -436,10 +632,22 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question11}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question11666}
+                        </h4>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question111010}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question11555}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer11} */}
                           <pre
@@ -448,10 +656,14 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
-                        <h2 className="font-lora font-30 lineh-50 weight-600 color-29 margin-b20">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question12}
                         </h2>
+                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question12666}
+                        </h4>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer12} */}
                           <pre

@@ -382,7 +382,6 @@ export default function BlogDetails() {
                           {blogPost.question3333}
                         </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          {blogPost.answer3}
                           <pre
                             dangerouslySetInnerHTML={{
                               __html: blogPost.answer3,
@@ -441,10 +440,10 @@ export default function BlogDetails() {
                           {" "}
                           {blogPost.question51010}
                         </h3>
-                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        {/* <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question5888}
-                        </h3>
+                        </h3> */}
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question5555}
@@ -489,6 +488,10 @@ export default function BlogDetails() {
                           {" "}
                           {blogPost.question666}
                         </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question6333}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer6} */}
                           <pre
@@ -524,6 +527,10 @@ export default function BlogDetails() {
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question777}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question7333}
                         </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">

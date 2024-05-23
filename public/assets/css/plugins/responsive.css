@@ -5644,6 +5644,15 @@ Description:
   margin-block: 8px;
   text-align: center;
 }
+.breadlittle {
+  display: flex;
+  margin-bottom: 50px;
+}
+@media screen and (min-width: 320px) and (max-width: 1000px) {
+  .breadlittle1 {
+    display: none;
+  }
+}
 
 /*
 ================+/+/+/+/+/+/+/+/+/=================

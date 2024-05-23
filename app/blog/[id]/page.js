@@ -217,6 +217,32 @@ export default function BlogDetails() {
                     <div className="col-lg-1" />
                     <div className="col-lg-10">
                       <div className="blogleftinner3-area p-0">
+                        <div className="breadlittle1">
+                          <div className="breadlittle">
+                            <Link href="/" style={{ marginRight: "10px" }}>
+                              Home
+                            </Link>{" "}
+                            /
+                            <Link
+                              href="/blogs"
+                              style={{
+                                marginRight: "10px",
+                                marginLeft: "10px",
+                              }}
+                            >
+                              Blogs
+                            </Link> 
+                            /
+                            <p
+                              style={{
+                                marginRight: "10px",
+                                marginLeft: "10px",
+                              }}
+                            >
+                              {blogPost.id}
+                            </p>
+                          </div>
+                        </div>
                         <img
                           loading="lazy"
                           //

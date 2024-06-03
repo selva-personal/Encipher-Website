@@ -802,7 +802,9 @@ export default function Home() {
                                     alt="icons"
                                   />
                                 </span>
-                                <p>M.E.A.T Compliance</p>
+                                <p className="solutionmarging">
+                                  M.E.A.T Compliance
+                                </p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>

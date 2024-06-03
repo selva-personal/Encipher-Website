@@ -636,7 +636,7 @@ export default function Home() {
                   <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                     Interoperability
                   </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 solutionmarging">
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 ">
                     Obtaining timely access to healthcare data and insights has
                     remained a persistent challenge for both payers and
                     providers.
@@ -1006,13 +1006,13 @@ export default function Home() {
                                 className="theme-btn5 font-outfit font-14  weight-700 "
                                 style={{ marginRight: "10px" }}
                               >
-                                CogentAI{" "}
+                                Cogent AI{" "}
                               </Link>
                               <Link
                                 href="sedateai"
                                 className="theme-btn5 font-outfit font-14  weight-700 "
                               >
-                                SedateAI{" "}
+                                Sedate AI{" "}
                               </Link>
                             </div>
                           </div>

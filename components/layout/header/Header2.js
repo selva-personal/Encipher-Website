@@ -278,6 +278,17 @@ export default function Header2({ scroll }) {
                           Contact{" "}
                         </Link>
                       </li>
+                      <li>
+                        <Link
+                          href="/raf-calculation"
+                          className={`font-outfit font-18 weight-500 color-1 hov ${
+                            pathname === "/raf-calculation" ? " havlink" : ""
+                          }`}
+                          style={{}}
+                        >
+                          RAF Calculation{" "}
+                        </Link>
+                      </li>
                     </ul>
                   </div>
                   <div

@@ -32,6 +32,23 @@ export default function Home() {
     console.log("Failed:", errorInfo);
   };
 
+  const calculateAge = (dob) => {
+    const today = moment();
+    const birthDate = moment(dob);
+    const age = today.diff(birthDate, "years");
+    return age;
+  };
+
+  const handleDobChange = (date, datestring) => {
+ 
+    if (date) {
+      const age = calculateAge(datestring);
+      form.setFieldsValue({ age });
+      
+    } else {
+      form.setFieldsValue({ age: "" });
+    }
+  };
   return (
     <>
       <Head>
@@ -208,10 +225,13 @@ export default function Home() {
                                       ]}
                                       required={false}
                                     >
-                                       <DatePicker
-    format="MM-DD-YYYY"
-    style={{ width: "100%" }}
-  />
+                                      <DatePicker
+                                        format="MM-DD-YYYY"
+                                        style={{ width: "100%" }}
+                                        onChange={(date, datestring) =>
+                                          handleDobChange(date, datestring)
+                                        }
+                                      />
                                     </Form.Item>
                                   </div>
                                   <div className="col-lg-4 spaceouterinput">

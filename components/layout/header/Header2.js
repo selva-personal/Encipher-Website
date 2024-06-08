@@ -15,7 +15,6 @@ export default function Header2({ scroll }) {
     );
   };
 
-  console.log(scroll, "scroll");
   const pathname = usePathname();
   const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
 

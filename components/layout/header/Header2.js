@@ -15,7 +15,6 @@ export default function Header2({ scroll }) {
     );
   };
 
-  console.log(scroll, "scroll");
   const pathname = usePathname();
   const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
 
@@ -276,6 +275,17 @@ export default function Header2({ scroll }) {
                           style={{}}
                         >
                           Contact{" "}
+                        </Link>
+                      </li>
+                      <li>
+                        <Link
+                          href="/raf-calculation"
+                          className={`font-outfit font-18 weight-500 color-1 hov ${
+                            pathname === "/raf-calculation" ? " havlink" : ""
+                          }`}
+                          style={{}}
+                        >
+                          RAF Calculation{" "}
                         </Link>
                       </li>
                     </ul>

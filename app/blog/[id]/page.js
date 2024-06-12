@@ -9,12 +9,13 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 
-import { UserOutlined } from "@ant-design/icons";
+import { HomeOutlined, UserAddOutlined, UserOutlined } from "@ant-design/icons";
 import moment from "moment";
 
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+import { Breadcrumb } from "antd";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -218,29 +219,58 @@ export default function BlogDetails() {
                     <div className="col-lg-10">
                       <div className="blogleftinner3-area p-0">
                         <div className="breadlittle1">
-                          <div className="breadlittle">
-                            <Link href="/" style={{ marginRight: "10px" }}>
+                          {/* <div className="breadlittle">
+                            <Link
+                              href="/"
+                              style={{ marginRight: "10px" }}
+                              className="font-ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2 bloginnerhover"
+                            >
                               Home
                             </Link>{" "}
                             /
                             <Link
                               href="/blogs"
+                              className="font-ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2 bloginnerhover"
                               style={{
                                 marginRight: "10px",
                                 marginLeft: "10px",
                               }}
                             >
                               Blogs
-                            </Link> 
+                            </Link>
                             /
-                            <p
+                            <div
                               style={{
                                 marginRight: "10px",
                                 marginLeft: "10px",
+                                color: "black",
                               }}
+                              className="font-ks font-16 lineh-16    d-inline-block laearnmore2 bloginnerhover"
                             >
-                              {blogPost.id}
-                            </p>
+                              {blogPost.title}
+                            </div>
+                          </div> */}
+                          <div className="breadlittle">
+                            <Breadcrumb
+                              items={[
+                                {
+                                  href: "/",
+                                  title: <HomeOutlined />,
+                                },
+                                {
+                                  href: "/blogs",
+                                  title: (
+                                    <>
+                                      <UserAddOutlined />
+                                      <span>Blogs</span>
+                                    </>
+                                  ),
+                                },
+                                {
+                                  title: blogPost.title,
+                                },
+                              ]}
+                            />
                           </div>
                         </div>
                         <img

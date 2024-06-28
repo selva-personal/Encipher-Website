@@ -671,14 +671,6 @@ export default function Home() {
                         left: "4%",
                       }}
                     >
-                      <div className="teamsname">
-                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
-                          Sanjeeth Jayabalan
-                        </p>
-                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
-                          CEO/Co-Founder
-                        </p>
-                      </div>
                     </div>
                   </div>
                 </div>

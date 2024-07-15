@@ -626,7 +626,68 @@ export default function Home() {
                   data-aos-duration={1200}
                   data-aos-easing="linear"
                 >
-                  
+                  <div className="team11-parent-boxarea team12-boxarea">
+                    <div className="team11-boxarea" style={{ height: "473px" }}>
+                      <div
+                        className="team11imges"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <img
+                          loading="lazy"
+                          src="/assets/images/about-us/Sanjeeth-Jayabalan.png"
+                          alt=""
+                          style={{ width: "88.7%", height: "476px" }}
+                        />
+                      </div>
+                      <div
+                        className="team11-social-links"
+                        style={{
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                        }}
+                      >
+                        <ul>
+                          <li>
+                            <Link
+                              href="https://www.linkedin.com/in/sanjeeth-jayapalan-50871b122/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app	"
+                              target="blanlk"
+                            >
+                              <i className="fa-brands fa-linkedin" />
+                            </Link>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div
+                      className="team11-textarea "
+                      style={{
+                        position: "absolute",
+                        width: "381px",
+                        left: "4%",
+                      }}
+                    >
+                      <div className="teamsname">
+                        <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
+                          Sanjeeth Jayabalan
+                        </p>
+                        <p className="font-outfit font-16 lineh-16 weight-400 colorhp11">
+                          CEO/Co-Founder
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="col-lg-4 col-md-6"
+                  data-aos="zoom-in"
+                  data-aos-duration={1400}
+                  data-aos-easing="linear"
+                >
                   <div className="team11-parent-boxarea team12-boxarea">
                     <div className="team11-boxarea">
                       <div

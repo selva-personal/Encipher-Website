@@ -279,7 +279,7 @@ export default function Header2({ scroll }) {
                       </li>
                       <li>
                         <Link
-                          href="/raf-calculation"
+                          href="https://encipherhealth.com/rafscore"
                           className={`font-outfit font-18 weight-500 color-1 hov ${
                             pathname === "/raf-calculation" ? " havlink" : ""
                           }`}

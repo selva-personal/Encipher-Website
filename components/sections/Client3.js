@@ -9,7 +9,7 @@ export default function Client3() {
       <img
         loading="lazy"
         src="/assets/images/icons2/line2.png"
-        alt=""
+        alt="noImage"
         className="elementoe5"
       />
       <div className="container">
@@ -78,7 +78,7 @@ export default function Client3() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/management-solution/Data-Integration.png"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -106,7 +106,7 @@ export default function Client3() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/management-solution/Risk -dentification.png"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -134,7 +134,7 @@ export default function Client3() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/management-solution/Coding-Accuracy.png"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -156,7 +156,7 @@ export default function Client3() {
       <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
-        alt=""
+        alt="noImage"
         className="elementor-7 aniamtion-key-2"
       />
     </div>

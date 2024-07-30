@@ -227,16 +227,16 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/services"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+        </Script>
+      </Head>
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
         <div className="works11-section-area " style={{ padding: "70px 0px" }}>
@@ -364,7 +364,7 @@ export default function Home() {
                         {value === 1 ? (
                           <img
                             src="/assets/images/services/crisis-management.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -375,7 +375,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/crisis-management-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -432,7 +432,7 @@ export default function Home() {
                         {value === 2 ? (
                           <img
                             src="/assets/images/services/Multi-Specialty-Coding.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -443,7 +443,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="  /assets/images/services/Multi-Specialty-Coding-color.svg "
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -504,7 +504,7 @@ export default function Home() {
                             /assets/images/services/Value-Added-Services.svg
                             
                            "
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -515,7 +515,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/Value-Added-Services-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -574,7 +574,7 @@ export default function Home() {
                             /assets/images/services/Revenue-Cycle-Management.svg
                             
                             "
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -585,7 +585,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/Revenue-Cycle-Management-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -649,7 +649,7 @@ export default function Home() {
                         {value === 1 ? (
                           <img
                             src="/assets/images/services/crisis-management-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -660,7 +660,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/crisis-management.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -716,7 +716,7 @@ export default function Home() {
                         {value === 2 ? (
                           <img
                             src="/assets/images/services/Multi-Specialty-Coding-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -727,7 +727,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/Multi-Specialty-Coding.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -782,7 +782,7 @@ export default function Home() {
                         {value === 3 ? (
                           <img
                             src="/assets/images/services/Value-Added-Services-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -793,7 +793,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/Value-Added-Services.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -847,7 +847,7 @@ export default function Home() {
                         {value === 4 ? (
                           <img
                             src="/assets/images/services/Revenue-Cycle-Management-color.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -858,7 +858,7 @@ export default function Home() {
                         ) : (
                           <img
                             src="/assets/images/services/Revenue-Cycle-Management.svg"
-                            alt=""
+                            alt="noImage"
                             className="ts"
                             height={40}
                             width={40}
@@ -1659,7 +1659,7 @@ export default function Home() {
         >
           <img
             src="/assets/images/icons2/halfcircle.png"
-            alt=""
+            alt="noImage"
             className="elementor14 aniamtion-key-1"
           />
           <div className="container">
@@ -1842,7 +1842,10 @@ export default function Home() {
                       <div className="contact-padding">
                         <div className="contact2-auhtor-section contacrtblogbg">
                           <div className="clock-area">
-                            <img src="assets/images/icons/clock1.svg" alt="" />
+                            <img
+                              src="assets/images/icons/clock1.svg"
+                              alt="noImage"
+                            />
                           </div>
 
                           <div className="contact-location">
@@ -1866,7 +1869,10 @@ export default function Home() {
                       <div className="contact-padding margin-t">
                         <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                           <div className="clock-area">
-                            <img src="assets/images/icons/phone4.svg" alt="" />
+                            <img
+                              src="assets/images/icons/phone4.svg"
+                              alt="noImage"
+                            />
                           </div>
                           <div className="contact-location">
                             <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
@@ -1881,7 +1887,10 @@ export default function Home() {
                       <div className="contact-padding margin-t ">
                         <div className="contact2-auhtor-section contacrtblogbg">
                           <div className="clock-area">
-                            <img src="assets/images/icons/email3.svg" alt="" />
+                            <img
+                              src="assets/images/icons/email3.svg"
+                              alt="noImage"
+                            />
                           </div>
                           <div className="contact-location">
                             <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
@@ -1904,7 +1913,7 @@ export default function Home() {
           <img
             src="/assets/images/icons2/line1(1).png"
             className="elementor13"
-            alt=""
+            alt="noImage"
           />
         </div>
       </Layout>

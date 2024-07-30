@@ -184,7 +184,7 @@ export default function Cta3() {
         </div>
         {/* <img
           src="/assets/images/elementor/elementor13.png"
-          alt=""
+          alt="noImage"
           className="elementor-13"
         /> */}
       </div>

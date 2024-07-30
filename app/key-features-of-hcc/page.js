@@ -24,8 +24,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/key-features-of-hcc"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -34,6 +33,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+      
 
       <Layout
         headerStyle={2}
@@ -59,7 +60,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/infographics/key-features-of-hcc.png"
-                        alt=""
+                        alt="noImage"
                         style={{ marginBottom: "20px" }}
                       />
                     </div>

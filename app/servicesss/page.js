@@ -200,8 +200,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/services"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -210,6 +209,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+    
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Services">
         {/* <ServicePage /> */}
@@ -384,7 +385,10 @@ export default function Home() {
                     <div className="contact-padding">
                       <div className="contact2-auhtor-section contacrtblogbg">
                         <div className="clock-area">
-                          <img src="assets/images/icons/clock1.svg" alt="" />
+                          <img
+                            src="assets/images/icons/clock1.svg"
+                            alt="noImage"
+                          />
                         </div>
 
                         <div className="contact-location">
@@ -408,7 +412,10 @@ export default function Home() {
                     <div className="contact-padding margin-t">
                       <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
                         <div className="clock-area">
-                          <img src="assets/images/icons/phone4.svg" alt="" />
+                          <img
+                            src="assets/images/icons/phone4.svg"
+                            alt="noImage"
+                          />
                         </div>
                         <div className="contact-location">
                           <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
@@ -423,7 +430,10 @@ export default function Home() {
                     <div className="contact-padding margin-t ">
                       <div className="contact2-auhtor-section contacrtblogbg">
                         <div className="clock-area">
-                          <img src="assets/images/icons/email3.svg" alt="" />
+                          <img
+                            src="assets/images/icons/email3.svg"
+                            alt="noImage"
+                          />
                         </div>
                         <div className="contact-location">
                           <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">

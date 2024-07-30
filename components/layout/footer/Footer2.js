@@ -15,7 +15,7 @@ export default function Footer2() {
                         loading="lazy"
                         // src="/assets/images/footer/footer-logo.png"
                         src="/assets/images/footer/footer-logo.webp"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -124,7 +124,7 @@ export default function Footer2() {
                               style={{ width: "7%" }}
                               // src="/assets/images/icons/email4.svg"
                               src="/assets/images/icons/email4.webp"
-                              alt=""
+                              alt="noImage"
                             />
                             <div
                               className="font-16 lineh-24 color-21 weight-400 font-outfit"
@@ -140,7 +140,7 @@ export default function Footer2() {
                               loading="lazy"
                               style={{ marginTop: "-48px" }}
                               src="/assets/images/icons/location3.svg"
-                              alt=""
+                              alt="noImage"
                             />
                             <div
                               className="font-16 lineh-24 color-21 weight-400 font-outfit"
@@ -158,7 +158,7 @@ export default function Footer2() {
                               loading="lazy"
                               style={{ marginTop: "-48px" }}
                               src="/assets/images/icons/location3.svg"
-                              alt=""
+                              alt="noImage"
                             />
                             <div
                               className="font-16 lineh-24 color-21 weight-400 font-outfit"
@@ -177,7 +177,7 @@ export default function Footer2() {
                               style={{ width: "7%" }}
                               // src="/assets/images/icons/phone5.svg"
                               src="/assets/images/icons/phone5.webp"
-                              alt=""
+                              alt="noImage"
                             />
                             <div
                               className="font-16 lineh-24 color-21 weight-400 font-outfit "
@@ -215,7 +215,7 @@ export default function Footer2() {
       <img
         loading="lazy"
         src="/assets/images/elementor/elementor14.png"
-        alt=""
+        alt="noImage"
         className="elementor-14"
       />
     </div>

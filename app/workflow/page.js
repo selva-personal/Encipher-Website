@@ -1,8 +1,10 @@
-"use client"
+"use client";
+import Head from "next/head";
 import Script from "next/script";
 export default function WorksFlow() {
   return (
     <>
+      <Head>
       <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
@@ -12,6 +14,7 @@ export default function WorksFlow() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
       <div>
         <div
           className="serviceleft-section-area "
@@ -39,22 +42,21 @@ export default function WorksFlow() {
                     className="case-study-header text-center margin-b60"
                     style={{ marginBottom: "30px" }}
                   >
-                 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       A Provider Assistant tool in EHR systems swiftly
                       identifies coding deficiencies, aligns documentation with
                       HCC criteria, ensuring accurate billing, compliance, and
                       improved documentation.
-                      
                     </p>
                   </div>
                 </div>
 
                 <div className="serviceauthior-area p-0 margin-b20 serviceauthior-area34">
                   <div style={{ display: "flex", justifyContent: "center" }}>
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src="/assets/images/work flow/Process-flow.gif"
-                      alt=""
+                      alt="noImage"
                       style={{
                         marginBottom: "20px",
                         width: "100%",
@@ -62,15 +64,12 @@ export default function WorksFlow() {
                       }}
                     />
                   </div>
-                 
                 </div>
               </div>
             </div>
           </div>
         </div>
-        
       </div>
     </>
-    
   );
 }

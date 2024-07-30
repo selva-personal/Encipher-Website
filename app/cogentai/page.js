@@ -147,8 +147,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/cogentai"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -157,6 +156,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+      
 
       <Layout
         headerStyle={2}
@@ -180,12 +181,12 @@ export default function Home() {
                     <div className="about1-img">
                       <img
                         src="/assets/images/cogentai/Cogentai-Dashboard.png"
-                        alt=""
+                        alt="noImage"
                         className="about-img"
                       />
                       <img
                         src="/assets/images/cogentai/elementor4.png"
-                        alt=""
+                        alt="noImage"
                         className="elementor-4"
                       />
                     </div>
@@ -197,7 +198,7 @@ export default function Home() {
                     >
                       <img
                         src="/assets/images/cogentai/cogentai-logo.png"
-                        alt=""
+                        alt="noImage"
                         className="about-img2 aniamtion-key-2 "
                         style={{ width: "250px" }}
                       />
@@ -331,7 +332,10 @@ export default function Home() {
                       className="work-iconarea "
                       style={{ background: "rgb(79 186 205)" }}
                     >
-                      <img src="/assets/images/cogentai/time-span.svg" alt="" />
+                      <img
+                        src="/assets/images/cogentai/time-span.svg"
+                        alt="noImage"
+                      />
                     </div>
 
                     <div className="points">
@@ -342,7 +346,7 @@ export default function Home() {
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
                         src="/assets/images/cogentai/Polygon25.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -371,7 +375,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/tackle-coding-complexities.svg"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -384,7 +388,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/Polygon24.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -413,7 +417,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/validate-patients-charts.svg"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -426,7 +430,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/Polygon21.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -455,7 +459,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/past-inspections-database.svg"
-                        alt=""
+                        alt="noImage"
                         style={{
                           paddingLeft: "6px",
                           paddingBottom: "6px",
@@ -473,7 +477,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/Polygon22.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -553,7 +557,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/cogentai/risk-adjusment-precision.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -568,7 +572,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -583,7 +587,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/cogentai/patient-centric-care.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -598,7 +602,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/cogentai/data-acquision-process.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -614,7 +618,7 @@ export default function Home() {
             <img
               loading="lazy"
               src="/assets/images/icons2/line3.png"
-              alt=""
+              alt="noImage"
               className="elementor-10"
             />
             <div className="container ">
@@ -629,7 +633,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/hipaa.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                   </div>
@@ -644,7 +648,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/iso-27001-2013.png"
-                        alt=""
+                        alt="noImage"
                         className="certificate_iso_imge"
                       />
                     </div>
@@ -660,7 +664,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/iso-9001-2015.png"
-                        alt=""
+                        alt="noImage"
                         className="certificate_iso_imge"
                       />
                     </div>
@@ -676,7 +680,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/iso-20000-2018.png"
-                        alt=""
+                        alt="noImage"
                         className="certificate_iso_imge"
                       />
                     </div>
@@ -687,7 +691,7 @@ export default function Home() {
             <img
               loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
-              alt=""
+              alt="noImage"
               className="elementor-3 aniamtion-key-2"
             />
           </div>
@@ -717,7 +721,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/Navigating-the-Benifits.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
@@ -755,7 +759,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/Decoding-Reimbursement.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
@@ -794,7 +798,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/cogentai/Elevating-Healthcare.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
@@ -837,7 +841,7 @@ export default function Home() {
             <img
               loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
-              alt=""
+              alt="noImage"
               className="elementor14 aniamtion-key-1"
             />
             <div className="container">
@@ -996,7 +1000,7 @@ export default function Home() {
                               <img
                                 loading="lazy"
                                 src="assets/images/icons/clock1.svg"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
 
@@ -1026,7 +1030,7 @@ export default function Home() {
                               <img
                                 loading="lazy"
                                 src="assets/images/icons/phone4.svg"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
                             <div className="contact-location">
@@ -1045,7 +1049,7 @@ export default function Home() {
                               <img
                                 loading="lazy"
                                 src="assets/images/icons/email3.svg"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
                             <div className="contact-location">
@@ -1069,7 +1073,7 @@ export default function Home() {
             <img
               src="/assets/images/icons2/line1(1).png"
               className="elementor13"
-              alt=""
+              alt="noImage"
             />
           </div>
 

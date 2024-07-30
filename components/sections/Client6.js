@@ -92,7 +92,7 @@ export default function Client6() {
                         <img
                           loading="lazy"
                           src={gifSrc}
-                          alt=""
+                          alt="noImage"
                           className="  h-100"
                           style={{ width: "100%" }}
                         />

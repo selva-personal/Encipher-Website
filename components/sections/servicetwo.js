@@ -201,7 +201,7 @@ export default function ServiceTwo() {
               <div className="about7-images">
                 <img
                   src="/assets/images/services/multi-speciality.png"
-                  alt=""
+                  alt="noImage"
                   className="about7images"
                 />
               </div>

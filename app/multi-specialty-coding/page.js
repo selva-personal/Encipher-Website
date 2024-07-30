@@ -36,7 +36,7 @@ export default function Home() {
                 <div className="serviceauthiors-area p-0">
                   <img
                     src="/assets/images/sectionimg/servicedeailsimg1.png"
-                    alt=""
+                    alt="noImage"
                   />
 
                   <p
@@ -85,7 +85,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           E/M (IP/OP)
                         </p>
@@ -93,7 +96,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           ED Professional & Facility
                         </p>
@@ -103,7 +109,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Gastroenterology Surgery
                         </p>
@@ -111,7 +120,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Pediatric
                         </p>
@@ -121,7 +133,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Anesthesia
                         </p>
@@ -129,7 +144,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Cardiology Surgery
                         </p>
@@ -141,7 +159,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Orthopedic Surgery
                         </p>
@@ -149,7 +170,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Vascular Surgery
                         </p>
@@ -159,7 +183,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Radiology
                         </p>
@@ -167,7 +194,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Pulmonology Surgery
                         </p>
@@ -177,7 +207,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           SDS
                         </p>
@@ -633,7 +666,7 @@ export default function Home() {
                       src="/assets/images/services/RiskAdjustment-coding-icon.png"
                       width={40}
                       height={40}
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
 
@@ -668,7 +701,7 @@ export default function Home() {
                       src="/assets/images/services/Valueaddedservices-icon.png"
                       width={40}
                       height={40}
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
 
@@ -703,7 +736,7 @@ export default function Home() {
                         src="/assets/images/services/Revenuecyclemanagement-icon.png"
                         width={40}
                         height={40}
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 

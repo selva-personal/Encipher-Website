@@ -3,7 +3,6 @@ import Link from "next/link";
 
 import { useState } from "react";
 
-
 export default function Video() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [shouldAutoplay, setShouldAutoplay] = useState(false);
@@ -18,7 +17,6 @@ export default function Video() {
       className="client2-scetion-area service2-section-areas"
       style={{ paddingBottom: "50px", paddingTop: "70px" }}
     >
-     
       <div className="container">
         <div
           className="row align-items-center    "
@@ -55,31 +53,39 @@ export default function Video() {
                     className="theme-btn5 font-outfit font-14  weight-700 margin-t10"
                   >
                     Start Now{" "}
-                  
                   </Link>
                 </div>
               </div>
             </div>
           </div>
           <div className="col-lg-6 ">
-         
             <div>
               <div className="containermain">
                 {!isPlaying ? (
                   <>
-                    <img loading="lazy"
+                    <img
+                      loading="lazy"
                       src="/assets/images/video/video-cover-image.png"
                       alt="Snow"
                     />
                     <button className="btn" onClick={toggleVideo}>
-                    
-                      <img loading="lazy" src="/assets/images/video/buttonPause.png" alt="" style={{height:"60px"}}></img>
+                      <img
+                        loading="lazy"
+                        src="/assets/images/video/buttonPause.png"
+                        alt="noImage"
+                        style={{ height: "60px" }}
+                      ></img>
                     </button>
                   </>
                 ) : (
                   <div
                     className="videoposter"
-                    style={{ width: "100%", height: "100%", margin: "auto", boxShadow: "0px 0px 9px 4px #888888" }}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      margin: "auto",
+                      boxShadow: "0px 0px 9px 4px #888888",
+                    }}
                   >
                     <video
                       id="videoPlayer"
@@ -102,7 +108,6 @@ export default function Video() {
           </div>
         </div>
       </div>
-     
     </div>
   );
 }

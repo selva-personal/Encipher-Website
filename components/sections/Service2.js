@@ -10,13 +10,13 @@ export default function Service2() {
     >
       {/* <img
           src="/assets/images/icons2/line2.png"
-          alt=""
+          alt="noImage"
           className="elementoe5"
         /> */}
       <img
         loading="lazy"
         src="/assets/images/icons2/line3.png"
-        alt=""
+        alt="noImage"
         className="elementor-10"
       />
       <div className="container">
@@ -55,7 +55,7 @@ export default function Service2() {
                   width={60}
                   // src="/assets/images/al-driven/cogentai-logo.png"
                   src="/assets/images/al-driven/cogentai-logo.webp"
-                  alt=""
+                  alt="noImage"
                 />
               </div>
               <div>
@@ -94,7 +94,7 @@ export default function Service2() {
                   width={60}
                   // src="/assets/images/al-driven/Sedateai-logo.png"
                   src="/assets/images/al-driven/Sedateai-logo.webp"
-                  alt=""
+                  alt="noImage"
                 />
               </div>
               <div>
@@ -123,7 +123,7 @@ export default function Service2() {
       <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
-        alt=""
+        alt="noImage"
         className="elementor-3 aniamtion-key-2"
       />
     </div>

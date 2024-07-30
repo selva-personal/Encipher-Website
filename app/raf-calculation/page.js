@@ -67,8 +67,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/contact"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -77,6 +76,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+    
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="RAF Calculation">
         <div>

@@ -69,7 +69,7 @@ export default function FaQuestion() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/FAQ-IMAGE/Risk-Adjustment-Coding.svg"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -101,7 +101,7 @@ export default function FaQuestion() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/FAQ-IMAGE/RADV-Audit-services.svg"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -134,7 +134,7 @@ export default function FaQuestion() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/FAQ-IMAGE/Multi-Specialty-Coding.svg"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -167,7 +167,7 @@ export default function FaQuestion() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/FAQ-IMAGE/revenue-optimization.svg"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -199,7 +199,7 @@ export default function FaQuestion() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/FAQ-IMAGE/Predictive-Risk-Analysis.svg"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">
@@ -231,7 +231,7 @@ export default function FaQuestion() {
                     loading="lazy"
                     width={40}
                     src="/assets/images/FAQ-IMAGE/revenue-cycle-management.svg"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
                 <div className="service3-auhtor3">

@@ -58,7 +58,7 @@ export default function Header2({ scroll }) {
                               loading="lazy"
                               // src="/assets/images/icons1/ELogo2.png"
                               src="/assets/images/header/encipherlogo.webp"
-                              alt=""
+                              alt="noImage"
                             />
                           </div>
                         </Link>

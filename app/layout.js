@@ -85,28 +85,23 @@ export default function RootLayout({ children }) {
           rel="import"
           href="../public/assets/css/plugins/mobile.css"
         ></link>
-        <link
-          rel="import"
-          href="../public/assets/css/plugins/aos.css"
-        ></link>
-        <link
-          rel="import"
-          href="../public/assets/css/typography.css"
-        ></link>
+        <link rel="import" href="../public/assets/css/plugins/aos.css"></link>
+        <link rel="import" href="../public/assets/css/typography.css"></link>
         <link
           rel="import "
           href="../public/assets/css/plugins/responsive.css"
         ></link>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+        </Script>
+      </Head>
+
       <body
         className={`${nunito.variable} ${outfit.variable} ${kumbh.variable} ${lora.variable}`}
         style={{

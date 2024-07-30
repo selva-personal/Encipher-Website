@@ -1,13 +1,10 @@
 export default function Certificate() {
   return (
-    <div
-      className="counter2-section-area-first case-study-scetion-area"
-     
-    >
+    <div className="counter2-section-area-first case-study-scetion-area">
       <img
         loading="lazy"
         src="/assets/images/icons2/line3.png"
-        alt=""
+        alt="noImage"
         className="elementor-10"
       />
       <div className="container ">
@@ -22,7 +19,7 @@ export default function Certificate() {
                 <img
                   loading="lazy"
                   src="/assets/images/certificate/hipaa.png"
-                  alt=""
+                  alt="noImage"
                 />
               </div>
             </div>
@@ -37,7 +34,7 @@ export default function Certificate() {
                 <img
                   loading="lazy"
                   src="/assets/images/certificate/iso-27001-2013.png"
-                  alt=""
+                  alt="noImage"
                   className="certificate_iso_imge"
                 />
               </div>
@@ -53,7 +50,7 @@ export default function Certificate() {
                 <img
                   loading="lazy"
                   src="/assets/images/certificate/iso-9001-2015.png"
-                  alt=""
+                  alt="noImage"
                   className="certificate_iso_imge"
                 />
               </div>
@@ -69,7 +66,7 @@ export default function Certificate() {
                 <img
                   loading="lazy"
                   src="/assets/images/certificate/iso-20000-2018.png"
-                  alt=""
+                  alt="noImage"
                   className="certificate_iso_imge"
                 />
               </div>
@@ -80,7 +77,7 @@ export default function Certificate() {
       <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
-        alt=""
+        alt="noImage"
         className="elementor-3 aniamtion-key-2"
       />
     </div>

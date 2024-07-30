@@ -18,7 +18,7 @@ export default function ServiceOne() {
               <div className="about7-images">
                 <img
                   src="/assets/images/services/risk-adjustment.png"
-                  alt=""
+                  alt="noImage"
                   className="about7images"
                 />
               </div>
@@ -80,7 +80,7 @@ export default function ServiceOne() {
                         <div style={{ width: "11%", height: "11%" }}>
                           <img
                             src="/assets/images/services/pointing-hand-finger-svgrepo-com 1.svg"
-                            alt=""
+                            alt="noImage"
                             className="about7images"
                           />
                         </div>
@@ -92,7 +92,7 @@ export default function ServiceOne() {
                         <div style={{ width: "11%", height: "11%" }}>
                           <img
                             src="/assets/images/services/pointing-hand-finger-svgrepo-com 1.svg"
-                            alt=""
+                            alt="noImage"
                             className="about7images"
                           />
                         </div>
@@ -108,7 +108,7 @@ export default function ServiceOne() {
                         <div style={{ width: "11%", height: "11%" }}>
                           <img
                             src="/assets/images/services/pointing-hand-finger-svgrepo-com 1.svg"
-                            alt=""
+                            alt="noImage"
                             className="about7images"
                           />
                         </div>
@@ -120,7 +120,7 @@ export default function ServiceOne() {
                         <div style={{ width: "11%", height: "11%" }}>
                           <img
                             src="/assets/images/services/pointing-hand-finger-svgrepo-com 1.svg"
-                            alt=""
+                            alt="noImage"
                             className="about7images"
                           />
                         </div>

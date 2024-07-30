@@ -71,22 +71,21 @@ export default function Home() {
           content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."
         />
         <meta property="og:url" content="https://encipherhealth.com/" />
-      </Head>
-
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics">
-        {`
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
-      <Script
-        key="unwantedChunk"
-        src="/_next/static/chunks/app/layout.js"
-        defer={true}
-      ></Script>
+        </Script>
+        <Script
+          key="unwantedChunk"
+          src="/_next/static/chunks/app/layout.js"
+          defer={true}
+        ></Script>
+      </Head>
 
       {/* <Welcome /> */}
 

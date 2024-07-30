@@ -154,7 +154,7 @@ export default function Testimonial2() {
                 >
                   <img
                     src="/assets/images/clients/alpine-pro-health-logo.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>
@@ -180,7 +180,7 @@ export default function Testimonial2() {
                   <img
                     loading="lazy"
                     src="/assets/images/clients/TBD-health-logo.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>
@@ -188,7 +188,7 @@ export default function Testimonial2() {
               {/* <SwiperSlide className="testimonial-autor-area col-sm-12">
                                     <div className="qutio1 margin-b clinet_logo" style={{
                                         width:'158px'}}>
-                                        <img src="/assets/images/clients/clientlogo.png" alt=""  style={{width:'100%'}}/>
+                                        <img src="/assets/images/clients/clientlogo.png" alt="noImage"  style={{width:'100%'}}/>
                                     </div>                                 
                                 </SwiperSlide> */}
               <SwiperSlide
@@ -212,7 +212,7 @@ export default function Testimonial2() {
                   <img
                     loading="lazy"
                     src="/assets/images/clients/healthmedpro.png"
-                    alt=""
+                    alt="noImage"
                   />
                 </div>
               </SwiperSlide>
@@ -237,7 +237,7 @@ export default function Testimonial2() {
                   <img
                     loading="lazy"
                     src="/assets/images/clients/3470-healthcare-logo.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>
@@ -264,7 +264,7 @@ export default function Testimonial2() {
             >
               {/* <SwiperSlide className="testimonial-autor-area testimonial-autor-area6 col-sm-12" style={{width:'340.2px',}}>
                                     <div className="qutio1 margin-b clinet_logo">
-                                        <img src="/assets/images/clients/clientlogo.png" alt="" />
+                                        <img src="/assets/images/clients/clientlogo.png" alt="noImage" />
                                     </div>                                 
                                 </SwiperSlide> */}
               <SwiperSlide
@@ -275,7 +275,7 @@ export default function Testimonial2() {
                   <img
                     loading="lazy"
                     src="/assets/images/clients/alpine-pro-health-logo.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>
@@ -287,7 +287,7 @@ export default function Testimonial2() {
                 <div className="qutio1  clinet_logo" style={{ width: "200px" }}>
                   <img
                     src="/assets/images/clients/TBD-health-logo.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>
@@ -304,7 +304,7 @@ export default function Testimonial2() {
                   <img
                     loading="lazy"
                     src="/assets/images/clients/healthmedpro.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>
@@ -324,7 +324,7 @@ export default function Testimonial2() {
                   <img
                     loading="lazy"
                     src="/assets/images/clients/TBD-health-logo.png"
-                    alt=""
+                    alt="noImage"
                     style={{ width: "100%" }}
                   />
                 </div>

@@ -24,16 +24,16 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/how-i-helps-in-risk-management"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+        </Script>
+      </Head>
 
       <Layout
         headerStyle={2}
@@ -58,7 +58,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/infographics/how-i-helps-in-risk-management.png"
-                        alt=""
+                        alt="noImage"
                         style={{ marginBottom: "20px" }}
                       />
                     </div>

@@ -145,8 +145,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/sedateai"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -155,6 +154,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+      
 
       <Layout
         headerStyle={2}
@@ -178,12 +179,12 @@ export default function Home() {
                     <div className="about1-img">
                       <img
                         src="/assets/images/sedateai/sedateai-dashboard.png"
-                        alt=""
+                        alt="noImage"
                         className="about-img"
                       />
                       <img
                         src="/assets/images/sedateai/elementor4.png"
-                        alt=""
+                        alt="noImage"
                         className="elementor-4"
                       />
                     </div>
@@ -195,7 +196,7 @@ export default function Home() {
                     >
                       <img
                         src="/assets/images/sedateai/sedateai-logo.png"
-                        alt=""
+                        alt="noImage"
                         className="about-img2 aniamtion-key-2"
                       />
                     </div>
@@ -330,7 +331,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/sedateai/file-processing-time.svg"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -342,7 +343,7 @@ export default function Home() {
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
                         src="/assets/images/sedateai/Polygon25.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -370,7 +371,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/sedateai/data-protection.svg"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -382,7 +383,7 @@ export default function Home() {
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
                         src="/assets/images/sedateai/Polygon24.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -408,7 +409,7 @@ export default function Home() {
                     >
                       <img
                         src="/assets/images/sedateai/file-tracking.svg"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -420,7 +421,7 @@ export default function Home() {
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
                         src="/assets/images/sedateai/Polygon21.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -448,7 +449,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/sedateai/protective-management.svg"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 
@@ -460,7 +461,7 @@ export default function Home() {
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
                         src="/assets/images/sedateai/Polygon22.png"
-                        alt=""
+                        alt="noImage"
                         className="plygon1 ts"
                       />
 
@@ -540,7 +541,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       src="/assets/images/sedateai/precise-asa-code.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -555,7 +556,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/sedateai/proficient-component-identification.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -570,7 +571,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/sedateai/customizable-rule-adherence.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -584,7 +585,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       src="/assets/images/sedateai/integrated-functionality.gif"
-                      alt=""
+                      alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
                     />
@@ -600,7 +601,7 @@ export default function Home() {
             <img
               loading="lazy"
               src="/assets/images/icons2/line3.png"
-              alt=""
+              alt="noImage"
               className="elementor-10"
             />
             <div className="container ">
@@ -615,7 +616,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/hipaa.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                   </div>
@@ -630,7 +631,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/iso-27001-2013.png"
-                        alt=""
+                        alt="noImage"
                         className="certificate_iso_imge"
                       />
                     </div>
@@ -646,7 +647,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/iso-9001-2015.png"
-                        alt=""
+                        alt="noImage"
                         className="certificate_iso_imge"
                       />
                     </div>
@@ -662,7 +663,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/certificate/iso-20000-2018.png"
-                        alt=""
+                        alt="noImage"
                         className="certificate_iso_imge"
                       />
                     </div>
@@ -673,7 +674,7 @@ export default function Home() {
             <img
               loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
-              alt=""
+              alt="noImage"
               className="elementor-3 aniamtion-key-2"
             />
           </div>
@@ -703,7 +704,7 @@ export default function Home() {
                     <div className="portfolio-images singleportfolio">
                       <img
                         src="/assets/images/sedateai/Healthcare-Efficiency-blog.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
@@ -740,7 +741,7 @@ export default function Home() {
                     <div className="portfolio-images singleportfolio">
                       <img
                         src="/assets/images/sedateai/icd10-blog.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
@@ -776,7 +777,7 @@ export default function Home() {
                     <div className="portfolio-images singleportfolio">
                       <img
                         src="/assets/images/sedateai/AI-Powered-Precision.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="portfolio-textarea portfolio-textarea2">
@@ -819,7 +820,7 @@ export default function Home() {
             >
               <img
                 src="/assets/images/icons2/halfcircle.png"
-                alt=""
+                alt="noImage"
                 className="elementor14 aniamtion-key-1"
               />
               <div className="container">
@@ -976,7 +977,7 @@ export default function Home() {
                               <div className="clock-area">
                                 <img
                                   src="assets/images/icons/clock1.svg"
-                                  alt=""
+                                  alt="noImage"
                                 />
                               </div>
 
@@ -1005,7 +1006,7 @@ export default function Home() {
                               <div className="clock-area">
                                 <img
                                   src="assets/images/icons/phone4.svg"
-                                  alt=""
+                                  alt="noImage"
                                 />
                               </div>
                               <div className="contact-location">
@@ -1023,7 +1024,7 @@ export default function Home() {
                               <div className="clock-area">
                                 <img
                                   src="assets/images/icons/email3.svg"
-                                  alt=""
+                                  alt="noImage"
                                 />
                               </div>
                               <div className="contact-location">
@@ -1047,7 +1048,7 @@ export default function Home() {
               <img
                 src="/assets/images/icons2/line1(1).png"
                 className="elementor13"
-                alt=""
+                alt="noImage"
               />
             </div>
           </div>

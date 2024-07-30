@@ -18,7 +18,7 @@ export default function ServiceThree() {
               <div className="about7-images">
                 <img
                   src="/assets/images/services/value-added.png"
-                  alt=""
+                  alt="noImage"
                   className="about7images"
                 />
               </div>

@@ -146,8 +146,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/contact"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -156,6 +155,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+      
 
       <Layout
         headerStyle={2}
@@ -300,7 +301,7 @@ export default function Home() {
                             <div className="clock-area">
                               <img
                                 src="assets/images/icons/clock1.svg"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
 
@@ -329,7 +330,7 @@ export default function Home() {
                             <div className="clock-area">
                               <img
                                 src="assets/images/icons/phone4.svg"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
                             <div className="contact-location">
@@ -347,7 +348,7 @@ export default function Home() {
                             <div className="clock-area">
                               <img
                                 src="assets/images/icons/email3.svg"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
                             <div className="contact-location">

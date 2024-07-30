@@ -34,8 +34,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/contact"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -44,6 +43,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+     
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Case Study">
         <div>
@@ -56,7 +57,7 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src="/assets/images/caseStudy/casestudy.png"
-                      alt=""
+                      alt="noImage"
                       className="w-100 innerimg"
                       style={{ marginBottom: "20px" }}
                     />
@@ -86,7 +87,7 @@ export default function Home() {
                                 <img
                                   loading="lazy"
                                   src="/assets/images/caseStudy/Customer.jpeg"
-                                  alt=""
+                                  alt="noImage"
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Customer
@@ -112,7 +113,7 @@ export default function Home() {
                                 <img
                                   loading="lazy"
                                   src="/assets/images/caseStudy/company.jpeg"
-                                  alt=""
+                                  alt="noImage"
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Company
@@ -140,7 +141,7 @@ export default function Home() {
                                 <img
                                   loading="lazy"
                                   src="/assets/images/caseStudy/Industry.jpeg"
-                                  alt=""
+                                  alt="noImage"
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Industry
@@ -168,7 +169,7 @@ export default function Home() {
                                 <img
                                   loading="lazy"
                                   src="/assets/images/caseStudy/Author.jpeg"
-                                  alt=""
+                                  alt="noImage"
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Author
@@ -675,7 +676,7 @@ export default function Home() {
                                 loading="lazy"
                                 // src="/assets/images/al-driven/cogentai-logo.png"
                                 src="/assets/images/caseStudy/Precise-Diagnostic-Code.png"
-                                alt=""
+                                alt="noImage"
                                 style={{ width: "55%" }}
                               />
                             </div>
@@ -705,7 +706,7 @@ export default function Home() {
                                 style={{ width: "60%" }}
                                 // src="/assets/images/al-driven/Sedateai-logo.png"
                                 src="/assets/images/caseStudy/Efficiency-Gains.png"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
                             <div>
@@ -734,7 +735,7 @@ export default function Home() {
                                 style={{ width: "55%" }}
                                 // src="/assets/images/al-driven/Sedateai-logo.png"
                                 src="/assets/images/caseStudy/Revenue-Optimization.png"
-                                alt=""
+                                alt="noImage"
                               />
                             </div>
                             <div>

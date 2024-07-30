@@ -56,9 +56,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/solutions"
         ></meta>
-      </Head>
-
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -68,6 +66,9 @@ export default function Home() {
           
         `}
       </Script>
+      </Head>
+
+    
 
       <Layout
         headerStyle={2}
@@ -424,7 +425,7 @@ export default function Home() {
                 <div className="client4-img1" style={{ height: "100%" }}>
                   <img
                     src="/assets/images/solutions/Integrated-Digital-Health-Data-Acquisition-solutions.png"
-                    alt=""
+                    alt="noImage"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -447,7 +448,7 @@ export default function Home() {
                 <div className="client4-img1">
                   <img
                     src="/assets/images/solutions/Risk-Adjustment-solutions.png"
-                    alt=""
+                    alt="noImage"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -700,7 +701,7 @@ export default function Home() {
                 <div className="client4-img1">
                   <img
                     src="/assets/images/solutions/Interoperability-solutions.jpg"
-                    alt=""
+                    alt="noImage"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -770,7 +771,7 @@ export default function Home() {
                         width={60}
                         height={60}
                         src="/assets/images/services/ai.png"
-                        alt=""
+                        alt="noImage"
                         // style={{ marginBottom: "4px" }}
                       />
                     </div>
@@ -794,7 +795,7 @@ export default function Home() {
                         width={60}
                         height={60}
                         src="/assets/images/services/ocr.png"
-                        alt=""
+                        alt="noImage"
                         // style={{ marginLeft: "8px", marginBottom: "13px" }}
                       />
                     </div>
@@ -818,7 +819,7 @@ export default function Home() {
                         width={55}
                         height={55}
                         src="/assets/images/services/nlp.png"
-                        alt=""
+                        alt="noImage"
                         // style={{ marginBottom: "8px", marginLeft: "8px" }}
                       />
                     </div>
@@ -843,7 +844,7 @@ export default function Home() {
                         height={60}
                         // style={{ marginLeft: "8px", marginBottom: "8px" }}
                         src="/assets/images/services/mldl.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div>
@@ -866,7 +867,7 @@ export default function Home() {
                         width={60}
                         height={60}
                         src="/assets/images/services/kg.png"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div>
@@ -962,7 +963,7 @@ export default function Home() {
                                     <img
                                       loading="lazy"
                                       src="/assets/images/video/buttonPause.png"
-                                      alt=""
+                                      alt="noImage"
                                       style={{ height: "60px" }}
                                     ></img>
                                   </button>

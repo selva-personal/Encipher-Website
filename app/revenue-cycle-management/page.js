@@ -36,7 +36,7 @@ export default function Home() {
                 <div className="serviceauthiors-area p-0">
                   <img
                     src="/assets/images/sectionimg/servicedeailsimg1.png"
-                    alt=""
+                    alt="noImage"
                   />
 
                   <p
@@ -83,7 +83,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Patient Pre-registration
                         </p>
@@ -91,7 +94,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Payment Posting
                         </p>
@@ -101,7 +107,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Insurance Verification
                         </p>
@@ -109,7 +118,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Denial Management
                         </p>
@@ -119,7 +131,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Patient Registration
                         </p>
@@ -127,7 +142,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Accounts Receivable Follow-up
                         </p>
@@ -139,7 +157,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Charge Capture
                         </p>
@@ -147,7 +168,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Patient Statement Processing
                         </p>
@@ -157,7 +181,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Claim Submission
                         </p>
@@ -165,7 +192,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Patient Payment Collection
                         </p>
@@ -175,7 +205,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Claim Adjudication
                         </p>
@@ -183,7 +216,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Revenue Analysis
                         </p>
@@ -195,7 +231,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Compliance and Auditing
                         </p>
@@ -205,8 +244,7 @@ export default function Home() {
 
                   <div className="border30" />
                   <h1 className="font-lora font-40 lineh-50 weight-600 color-29 margin-b20 margin-t28">
-                  Discovering the Hidden Benefits of Revenue Cycle Management 
-                     
+                    Discovering the Hidden Benefits of Revenue Cycle Management
                   </h1>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                     Optimize revenue streams with effective revenue cycle
@@ -730,7 +768,7 @@ export default function Home() {
                       src="/assets/images/services/RiskAdjustment-coding-icon.png"
                       width={40}
                       height={40}
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
 
@@ -747,7 +785,7 @@ export default function Home() {
                     href="/risk-adjustment-coding"
                     className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
                   >
-                   Learn More{" "}
+                    Learn More{" "}
                     <span>
                       <i className="fa-solid fa-arrow-right-long" />
                     </span>
@@ -765,7 +803,7 @@ export default function Home() {
                       src="/assets/images/services/multispeciality-coding-icon.png"
                       width={40}
                       height={40}
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
 
@@ -782,7 +820,7 @@ export default function Home() {
                     href="/multi-specialty-coding"
                     className="font-16 font-outfit weight-700 color-17 lineh-26  margin-t32 d-inline-block learn-more"
                   >
-                   Learn More{" "}
+                    Learn More{" "}
                     <span>
                       <i className="fa-solid fa-arrow-right-long" />
                     </span>
@@ -800,7 +838,7 @@ export default function Home() {
                         src="/assets/images/services/Valueaddedservices-icon.png"
                         width={40}
                         height={40}
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 

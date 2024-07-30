@@ -31,8 +31,7 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/about-us"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
       <Script id="google-analytics" strategy="lazyOnload">
         {`
           window.dataLayer = window.dataLayer || [];
@@ -41,6 +40,8 @@ export default function Home() {
           gtag('config', 'G-D3BLE12QN0');
         `}
       </Script>
+      </Head>
+      
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
@@ -52,13 +53,13 @@ export default function Home() {
                     <img
                       loading="lazy"
                       src={ourmissionimage}
-                      alt=""
+                      alt="noImage"
                       className="missionimg2"
                     />
                     <img
                       loading="lazy"
                       src={elementor17}
-                      alt=""
+                      alt="noImage"
                       className="elementor-9 keyframe3"
                     />
                   </div>
@@ -88,7 +89,7 @@ export default function Home() {
                     <ul style={{ paddingLeft: "2rem" }}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
-                          <img loading="lazy" src={check1} alt="" />
+                          <img loading="lazy" src={check1} alt="noImage" />
                         </span>{" "}
                         Precise
                       </li>
@@ -97,7 +98,7 @@ export default function Home() {
                           <img
                             loading="lazy"
                             src="/assets/images/icons/check1.png"
-                            alt=""
+                            alt="noImage"
                           />
                         </span>{" "}
                         Real-time information
@@ -107,7 +108,7 @@ export default function Home() {
                           <img
                             loading="lazy"
                             src="/assets/images/icons/check1.png"
-                            alt=""
+                            alt="noImage"
                           />
                         </span>{" "}
                         Identify risks promptly
@@ -119,7 +120,7 @@ export default function Home() {
                               <img
                                 loading="lazy"
                                 src="/assets/images/icons/check1.png"
-                                alt=""
+                                alt="noImage"
                               />
                             </span>
                           </div>
@@ -197,7 +198,7 @@ export default function Home() {
                           width={60}
                           height={60}
                           src="/assets/images/services/ai.png"
-                          alt=""
+                          alt="noImage"
                           // style={{ marginBottom: "4px" }}
                         />
                       </div>
@@ -221,7 +222,7 @@ export default function Home() {
                           width={60}
                           height={60}
                           src="/assets/images/services/ocr.png"
-                          alt=""
+                          alt="noImage"
                           // style={{ marginLeft: "8px", marginBottom: "13px" }}
                         />
                       </div>
@@ -245,7 +246,7 @@ export default function Home() {
                           width={55}
                           height={55}
                           src="/assets/images/services/nlp.png"
-                          alt=""
+                          alt="noImage"
                           // style={{ marginBottom: "8px", marginLeft: "8px" }}
                         />
                       </div>
@@ -270,7 +271,7 @@ export default function Home() {
                           height={60}
                           // style={{ marginLeft: "8px", marginBottom: "8px" }}
                           src="/assets/images/services/mldl.png"
-                          alt=""
+                          alt="noImage"
                         />
                       </div>
                       <div>
@@ -293,7 +294,7 @@ export default function Home() {
                           width={60}
                           height={60}
                           src="/assets/images/services/kg.png"
-                          alt=""
+                          alt="noImage"
                         />
                       </div>
                       <div>
@@ -413,7 +414,7 @@ export default function Home() {
                       <img
                         loading="lazy"
                         src="/assets/images/about-us/hippaImage.png"
-                        alt=""
+                        alt="noImage"
                         width={250}
                         height={200}
                       />
@@ -442,7 +443,7 @@ export default function Home() {
                       >
                         <img
                           src="/assets/images/about-us/Untitleddesign.png"
-                          alt=""
+                          alt="noImage"
                           // className="ts"
                         />
                       </div>
@@ -479,7 +480,7 @@ export default function Home() {
                       >
                         <img
                           src="/assets/images/about-us/azure.png"
-                          alt=""
+                          alt="noImage"
                           // className="ts"
                         />
                       </div>
@@ -584,7 +585,7 @@ export default function Home() {
                         <img
                           loading="lazy"
                           src="/assets/images/about-us/Prem-kumar.jpg"
-                          alt=""
+                          alt="noImage"
                         />
                       </div>
                       <div
@@ -639,7 +640,7 @@ export default function Home() {
                         <img
                           loading="lazy"
                           src="/assets/images/about-us/Sanjeeth-Jayabalan.png"
-                          alt=""
+                          alt="noImage"
                           style={{ width: "88.7%", height: "476px" }}
                         />
                       </div>
@@ -701,7 +702,7 @@ export default function Home() {
                         <img
                           loading="lazy"
                           src="/assets/images/about-us/Mike-Lazar.png"
-                          alt=""
+                          alt="noImage"
                         />
                       </div>
                       <div className="team11-social-links">

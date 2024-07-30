@@ -227,7 +227,7 @@ export default function () {
               <div className="about7-images" style={{ height: "714px" }}>
                 <img
                   src="/assets/images/services/revenue-cycle.png"
-                  alt=""
+                  alt="noImage"
                   className="about7images"
                 />
               </div>

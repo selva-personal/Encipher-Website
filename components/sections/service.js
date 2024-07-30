@@ -5,7 +5,7 @@ export default function ServicePage() {
     <div className="service2-section-areas section-padding8">
       <img
         src="/assets/images/elementor/elementor9.png"
-        alt=""
+        alt="noImage"
         className="elementoe5"
       />
       <div className="container">
@@ -40,7 +40,7 @@ export default function ServicePage() {
                   src="/assets/images/services/RiskAdjustment-coding-icon.png"
                   width={40}
                   height={40}
-                  alt=""
+                  alt="noImage"
                 />
               </div>
 
@@ -75,7 +75,7 @@ export default function ServicePage() {
                   src="/assets/images/services/multispeciality-coding-icon.png"
                   width={40}
                   height={40}
-                  alt=""
+                  alt="noImage"
                 />
               </div>
 
@@ -109,7 +109,7 @@ export default function ServicePage() {
                   src="/assets/images/services/Valueaddedservices-icon.png"
                   width={40}
                   height={40}
-                  alt=""
+                  alt="noImage"
                 />
               </div>
 
@@ -144,7 +144,7 @@ export default function ServicePage() {
                   src="/assets/images/services/Revenuecyclemanagement-icon.png"
                   width={40}
                   height={40}
-                  alt=""
+                  alt="noImage"
                 />
               </div>
 
@@ -172,7 +172,7 @@ export default function ServicePage() {
       </div>
       <img
         src="/assets/images/elementor/elementor8.png"
-        alt=""
+        alt="noImage"
         className="elementor-7 aniamtion-key-2"
       />
     </div>

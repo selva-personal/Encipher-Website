@@ -29,16 +29,16 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
           property="og:url"
           content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
         ></meta>
-      </Head>
-      <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
+        </Script>
+      </Head>
 
       <Layout
         headerStyle={2}
@@ -66,7 +66,7 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
                     <div style={{ display: "flex", justifyContent: "center" }}>
                       <img
                         src="/assets/images/infographics/hcc-risk-adjustment-coding-services.png"
-                        alt=""
+                        alt="noImage"
                         style={{ marginBottom: "20px" }}
                       />
                     </div>

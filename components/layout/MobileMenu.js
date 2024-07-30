@@ -38,7 +38,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     <img
                       loading="lazy"
                       src="/assets/images/footer/footer-logo.png"
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
                 </Link>
@@ -60,7 +60,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
           <div className="logos">
             <Link href="/">
               <div style={{ width: "129px" }}>
-                {/* <img  loading="lazy" src="/assets/images/icons1/Untitled design 6.png" alt="" /> */}
+                {/* <img  loading="lazy" src="/assets/images/icons1/Untitled design 6.png" alt="noImage" /> */}
               </div>
             </Link>
           </div>
@@ -296,7 +296,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                       loading="lazy"
                       // src="/assets/images/icons/phone5.svg"
                       src="/assets/images/icons/phone5.webp"
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
                   <div className="contact-info-text">
@@ -311,7 +311,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                       loading="lazy"
                       // src="/assets/images/icons/email4.svg"
                       src="/assets/images/icons/email4.webp"
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
                   <div className="contact-info-text">
@@ -330,7 +330,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                         loading="lazy"
                         // src="/assets/images/icons/location2.png"
                         src="/assets/images/icons/location2.webp"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="contact-info-text">
@@ -351,7 +351,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                         loading="lazy"
                         // src="/assets/images/icons/location2.png"
                         src="/assets/images/icons/location2.webp"
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
                     <div className="contact-info-text">

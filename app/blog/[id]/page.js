@@ -195,8 +195,7 @@ export default function BlogDetails() {
               content={blogPost.metadiscription}
             />
             <meta property="og:url" content={blogPost.metalink}></meta>
-          </Head>
-          <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+            <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
           <Script id="google-analytics" strategy="lazyOnload">
             {`
           window.dataLayer = window.dataLayer || [];
@@ -205,6 +204,8 @@ export default function BlogDetails() {
           gtag('config', 'G-D3BLE12QN0');
         `}
           </Script>
+          </Head>
+          
 
           <Layout
             headerStyle={2}
@@ -277,7 +278,7 @@ export default function BlogDetails() {
                           loading="lazy"
                           //
                           src={`/assets/images/sectionimg/${blogPost.img}`}
-                          alt=""
+                          alt="noImage"
                           className="w-100 innerimg"
                         />
                         <div className="afteralex-area">
@@ -302,7 +303,7 @@ export default function BlogDetails() {
                             <img
                               loading="lazy"
                               src="/assets/images/icons/daterane.png"
-                              alt=""
+                              alt="noImage"
                             />
                             <div className="font-16 lineh-16 font-ks weight-600 color-29">
                               {blogPost.date}
@@ -312,7 +313,7 @@ export default function BlogDetails() {
                             <img
                               loading="lazy"
                               src="/assets/images/icons/tag1.png"
-                              alt=""
+                              alt="noImage"
                             />
                             <div className="color-29">
                               <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange ">
@@ -324,7 +325,7 @@ export default function BlogDetails() {
                             <img
                               loading="lazy"
                               src="/assets/images/icons/cmnt1.svg"
-                              alt=""
+                              alt="noImage"
                             />
                             <Link href="#blog_details" className="color-29">
                               <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange">

@@ -36,7 +36,7 @@ export default function Home() {
                 <div className="serviceauthiors-area p-0">
                   <img
                     src="/assets/images/sectionimg/servicedeailsimg1.png"
-                    alt=""
+                    alt="noImage"
                   />
 
                   <p
@@ -84,7 +84,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Remote Patient Monitoring
                         </p>
@@ -92,7 +95,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Principle Care Management
                         </p>
@@ -102,7 +108,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Chronic Care Management
                         </p>
@@ -110,7 +119,10 @@ export default function Home() {
                       <div className="checkservice-area">
                         <p className="font-ks font-16 lineh-16 weight-600 color-29">
                           <span>
-                            <img src="/assets/images/icons/check1.png" alt="" />
+                            <img
+                              src="/assets/images/icons/check1.png"
+                              alt="noImage"
+                            />
                           </span>
                           Annual Wellness Visit
                         </p>
@@ -644,7 +656,7 @@ export default function Home() {
                       src="/assets/images/services/RiskAdjustment-coding-icon.png"
                       width={40}
                       height={40}
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
 
@@ -679,7 +691,7 @@ export default function Home() {
                       src="/assets/images/services/multispeciality-coding-icon.png"
                       width={40}
                       height={40}
-                      alt=""
+                      alt="noImage"
                     />
                   </div>
 
@@ -714,7 +726,7 @@ export default function Home() {
                         src="/assets/images/services/Revenuecyclemanagement-icon.png"
                         width={40}
                         height={40}
-                        alt=""
+                        alt="noImage"
                       />
                     </div>
 

@@ -2,6 +2,7 @@
 import { useState } from "react";
 
 import Script from "next/script";
+import Head from "next/head";
 
 export default function Home() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -14,17 +15,17 @@ export default function Home() {
 
   return (
     <>
-     <Head>
-     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+      <Head>
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', 'G-D3BLE12QN0');
         `}
-      </Script>
-     </Head>
+        </Script>
+      </Head>
       <div style={{ width: "100%", height: "100%" }}>
         <div className="client10-section-area ">
           <div className="container">

@@ -405,6 +405,17 @@ export default function BlogDetails() {
                           {" "}
                           {blogPost.question2222}
                         </h3>
+                        {blogPost.id ===
+                          "navigating-the-transition-from-v24-to-v28-risk-adjustment-model" && (
+                          <img
+                            loading="lazy"
+                            //
+                            src={`/assets/images/sectionimg/${blogPost.img2}`}
+                            alt=""
+                            className="w-100 innerimg"
+                          />
+                        )}
+
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer2} */}
                           <pre
@@ -455,6 +466,10 @@ export default function BlogDetails() {
                         </h4>
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
+                          {blogPost.question44444}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
                           {blogPost.question4555}
                         </h3>
                         <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
@@ -492,6 +507,10 @@ export default function BlogDetails() {
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question5888}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question555555}
                         </h3>
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
@@ -561,6 +580,10 @@ export default function BlogDetails() {
                           {" "}
                           {blogPost.question7}
                         </h2>
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question77777}
+                        </h2>
                         <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question7666}
@@ -595,6 +618,14 @@ export default function BlogDetails() {
                           <pre
                             dangerouslySetInnerHTML={{
                               __html: blogPost.answer7,
+                            }}
+                          ></pre>
+                        </p>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer7} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.subanswer,
                             }}
                           ></pre>
                         </p>

@@ -8,18 +8,17 @@ export default function WhoWeServe() {
 
   return (
     <>
-     <Head>
-     <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+      <Head>
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
+          gtag('config', 'G-GJHSNQ0VR0');
         `}
-      </Script>
-
-     </Head>
+        </Script>
+      </Head>
       <div style={{ backgroundColor: "#F5F6FE" }}>
         <div
           className="container"

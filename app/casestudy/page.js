@@ -34,17 +34,16 @@ export default function Home() {
           property="og:url"
           content="https://encipherhealth.com/contact"
         ></meta>
-         <Script src="https://www.googletagmanager.com/gtag/js?id=G-D3BLE12QN0" />
-      <Script id="google-analytics" strategy="lazyOnload">
-        {`
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-D3BLE12QN0');
+          gtag('config', 'G-GJHSNQ0VR0');
         `}
-      </Script>
+        </Script>
       </Head>
-     
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Case Study">
         <div>

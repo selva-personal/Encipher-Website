@@ -8,30 +8,34 @@ export default function Home() {
         <link
           rel="canonical"
           href="https://encipherhealth.com/meat-validation"
-        ></link>
-
-        <title>MEAT Validation: Ensure Maximum Validity</title>
+        />
+        <title>
+          MEAT Validation: Enhance Compliance and Precision in Healthcare
+        </title>
+        <meta
+          name="description"
+          content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence."
+        />
         <meta
           property="og:title"
-          content="MEAT Validation: Ensure Maximum Validity
-"
-        ></meta>
+          content="MEAT Validation: Enhance Compliance and Precision in Healthcare"
+        />
         <meta
           property="og:description"
-          content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence.  "
+          content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence."
         />
         <meta
           property="og:url"
           content="https://encipherhealth.com/meat-validation"
-        ></meta>
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

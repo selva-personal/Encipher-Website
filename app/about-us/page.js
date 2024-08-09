@@ -13,34 +13,41 @@ export default function Home() {
 
   return (
     <>
-      <Head>
-        <title>
-          About Us | Encipher Health - AI Transforming Healthcare Reimbursements
-        </title>
-        <link rel="canonical" href="https://encipherhealth.com/about-us"></link>
-        <meta
-          property="og:title"
-          content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements 
-"
-        ></meta>
-        <meta
-          property="og:description"
-          content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/about-us"
-        ></meta>
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
-        <Script id="google-analytics" strategy="lazyOnload">
-          {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
-        </Script>
-      </Head>
+     <Head>
+  <title>
+    About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+  </title>
+  <link
+    rel="canonical"
+    href="https://encipherhealth.com/about-us"
+  />
+  <meta
+    name="description"
+    content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+  />
+  <meta
+    property="og:title"
+    content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements"
+  />
+  <meta
+    property="og:description"
+    content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+  />
+  <meta
+    property="og:url"
+    content="https://encipherhealth.com/about-us"
+  />
+  <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
+  <Script id="google-analytics" strategy="lazyOnload">
+    {`
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
+  </Script>
+</Head>
+
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>

@@ -130,29 +130,29 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link rel="canonical" href="https://encipherhealth.com/sedateai"></link>
+        <link rel="canonical" href="https://encipherhealth.com/sedateai" />
         <title>Sedate AI | Encipher Health</title>
         <meta
+          name="description"
+          content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
+        />
+        <meta
           property="og:title"
-          content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision
-"
-        ></meta>
+          content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision"
+        />
         <meta
           property="og:description"
           content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
         />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/sedateai"
-        ></meta>
+        <meta property="og:url" content="https://encipherhealth.com/sedateai" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

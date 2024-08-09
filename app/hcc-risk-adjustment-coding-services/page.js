@@ -8,19 +8,19 @@ export default function Home() {
         <link
           rel="canonical"
           href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
-        ></link>
-
+        />
         <title>
           HCC Risk Adjustment Coding: Enhancing Payment Accuracy | Encipher
           Health
         </title>
         <meta
+          name="description"
+          content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."
+        />
+        <meta
           property="og:title"
-          content=" 
-
-HCC Risk Adjustment Coding: Enhancing Payment Accuracy
-"
-        ></meta>
+          content="HCC Risk Adjustment Coding: Enhancing Payment Accuracy"
+        />
         <meta
           property="og:description"
           content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."
@@ -28,15 +28,15 @@ HCC Risk Adjustment Coding: Enhancing Payment Accuracy
         <meta
           property="og:url"
           content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
-        ></meta>
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

@@ -8,14 +8,16 @@ export default function Home() {
         <link
           rel="canonical"
           href="https://encipherhealth.com/key-benefits-of-risk-adjustment"
-        ></link>
-
+        />
         <title>Key Benefits of Risk Adjustment | Encipher Health</title>
         <meta
+          name="description"
+          content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
+        />
+        <meta
           property="og:title"
-          content="Key Benefits of Risk Adjustment
-"
-        ></meta>
+          content="Key Benefits of Risk Adjustment | Encipher Health"
+        />
         <meta
           property="og:description"
           content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
@@ -23,15 +25,15 @@ export default function Home() {
         <meta
           property="og:url"
           content="https://encipherhealth.com/key-benefits-of-risk-adjustment"
-        ></meta>
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

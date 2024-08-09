@@ -7,31 +7,33 @@ export default function Home() {
       <Head>
         <link
           rel="canonical"
-          href="https://encipherhealth.com/how-i-helps-in-risk-management"
-        ></link>
-
-        <title>How AI helps in Risk Management | Encipher Health</title>
+          href="https://encipherhealth.com/how-ai-helps-in-risk-management"
+        />
+        <title>How AI Helps in Risk Management | Encipher Health</title>
+        <meta
+          name="description"
+          content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
+        />
         <meta
           property="og:title"
-          content="How AI helps in Risk Management
-"
-        ></meta>
+          content="How AI Helps in Risk Management | Encipher Health"
+        />
         <meta
           property="og:description"
-          content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation. "
+          content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
         />
         <meta
           property="og:url"
-          content="https://encipherhealth.com/how-i-helps-in-risk-management"
-        ></meta>
+          content="https://encipherhealth.com/how-ai-helps-in-risk-management"
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

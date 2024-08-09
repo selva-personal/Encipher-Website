@@ -36,18 +36,18 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/solutions"
-        ></link>
+        <link rel="canonical" href="https://encipherhealth.com/solutions" />
         <title>
           Explore Our Healthcare Data Integration & Analytics Solutions
         </title>
         <meta
+          name="description"
+          content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."
+        />
+        <meta
           property="og:title"
-          content="Explore Our Healthcare Data Integration & Analytics Solutions
-"
-        ></meta>
+          content="Explore Our Healthcare Data Integration & Analytics Solutions"
+        />
         <meta
           property="og:description"
           content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."
@@ -55,16 +55,15 @@ export default function Home() {
         <meta
           property="og:url"
           content="https://encipherhealth.com/solutions"
-        ></meta>
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-          
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

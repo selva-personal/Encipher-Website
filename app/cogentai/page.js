@@ -130,31 +130,31 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link rel="canonical" href="https://encipherhealth.com/cogentai"></link>
+        <link rel="canonical" href="https://encipherhealth.com/cogentai" />
         <title>
           Efficient Healthcare Coding Enabled by Real-Time Documentation
         </title>
         <meta
+          name="description"
+          content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
+        />
+        <meta
           property="og:title"
-          content="Efficient Healthcare Coding Enabled by Real-Time Documentation
-"
-        ></meta>
+          content="Efficient Healthcare Coding Enabled by Real-Time Documentation"
+        />
         <meta
           property="og:description"
           content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
         />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/cogentai"
-        ></meta>
+        <meta property="og:url" content="https://encipherhealth.com/cogentai" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

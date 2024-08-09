@@ -212,29 +212,29 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link rel="canonical" href="https://encipherhealth.com/services"></link>
         <title>Healthcare Risk Adjustment Coding Services</title>
+        <link rel="canonical" href="https://encipherhealth.com/services" />
         <meta
-          property="og:title"
-          content="Healthcare Risk Adjustment Coding Services
-"
-        ></meta>
-        <meta
-          property="og:description"
-          content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation"
+          name="description"
+          content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
         />
         <meta
-          property="og:url"
-          content="https://encipherhealth.com/services"
-        ></meta>
+          property="og:title"
+          content="Healthcare Risk Adjustment Coding Services"
+        />
+        <meta
+          property="og:description"
+          content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
+        />
+        <meta property="og:url" content="https://encipherhealth.com/services" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

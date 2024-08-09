@@ -15,33 +15,32 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/casestudy"
-        ></link>
-
+        <link rel="canonical" href="https://encipherhealth.com/casestudy" />
         <title>Case Study Precision Coding Challenge</title>
         <meta
+          name="description"
+          content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization."
+        />
+        <meta
           property="og:title"
-          content="Case Study Precision Coding Challenge
-"
-        ></meta>
+          content="Case Study Precision Coding Challenge"
+        />
         <meta
           property="og:description"
-          content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization.  "
+          content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization."
         />
         <meta
           property="og:url"
-          content="https://encipherhealth.com/contact"
-        ></meta>
+          content="https://encipherhealth.com/casestudy"
+        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-GJHSNQ0VR0');
-        `}
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-GJHSNQ0VR0');
+    `}
         </Script>
       </Head>
 

@@ -185,8 +185,8 @@ export default function BlogDetails() {
       {blogPost && (
         <>
           <Head>
-            <title>hii</title>
-            <meta name="description" content="hiii" />
+          <title>{blogPost.metatitile}</title>
+            <meta name="description" content={blogPost.metadiscription}/>
             <link rel="canonical" href={blogPost.metalink}></link>
             <title>{blogPost.metatitile}</title>
             <meta property="og:title" content={blogPost.metatitile}></meta>

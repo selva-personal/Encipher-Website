@@ -94,11 +94,11 @@ export default function Welcome2() {
           </div>
         </div>
       </div>
-      <img
+      {/* <img
         src="/assets/images/icons2/line1(1).png"
         alt="noImage"
         className="elementor-6"
-      />
+      /> */}
     </div>
   );
 }

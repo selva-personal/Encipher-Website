@@ -13,12 +13,12 @@ export default function Service2() {
           alt="noImage"
           className="elementoe5"
         /> */}
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/line3.png"
         alt="noImage"
         className="elementor-10"
-      />
+      /> */}
       <div className="container">
         <div
           className="row"
@@ -120,12 +120,12 @@ export default function Service2() {
           </div>
         </div>
       </div>
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
         alt="noImage"
         className="elementor-3 aniamtion-key-2"
-      />
+      /> */}
     </div>
   );
 }

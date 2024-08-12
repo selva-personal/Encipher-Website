@@ -74,18 +74,18 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
+                    <h2 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       How does Encipher Health support healthcare organizations
                       with Risk Adjustment Coding and RADV Audit services?
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26">
                     Encipher Health offers comprehensive services for accurate
                     documentation, revenue optimization, and compliance risk
                     mitigation. This includes retrospective, prospective, and
-                    concurrent review services, as well as support during RADV
-                    Audits to ensure data precision and compliance with CMS
-                    standards.
+                    concurrent review services, as well as support during
+                    <a href="/services"> RADV Audits </a> to ensure data
+                    precision and compliance with CMS standards.
                   </p>
                 </div>
               </div>
@@ -106,11 +106,11 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
+                    <h2 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       What benefits do healthcare organizations gain from
                       partnering with Encipher Health for Risk Adjustment Coding
                       and RADV Audit services?
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26">
                     Partnering with Encipher Health provides healthcare
@@ -139,10 +139,10 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
+                    <h2 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       How does accurate Multi-Specialty Coding contribute to
                       healthcare compliance?
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-nunito lineh-26 color-26">
                     Accurate Multi-Specialty Coding ensures that healthcare
@@ -172,14 +172,18 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
+                    <h2 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       What services does Encipher Health offer to support
                       accurate documentation and revenue optimization?
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26">
-                    Encipher Health provides crucial Risk Adjustment Coding and
-                    RADV Audit services, ensuring accurate documentation,
+                    Encipher Health provides crucial
+                    <a href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare">
+                      {" "}
+                      Risk Adjustment Coding{" "}
+                    </a>{" "}
+                    and RADV Audit services, ensuring accurate documentation,
                     revenue optimization, and compliance risk mitigation. These
                     services encompass comprehensive coding review and auditing
                     processes to maximize reimbursement and minimize compliance
@@ -204,10 +208,10 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
+                    <h2 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       How does Encipher Health utilize Predictive Risk Analysis,
                       RPM, and CCM for enhanced healthcare outcomes?
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26">
                     Encipher Health integrates Predictive Risk Analysis to
@@ -236,10 +240,10 @@ export default function FaQuestion() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
+                    <h2 className="font-outfit font-20 lineh-30 weight-500 color-ni margin-b">
                       What role does denial management play in healthcare
                       revenue cycle management?
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-nunito lineh-26 color-26">
                     Denial management involves identifying and resolving claim

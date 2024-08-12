@@ -214,19 +214,19 @@ export default function Home() {
                         data-aos-duration={1200}
                       >
                         <div style={{ width: "100%" }}>
-                          <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                          <h1 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
                             Sedate AI
-                          </div>
+                          </h1>
                         </div>
                       </div>
-                      <h1
+                      <h2
                         className="font-lora font-22 lineh-17 weight-500 margin-b24 color-17"
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
                         Enhanced Anesthesia Coding: Sedate AI Ensures ASA Code
                         Precision
-                      </h1>
+                      </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
                         Sedate AI efficiently identifies essential anesthesia
                         components, ensuring precise ASA code determination from
@@ -597,12 +597,12 @@ export default function Home() {
             className="counter2-section-area-first case-study-scetion-area"
             style={{ backgroundColor: "#f5f6fe" }}
           >
-            <img
+            {/* <img
               loading="lazy"
               src="/assets/images/icons2/line3.png"
               alt="noImage"
               className="elementor-10"
-            />
+            /> */}
             <div className="container ">
               <div className="row">
                 <div
@@ -670,12 +670,12 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <img
+            {/* <img
               loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
               alt="noImage"
               className="elementor-3 aniamtion-key-2"
-            />
+            /> */}
           </div>
 
           <div
@@ -817,11 +817,11 @@ export default function Home() {
               className="contact2-section-area "
               style={{ paddingTop: "70px" }}
             >
-              <img
+              {/* <img
                 src="/assets/images/icons2/halfcircle.png"
                 alt="noImage"
                 className="elementor14 aniamtion-key-1"
-              />
+              /> */}
               <div className="container">
                 <div className="row">
                   <div
@@ -1044,11 +1044,11 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <img
+              {/* <img
                 src="/assets/images/icons2/line1(1).png"
                 className="elementor13"
                 alt="noImage"
-              />
+              /> */}
             </div>
           </div>
 

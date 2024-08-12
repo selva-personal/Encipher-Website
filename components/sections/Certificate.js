@@ -1,12 +1,12 @@
 export default function Certificate() {
   return (
     <div className="counter2-section-area-first case-study-scetion-area">
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/line3.png"
         alt="noImage"
         className="elementor-10"
-      />
+      /> */}
       <div className="container ">
         <div className="row">
           <div
@@ -74,12 +74,12 @@ export default function Certificate() {
           </div>
         </div>
       </div>
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
         alt="noImage"
         className="elementor-3 aniamtion-key-2"
-      />
+      /> */}
     </div>
   );
 }

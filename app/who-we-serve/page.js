@@ -126,7 +126,7 @@ export default function WhoWeServe() {
                       // data-aos-duration={1400}
                     >
                       <div className="about-7textarea">
-                        <h1 style={{ marginBottom: "10px" }}>Health plan</h1>
+                        <h2 style={{ marginBottom: "10px" }}>Health plan</h2>
                         <div>
                           <h4
                             className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
@@ -253,7 +253,7 @@ export default function WhoWeServe() {
                       // data-aos-duration={1400}
                     >
                       <div className="about-7textarea">
-                        <h1 style={{ marginBottom: "10px" }}>Providers</h1>
+                        <h2 style={{ marginBottom: "10px" }}>Providers</h2>
                         <h4
                           className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                           style={{ textAlign: "justify" }}
@@ -376,7 +376,7 @@ export default function WhoWeServe() {
                       // data-aos-duration={1400}
                     >
                       <div className="about-7textarea">
-                        <h1 style={{ marginBottom: "10px" }}>ACO's</h1>
+                        <h2 style={{ marginBottom: "10px" }}>ACO's</h2>
                         <h4
                           className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                           style={{ textAlign: "justify" }}

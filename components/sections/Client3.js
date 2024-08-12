@@ -6,12 +6,12 @@ export default function Client3() {
       className="client2-scetion-area service2-section-areas-first "
       style={{ paddingBottom: "86px", paddingTop: "86px" }}
     >
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/line2.png"
         alt="noImage"
         className="elementoe5"
-      />
+      /> */}
       <div className="container">
         <div
           className="row align-items-center "
@@ -29,7 +29,7 @@ export default function Client3() {
                   className="success font-44 lineh-54 color-25"
                   style={{ border: "none" }}
                 >
-                  Solutions
+                  <a href="/solutions" className="color-25"> Solutions</a>
                 </span>
               </h1>
               <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
@@ -83,9 +83,9 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h2 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                       Data Integration & Aggregation
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
                     Integrate data from multiple sources, such as Electronic
@@ -111,9 +111,9 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h2 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                       Risk Identification & Stratification
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
                     Utilize algorithms and analytics to identify patients with
@@ -139,9 +139,9 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h2 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
                       Coding Accuracy
-                    </h1>
+                    </h2>
                   </div>
                   <p className="font-16 font-nunito lineh-26 color-26 solutionmarging">
                     AI driven capability to assign appropriate codes to patients
@@ -153,12 +153,12 @@ export default function Client3() {
           </div>
         </div>
       </div>
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
         alt="noImage"
         className="elementor-7 aniamtion-key-2"
-      />
+      /> */}
     </div>
   );
 }

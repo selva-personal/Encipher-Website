@@ -253,7 +253,7 @@ export default function Home() {
                   style={{ marginBottom: "23px" }}
                 >
                   <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                    Healthcare Optimization Services
+                    Healthcare Optimization Services 
                   </h1>
                 </div>
               </div>
@@ -343,7 +343,7 @@ export default function Home() {
                         backgroundColor: value === "one" ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
                         style={{
                           fontSize: "22px",
@@ -352,8 +352,8 @@ export default function Home() {
                         }}
                       >
                         {" "}
-                        Risk Adjustment Coding
-                      </p>
+                        Risk Adjustment Coding 
+                      </h2>
 
                       <div
                         className="service-vectorarea servicevector     ts"
@@ -412,7 +412,7 @@ export default function Home() {
                         backgroundColor: value === "two" ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
                           fontSize: "22px",
@@ -422,7 +422,7 @@ export default function Home() {
                       >
                         {" "}
                         Multi-Specialty Coding
-                      </p>
+                      </h2>
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
@@ -481,7 +481,7 @@ export default function Home() {
                           value === "three" ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
                           fontSize: "22px",
@@ -491,7 +491,7 @@ export default function Home() {
                       >
                         {" "}
                         Value Added Services
-                      </p>
+                      </h2>
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
@@ -552,7 +552,7 @@ export default function Home() {
                         backgroundColor: value === "four" ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
                           fontSize: "22px",
@@ -561,7 +561,7 @@ export default function Home() {
                         }}
                       >
                         Revenue Cycle Management
-                      </p>
+                      </h2>
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
@@ -628,7 +628,7 @@ export default function Home() {
                         backgroundColor: value === 1 ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-20 lineh-26 weight-500 colorhp12 ts  hoverbenifit margin-b20"
                         style={{
                           fontSize: "25px",
@@ -638,7 +638,7 @@ export default function Home() {
                       >
                         {" "}
                         Risk Adjustment Coding
-                      </p>
+                      </h2>
 
                       <div
                         className="service-vectorarea servicevector ts"
@@ -696,7 +696,7 @@ export default function Home() {
                         backgroundColor: value === 2 ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
                           fontSize: "25px",
@@ -706,7 +706,7 @@ export default function Home() {
                       >
                         {" "}
                         Multi-Specialty Coding
-                      </p>
+                      </h2>
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
@@ -762,7 +762,7 @@ export default function Home() {
                         backgroundColor: value === 3 ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
                           fontSize: "25px",
@@ -772,7 +772,7 @@ export default function Home() {
                       >
                         {" "}
                         Value Added Services
-                      </p>
+                      </h2>
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
@@ -828,7 +828,7 @@ export default function Home() {
                         backgroundColor: value === 4 ? "#0c104c" : "white",
                       }}
                     >
-                      <p
+                      <h2
                         className="font-outfit font-16 lineh-26 weight-500 colorhp12 ts"
                         style={{
                           fontSize: "25px",
@@ -837,7 +837,7 @@ export default function Home() {
                         }}
                       >
                         Revenue Cycle Management
-                      </p>
+                      </h2>
                       <div
                         className="service-vectorarea servicevector ts"
                         style={{
@@ -916,14 +916,14 @@ export default function Home() {
                         >
                           <div className="about-3-images">
                             <div>
-                              <h3
+                              <h2
                                 className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Risk Adjustment Coding
-                              </h3>
+                              </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 <a
                                   href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
@@ -1049,14 +1049,14 @@ export default function Home() {
                         >
                           <div className="about-3-images">
                             <div>
-                              <h3
+                              <h2
                                 className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Multi-Specialty Coding
-                              </h3>
+                              </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 <a
                                   href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
@@ -1271,14 +1271,14 @@ export default function Home() {
                         >
                           <div className="about-3-images">
                             <div>
-                              <h3
+                              <h2
                                 className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Value Added Services
-                              </h3>
+                              </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 Utilizing data for forecasting future events,{" "}
                                 <a
@@ -1406,14 +1406,14 @@ export default function Home() {
                         >
                           <div className="about-3-images">
                             <div>
-                              <h3
+                              <h2
                                 className="font-lora  lineh-42 weight-500 color-h7 margin-b10"
                                 data-aos="fade-left"
                                 data-aos-duration={1200}
                                 style={{ color: "black" }}
                               >
                                 Revenue Cycle Management
-                              </h3>
+                              </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 <a
                                   href="/blog/ai-advancements-in-revenue-cycle-management"

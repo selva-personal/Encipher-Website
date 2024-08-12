@@ -35,9 +35,10 @@ export default function About2() {
                   actionable insights. Tackle coding complexities with
                   precision, Leveraging OCR, AI, ML, and NLP. Explore the
                   Encipher Health, an extensive multi-specialty AI-Platform,
-                  Seamlessly adapt to dynamic coding needs, ensuring RAF scores,
-                  accurate HCC codes, and optimal billing amounts for measurable
-                  coding success.
+                  Seamlessly adapt to dynamic coding needs, ensuring
+                  <br />
+                  <a href="/cogentai"> RAF scores</a>, accurate HCC codes, and
+                  optimal billing amounts for measurable coding success.
                 </p>
               </div>
             </div>

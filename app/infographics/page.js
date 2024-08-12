@@ -158,8 +158,8 @@ export default function Home() {
                       <div className="color-17">Key Features of HCC</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-29 font-16">
-                      Unveil the power of HCC coding! Accurate risk
-                      stratification for patient populations. Capture
+                      Unveil the power of <a href="/">HCC coding</a>! Accurate
+                      risk stratification for patient populations. Capture
                       comprehensive health data for optimal reimbursement.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
@@ -198,9 +198,10 @@ export default function Home() {
                       <div className="color-17">MEAT Validation</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      MEAT Validation Unleashed! Scrutinize the clinical
-                      indicators - Monitor, Evaluate, Assess, Treat.Transform
-                      your validation process with MEAT excellence!.{" "}
+                      <a href="/">MEAT Validation</a> Unleashed! Scrutinize the
+                      clinical indicators - Monitor, Evaluate, Assess,
+                      Treat.Transform your validation process with MEAT
+                      excellence!.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">

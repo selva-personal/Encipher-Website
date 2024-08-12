@@ -214,19 +214,19 @@ export default function Home() {
                         data-aos-duration={1200}
                       >
                         <div style={{ width: "100%" }}>
-                          <div className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                          <h1 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
                             Sedate AI
-                          </div>
+                          </h1>
                         </div>
                       </div>
-                      <h1
+                      <h2
                         className="font-lora font-22 lineh-17 weight-500 margin-b24 color-17"
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
                         Enhanced Anesthesia Coding: Sedate AI Ensures ASA Code
                         Precision
-                      </h1>
+                      </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
                         Sedate AI efficiently identifies essential anesthesia
                         components, ensuring precise ASA code determination from

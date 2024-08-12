@@ -5371,9 +5371,17 @@ a.learn-more span {
 }
 
 .service-after-before:hover h1 {
-  color: #fff;
+  color:#fff;
   transition: all 0.4s ease-in-out;
 }
+
+
+.service-after-before:hover h2 {
+  color:#fff;
+  transition: all 0.4s ease-in-out;
+}
+
+
 
 .service-after-before:hover a.learn-more {
   color: #fff;

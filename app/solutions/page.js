@@ -264,7 +264,7 @@ export default function Home() {
                               management strategies based on{" "}
                               <a
                                 href="/sedateai"
-                                style={{ color: "black", marginRight: "3px" }}
+                                style={{ marginRight: "3px" }}
                               >
                                 risk predictions.
                               </a>
@@ -350,7 +350,7 @@ export default function Home() {
                           <div className="accordion-body">
                             <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
                               Features that support compliance with regulatory
-                              requirements and guidelines ,such as those set by
+                              requirements and guidelines, such as those set by
                               CMS.
                             </p>
                           </div>

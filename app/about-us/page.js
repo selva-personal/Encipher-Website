@@ -406,10 +406,10 @@ export default function Home() {
                       padding: "90px 0px 20px 19px",
                     }}
                   >
-                    <h1 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
                       Next-Generation Security Solutions for Superior Data
                       Protection{" "}
-                    </h1>
+                    </h2>
                     {/* <div
                       style={{
                         display: "flex",
@@ -425,9 +425,9 @@ export default function Home() {
                         height={200}
                       />
                     </div> */}
-                    <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                    <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
                       HIPAA Compliant
-                    </p>
+                    </h3>
 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       As electronic health records (EHRs) and digital health
@@ -464,13 +464,13 @@ export default function Home() {
                   style={{ padding: "20px" }}
                 >
                   <div className="client2-textarea rectanglebox">
-                    <h1 className="font-lora  weight-600 color-ni  bottomspaceremove hippafont ">
+                    <h2 className="font-lora  weight-600 color-ni  bottomspaceremove hippafont ">
                       Our Partners in Patient Data Protection Platform{" "}
-                    </h1>
+                    </h2>
 
-                    <p className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                    <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure
-                    </p>
+                    </h3>
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure's robust compliance certifications,
                       including HIPAA, underscore its dedication to adhering to

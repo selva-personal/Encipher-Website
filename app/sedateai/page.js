@@ -597,12 +597,12 @@ export default function Home() {
             className="counter2-section-area-first case-study-scetion-area"
             style={{ backgroundColor: "#f5f6fe" }}
           >
-            <img
+            {/* <img
               loading="lazy"
               src="/assets/images/icons2/line3.png"
               alt="noImage"
               className="elementor-10"
-            />
+            /> */}
             <div className="container ">
               <div className="row">
                 <div
@@ -670,12 +670,12 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <img
+            {/* <img
               loading="lazy"
               src="/assets/images/icons2/halfcircle.png"
               alt="noImage"
               className="elementor-3 aniamtion-key-2"
-            />
+            /> */}
           </div>
 
           <div
@@ -817,11 +817,11 @@ export default function Home() {
               className="contact2-section-area "
               style={{ paddingTop: "70px" }}
             >
-              <img
+              {/* <img
                 src="/assets/images/icons2/halfcircle.png"
                 alt="noImage"
                 className="elementor14 aniamtion-key-1"
-              />
+              /> */}
               <div className="container">
                 <div className="row">
                   <div
@@ -1044,11 +1044,11 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <img
+              {/* <img
                 src="/assets/images/icons2/line1(1).png"
                 className="elementor13"
                 alt="noImage"
-              />
+              /> */}
             </div>
           </div>
 

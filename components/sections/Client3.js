@@ -6,12 +6,12 @@ export default function Client3() {
       className="client2-scetion-area service2-section-areas-first "
       style={{ paddingBottom: "86px", paddingTop: "86px" }}
     >
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/line2.png"
         alt="noImage"
         className="elementoe5"
-      />
+      /> */}
       <div className="container">
         <div
           className="row align-items-center "
@@ -153,12 +153,12 @@ export default function Client3() {
           </div>
         </div>
       </div>
-      <img
+      {/* <img
         loading="lazy"
         src="/assets/images/icons2/halfcircle.png"
         alt="noImage"
         className="elementor-7 aniamtion-key-2"
-      />
+      /> */}
     </div>
   );
 }

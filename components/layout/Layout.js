@@ -53,6 +53,15 @@ export default function Layout({
           gtag('config', 'G-GJHSNQ0VR0');
         `}
         </Script>
+        <Script type="application/ld+json">
+          {`
+         "@context": "http://www.schema.org",
+         "@type": "WebSite",
+         "name": "Encipher Health",
+         "alternateName": "Encipher Health Inc.",
+          "url": "https://encipherhealth.com/"
+         `}
+        </Script>
       </Head>
 
       {headerStyle == 2 ? (

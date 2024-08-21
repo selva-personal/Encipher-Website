@@ -10,6 +10,7 @@ import Toaster from "../../components/toaster/page";
 
 import Head from "next/head";
 import Script from "next/script";
+import RafScoreCalculator from "../rafformcalculator/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -188,7 +189,7 @@ export default function Home() {
                   <div className="about-author-imges">
                     <div className="about1-img">
                       <img
-                        src="/assets/images/cogentai/Cogentai-Dashboard.png"
+                        src="/assets/images/raf-totalizer/raf-dashboard.jpg"
                         alt="noImage"
                         className="about-img"
                       />
@@ -205,10 +206,10 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/cogentai/cogentai-logo.png"
+                        src="/assets/images/raf-totalizer/RAF-LOGO.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2 "
-                        style={{ width: "250px" }}
+                        style={{ width: "150px" }}
                       />
                     </div>
                   </div>
@@ -623,6 +624,8 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          
+            <RafScoreCalculator />
           </div>
           <div
             className="counter2-section-area-first case-study-scetion-area"

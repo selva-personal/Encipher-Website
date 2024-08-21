@@ -170,7 +170,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Cogent AI"
+        breadcrumbTitle="CodeRoot"
         img="/"
       >
         <div>
@@ -188,9 +188,10 @@ export default function Home() {
                   <div className="about-author-imges">
                     <div className="about1-img">
                       <img
-                        src="/assets/images/cogentai/Cogentai-Dashboard.png"
+                        src="/assets/images/code-root/coderoot-dashboard.jpg"
                         alt="noImage"
                         className="about-img"
+                        style={{ borderRadius: "20px" }}
                       />
                       <img
                         src="/assets/images/cogentai/elementor4.png"
@@ -205,7 +206,7 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/cogentai/cogentai-logo.png"
+                        src="/assets/images/code-root/Coderoot-logo.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2 "
                         style={{ width: "250px" }}
@@ -227,7 +228,7 @@ export default function Home() {
                       >
                         <div style={{ width: "100%" }}>
                           <h1 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
-                            Code Root
+                            CodeRoot
                           </h1>
                         </div>
                       </div>
@@ -236,29 +237,31 @@ export default function Home() {
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
-                        Real-Time Clinical Documentation Assessment for Enhanced
-                        Healthcare Coding.
+                        Automate coding tasks to enhance accuracy and
+                        efficiency.
                       </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
-                        Cogent AI, a Provider Assistant tool, conducts real-time
-                        concurrent assessment of clinical documentation within
-                        EHR systems, swiftly identifying coding and
-                        documentation deficiencies during patient encounters. It
-                        evaluates the severity of each patient's condition,
-                        aligns clinical documentation with M.E.A.T. criteria for
-                        HCC codes, and enhances efficiency and compliance in
-                        healthcare coding workflows.
+                        Streamlining coding processes with Coderoot
+                        significantly enhances efficiency by automating code
+                        assignments and reducing manual effort. This innovative
+                        solution not only boosts productivity but also ensures
+                        compliance with the latest coding standards, leading to
+                        improved financial outcomes for healthcare
+                        organizations. By minimizing administrative burdens,
+                        Coderoot allows healthcare professionals to focus more
+                        on patient care, ultimately enhancing the quality of
+                        services provided.
                       </p>
                       <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
-                        By ensuring accuracy in documentation, Cogent AI
-                        significantly enhances efficiency and compliance in
-                        healthcare coding workflows, reducing the likelihood of
-                        coding errors and improving overall documentation
-                        quality. This not only benefits healthcare providers by
-                        saving time and resources but also ensures that patients
-                        receive the appropriate level of care and that
-                        healthcare organizations are reimbursed accurately for
-                        the services they provide.
+                        With advanced coding automation, Coderoot offers
+                        real-time validation and seamless integration with
+                        existing systems. This ensures high accuracy in coding,
+                        contributing to better reimbursements and fewer errors.
+                        By addressing workforce challenges and managing complex
+                        coding environments efficiently, Coderoot empowers
+                        healthcare providers to optimize their operations and
+                        improve overall performance, benefiting both patients
+                        and organizations alike.
                       </p>
                     </div>
                   </div>
@@ -284,7 +287,7 @@ export default function Home() {
                     style={{ marginBottom: "23px" }}
                   >
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      Why Choose Cogent AI
+                      Why Choose CodeRoot
                     </h1>
                   </div>
                 </div>
@@ -308,18 +311,11 @@ export default function Home() {
                     >
                       <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                         {" "}
-                        <b
-                          style={{
-                            display: "inline-block",
-                          }}
-                        >
-                          {" "}
-                          Utilizing Technology for Efficient HCC Inspection:
-                        </b>{" "}
-                        Efficient HCC code inspection. AI, OCR, and NLP simplify
-                        chart validation, reducing complexity and time spent.
-                        Access a searchable database for past inspections.
-                        Automate chart validation for precision.
+                        Effortlessly manage complex coding environments with
+                        Coderoot. Automate code assignments, ensure compliance,
+                        and enhance efficiency while minimizing errors, leading
+                        to improved operational performance and better financial
+                        outcomes for healthcare organizations.
                       </p>
                     </p>
                   </div>
@@ -363,8 +359,9 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        Minimize the time span of HCC code inspection in the
-                        patient’s charts
+                        <b>Simplify coding processes</b> by automating code
+                        assignments and ensuring compliance with the latest
+                        standards.
                       </p>
                     </div>
                   </div>
@@ -405,8 +402,8 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        Tackle coding complexities with precision, leveraging
-                        OCR, AI, ML and NLP
+                        <b>Enhance efficiency</b> by streamlining workflows,
+                        reducing manual effort, and minimizing errors
                       </p>
                     </div>
                   </div>
@@ -447,8 +444,9 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        Provides an automated platform for the coders to
-                        validate the patient’s charts
+                        <b>Improve operational performance</b> through accurate
+                        coding, leading to better reimbursements and financial
+                        outcomes.
                       </p>
                     </div>
                   </div>
@@ -493,7 +491,9 @@ export default function Home() {
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
-                        Provides a searchable database of all past inspections
+                        <b>Automate routine tasks</b> to alleviate
+                        administrative burdens, allowing healthcare
+                        professionals to focus on patient care.
                       </p>
                     </div>
                   </div>
@@ -519,7 +519,7 @@ export default function Home() {
                     style={{ marginBottom: "23px" }}
                   >
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      How does Cogent AI functions
+                      How does CodeRoot functions
                     </h1>
                   </div>
                 </div>
@@ -543,12 +543,11 @@ export default function Home() {
                     >
                       <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                         {" "}
-                        Pioneering healthcare services through the
-                        implementation of advanced data collection methodologies
-                        to accurately diagnose patients, customize care
-                        interventions, and adjust risk factors, thus ensuring
-                        the provision of personalized and effective treatment
-                        solutions.
+                        Coderoot leverages advanced AI to automate code
+                        assignments, ensuring compliance with current guidelines
+                        while providing real-time validation to prevent errors,
+                        enhancing overall accuracy and efficiency in coding
+                        workflows for healthcare organizations.
                       </p>
                     </p>
                   </div>
@@ -579,7 +578,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
+                      src="/assets/images/code-root/Advanced-Data-Processing.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
@@ -594,7 +593,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/patient-centric-care.gif"
+                      src="/assets/images/code-root/Seamless-System-Integration.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
@@ -609,7 +608,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/data-acquision-process.gif"
+                      src="/assets/images/code-root/Efficient-Performance-Monitoring1.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}

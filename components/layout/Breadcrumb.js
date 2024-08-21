@@ -178,11 +178,13 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                       }}
                     >
                       <h3 className="top-head font-outfit">
-                        Description for New Path 2
+                        Revolutionizing Healthcare with AI Powered Radiology
+                        Automation Solutions
                       </h3>
                       <p className="second-head font-outfit">
-                        This is the description for the new path 2. Highlight
-                        the important aspects and unique features here.
+                        Streamline your radiology operations with Conrad AI,
+                        ensuring precision and efficiency while managing
+                        increasing study volumes in modern healthcare.
                       </p>
                       <div style={{ display: "flex", marginBottom: "25px" }}>
                         <div
@@ -215,11 +217,15 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                       }}
                     >
                       <h3 className="top-head font-outfit">
-                        Description for New Path 3
+                        Streamline Healthcare Coding Processes for Better
+                        Outcomes
                       </h3>
                       <p className="second-head font-outfit">
-                        This is the description for the new path 3. Provide
-                        details on how this path benefits the user.
+                        Enhance coding efficiency and accuracy with Coderoot's
+                        automation, reducing manual effort and administrative
+                        burdens while boosting productivity and ensuring
+                        compliance for better financial outcomes in healthcare
+                        settings.
                       </p>
                       <div style={{ display: "flex", marginBottom: "25px" }}>
                         <div

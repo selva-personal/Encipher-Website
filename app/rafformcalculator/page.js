@@ -16,7 +16,6 @@ import {
 import RegularButton from "../button";
 import Style from "./style.module.css";
 
-
 const { TextArea } = Input;
 const modalOptions = [
   { label: "CNA - Community, Non Dual, Aged", value: "CNA" },
@@ -333,6 +332,15 @@ const RafScoreCalculator = () => {
               Remaining hits for this user: {baseRate}
             </div>
           </div> */}
+
+          <div
+            className="case-study-header text-center "
+            style={{ marginBottom: "23px" }}
+          >
+            <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+              RAF Calculations
+            </h1>
+          </div>
           <div className="my-2">
             <Form
               form={form}
@@ -372,7 +380,7 @@ const RafScoreCalculator = () => {
                             name="RiskModel"
                             size="large"
                             options={modalOptions}
-                            style={{ width: "70%" }}
+                            style={{ width: "250px" }}
                           />
                         </Form.Item>
                       </span>

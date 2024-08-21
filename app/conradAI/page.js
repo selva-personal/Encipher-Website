@@ -170,7 +170,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Cogent AI"
+        breadcrumbTitle="Conrad AI"
         img="/"
       >
         <div>
@@ -188,9 +188,10 @@ export default function Home() {
                   <div className="about-author-imges">
                     <div className="about1-img">
                       <img
-                        src="/assets/images/cogentai/Cogentai-Dashboard.png"
+                        src="/assets/images/conrodAI/conrodAI-dashboard.jpg"
                         alt="noImage"
                         className="about-img"
+                        style={{ borderRadius: "20px" }}
                       />
                       <img
                         src="/assets/images/cogentai/elementor4.png"
@@ -205,10 +206,10 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/cogentai/cogentai-logo.png"
+                        src="/assets/images/conrodAI/Conrad-AI-logo.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2 "
-                        style={{ width: "250px" }}
+                        style={{ width: "150px" }}
                       />
                     </div>
                   </div>
@@ -236,29 +237,27 @@ export default function Home() {
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
-                        Real-Time Clinical Documentation Assessment for Enhanced
-                        Healthcare Coding.
+                        Transforming Radiology with Advanced Automation and AI
                       </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
-                        Cogent AI, a Provider Assistant tool, conducts real-time
-                        concurrent assessment of clinical documentation within
-                        EHR systems, swiftly identifying coding and
-                        documentation deficiencies during patient encounters. It
-                        evaluates the severity of each patient's condition,
-                        aligns clinical documentation with M.E.A.T. criteria for
-                        HCC codes, and enhances efficiency and compliance in
-                        healthcare coding workflows.
+                        Conrad AI is a cutting-edge radiology automation tool
+                        designed to elevate diagnostic accuracy and streamline
+                        radiology workflows. As the healthcare landscape shifts
+                        towards value-based care, Conrad AI addresses the
+                        pressing need for efficiency and precision in radiology
+                        practices. The tool leverages advanced artificial
+                        intelligence to optimize every stage of the radiology
+                        workflow, from image acquisition and quality control to
+                        results processing and presentation.
                       </p>
                       <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
-                        By ensuring accuracy in documentation, Cogent AI
-                        significantly enhances efficiency and compliance in
-                        healthcare coding workflows, reducing the likelihood of
-                        coding errors and improving overall documentation
-                        quality. This not only benefits healthcare providers by
-                        saving time and resources but also ensures that patients
-                        receive the appropriate level of care and that
-                        healthcare organizations are reimbursed accurately for
-                        the services they provide.
+                        By automating routine tasks and integrating complex
+                        diagnostic data, Conrad AI helps radiologists manage the
+                        increasing volume of studies while reducing burnout. It
+                        enhances operational efficiency and supports the
+                        delivery of high-quality patient care, aligning with the
+                        goals of value-based healthcare by providing actionable
+                        insights and ensuring accurate, timely diagnosis.
                       </p>
                     </div>
                   </div>
@@ -284,7 +283,7 @@ export default function Home() {
                     style={{ marginBottom: "23px" }}
                   >
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      Why Choose Cogent AI
+                      Why Choose Conrad AI
                     </h1>
                   </div>
                 </div>
@@ -308,18 +307,12 @@ export default function Home() {
                     >
                       <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                         {" "}
-                        <b
-                          style={{
-                            display: "inline-block",
-                          }}
-                        >
-                          {" "}
-                          Utilizing Technology for Efficient HCC Inspection:
-                        </b>{" "}
-                        Efficient HCC code inspection. AI, OCR, and NLP simplify
-                        chart validation, reducing complexity and time spent.
-                        Access a searchable database for past inspections.
-                        Automate chart validation for precision.
+                        Transform your radiology practice with Conrad AI, which
+                        leverages machine learning and analytics. Enhance
+                        workflow efficiency, improve diagnostic accuracy,
+                        alleviate radiologist burnout, and continuously monitor
+                        performance for unparalleled patient care and
+                        operational excellence.
                       </p>
                     </p>
                   </div>
@@ -363,8 +356,9 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        Minimize the time span of HCC code inspection in the
-                        patient’s charts
+                        <b>Optimize Workflow Efficienct</b> Streamline radiology
+                        processes and accelerate diagnostic workflows
+                        effortlessly{" "}
                       </p>
                     </div>
                   </div>
@@ -405,8 +399,8 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        Tackle coding complexities with precision, leveraging
-                        OCR, AI, ML and NLP
+                        <b>Enhance Diagnostic Accurac</b> Enhance diagnostic
+                        precision with advanced AI algorithms
                       </p>
                     </div>
                   </div>
@@ -447,8 +441,8 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        Provides an automated platform for the coders to
-                        validate the patient’s charts
+                        <b>Reduce Radiologist Burnout</b> Reduces radiologist
+                        workload and prevents burnout
                       </p>
                     </div>
                   </div>
@@ -493,7 +487,8 @@ export default function Home() {
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
-                        Provides a searchable database of all past inspections
+                        <b>Comprehensive Performance Monitoring</b> Continuously
+                        monitor for quality care and operational excellence
                       </p>
                     </div>
                   </div>
@@ -519,7 +514,7 @@ export default function Home() {
                     style={{ marginBottom: "23px" }}
                   >
                     <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      How does Cogent AI functions
+                      How does Conrard AI functions
                     </h1>
                   </div>
                 </div>
@@ -543,12 +538,11 @@ export default function Home() {
                     >
                       <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                         {" "}
-                        Pioneering healthcare services through the
-                        implementation of advanced data collection methodologies
-                        to accurately diagnose patients, customize care
-                        interventions, and adjust risk factors, thus ensuring
-                        the provision of personalized and effective treatment
-                        solutions.
+                        Conrad AI transforms radiology by utilizing advanced
+                        automation and cutting-edge technologies, enhancing
+                        diagnostic accuracy, streamlining workflows, and
+                        supporting value-based care to improve patient outcomes
+                        and operational efficiency in healthcare settings
                       </p>
                     </p>
                   </div>
@@ -564,7 +558,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/risk-adjusment-precision.gif"
+                      src="/assets/images/conrodAI/Data-Integration1.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
@@ -579,7 +573,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/accurate-diagnosis-documentation.gif"
+                      src="/assets/images/conrodAI/HCC-Grouping1.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
@@ -594,7 +588,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/patient-centric-care.gif"
+                      src="/assets/images/conrodAI/Automated-Calculations1.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}
@@ -609,7 +603,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/cogentai/data-acquision-process.gif"
+                      src="/assets/images/conrodAI/Efficient-Performance-Monitoring.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}

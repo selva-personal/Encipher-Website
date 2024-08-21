@@ -323,7 +323,7 @@ export default function Testimonial2() {
                 >
                   <img
                     loading="lazy"
-                    src="/assets/images/clients/TBD-health-logo.png"
+                    src="/assets/images/clients/3470-healthcare-logo.png"
                     alt="noImage"
                     style={{ width: "100%" }}
                   />

@@ -380,7 +380,7 @@ const RafScoreCalculator = () => {
                             name="RiskModel"
                             size="large"
                             options={modalOptions}
-                            style={{ width: "250px" }}
+                            // style={{ width: "250px" }}
                           />
                         </Form.Item>
                       </span>
@@ -530,6 +530,11 @@ const RafScoreCalculator = () => {
                         loading={load}
                         width={"150px"}
                       />
+                      <RegularButton
+                        name="Reset"
+                        style={{ marginLeft: "10px" }}
+                        onClick={() => form.resetFields()}
+                      />
                     </div>
                   </div>
                 </div>
@@ -644,26 +649,6 @@ const RafScoreCalculator = () => {
           )}
         </div>
       </div>
-
-      {/* <Modal
-        visible={showModals}
-        onCancel={() => setShowModal(false)}
-        footer={null}
-        width={1000}
-      >
-        <Result
-          status="success"
-          title="Thank you for your interest in the RAF score. We appreciate your time, and our representative will contact you soon!"
-          // subTitle="Order number: 2017182818828182881 Cloud server configuration takes 1-5 minutes, please wait."
-          extra={[
-            <RegularButton
-              name="Ok"
-              onClick={() => setShowModal(false)}
-              width={"100px"}
-            />,
-          ]}
-        />
-      </Modal> */}
     </div>
   );
 };

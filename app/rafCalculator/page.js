@@ -253,7 +253,7 @@ export default function Home() {
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b10 colorp">
                         The formula to calculate Risk Adjusted Measure Score is:
                       </p>
-                      <div className="formulaContainer margin-b24">
+                      {/* <div className="formulaContainer margin-b24">
                         <div className="formulatTitle">
                           {" "}
                           <b>RAMS &#61;</b>
@@ -269,6 +269,35 @@ export default function Home() {
                         </div>
                         <div className="formulaAverage">
                           <b>&times; National Average</b>
+                        </div>
+                      </div> */}
+
+                      <div>
+                        <img
+                          src="/assets/images/raf-totalizer/RAMS-logo.png"
+                          alt="Alternative content for small screens"
+                          className="smallScreenImage"
+                        />
+
+                        <div className="bigScreenFormula">
+                          <div className="formulaContainer margin-b24">
+                            <div className="formulatTitle">
+                              {" "}
+                              <b>RAMS &#61;</b>
+                            </div>
+                            <div className="formulaborder">
+                              <div className="formulaOutcomes">
+                                <b>Expected Outcomes </b>
+                              </div>
+                              <div className="border31" />
+                              <div>
+                                <b>Actual Outcomes</b>
+                              </div>
+                            </div>
+                            <div className="formulaAverage">
+                              <b>&times; National Average</b>
+                            </div>
+                          </div>
                         </div>
                       </div>
 

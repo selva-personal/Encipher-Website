@@ -15807,3 +15807,25 @@ pre {
 .ant-select-single.ant-select-lg .ant-select-selector {
   border-radius: 0px !important;
 }
+
+@media screen and (min-width: 320px) and (max-width: 381px) {
+  .bigScreenFormula {
+    display: none;
+  }
+
+  .smallScreenImage {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media screen and (min-width: 382px) {
+  .smallScreenImage {
+    display: none;
+  }
+
+  .bigScreenFormula {
+    display: block;
+  }
+}

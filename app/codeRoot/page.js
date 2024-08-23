@@ -206,10 +206,10 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/code-root/Coderoot-logo.png"
+                        src="assets\images\raf-totalizer\raf_logo.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2 "
-                        style={{ width: "250px" }}
+                        style={{ width: "250px", borderRadius:"20px" }}
                       />
                     </div>
                   </div>
@@ -237,8 +237,7 @@ export default function Home() {
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
-                        Automate coding tasks to enhance accuracy and
-                        efficiency.
+                        Automate coding tasks to enhance accuracy and efficiency
                       </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
                         Streamlining coding processes with Coderoot
@@ -403,7 +402,7 @@ export default function Home() {
                       >
                         {" "}
                         <b>Enhance efficiency</b> by streamlining workflows,
-                        reducing manual effort, and minimizing errors
+                        reducing manual effort, and minimizing errors.
                       </p>
                     </div>
                   </div>
@@ -578,7 +577,7 @@ export default function Home() {
                   <div className="teamconnection-area">
                     <img
                       loading="lazy"
-                      src="/assets/images/code-root/Advanced-Data-Processing.gif"
+                      src="/assets/images/raf-totalizer/Real-Time-Validation.gif"
                       alt="noImage"
                       className="imghover w-100 h-100"
                       style={{}}

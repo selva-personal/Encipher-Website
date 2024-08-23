@@ -237,7 +237,7 @@ export default function Home() {
                         data-aos-duration={1000}
                       >
                         Real-Time Clinical Documentation Assessment for Enhanced
-                        Healthcare Coding.
+                        Healthcare Coding
                       </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
                         Cogent AI, a Provider Assistant tool, conducts real-time

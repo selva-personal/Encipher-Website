@@ -5267,7 +5267,7 @@ span.tax-palnning {
   box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 9px;
   content: "";
   position: absolute;
-  height: 100%;
+  height: 300px;
   width: 100%;
   left: 0;
   padding: 28px 24px;

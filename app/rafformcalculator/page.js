@@ -405,7 +405,6 @@ const RafScoreCalculator = () => {
                             name="RiskFactor"
                             size="large"
                             options={options}
-                            style={{ width: "500px" }}
                           />
                         </Form.Item>
                       </span>

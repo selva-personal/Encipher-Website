@@ -274,7 +274,7 @@ export default function Home() {
 
                       <div>
                         <img
-                          src="/assets/images/raf-totalizer/RAMS-logo.png"
+                          src="/assets/images/raf-totalizer/rams.png"
                           alt="Alternative content for small screens"
                           className="smallScreenImage"
                         />

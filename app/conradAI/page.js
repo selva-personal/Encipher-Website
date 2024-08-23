@@ -356,9 +356,8 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        <b>Optimize Workflow Efficienct</b> Streamline radiology
-                        processes and accelerate diagnostic workflows
-                        effortlessly{" "}
+                        <b>Optimize Workflow Efficienct</b> Effortlessly
+                        streamline radiology and accelerate diagnostics
                       </p>
                     </div>
                   </div>
@@ -542,7 +541,7 @@ export default function Home() {
                         automation and cutting-edge technologies, enhancing
                         diagnostic accuracy, streamlining workflows, and
                         supporting value-based care to improve patient outcomes
-                        and operational efficiency in healthcare settings
+                        and operational efficiency in healthcare settings.
                       </p>
                     </p>
                   </div>

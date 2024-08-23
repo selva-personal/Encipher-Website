@@ -5267,7 +5267,7 @@ span.tax-palnning {
   box-shadow: rgba(0, 0, 0, 0.15) 5px 5px 9px;
   content: "";
   position: absolute;
-  height: 100%;
+  height: 300px;
   width: 100%;
   left: 0;
   padding: 28px 24px;
@@ -15800,19 +15800,10 @@ pre {
 @media (max-width: 576px) {
   .ant-select-single.ant-select-lg:not(.ant-select-customize-input)
     .ant-select-selector {
-    width: 240px !important; /* Adjust width as needed */
+    width: 181px !important;
   }
 }
 
 .ant-select-single.ant-select-lg .ant-select-selector {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  color: rgba(0, 0, 0, 0.88);
-  font-size: 16px;
-  line-height: 1.5714285714285714;
-  list-style: none;
-  font-family: inherit;
-  display: flex;
   border-radius: 0px !important;
 }

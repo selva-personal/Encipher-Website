@@ -192,6 +192,7 @@ export default function Home() {
                         src="/assets/images/raf-totalizer/raf-dashboard.jpg"
                         alt="noImage"
                         className="about-img"
+                        style={{ borderRadius: "20px" }}
                       />
                       <img
                         src="/assets/images/cogentai/elementor4.png"
@@ -238,7 +239,7 @@ export default function Home() {
                         data-aos-duration={1000}
                       >
                         Accurate RAF scoring ensures compliance and optimizes
-                        reimbursements.
+                        reimbursements
                       </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
                         Accurately determining the Risk Adjustment Factor (RAF)
@@ -249,12 +250,10 @@ export default function Home() {
                         ultimately enhances patient well-being across all
                         aspects of risk-adjusted care delivery.
                       </p>
-                      <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
-                        By leveraging advanced tools and analytics, healthcare
-                        providers can enhance the accuracy of their RAF scores,
-                        leading to better financial and health outcomes
+                      <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b10 colorp">
+                        The formula to calculate Risk Adjusted Measure Score is:
                       </p>
-                      <div className="formulaContainer">
+                      <div className="formulaContainer margin-b24">
                         <div className="formulatTitle">
                           {" "}
                           <b>RAMS &#61;</b>
@@ -272,6 +271,12 @@ export default function Home() {
                           <b>&times; National Average</b>
                         </div>
                       </div>
+
+                      <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
+                        By leveraging advanced tools and analytics, healthcare
+                        providers can enhance the accuracy of their RAF scores,
+                        leading to better financial and health outcomes.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -453,8 +458,9 @@ export default function Home() {
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
                         {" "}
-                        <b>Resource Allocation</b> Identifies intensive care
-                        patients for efficient resource distribution
+                        <b>Resource Allocation</b> <br></br> Identifies
+                        intensive care patients for efficient resource
+                        distribution
                       </p>
                     </div>
                   </div>
@@ -624,7 +630,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          
+
             <RafScoreCalculator />
           </div>
           <div

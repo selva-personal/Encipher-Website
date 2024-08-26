@@ -11,6 +11,7 @@ import Toaster from "../../components/toaster/page";
 import Head from "next/head";
 import Script from "next/script";
 import RafScoreCalculator from "../rafformcalculator/page";
+import RafScoreDesign from "../rafCalculationDesign/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",

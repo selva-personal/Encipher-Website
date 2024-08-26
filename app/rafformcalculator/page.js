@@ -367,7 +367,7 @@ const RafScoreCalculator = () => {
               >
                 <div className="col-md-5">
                   <div className="row">
-                    <div className="col-12 d-flex align-items-center mb-3">
+                    <div className="col-12 d-flex align-items-center mb-3 hoverSelect">
                       <label className={Style.labelStyle}>
                         Risk Model <span style={{ color: "red" }}>*</span>
                       </label>
@@ -498,9 +498,9 @@ const RafScoreCalculator = () => {
                 </div>
                 <div className="col-md-7">
                   <div className="row">
-                    <div className="col-12 d-flex mb-3 mt-4">
+                    <div className="col-12 d-flex mb-3 mt-4 d-flex align-items-center justify-content-between">
                       <div
-                        className="border align-items-center justify-content-between d-flex fs-4  p-2 w-100"
+                        className="border d-flex align-items-center justify-content-between  fs-4  p-2 w-100"
                         style={{
                           background: "#4F33BD",
                           color: "white",
@@ -511,7 +511,7 @@ const RafScoreCalculator = () => {
                           <label
                             style={{
                               fontSize: "16px",
-                              marginLeft: "10px",
+                              marginLeft: "25px",
                               textAlign: "center",
                             }}
                             className="fs-7"
@@ -522,11 +522,12 @@ const RafScoreCalculator = () => {
                       </div>
                     </div>
                     <div
-                      className="col-12 align-items-center mb-3"
+                      className="col-11 align-items-center mb-3"
                       style={{
                         marginTop: "25px",
                         background: "#E5F1FF",
                         borderRadius: "10px",
+                        marginLeft:"25px"
                       }}
                     >
                       <div
@@ -572,7 +573,7 @@ const RafScoreCalculator = () => {
                       </Form.Item>
                     </div>
 
-                    <div className="col-12 d-flex align-items-center justify-content-center mt-3">
+                    <div className="col-12 d-flex align-items-center justify-content-center mt-3 ">
                       <RegularButton
                         name="Get RAF"
                         disabled={load}
@@ -580,7 +581,7 @@ const RafScoreCalculator = () => {
                         width={"100%"}
                       />
                     </div>
-                    <div className="col-12 d-flex align-items-center justify-content-center mt-3">
+                    <div className="col-11 d-flex align-items-center justify-content-center mt-3">
                       <p>
                         Free Trail <b>0/5</b> times
                       </p>
@@ -638,7 +639,7 @@ const RafScoreCalculator = () => {
                 }
               }
             >
-              {apiData && !load && (
+              {apiData && apiData.length > 0 && !load && (
                 <>
                   <div
                     className={`${Style.rafTable} ${Style.table}`}

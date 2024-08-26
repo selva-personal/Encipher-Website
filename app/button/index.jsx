@@ -10,6 +10,7 @@ const RegularButton = ({
   color,
   disabled,
   loading,
+  cursor
 }) => {
   return (
     <button
@@ -17,7 +18,7 @@ const RegularButton = ({
         type === "outline" ? Style.outer : Style.btnColor
       }`}
       onClick={onClick}
-      style={{ width: width, background: background, color: color }}
+      style={{ width: width, background: background, color: color, cursor:cursor }}
       disabled={disabled || loading}
     >
       {loading ? "Loading...!" : name}

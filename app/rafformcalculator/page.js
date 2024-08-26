@@ -102,6 +102,19 @@ const RafScoreCalculator = () => {
     }
   };
 
+
+  const [baseRate1, setBaseRate1] = useState(8000); // Initialize with the default value
+
+const onChange = (checked) => {
+  setIsEditable(checked); // Update the editable state based on switch
+  if (!checked) {
+    setBaseRate1(800); // Reset to default if switch is turned off
+  }
+};
+// const onChange = (checked) => {
+//   setIsEditable(checked);
+// };
+
   const handleSave = async (values) => {
     const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
 
@@ -141,6 +154,8 @@ const RafScoreCalculator = () => {
       sex: Gender,
       medicAid: true,
       orec: "0",
+      baseRate: parseFloat(baseRate1)
+    
     };
 
     try {
@@ -322,9 +337,7 @@ const RafScoreCalculator = () => {
     setShowModal(true);
   };
 
-  const onChange = (checked) => {
-    setIsEditable(checked);
-  };
+ 
 
   return (
     <div>
@@ -464,36 +477,46 @@ const RafScoreCalculator = () => {
                       {ageValidationMessage}
                     </div>
 
-                    {/* <div className="col-12 d-flex align-items-center ">
+                    <div className="col-12 d-flex align-items-center ">
                       <label className={Style.labelStyle}>
                         Base Rate<span style={{ color: "red" }}>*</span>
                       </label>
                       <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
                           name="baseRate"
-                          rules={[
-                            {
-                              required: ageValidationMessage ? false : true,
-                              message: "Please enter base rate",
-                            },
-                          ]}
+                          // rules={[
+                          //   {
+                          //     required: ageValidationMessage ? false : true,
+                          //     message: "Please enter base rate",
+                          //   },
+                          // ]}
                           className="flex-grow-1"
                         >
-                          <Input
+                          {/* <Input
                             className={`${Style.custom} ${Style.age}`}
                             name="baseRate"
                             type="number"
                             disabled={!isEditable}
-                          />
+                            defaultValue={800}
+                          /> */}
+                            <Input
+        className={`${Style.custom} ${Style.age}`}
+        name="baseRate"
+        type="number"
+        disabled={!isEditable}
+        value={baseRate}
+        onChange={(e) => setBaseRate(e.target.value)}
+        defaultValue={800}
+      />
                         </Form.Item>
                       </span>
-                    </div> */}
-                    {/* <div className="d-flex ">
+                    </div>
+                    <div className="d-flex ">
                       <Switch defaultChecked={false} onChange={onChange} />
                       <p style={{ marginLeft: "10px", marginTop: "3px" }}>
                         Enable to edit base rate
                       </p>
-                    </div> */}
+                    </div>
                   </div>
                 </div>
                 <div className="col-md-7">
@@ -697,7 +720,7 @@ const RafScoreCalculator = () => {
                     <ApiData apiData={apiData} />
                   </div>
                 </>
-              )}
+              )} 
             </div>
           )}
         </div>

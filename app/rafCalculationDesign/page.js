@@ -1,11 +1,24 @@
+import RegularButton from "../button";
 import "./styles.css";
 
-export default function ApiData({ apiData }) {
-    console.log(apiData,"apiData")
+export default function ApiData({ apiData = [] }) {
+  console.log(apiData, "apiData");
   return (
-    <div>
+    <div
+      style={{
+        border: "1px solid gray",
+        padding: "10px",
+        borderRadius: "10px",
+        backgroundColor: "white",
+      }}
+    >
       <div class="row">
         <div class="col-md-8">
+         <div style={{padding:"10px", borderRadius:"20px", backgroundColor:"#F0F7FF", margin:"5px"}}>
+         <div className="col-12 d-flex align-items-start justify-content-start mt-3 ">
+            <RegularButton name="Summary" cursor={"default"} width={"20%"} />
+          </div>
+
           <div className="margin-b30">
             <table>
               <thead>
@@ -46,14 +59,24 @@ export default function ApiData({ apiData }) {
               </tbody>
             </table>
           </div>
+         </div>
         </div>
         <div class="col-md-4">
-          <div>
+
+        <div style={{padding:"10px", borderRadius:"20px", backgroundColor:"#F0F7FF", margin:"5px"}}>
+          <div className="col-12 d-flex align-items-start justify-content-start mt-3 ">
+            <RegularButton
+              name="CMS-HCC-V24 & V28"
+              cursor={"default"}
+              width={"50%"}
+            />
+          </div>
+          <div className="margin-b30">
             <table>
               <thead>
                 <tr>
                   <th style={{ borderRadius: "10px 0 0 10px" }}>
-                   HCC-V24
+                    HCC-V24
                     {/* -{apiData[0].version || "N/A"} */}
                   </th>
                   <th>HCC-V28</th>
@@ -76,6 +99,7 @@ export default function ApiData({ apiData }) {
               </tbody>
             </table>
           </div>
+        </div>
         </div>
       </div>
     </div>

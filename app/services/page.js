@@ -21,6 +21,7 @@ import {
 } from "@ant-design/icons";
 import FaQuestion from "@/components/sections/faq";
 import Testimonial6 from "@/components/sections/Testimonial6";
+import ContactFormDesign from "../contactFormDesign/page";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -1771,13 +1772,11 @@ export default function Home() {
                                   placeholder={
                                     <div
                                       style={{
-                                        /* Add your custom placeholder styles here */
-                                        // fontStyle: 'italic',
+                                       
                                         color: "#727272",
-                                        // fontWeight:"600px",
+                                      
                                         fontSize: "16px",
-                                        // color: #727272;
-                                        // font-size: 15.6px;
+                                      
                                         paddingLeft: "7px",
                                       }}
                                     >

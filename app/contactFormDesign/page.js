@@ -1,0 +1,485 @@
+"use client";
+import { useEffect, useState } from "react";
+import { Carousel, Input, Select } from "antd";
+import { sendMessagePost } from "../ApiService/apiservice";
+
+import dynamic from "next/dynamic";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUser } from "@fortawesome/free-solid-svg-icons";
+import { faPhone } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+
+import { faMessage } from "@fortawesome/free-solid-svg-icons";
+import { usePathname } from "next/navigation";
+
+const Layout = dynamic(() => import("@/components/layout/Layout"), {
+  ssr: false,
+});
+
+const OPTIONS = [
+  "Cogent AI",
+  "Sedate AI",
+  "RAF Totalizer",
+  "Code Root",
+  "Conrad AI",
+];
+const contentStyle = {
+  height: "160px",
+  color: "#fff",
+  lineHeight: "160px",
+  textAlign: "center",
+  background: "#364d79",
+};
+
+export default function ContactFormDesign() {
+  const [selectedItems, setSelectedItems] = useState([]);
+  const [value, setValue] = useState(1);
+  const pathname = usePathname();
+  const validPaths = [
+    "/cogentai",
+    "/sedateai",
+    "/rafCalculator",
+    "/codeRoot",
+    "/conradAI",
+  ];
+
+  const [inputValue, setInputValue] = useState({
+    first_name: "",
+    last_name: "",
+    email: "",
+    phone_number: "",
+    message: "",
+  });
+  const [errors, setErrors] = useState({
+    first_name: "",
+    last_name: "",
+    // phone_number: '',
+    email: "",
+    message: "",
+  });
+
+  const [suberror, setSuberror] = useState(false);
+  const [btnTitle, setBtnTitle] = useState("Submit");
+
+  const handilservice = (selectedItems) => {
+    setSuberror(false);
+    setSelectedItems(selectedItems);
+  };
+  const handleChange = async (e) => {
+    const key = e.target.name;
+    const value = e.target.value;
+    setInputValue({ ...inputValue, [key]: value });
+    setErrors({
+      ...errors,
+      [key]: value ? "" : `*${key.replace("_", " ")} is required`,
+    });
+  };
+  const formSubmit = async () => {
+    let formValid = true;
+    const newErrors = { ...errors };
+
+    if (selectedItems === null || selectedItems.length === 0) {
+      formValid = false;
+      setSuberror(true);
+    }
+    Object.keys(inputValue).forEach((key) => {
+      if (key !== "phone_number" && !inputValue[key]) {
+        formValid = false;
+        newErrors[key] = `*${key.replace("_", " ")} is required`;
+      }
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if (key === "email" && inputValue[key]) {
+        if (!emailRegex.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid email address";
+        }
+      }
+      const clientname = /^[a-zA-Z]{1,15}[a-zA-Z0-9._%-]{0,10}/;
+      if (key === "first_name" && inputValue[key]) {
+        if (inputValue[key].length <= 20) {
+          if (!clientname.test(inputValue[key])) {
+            formValid = false;
+            newErrors[key] = "*invalid first name";
+          }
+        } else {
+          formValid = false;
+          newErrors[key] = "*valid only 20 characters";
+        }
+      }
+
+      if (key === "last_name" && inputValue[key]) {
+        if (inputValue[key].length <= 20) {
+          if (!clientname.test(inputValue[key])) {
+            formValid = false;
+            newErrors[key] = "*invalid last name";
+          }
+        } else {
+          formValid = false;
+          newErrors[key] = "*valid only 20 characters";
+        }
+      }
+
+      if (key === "phone_number" && inputValue[key]) {
+        if (inputValue[key].length > 20) {
+          formValid = false;
+          newErrors[key] = "*invalid phone number";
+        }
+      }
+      if (key === "message" && inputValue[key]) {
+        if (!clientname.test(inputValue[key])) {
+          formValid = false;
+          newErrors[key] = "*invalid message";
+        }
+      }
+    });
+
+    if (formValid) {
+      setBtnTitle("Loading...");
+      const result = await sendMessagePost(
+        inputValue,
+        selectedItems.length > 0 ? selectedItems : "none"
+      );
+      if (result?.status == 200) {
+        setInputValue({
+          first_name: "",
+          last_name: "",
+          email: "",
+          phone_number: "",
+          message: "",
+        });
+        setSelectedItems([]);
+
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("SUCCESS");
+        setToasterMessage("Send Message Sucessfully");
+      } else {
+        setBtnTitle("Submit");
+        setToasterOpen(true);
+        setToasterCondition("FAILURE");
+        setToasterMessage("Send Message Failed");
+      }
+    }
+    setErrors(newErrors);
+  };
+
+  console.log(value);
+
+  return (
+    <>
+      <div id="form_details" className="contact2-section-area section-padding5">
+        <img
+          src="/assets/images/icons2/halfcircle.png"
+          alt="noImage"
+          className="elementor14 aniamtion-key-1"
+        />
+        <div className="container">
+          <div className="row">
+            <div className="col-lg-12" style={{ marginBottom: "90px" }}>
+              <div className="contact2-all-contact contact2inner">
+                <div className="row align-items-center">
+                  <div className="col-lg-6">
+                    <div className="contact2-maincontact">
+                      <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
+                        Send Us A Message
+                      </h1>
+                      <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
+                        Our response time is within 30 minutes during business
+                        hours
+                      </p>
+                      <div className="contact-from-area">
+                        <div className="row">
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <label>First Name<span style={{color: "red"}}>*</span></label>
+                              <Input
+                                type="text"
+                                placeholder="First Name"
+                                value={inputValue.first_name}
+                                id="first_name"
+                                name="first_name"
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faUser}
+                                    style={{
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.first_name}
+                              </span>
+                            </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <label>Last Name <span style={{color: "red"}}>*</span> </label>
+                              <Input
+                                type="text"
+                                placeholder="Last Name"
+                                id="last_name"
+                                name="last_name"
+                                value={inputValue.last_name}
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faUser}
+                                    style={{
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.last_name}
+                              </span>
+                            </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <label>Phone </label>
+                              <Input
+                                type="number"
+                                placeholder="Phone Number"
+                                id="phone_number"
+                                name="phone_number"
+                                value={inputValue.phone_number}
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faPhone}
+                                    style={{
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.phone_number}
+                              </span>
+                            </div>
+                          </div>
+                          <div className="col-lg-6">
+                            <div className="first-input">
+                              <lable>Email<span style={{color: "red"}}>*</span> </lable>
+                              <Input
+                                type="email"
+                                placeholder="Email Address"
+                                id="email"
+                                name="email"
+                                value={inputValue.email}
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faEnvelope}
+                                    style={{ color: "#1a237e" }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.email}
+                              </span>
+                            </div>
+                          </div>
+
+                          {validPaths.includes(pathname) && (
+                            <div className="col-lg-12">
+                              <label>Select Products<span style={{color: "red"}}>*</span></label>
+                              <div
+                                className="textarea textaredropdown"
+                                style={{ marginTop: "8px" }}
+                              >
+                                <Select
+                                  mode="multiple"
+                                  maxTagCount={2}
+                                  allowClear
+                                  placeholder={
+                                    <div
+                                      style={{
+                                        color: "#727272",
+                                        fontSize: "16px",
+                                        paddingLeft: "7px",
+                            
+                                      }}
+                                    >
+                                      Select Products
+                                    </div>
+                                  }
+                                  value={selectedItems}
+                                  onChange={(selectedItems) =>
+                                    handilservice(selectedItems)
+                                  }
+                                  style={{ width: "100%" }}
+                                  options={OPTIONS.map((item) => ({
+                                    value: item,
+                                    label: item,
+                                  }))}
+                                />
+                                {suberror === true ? (
+                                  <span
+                                    style={{ color: "red" }}
+                                    className="error"
+                                  >
+                                    *service is required
+                                  </span>
+                                ) : (
+                                  ""
+                                )}
+                              </div>
+                            </div>
+                          )}
+
+                          {/* <div className="col-lg-12">
+                            <label>Message <FontAwesomeIcon icon={faMessage} style={{ color: "blue" }} /></label>
+                            <div className="textarea">
+                              <textarea
+                                value={inputValue.message}
+                                cols={30}
+                                rows={10}
+                                id="message"
+                                name="message"
+                                placeholder="Message"
+                                onChange={handleChange}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.message}
+                              </span>
+                            </div>
+                          </div> */}
+
+                          <div className="col-lg-12">
+                            <label>
+                              Message
+                             
+                            </label>
+                            <div
+                              className="textarea-wrapper"
+                              style={{ position: "relative" }}
+                            >
+                              <Input.TextArea
+                                value={inputValue.message}
+                                id="message"
+                                name="message"
+                                placeholder="Message"
+                                onChange={handleChange}
+                                rows={10}
+                                style={{ paddingRight: "40px", height: "100px" }} // Add padding to avoid overlap with the icon
+                              />
+                              <FontAwesomeIcon
+                                icon={faMessage}
+                                style={{
+                                  position: "absolute",
+                                  right: "10px", // Adjust as needed
+                                  top: "50%",
+                                  transform: "translateY(-50%)",
+                                  color: "#1a237e",
+                                }}
+                              />
+                            </div>
+                            <span style={{ color: "red" }} className="error">
+                              {errors.message}
+                            </span>
+                          </div>
+
+                          <div className="col-lg-12">
+                            <div className="contact5-btn5  text-left">
+                              <button
+                                className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                type="submit"
+                                style={{
+                                  background:
+                                    "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
+                                }}
+                                onClick={() => formSubmit()}
+                              >
+                                {btnTitle}
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="contact-padding">
+                      <div className="contact2-auhtor-section contacrtblogbg">
+                        <div className="clock-area">
+                          <img
+                            src="assets/images/icons/clock1.svg"
+                            alt="noImage"
+                          />
+                        </div>
+
+                        <div className="contact-location">
+                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                            Contact us
+                          </h1>
+                          <p>USA Address</p>
+                          <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
+                            1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
+                            <br /> New Castle, DE- 19801
+                          </p>
+                          <p>India Address</p>
+                          <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
+                            No 11, Ground Floor, Tek Tower, OMR, Thoraipakkam,
+                            <br />
+                            Chennai, TN- 600097
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="contact-padding margin-t">
+                      <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
+                        <div className="clock-area">
+                          <img
+                            src="assets/images/icons/phone4.svg"
+                            alt="noImage"
+                          />
+                        </div>
+                        <div className="contact-location">
+                          <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                            Call or text
+                          </h1>
+                          <p className="font-ks font-16 lineh-26 color weight-400 ">
+                            <p className="color">+1 (302) 956-4566</p>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="contact-padding margin-t ">
+                      <div className="contact2-auhtor-section contacrtblogbg">
+                        <div className="clock-area">
+                          <img
+                            src="assets/images/icons/email3.svg"
+                            alt="noImage"
+                          />
+                        </div>
+                        <div className="contact-location">
+                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                            Email us today
+                          </h1>
+                          <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
+                            <p className="color-17">
+                              contact@encipherhealth.com
+                            </p>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <img
+          src="/assets/images/icons2/line1(1).png"
+          className="elementor13"
+          alt="noImage"
+        />
+      </div>
+    </>
+  );
+}

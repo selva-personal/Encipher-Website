@@ -7,6 +7,7 @@ axios.defaults.headers.post['Access-Control-Allow-Origin'] = '*';
 
 const API_ENDPOINT ="https://encipherhealth.com/api"
 
+
 export const eventSchedulePost = async (data) => {
     try {
       const response = await axios.post(
@@ -28,11 +29,12 @@ export const eventSchedulePost = async (data) => {
     }
   };
 
-  export const sendMessagePost = async (data) => {
+  export const sendMessagePost = async (data, blogidentify) => {
     try {
       const response = await axios.post(
         `${API_ENDPOINT}/sendMessage`,
-        data,
+        
+        {...data,product:blogidentify?blogidentify:"none"},
       );
       Swal.fire({
         icon: "success",

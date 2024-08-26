@@ -11,6 +11,8 @@ import Toaster from "../../components/toaster/page";
 import Head from "next/head";
 import Script from "next/script";
 import RafScoreCalculator from "../rafformcalculator/page";
+import RafScoreDesign from "../rafCalculationDesign/page";
+import ContactFormDesign from "../contactFormDesign/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -253,7 +255,7 @@ export default function Home() {
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b10 colorp">
                         The formula to calculate Risk Adjusted Measure Score is:
                       </p>
-                      <div className="formulaContainer margin-b24">
+                      {/* <div className="formulaContainer margin-b24">
                         <div className="formulatTitle">
                           {" "}
                           <b>RAMS &#61;</b>
@@ -269,6 +271,35 @@ export default function Home() {
                         </div>
                         <div className="formulaAverage">
                           <b>&times; National Average</b>
+                        </div>
+                      </div> */}
+
+                      <div>
+                        <img
+                          src="/assets/images/raf-totalizer/rams.png"
+                          alt="Alternative content for small screens"
+                          className="smallScreenImage"
+                        />
+
+                        <div className="bigScreenFormula">
+                          <div className="formulaContainer margin-b24">
+                            <div className="formulatTitle">
+                              {" "}
+                              <b>RAMS &#61;</b>
+                            </div>
+                            <div className="formulaborder">
+                              <div className="formulaOutcomes">
+                                <b>Expected Outcomes </b>
+                              </div>
+                              <div className="border31" />
+                              <div>
+                                <b>Actual Outcomes</b>
+                              </div>
+                            </div>
+                            <div className="formulaAverage">
+                              <b>&times; National Average</b>
+                            </div>
+                          </div>
                         </div>
                       </div>
 
@@ -791,19 +822,20 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Decoding Reimbursement: The Crucial Role of HCC Coding
-                          in Health Plans{" "}
+                          Strengthening Healthcare Security: The Vital
+                          Importance of Penetration Testing in HCC Coding and
+                          Risk Adjustment
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          The healthcare landscape is rapidly changing, and
-                          artificial intelligence (AI) is playing a crucial
-                          role.
+                          Healthcare depends on electronic systems, making
+                          cybersecurity and penetration testing crucial for
+                          safeguarding patient data.
                         </p>
                         <Link
-                          href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                          href="blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -830,18 +862,16 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Elevating Healthcare: 8 AI Revolution in Prospective
-                          Risk Adjustment Strategies
+                        Beyond Boundaries: The Uncharted Potential of AI in Health Plans
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          AI integration transforms healthcare, driving
-                          efficiency and precision.
+                        Health plans adapt, integrating AI, drastically altering operational approaches and strategies.
                         </p>
                         <Link
-                          href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+                          href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -856,249 +886,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-
-          <div
-            className="contact2-section-area "
-            style={{ paddingTop: "70px" }}
-          >
-            {/* <img
-              loading="lazy"
-              src="/assets/images/icons2/halfcircle.png"
-              alt="noImage"
-              className="elementor14 aniamtion-key-1"
-            /> */}
-            <div className="container">
-              <div className="row">
-                <div
-                  className="col-lg-12"
-                  data-aos="fade-down"
-                  data-aos-duration={800}
-                >
-                  <div className="contact2-header text-center margin-b60">
-                    <span
-                      className="font-outfit font-16 lineh-16 weight-500  aropaln2 d-inline-block margin-b24"
-                      style={{ color: "#0D1FCF" }}
-                    >
-                      Contact Us
-                    </span>
-
-                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                      Get In Touch With Us Today
-                    </h1>
-                  </div>
-                </div>
-              </div>
-              <div className="row">
-                <div className="col-lg-12" style={{ marginBottom: "60px" }}>
-                  <div className="contact2-all-contact contact2inner">
-                    <div className="row align-items-center">
-                      <div className="col-lg-6">
-                        <div className="contact2-maincontact">
-                          <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
-                            Send Us A Message
-                          </h1>
-                          <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
-                            Our response time is within 30 minutes during
-                            business hours
-                          </p>
-                          <div className="contact-from-area">
-                            <div className="row">
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="text"
-                                    placeholder="First Name"
-                                    value={inputValue.first_name}
-                                    id="first_name"
-                                    name="first_name"
-                                    onChange={handleChange}
-                                  />
-                                  <span
-                                    style={{ color: "red" }}
-                                    className="error"
-                                  >
-                                    {errors.first_name}
-                                  </span>
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="text"
-                                    placeholder="Last Name"
-                                    id="last_name"
-                                    name="last_name"
-                                    value={inputValue.last_name}
-                                    onChange={handleChange}
-                                  />
-                                </div>
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.last_name}
-                                </span>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="number"
-                                    placeholder=" Phone Number"
-                                    id="phone_number"
-                                    name="phone_number"
-                                    maxLength="20"
-                                    value={inputValue.phone_number}
-                                    onChange={handleChange}
-                                  />
-                                  <span
-                                    style={{ color: "red" }}
-                                    className="error"
-                                  >
-                                    {errors.phone_number}
-                                  </span>
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="first-input">
-                                  <input
-                                    type="email"
-                                    placeholder="Email Address"
-                                    id="email"
-                                    name="email"
-                                    required
-                                    value={inputValue.email}
-                                    onChange={handleChange}
-                                  />
-                                  <span
-                                    style={{ color: "red" }}
-                                    className="error"
-                                  >
-                                    {errors.email}
-                                  </span>
-                                </div>
-                              </div>
-
-                              <div className="col-lg-12">
-                                <div className="textarea">
-                                  <textarea
-                                    value={inputValue.message}
-                                    cols={30}
-                                    rows={10}
-                                    id="message"
-                                    name="message"
-                                    placeholder="Message"
-                                    onChange={handleChange}
-                                  />
-                                  <span
-                                    style={{ color: "red" }}
-                                    className="error"
-                                  >
-                                    {errors.message}
-                                  </span>
-                                </div>
-                              </div>
-                              <div className="col-lg-12">
-                                <div className="contact5-btn5 margin-t32 text-left">
-                                  <button
-                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
-                                    type="submit"
-                                    style={{
-                                      background:
-                                        "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
-                                    }}
-                                    onClick={() => formSubmit()}
-                                  >
-                                    {btnTitle}
-                                  </button>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="col-lg-6">
-                        <div className="contact-padding">
-                          <div className="contact2-auhtor-section contacrtblogbg">
-                            <div className="clock-area">
-                              <img
-                                loading="lazy"
-                                src="assets/images/icons/clock1.svg"
-                                alt="noImage"
-                              />
-                            </div>
-
-                            <div className="contact-location">
-                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
-                                Contact us
-                              </h1>
-                              <p>USA Address</p>
-                              <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
-                                1007 N Orange St. 4th Floor Ste. 1382
-                                Wilmington,
-                                <br /> New Castle, DE- 19801
-                              </p>
-                              <p>India Address</p>
-                              <p className="font-ks font-16 lineh-26 color-30 weight-500 ">
-                                No 11, Ground Floor, Tek Tower, OMR,
-                                Thoraipakkam,
-                                <br />
-                                Chennai, TN- 600097
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                        <div className="contact-padding margin-t">
-                          <div className="contact2-auhtor-section contacblogbg contacrtblogbg">
-                            <div className="clock-area">
-                              <img
-                                loading="lazy"
-                                src="assets/images/icons/phone4.svg"
-                                alt="noImage"
-                              />
-                            </div>
-                            <div className="contact-location">
-                              <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
-                                Call or text
-                              </h1>
-                              <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <p className="color">+1 (302) 956-4566</p>
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                        <div className="contact-padding margin-t ">
-                          <div className="contact2-auhtor-section contacrtblogbg">
-                            <div className="clock-area">
-                              <img
-                                loading="lazy"
-                                src="assets/images/icons/email3.svg"
-                                alt="noImage"
-                              />
-                            </div>
-                            <div className="contact-location">
-                              <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
-                                Email us today
-                              </h1>
-                              <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
-                                <p className="color-17">
-                                  contact@encipherhealth.com
-                                </p>
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            {/* <img
-              src="/assets/images/icons2/line1(1).png"
-              className="elementor13"
-              alt="noImage"
-            /> */}
-          </div>
+          <ContactFormDesign />
 
           <Cta3 />
           <div

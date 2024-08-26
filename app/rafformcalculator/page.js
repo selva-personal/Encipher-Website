@@ -15,6 +15,8 @@ import {
 // import RegularButton from "../../components/button";
 import RegularButton from "../button";
 import Style from "./style.module.css";
+import { Switch } from "antd";
+import ApiData from "../rafCalculationDesign/page";
 
 const { TextArea } = Input;
 const modalOptions = [
@@ -43,13 +45,14 @@ const gender = [
 const RafScoreCalculator = () => {
   const [baseRate, setBaseRate] = useState(5);
   const [error, setError] = useState(false);
-  const [apiData, setApiData] = useState(null);
+  const [apiData, setApiData] = useState([]);
   const [form] = Form.useForm();
   const [isModalVisible, setIsModalVisible] = useState(false);
   const [selectedVersion, setSelectedVersion] = useState(null);
   const [selectedRiskModel, setSelectedRiskModel] = useState(null);
   const [ageValidationMessage, setAgeValidationMessage] = useState("");
   const [load, setLoad] = useState(false);
+  const [isEditable, setIsEditable] = useState(false);
   const [showModals, setShowModal] = useState(false);
   const [formData, setFormData] = useState({
     firstName: "",
@@ -99,6 +102,19 @@ const RafScoreCalculator = () => {
     }
   };
 
+
+  const [baseRate1, setBaseRate1] = useState(8000); // Initialize with the default value
+
+const onChange = (checked) => {
+  setIsEditable(checked); // Update the editable state based on switch
+  if (!checked) {
+    setBaseRate1(800); // Reset to default if switch is turned off
+  }
+};
+// const onChange = (checked) => {
+//   setIsEditable(checked);
+// };
+
   const handleSave = async (values) => {
     const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
 
@@ -138,6 +154,8 @@ const RafScoreCalculator = () => {
       sex: Gender,
       medicAid: true,
       orec: "0",
+      baseRate: parseFloat(baseRate1)
+    
     };
 
     try {
@@ -319,6 +337,8 @@ const RafScoreCalculator = () => {
     setShowModal(true);
   };
 
+ 
+
   return (
     <div>
       <div className={`container ${Style.containerAligned}`}>
@@ -358,13 +378,13 @@ const RafScoreCalculator = () => {
                   justifyContent: "space-between",
                 }}
               >
-                <div className="col-md-4">
+                <div className="col-md-5">
                   <div className="row">
-                    <div className="col-12 d-flex align-items-center mb-3">
+                    <div className="col-12 d-flex align-items-center mb-3 hoverSelect">
                       <label className={Style.labelStyle}>
                         Risk Model <span style={{ color: "red" }}>*</span>
                       </label>
-                      <span className="customSelect">
+                      <span className="" style={{ width: "70%" }}>
                         <Form.Item
                           name="RiskModel"
                           rules={[
@@ -389,7 +409,7 @@ const RafScoreCalculator = () => {
                       <label className={Style.labelStyle}>
                         Version <span style={{ color: "red" }}>*</span>
                       </label>
-                      <span className="customSelect">
+                      <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
                           name="RiskFactor"
                           rules={[
@@ -413,7 +433,7 @@ const RafScoreCalculator = () => {
                       <label className={Style.labelStyle}>
                         Gender <span style={{ color: "red" }}>*</span>
                       </label>
-                      <span className="customSelect">
+                      <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
                           name="Gender"
                           rules={[
@@ -434,7 +454,7 @@ const RafScoreCalculator = () => {
                       <label className={Style.labelStyle}>
                         Age <span style={{ color: "red" }}>*</span>
                       </label>
-                      <span className="customSelect">
+                      <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
                           name="age"
                           rules={[
@@ -456,16 +476,92 @@ const RafScoreCalculator = () => {
                     <div style={{ margin: "-22px 0 0 30px", color: "#ff4d4f" }}>
                       {ageValidationMessage}
                     </div>
+
+                    <div className="col-12 d-flex align-items-center ">
+                      <label className={Style.labelStyle}>
+                        Base Rate<span style={{ color: "red" }}>*</span>
+                      </label>
+                      <span className="customSelect" style={{ width: "70%" }}>
+                        <Form.Item
+                          name="baseRate"
+                          // rules={[
+                          //   {
+                          //     required: ageValidationMessage ? false : true,
+                          //     message: "Please enter base rate",
+                          //   },
+                          // ]}
+                          className="flex-grow-1"
+                        >
+                          {/* <Input
+                            className={`${Style.custom} ${Style.age}`}
+                            name="baseRate"
+                            type="number"
+                            disabled={!isEditable}
+                            defaultValue={800}
+                          /> */}
+                            <Input
+        className={`${Style.custom} ${Style.age}`}
+        name="baseRate"
+        type="number"
+        disabled={!isEditable}
+        value={baseRate}
+        onChange={(e) => setBaseRate(e.target.value)}
+        defaultValue={800}
+      />
+                        </Form.Item>
+                      </span>
+                    </div>
+                    <div className="d-flex ">
+                      <Switch defaultChecked={false} onChange={onChange} />
+                      <p style={{ marginLeft: "10px", marginTop: "3px" }}>
+                        Enable to edit base rate
+                      </p>
+                    </div>
                   </div>
                 </div>
                 <div className="col-md-7">
                   <div className="row">
+                    <div className="col-12 d-flex mb-3 mt-4 d-flex align-items-center justify-content-between">
+                      <div
+                        className="border d-flex align-items-center justify-content-between  fs-4  p-2 w-100"
+                        style={{
+                          background: "#4F33BD",
+                          color: "white",
+                          borderRadius: "30px",
+                        }}
+                      >
+                        <div>
+                          <label
+                            style={{
+                              fontSize: "16px",
+                              marginLeft: "25px",
+                              textAlign: "center",
+                            }}
+                            className="fs-7"
+                          >
+                            Sample Data:I5020, E1122, J449
+                          </label>
+                        </div>
+                      </div>
+                    </div>
                     <div
-                      className="col-12 align-items-center mb-3"
-                      style={{ marginTop: "25px" }}
+                      className="col-11 align-items-center mb-3"
+                      style={{
+                        marginTop: "25px",
+                        background: "#E5F1FF",
+                        borderRadius: "10px",
+                        marginLeft:"25px"
+                      }}
                     >
-                      <div style={{ marginBottom: "10px" }}>
-                        <label>Diagnosis code </label>
+                      <div
+                        style={{
+                          marginBottom: "10px",
+                          marginTop: "10px",
+                        }}
+                      >
+                        <label>
+                          <b>Diagnosis code</b>{" "}
+                        </label>
                         <span style={{ color: "red" }}>*</span>
                       </div>
                       <Form.Item
@@ -493,47 +589,25 @@ const RafScoreCalculator = () => {
                           autoSize={{ minRows: 5, maxRows: 5 }}
                           style={{
                             width: "100%",
-                            borderRadius: "0",
+                            borderRadius: "10px",
                             border: "0.5px solid #4F33BD",
                           }}
                         />
                       </Form.Item>
                     </div>
-                    <div className="col-12 d-flex mb-3">
-                      <div
-                        className="border align-items-center justify-content-between d-flex fs-4 rounded p-3 w-100"
-                        style={{ background: "#4F33BD", color: "white" }}
-                      >
-                        <div>
-                          <label style={{ fontSize: "16px" }} className="fs-7">
-                            Sample Data:
-                          </label>
-                          <div style={{ fontSize: "16px" }}>
-                            I5020, E1122, J449
-                          </div>
-                        </div>
-                        <div className="mx-3" style={{ marginBottom: "5px" }}>
-                          <RegularButton
-                            name="Try this!"
-                            background={"white"}
-                            color={"black"}
-                            onClick={useSampleData}
-                          />
-                        </div>
-                      </div>
-                    </div>
-                    <div className="col-12 d-flex align-items-center justify-content-center mt-3">
+
+                    <div className="col-12 d-flex align-items-center justify-content-center mt-3 ">
                       <RegularButton
-                        name="Get RAF Score"
+                        name="Get RAF"
                         disabled={load}
                         loading={load}
-                        width={"150px"}
+                        width={"100%"}
                       />
-                      <RegularButton
-                        name="Reset"
-                        style={{ marginLeft: "10px" }}
-                        onClick={() => form.resetFields()}
-                      />
+                    </div>
+                    <div className="col-11 d-flex align-items-center justify-content-center mt-3">
+                      <p>
+                        Free Trail <b>0/5</b> times
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -574,6 +648,7 @@ const RafScoreCalculator = () => {
                   </tr>
                 </thead>
               </table>
+
               <div className="card-body d-flex justify-content-center align-items-center">
                 <Spin />
               </div>
@@ -587,13 +662,13 @@ const RafScoreCalculator = () => {
                 }
               }
             >
-              {apiData && !load && (
+              {apiData && apiData.length > 0 && !load && (
                 <>
                   <div
                     className={`${Style.rafTable} ${Style.table}`}
                     style={{ flex: 1, marginRight: "1rem" }}
                   >
-                    <table border={1}>
+                    {/* <table border={1}>
                       <thead>
                         <tr style={{ background: "#0A99DB", color: "#fff" }}>
                           <th>Serial No</th>
@@ -640,10 +715,12 @@ const RafScoreCalculator = () => {
                             </tr>
                           ))}
                       </tbody>
-                    </table>
+                    </table> */}
+
+                    <ApiData apiData={apiData} />
                   </div>
                 </>
-              )}
+              )} 
             </div>
           )}
         </div>

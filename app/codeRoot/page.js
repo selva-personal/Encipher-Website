@@ -737,18 +737,18 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Navigating the Benifits: Risk Adjustment Programs for
-                          Providers in Value-Based Healthcare
+                        AI-Powered Precision: The Modern Approach to Medical Coding and Billing
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          Expanding value-based contracts with payers burdens
-                          clinical teams administratively.
+                        Rapid healthcare evolution sees AI transforming medical coding and billing.
+
+
                         </p>
                         <Link
-                          href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                          href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -775,19 +775,16 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Decoding Reimbursement: The Crucial Role of HCC Coding
-                          in Health Plans{" "}
+                        Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          The healthcare landscape is rapidly changing, and
-                          artificial intelligence (AI) is playing a crucial
-                          role.
+                        Artificial intelligence reshapes medical coding amidst evolving healthcare landscapes.
                         </p>
                         <Link
-                          href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                          href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -814,18 +811,16 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Elevating Healthcare: 8 AI Revolution in Prospective
-                          Risk Adjustment Strategies
+                        Risk Adjustment Programs for Providers in Value-Based Healthcare
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          AI integration transforms healthcare, driving
-                          efficiency and precision.
+                        Expanding value-based contracts with payers burdens clinical teams administratively.
                         </p>
                         <Link
-                          href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+                          href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}

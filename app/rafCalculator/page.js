@@ -822,19 +822,20 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Decoding Reimbursement: The Crucial Role of HCC Coding
-                          in Health Plans{" "}
+                          Strengthening Healthcare Security: The Vital
+                          Importance of Penetration Testing in HCC Coding and
+                          Risk Adjustment
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          The healthcare landscape is rapidly changing, and
-                          artificial intelligence (AI) is playing a crucial
-                          role.
+                          Healthcare depends on electronic systems, making
+                          cybersecurity and penetration testing crucial for
+                          safeguarding patient data.
                         </p>
                         <Link
-                          href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                          href="blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -861,18 +862,16 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                          Elevating Healthcare: 8 AI Revolution in Prospective
-                          Risk Adjustment Strategies
+                        Beyond Boundaries: The Uncharted Potential of AI in Health Plans
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                          AI integration transforms healthcare, driving
-                          efficiency and precision.
+                        Health plans adapt, integrating AI, drastically altering operational approaches and strategies.
                         </p>
                         <Link
-                          href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+                          href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
                           className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         >
                           LEARN MORE{" "}
@@ -887,8 +886,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-<ContactFormDesign/>
-       
+          <ContactFormDesign />
 
           <Cta3 />
           <div

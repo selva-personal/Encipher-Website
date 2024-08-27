@@ -1996,6 +1996,15 @@ span.trust {
   display: inline-block;
 }
 
+span.trust1 {
+  border-radius: 2px;
+  background: #0050AD;
+  padding: 10px 16px;
+  display: inline-block;
+}
+
+
+
 .welcome4-positionalarea {
   background-position: center;
   background-size: cover;

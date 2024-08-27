@@ -27,7 +27,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
 
             {pathname == "/cogentai" ||
             pathname == "/sedateai" ||
-            pathname == "/rafCalculator" ||
+            pathname == "/raf-totalizer" ||
             pathname == "/conradAI" ||
             pathname == "/codeRoot" ? (
               <div
@@ -126,7 +126,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                       </div>
                     </div>
                   </div>
-                ) : pathname == "/rafCalculator" ? (
+                ) : pathname == "/raf-totalizer" ? (
                   <div className="about-pages-area breadcrub-page-one main-content-area2">
                     <div
                       className="about-textarea font-outfit main-content-area"
@@ -221,11 +221,9 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         Outcomes
                       </h3>
                       <p className="second-head font-outfit">
-                        Enhance coding efficiency and accuracy with Coderoot's
-                        automation, reducing manual effort and administrative
-                        burdens while boosting productivity and ensuring
-                        compliance for better financial outcomes in healthcare
-                        settings.
+                        Boost coding efficiency and accuracy through Coderoot's
+                        automation, which reduces manual effort and
+                        administrative tasks while ensuring compliance.
                       </p>
                       <div style={{ display: "flex", marginBottom: "25px" }}>
                         <div

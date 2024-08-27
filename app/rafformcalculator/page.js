@@ -102,18 +102,17 @@ const RafScoreCalculator = () => {
     }
   };
 
-
   const [baseRate1, setBaseRate1] = useState(8000); // Initialize with the default value
 
-const onChange = (checked) => {
-  setIsEditable(checked); // Update the editable state based on switch
-  if (!checked) {
-    setBaseRate1(800); // Reset to default if switch is turned off
-  }
-};
-// const onChange = (checked) => {
-//   setIsEditable(checked);
-// };
+  const onChange = (checked) => {
+    setIsEditable(checked); // Update the editable state based on switch
+    if (!checked) {
+      setBaseRate1(800); // Reset to default if switch is turned off
+    }
+  };
+  // const onChange = (checked) => {
+  //   setIsEditable(checked);
+  // };
 
   const handleSave = async (values) => {
     const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
@@ -154,8 +153,7 @@ const onChange = (checked) => {
       sex: Gender,
       medicAid: true,
       orec: "0",
-      baseRate: parseFloat(baseRate1)
-    
+      baseRate: parseFloat(baseRate1),
     };
 
     try {
@@ -337,8 +335,6 @@ const onChange = (checked) => {
     setShowModal(true);
   };
 
- 
-
   return (
     <div>
       <div className={`container ${Style.containerAligned}`}>
@@ -358,7 +354,7 @@ const onChange = (checked) => {
             style={{ marginBottom: "23px" }}
           >
             <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-              RAF Calculations
+              RAF Totalizer
             </h1>
           </div>
           <div className="my-2">
@@ -379,10 +375,14 @@ const onChange = (checked) => {
                 }}
               >
                 <div className="col-md-5">
-                  <div className="row">
+                  <div
+                    className="row"
+                    style={{ borderRight: "1px solid gray" }}
+                  >
                     <div className="col-12 d-flex align-items-center mb-3 hoverSelect">
                       <label className={Style.labelStyle}>
-                        Risk Model <span style={{ color: "red" }}>*</span>
+                        <b>Risk Model</b>{" "}
+                        <span style={{ color: "red" }}>*</span>
                       </label>
                       <span className="" style={{ width: "70%" }}>
                         <Form.Item
@@ -407,7 +407,7 @@ const onChange = (checked) => {
                     </div>
                     <div className="col-12 d-flex align-items-center mb-3">
                       <label className={Style.labelStyle}>
-                        Version <span style={{ color: "red" }}>*</span>
+                        <b>Version</b> <span style={{ color: "red" }}>*</span>
                       </label>
                       <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
@@ -431,7 +431,7 @@ const onChange = (checked) => {
                     </div>
                     <div className="col-12 d-flex align-items-center mb-3">
                       <label className={Style.labelStyle}>
-                        Gender <span style={{ color: "red" }}>*</span>
+                        <b>Gender</b> <span style={{ color: "red" }}>*</span>
                       </label>
                       <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
@@ -452,7 +452,7 @@ const onChange = (checked) => {
                     </div>
                     <div className="col-12 d-flex align-items-center ">
                       <label className={Style.labelStyle}>
-                        Age <span style={{ color: "red" }}>*</span>
+                        <b>Age</b> <span style={{ color: "red" }}>*</span>
                       </label>
                       <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
@@ -479,7 +479,8 @@ const onChange = (checked) => {
 
                     <div className="col-12 d-flex align-items-center ">
                       <label className={Style.labelStyle}>
-                        Base Rate<span style={{ color: "red" }}>*</span>
+                        <b> Base Rate</b>
+                        <span style={{ color: "red" }}>*</span>
                       </label>
                       <span className="customSelect" style={{ width: "70%" }}>
                         <Form.Item
@@ -499,15 +500,15 @@ const onChange = (checked) => {
                             disabled={!isEditable}
                             defaultValue={800}
                           /> */}
-                            <Input
-        className={`${Style.custom} ${Style.age}`}
-        name="baseRate"
-        type="number"
-        disabled={!isEditable}
-        value={baseRate}
-        onChange={(e) => setBaseRate(e.target.value)}
-        defaultValue={800}
-      />
+                          <Input
+                            className={`${Style.custom} ${Style.age}`}
+                            name="baseRate"
+                            type="number"
+                            disabled={!isEditable}
+                            value={baseRate}
+                            onChange={(e) => setBaseRate(e.target.value)}
+                            defaultValue={800}
+                          />
                         </Form.Item>
                       </span>
                     </div>
@@ -523,25 +524,25 @@ const onChange = (checked) => {
                   <div className="row">
                     <div className="col-12 d-flex mb-3 mt-4 d-flex align-items-center justify-content-between">
                       <div
-                        className="border d-flex align-items-center justify-content-between  fs-4  p-2 w-100"
+                        className="border d-flex align-items-center justify-content-start  fs-4  p-2 w-100"
                         style={{
-                          background: "#4F33BD",
+                          background:
+                            "linear-gradient(90deg, #0c1887, #3b78f0)",
                           color: "white",
                           borderRadius: "30px",
+                          height: "69px",
                         }}
                       >
-                        <div>
-                          <label
-                            style={{
-                              fontSize: "16px",
-                              marginLeft: "25px",
-                              textAlign: "center",
-                            }}
-                            className="fs-7"
-                          >
-                            Sample Data:I5020, E1122, J449
-                          </label>
-                        </div>
+                        <label
+                          style={{
+                            fontSize: "20px",
+                            marginLeft: "25px",
+                            textAlign: "center",
+                          }}
+                          className="fs-7"
+                        >
+                          Sample Data: I5020, E1122, J449
+                        </label>
                       </div>
                     </div>
                     <div
@@ -550,7 +551,7 @@ const onChange = (checked) => {
                         marginTop: "25px",
                         background: "#E5F1FF",
                         borderRadius: "10px",
-                        marginLeft:"25px"
+                        marginLeft: "25px",
                       }}
                     >
                       <div
@@ -586,7 +587,7 @@ const onChange = (checked) => {
                       >
                         <TextArea
                           placeholder="Enter or copy paste the codes"
-                          autoSize={{ minRows: 5, maxRows: 5 }}
+                          autoSize={{ minRows: 9, maxRows: 89 }}
                           style={{
                             width: "100%",
                             borderRadius: "10px",
@@ -602,11 +603,13 @@ const onChange = (checked) => {
                         disabled={load}
                         loading={load}
                         width={"100%"}
+                        height={"50px"}
+                        fontSize={"20px"}
                       />
                     </div>
-                    <div className="col-11 d-flex align-items-center justify-content-center mt-3">
+                    <div className="col-12 d-flex align-items-center justify-content-center mt-3">
                       <p>
-                        Free Trail <b>0/5</b> times
+                        Free Trail <b style={{ color: "blue" }}>0/5</b> times
                       </p>
                     </div>
                   </div>
@@ -720,7 +723,7 @@ const onChange = (checked) => {
                     <ApiData apiData={apiData} />
                   </div>
                 </>
-              )} 
+              )}
             </div>
           )}
         </div>

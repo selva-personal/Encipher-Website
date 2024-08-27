@@ -486,8 +486,9 @@ export default function Home() {
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
-                        <b>Comprehensive Performance Monitoring</b> Continuously
-                        monitor for quality care and operational excellence
+                        <b>Comprehensive Performance Monitoring</b> <br />
+                        Continuously monitor for quality care and operational
+                        excellence
                       </p>
                     </div>
                   </div>

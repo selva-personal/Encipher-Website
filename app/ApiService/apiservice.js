@@ -8,6 +8,7 @@ axios.defaults.headers.post['Access-Control-Allow-Origin'] = '*';
 const API_ENDPOINT ="https://encipherhealth.com/api"
 
 
+
 export const eventSchedulePost = async (data) => {
     try {
       const response = await axios.post(

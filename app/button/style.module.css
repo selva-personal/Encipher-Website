@@ -1,5 +1,9 @@
 .btnColor {
-background-image: linear-gradient(to right, #0C1887, #3B78F0);
+  background-image: linear-gradient(to right, #0c1887, #3b78f0);
+  color: #fff;
+}
+.alternateBackground {
+  background: #0050ad;
   color: #fff;
 }
 

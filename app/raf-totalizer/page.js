@@ -253,7 +253,8 @@ export default function Home() {
                         aspects of risk-adjusted care delivery.
                       </p>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b10 colorp">
-                        The formula to calculate Risk Adjusted Measure Score is:
+                        The formula to calculate{" "}
+                        <b>Risk Adjusted Measure Score(RAMS)</b> is:
                       </p>
                       {/* <div className="formulaContainer margin-b24">
                         <div className="formulatTitle">
@@ -536,8 +537,9 @@ export default function Home() {
                         className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts"
                         style={{ fontSize: "16px", marginBottom: "0px" }}
                       >
-                        <b>Compliance and Reporting</b> Ensures CMS compliance
-                        through accurate RAF calculations, avoiding penaltie
+                        <b>Compliance and Reporting</b> <br /> Ensures CMS
+                        compliance through accurate RAF calculations, avoiding
+                        penalties
                       </p>
                     </div>
                   </div>
@@ -862,13 +864,15 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                        Beyond Boundaries: The Uncharted Potential of AI in Health Plans
+                          Beyond Boundaries: The Uncharted Potential of AI in
+                          Health Plans
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Health plans adapt, integrating AI, drastically altering operational approaches and strategies.
+                          Health plans adapt, integrating AI, drastically
+                          altering operational approaches and strategies.
                         </p>
                         <Link
                           href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"

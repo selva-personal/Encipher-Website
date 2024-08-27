@@ -191,7 +191,10 @@ export default function ContactFormDesign() {
                         <div className="row">
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label>First Name<span style={{color: "red"}}>*</span></label>
+                              <label style={{ marginBottom: "5px" }}>
+                                First Name
+                                <span style={{ color: "red" }}>*</span>
+                              </label>
                               <Input
                                 type="text"
                                 placeholder="First Name"
@@ -215,7 +218,10 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label>Last Name <span style={{color: "red"}}>*</span> </label>
+                              <label style={{ marginBottom: "5px" }}>
+                                Last Name{" "}
+                                <span style={{ color: "red" }}>*</span>{" "}
+                              </label>
                               <Input
                                 type="text"
                                 placeholder="Last Name"
@@ -239,7 +245,9 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label>Phone </label>
+                              <label style={{ marginBottom: "5px" }}>
+                                Phone{" "}
+                              </label>
                               <Input
                                 type="number"
                                 placeholder="Phone Number"
@@ -263,7 +271,9 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <lable>Email<span style={{color: "red"}}>*</span> </lable>
+                              <lable >
+                                Email<span style={{ color: "red" }}>*</span>{" "}
+                              </lable>
                               <Input
                                 type="email"
                                 placeholder="Email Address"
@@ -277,6 +287,7 @@ export default function ContactFormDesign() {
                                     style={{ color: "#1a237e" }}
                                   />
                                 }
+                                style={{marginTop:"5px"}}
                               />
                               <span style={{ color: "red" }} className="error">
                                 {errors.email}
@@ -286,7 +297,10 @@ export default function ContactFormDesign() {
 
                           {validPaths.includes(pathname) && (
                             <div className="col-lg-12">
-                              <label>Select Products<span style={{color: "red"}}>*</span></label>
+                              <label>
+                                Select Products
+                                <span style={{ color: "red" }}>*</span>
+                              </label>
                               <div
                                 className="textarea textaredropdown"
                                 style={{ marginTop: "8px" }}
@@ -301,7 +315,6 @@ export default function ContactFormDesign() {
                                         color: "#727272",
                                         fontSize: "16px",
                                         paddingLeft: "7px",
-                            
                                       }}
                                     >
                                       Select Products
@@ -350,9 +363,8 @@ export default function ContactFormDesign() {
                           </div> */}
 
                           <div className="col-lg-12">
-                            <label>
+                            <label style={{ marginBottom: "5px" }}>
                               Message
-                             
                             </label>
                             <div
                               className="textarea-wrapper"
@@ -365,7 +377,10 @@ export default function ContactFormDesign() {
                                 placeholder="Message"
                                 onChange={handleChange}
                                 rows={10}
-                                style={{ paddingRight: "40px", height: "100px" }} // Add padding to avoid overlap with the icon
+                                style={{
+                                  paddingRight: "40px",
+                                  height: "100px",
+                                }} // Add padding to avoid overlap with the icon
                               />
                               <FontAwesomeIcon
                                 icon={faMessage}

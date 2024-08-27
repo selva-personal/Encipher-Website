@@ -240,24 +240,24 @@ export default function Home() {
                         Automate coding tasks to enhance accuracy and efficiency
                       </h2>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
-                        Streamlining coding processes with Coderoot
+                        Streamlining coding processes with CodeRoot
                         significantly enhances efficiency by automating code
                         assignments and reducing manual effort. This innovative
                         solution not only boosts productivity but also ensures
                         compliance with the latest coding standards, leading to
                         improved financial outcomes for healthcare
                         organizations. By minimizing administrative burdens,
-                        Coderoot allows healthcare professionals to focus more
+                        CodeRoot allows healthcare professionals to focus more
                         on patient care, ultimately enhancing the quality of
                         services provided.
                       </p>
                       <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
-                        With advanced coding automation, Coderoot offers
+                        With advanced coding automation, CodeRoot offers
                         real-time validation and seamless integration with
                         existing systems. This ensures high accuracy in coding,
                         contributing to better reimbursements and fewer errors.
                         By addressing workforce challenges and managing complex
-                        coding environments efficiently, Coderoot empowers
+                        coding environments efficiently, CodeRoot empowers
                         healthcare providers to optimize their operations and
                         improve overall performance, benefiting both patients
                         and organizations alike.
@@ -311,7 +311,7 @@ export default function Home() {
                       <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                         {" "}
                         Effortlessly manage complex coding environments with
-                        Coderoot. Automate code assignments, ensure compliance,
+                        CodeRoot. Automate code assignments, ensure compliance,
                         and enhance efficiency while minimizing errors, leading
                         to improved operational performance and better financial
                         outcomes for healthcare organizations.
@@ -542,7 +542,7 @@ export default function Home() {
                     >
                       <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                         {" "}
-                        Coderoot leverages advanced AI to automate code
+                        CodeRoot leverages advanced AI to automate code
                         assignments, ensuring compliance with current guidelines
                         while providing real-time validation to prevent errors,
                         enhancing overall accuracy and efficiency in coding

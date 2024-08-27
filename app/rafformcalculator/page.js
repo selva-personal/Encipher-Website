@@ -375,7 +375,10 @@ const RafScoreCalculator = () => {
                 }}
               >
                 <div className="col-md-5">
-                  <div className="row" style={{borderRight:"1px solid gray"}}>
+                  <div
+                    className="row"
+                    style={{ borderRight: "1px solid gray" }}
+                  >
                     <div className="col-12 d-flex align-items-center mb-3 hoverSelect">
                       <label className={Style.labelStyle}>
                         <b>Risk Model</b>{" "}
@@ -538,7 +541,7 @@ const RafScoreCalculator = () => {
                           }}
                           className="fs-7"
                         >
-                          Sample Data:I5020, E1122, J449
+                          Sample Data: I5020, E1122, J449
                         </label>
                       </div>
                     </div>

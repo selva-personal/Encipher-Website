@@ -1,5 +1,5 @@
 # Use the Node.js 18 image
-FROM node:18 AS builder
+FROM node:21 AS builder
 
 # Set the working directory
 WORKDIR /app

@@ -185,8 +185,8 @@ export default function BlogDetails() {
       {blogPost && (
         <>
           <Head>
-          <title>{blogPost.metatitile}</title>
-            <meta name="description" content={blogPost.metadiscription}/>
+            <title>{blogPost.metatitile}</title>
+            <meta name="description" content={blogPost.metadiscription} />
             <link rel="canonical" href={blogPost.metalink}></link>
             <title>{blogPost.metatitile}</title>
             <meta property="og:title" content={blogPost.metatitile}></meta>
@@ -205,14 +205,14 @@ export default function BlogDetails() {
         `}
             </Script>
             <Script type="application/ld+json">
-          {`
+              {`
          "@context": "http://www.schema.org",
          "@type": "WebSite",
          "name": "Encipher Health",
          "alternateName": "Encipher Health Inc.",
           "url": "https://encipherhealth.com/"
          `}
-        </Script>
+            </Script>
           </Head>
 
           <Layout
@@ -351,10 +351,33 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
+
                         <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.blog9head}
                         </h2>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.paragraph} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.blog12subhead,
+                            }}
+                          ></pre>
+                        </p>
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b10">
+                          {" "}
+                          {blogPost.blog12head2}
+                        </h3>
+
+                        <p className="font-ks  weight-500 lineh-26 color-30  margin-b20">
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.blo912para,
+                            }}
+                          ></pre>
+                        </p>
+
                         <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question1}
@@ -466,6 +489,10 @@ export default function BlogDetails() {
                         </p>
                         <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
+                          {blogPost.blog12common}
+                        </h2>
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
                           {blogPost.question4}
                         </h2>
                         <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
@@ -500,6 +527,10 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12common2}
+                        </h3>
                         <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.subhead2}
@@ -544,6 +575,10 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12common3}
+                        </h3>
                         <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question6}
@@ -620,7 +655,10 @@ export default function BlogDetails() {
                           {" "}
                           {blogPost.question7333}
                         </h3>
-
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12common4}
+                        </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer7} */}
                           <pre
@@ -637,6 +675,10 @@ export default function BlogDetails() {
                             }}
                           ></pre>
                         </p>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12common5}
+                        </h3>
                         <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.subhead3}
@@ -698,6 +740,10 @@ export default function BlogDetails() {
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
                           {blogPost.question9333}
+                        </h3>
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12common6}
                         </h3>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer9} */}
@@ -799,6 +845,180 @@ export default function BlogDetails() {
                             </li>
                           </ul>
                         )}
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints2}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPoints3}
+                            </li>
+                          </ul>
+                        )}
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12two}
+                        </h3>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answertwo,
+                            }}
+                          ></pre>
+                        </p>
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointstwo1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointstwo2}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointstwo3}
+                            </li>
+                          </ul>
+                        )}
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12three}
+                        </h3>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answerthree,
+                            }}
+                          ></pre>
+                        </p>
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsthree1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsthree2}
+                            </li>
+                          </ul>
+                        )}
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12four}
+                        </h3>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answerfour,
+                            }}
+                          ></pre>
+                        </p>
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsFour1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsFour2}
+                            </li>
+                          </ul>
+                        )}
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12five}
+                        </h3>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answerfive,
+                            }}
+                          ></pre>
+                        </p>
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsfive1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsfive2}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsfive3}
+                            </li>
+                          </ul>
+                        )}
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12six}
+                        </h3>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answersix,
+                            }}
+                          ></pre>
+                        </p>
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsSix1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsSix2}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsSix3}
+                            </li>
+                          </ul>
+                        )}
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.blog12seven}
+                        </h3>
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer12} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answerseven,
+                            }}
+                          ></pre>
+                        </p>
+                        {blogPost.id ===
+                          "how-to-avoid-pain-points-in-radiology-coding" && (
+                          <ul style={{ paddingLeft: "21px" }}>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsSeven1}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsSeven2}
+                            </li>
+                            <li className="circle-list font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                              {blogPost.bullentPointsSeven3}
+                            </li>
+                          </ul>
+                        )}
+
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.conclusionHead}
+                        </h2>
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {blogPost.conclusion}
                         </p>

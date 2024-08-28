@@ -379,7 +379,7 @@ const RafScoreCalculator = () => {
                     className="row"
                     style={{ borderRight: "1px solid gray" }}
                   >
-                    <div className="col-12 d-flex align-items-center mb-3 hoverSelect">
+                    <div className="col-12 d-flex align-items-center mb-3 hoverSelect" style={{height:"60px"}}>
                       <label className={Style.labelStyle}>
                         <b>Risk Model</b>{" "}
                         <span style={{ color: "red" }}>*</span>
@@ -405,7 +405,7 @@ const RafScoreCalculator = () => {
                         </Form.Item>
                       </span>
                     </div>
-                    <div className="col-12 d-flex align-items-center mb-3">
+                    <div className="col-12 d-flex align-items-center mb-3" style={{height:"60px"}}>
                       <label className={Style.labelStyle}>
                         <b>Version</b> <span style={{ color: "red" }}>*</span>
                       </label>
@@ -429,7 +429,7 @@ const RafScoreCalculator = () => {
                         </Form.Item>
                       </span>
                     </div>
-                    <div className="col-12 d-flex align-items-center mb-3">
+                    <div className="col-12 d-flex align-items-center mb-3" style={{height:"60px"}}>
                       <label className={Style.labelStyle}>
                         <b>Gender</b> <span style={{ color: "red" }}>*</span>
                       </label>
@@ -450,7 +450,7 @@ const RafScoreCalculator = () => {
                         </Form.Item>
                       </span>
                     </div>
-                    <div className="col-12 d-flex align-items-center ">
+                    <div className="col-12 d-flex align-items-center " style={{height:"60px"}}>
                       <label className={Style.labelStyle}>
                         <b>Age</b> <span style={{ color: "red" }}>*</span>
                       </label>
@@ -477,7 +477,7 @@ const RafScoreCalculator = () => {
                       {ageValidationMessage}
                     </div>
 
-                    <div className="col-12 d-flex align-items-center ">
+                    <div className="col-12 d-flex align-items-center " style={{height:"80px"}}>
                       <label className={Style.labelStyle}>
                         <b> Base Rate</b>
                         <span style={{ color: "red" }}>*</span>
@@ -522,7 +522,7 @@ const RafScoreCalculator = () => {
                 </div>
                 <div className="col-md-7">
                   <div className="row">
-                    <div className="col-12 d-flex mb-3 mt-4 d-flex align-items-center justify-content-between">
+                    <div className="col-12 d-flex mb-3 mt-2 d-flex align-items-center justify-content-between">
                       <div
                         className="border d-flex align-items-center justify-content-start  fs-4  p-2 w-100"
                         style={{
@@ -530,7 +530,7 @@ const RafScoreCalculator = () => {
                             "linear-gradient(90deg, #0c1887, #3b78f0)",
                           color: "white",
                           borderRadius: "30px",
-                          height: "69px",
+                          height: "50px",
                         }}
                       >
                         <label
@@ -548,7 +548,7 @@ const RafScoreCalculator = () => {
                     <div
                       className="col-11 align-items-center mb-3"
                       style={{
-                        marginTop: "25px",
+                        marginTop: "14px",
                         background: "#E5F1FF",
                         borderRadius: "10px",
                         marginLeft: "25px",
@@ -587,7 +587,7 @@ const RafScoreCalculator = () => {
                       >
                         <TextArea
                           placeholder="Enter or copy paste the codes"
-                          autoSize={{ minRows: 9, maxRows: 89 }}
+                          autoSize={{ minRows: 5, maxRows: 5 }}
                           style={{
                             width: "100%",
                             borderRadius: "10px",
@@ -603,7 +603,7 @@ const RafScoreCalculator = () => {
                         disabled={load}
                         loading={load}
                         width={"100%"}
-                        height={"50px"}
+                        height={"40px"}
                         fontSize={"20px"}
                       />
                     </div>

@@ -1998,12 +1998,10 @@ span.trust {
 
 span.trust1 {
   border-radius: 2px;
-  background: #0050AD;
+  background: #0050ad;
   padding: 10px 16px;
   display: inline-block;
 }
-
-
 
 .welcome4-positionalarea {
   background-position: center;
@@ -15651,7 +15649,7 @@ pre {
 }
 
 .ant-select-single.ant-select-lg .ant-select-selector {
-  border-radius: 0px !important;
+  border-radius: 0px 10px 10px 0px !important;
 }
 
 @media screen and (min-width: 320px) and (max-width: 381px) {
@@ -15674,22 +15672,27 @@ pre {
   .bigScreenFormula {
     display: block;
   }
-} 
+}
 .ant-select-selector {
-  border: 0.5px solid #E5F1FF !important;
+  border: 0.5px solid #e5f1ff !important;
   background: #ffffff;
-  /* height: px !important; */
+  border-radius: 0px 10px 10px 0px !important;
 
+  /* height: px !important; */
 }
 
 .textaredropdown .ant-select-selector {
   border: 0.5px solid #1a237e !important;
   background: #ffffff;
   border-radius: 10px !important;
-   height: 49px !important;
+  height: 49px !important;
 }
 
-.textaredropdown .ant-select-outlined:not( .ant-select-disabled ):not(.ant-select-customize-input):not(.ant-pagination-size-changer):hover .ant-select-selector {
+.textaredropdown
+  .ant-select-outlined:not(.ant-select-disabled):not(
+    .ant-select-customize-input
+  ):not(.ant-pagination-size-changer):hover
+  .ant-select-selector {
   border-color: #1a237e !important;
 }
 
@@ -15697,13 +15700,5 @@ pre {
   background: #ffffff;
   border-width: 1px;
   border-style: solid;
-  border-color:  #1a237e !important;
+  border-color: #1a237e !important;
 }
-
-
-
-
-
-
-
-

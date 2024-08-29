@@ -60,7 +60,7 @@ export default function Home() {
               style={{ marginTop: "80px", marginBottom: "80px" }}
             >
               <div className="row">
-                <BlogPost showItem={10} style={2} showPagination />
+                <BlogPost showItem={13} style={2} showPagination />
               </div>
             </div>
           </div>

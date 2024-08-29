@@ -42,7 +42,7 @@ export default function Blog() {
       </Head>
 
       <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="title">
-        <BlogPost showItem={10} style={1} showPagination />
+        <BlogPost showItem={13} style={1} showPagination />
       </Layout>
     </>
   );

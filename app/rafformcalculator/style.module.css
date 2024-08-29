@@ -18,7 +18,7 @@
   /* width: 100% !important; */
   width: 100%;
   height: 42px !important;
-  border-radius: 0 !important;
+  border-radius: 0px 10px 10px 0px !important;
   border: 0.5px solid #E5F1FF !important;
 }
 .customs {
@@ -47,6 +47,7 @@
   height: 42px;
   border: 0.5px solid #E5F1FF;
   font-size: 16px;
+  border-radius: 10px 0px 0px 10px;
 }
 
 .hoverSelect:hover .labelStyle {

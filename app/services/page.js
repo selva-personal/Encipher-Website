@@ -1,12 +1,15 @@
 "use client";
 import { useEffect, useState } from "react";
-import { Carousel, Select } from "antd";
+import { Carousel, Input, Select } from "antd";
 import { servicemassage } from "../ApiService/apiservice";
-
 import Link from "next/link";
 import ScheduleEvents from "@/app/scheduleEvents/page";
 import ScheduleEventsMobile from "@/app/scheduleEventMobile/page";
-
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUser } from "@fortawesome/free-solid-svg-icons";
+import { faPhone } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faMessage } from "@fortawesome/free-solid-svg-icons";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
@@ -1689,81 +1692,118 @@ export default function Home() {
                         <div className="contact-from-area">
                           <div className="row">
                             <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="text"
-                                  placeholder="First Name"
-                                  value={inputValue.first_name}
-                                  id="first_name"
-                                  name="first_name"
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.first_name}
-                                </span>
-                              </div>
+                            <div className="first-input">
+                              <label style={{ marginBottom: "5px" }}>
+                                First Name
+                                <span style={{ color: "red" }}>*</span>
+                              </label>
+                              <Input
+                                type="text"
+                                placeholder="First Name"
+                                value={inputValue.first_name}
+                                id="first_name"
+                                name="first_name"
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faUser}
+                                    style={{
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.first_name}
+                              </span>
+                            </div>
                             </div>
                             <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="text"
-                                  placeholder="Last Name"
-                                  id="last_name"
-                                  name="last_name"
-                                  value={inputValue.last_name}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.last_name}
-                                </span>
-                              </div>
+                            <div className="first-input">
+                              <label style={{ marginBottom: "5px" }}>
+                                Last Name{" "}
+                                <span style={{ color: "red" }}>*</span>{" "}
+                              </label>
+                              <Input
+                                type="text"
+                                placeholder="Last Name"
+                                id="last_name"
+                                name="last_name"
+                                value={inputValue.last_name}
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faUser}
+                                    style={{
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.last_name}
+                              </span>
+                            </div>
                             </div>
                             <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="number"
-                                  placeholder=" Phone Number"
-                                  id="phone_number"
-                                  name="phone_number"
-                                  value={inputValue.phone_number}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.phone_number}
-                                </span>
-                              </div>
+                            <div className="first-input">
+                              <label style={{ marginBottom: "5px" }}>
+                                Phone{" "}
+                              </label>
+                              <Input
+                                type="number"
+                                placeholder="Phone Number"
+                                id="phone_number"
+                                name="phone_number"
+                                value={inputValue.phone_number}
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faPhone}
+                                    style={{
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                }
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.phone_number}
+                              </span>
+                            </div>
                             </div>
                             <div className="col-lg-6">
-                              <div className="first-input">
-                                <input
-                                  type="email"
-                                  placeholder="Email Address"
-                                  id="email"
-                                  name="email"
-                                  value={inputValue.email}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.email}
-                                </span>
-                              </div>
+                            <div className="first-input">
+                              <lable>
+                                Email<span style={{ color: "red" }}>*</span>{" "}
+                              </lable>
+                              <Input
+                                type="email"
+                                placeholder="Email Address"
+                                id="email"
+                                name="email"
+                                value={inputValue.email}
+                                onChange={handleChange}
+                                suffix={
+                                  <FontAwesomeIcon
+                                    icon={faEnvelope}
+                                    style={{ color: "#1a237e" }}
+                                  />
+                                }
+                                style={{ marginTop: "5px" }}
+                              />
+                              <span style={{ color: "red" }} className="error">
+                                {errors.email}
+                              </span>
+                            </div>
                             </div>
                             <div className="col-lg-12">
+                            <label   style={{ marginTop: "8px" }}>
+                                Select Service
+                                <span style={{ color: "red" }}>*</span>
+                              </label>
                               <div
-                                className="textarea"
-                                style={{ marginTop: "25px" }}
+                                className="textarea serviceSelectDrop"
+                                style={{ marginTop: "5px" }}
                               >
                                 <Select
                                   mode="multiple"
@@ -1788,7 +1828,7 @@ export default function Home() {
                                   onChange={(selectedItems) =>
                                     handilservice(selectedItems)
                                   }
-                                  style={{ width: "100%" }}
+                                  style={{ width: "100%", height:"50px" }}
                                   options={OPTIONS.map((item) => ({
                                     value: item,
                                     label: item,
@@ -1808,24 +1848,40 @@ export default function Home() {
                             </div>
 
                             <div className="col-lg-12">
-                              <div className="textarea">
-                                <textarea
-                                  value={inputValue.message}
-                                  cols={30}
-                                  rows={10}
-                                  id="message"
-                                  name="message"
-                                  placeholder="Message"
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.message}
-                                </span>
-                              </div>
+                            <label style={{ marginBottom: "5px" }}>
+                              Message
+                            </label>
+                            <div
+                              className="textarea-wrapper"
+                              style={{ position: "relative" }}
+                            >
+                              <Input.TextArea
+                                value={inputValue.message}
+                                id="message"
+                                name="message"
+                                placeholder="Message"
+                                onChange={handleChange}
+                                rows={10}
+                                style={{
+                                  paddingRight: "40px",
+                                  height: "100px",
+                                }} // Add padding to avoid overlap with the icon
+                              />
+                              <FontAwesomeIcon
+                                icon={faMessage}
+                                style={{
+                                  position: "absolute",
+                                  right: "10px", // Adjust as needed
+                                  top: "50%",
+                                  transform: "translateY(-50%)",
+                                  color: "#1a237e",
+                                }}
+                              />
                             </div>
+                            <span style={{ color: "red" }} className="error">
+                              {errors.message}
+                            </span>
+                          </div>
 
                             <div className="col-lg-12">
                               <div className="contact5-btn5 margin-t32 text-left">

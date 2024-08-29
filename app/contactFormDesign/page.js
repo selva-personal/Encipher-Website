@@ -38,7 +38,7 @@ export default function ContactFormDesign() {
   const validPaths = [
     "/cogentai",
     "/sedateai",
-    "/rafCalculator",
+    "/raf-totalizer",
     "/codeRoot",
     "/conradAI",
   ];
@@ -271,7 +271,7 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <lable >
+                              <lable>
                                 Email<span style={{ color: "red" }}>*</span>{" "}
                               </lable>
                               <Input
@@ -287,7 +287,7 @@ export default function ContactFormDesign() {
                                     style={{ color: "#1a237e" }}
                                   />
                                 }
-                                style={{marginTop:"5px"}}
+                                style={{ marginTop: "5px" }}
                               />
                               <span style={{ color: "red" }} className="error">
                                 {errors.email}

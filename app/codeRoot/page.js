@@ -10,6 +10,10 @@ import Toaster from "../../components/toaster/page";
 
 import Head from "next/head";
 import Script from "next/script";
+import GameServer from "../game-solution/page";
+import GameServices from "../game-services/page";
+import GameFeatures from "../game-features/page";
+import CyberAbout from "../cuberdesign/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -209,7 +213,7 @@ export default function Home() {
                         src="assets\images\raf-totalizer\raf_logo.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2 "
-                        style={{ width: "250px", borderRadius:"20px" }}
+                        style={{ width: "250px", borderRadius: "20px" }}
                       />
                     </div>
                   </div>
@@ -501,6 +505,11 @@ export default function Home() {
             </div>
           </div>
 
+          <GameServer />
+          <GameServices />
+          <GameFeatures />
+          {/* <CyberAbout/> */}
+
           <div
             className="counter3-area section-padding7  "
             style={{ paddingTop: "70px 0px" }}
@@ -737,15 +746,15 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                        AI-Powered Precision: The Modern Approach to Medical Coding and Billing
+                          AI-Powered Precision: The Modern Approach to Medical
+                          Coding and Billing
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Rapid healthcare evolution sees AI transforming medical coding and billing.
-
-
+                          Rapid healthcare evolution sees AI transforming
+                          medical coding and billing.
                         </p>
                         <Link
                           href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
@@ -775,13 +784,15 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                        Healthcare Efficiency: The 5 Essential Features of AI Medical Coding Solutions
+                          Healthcare Efficiency: The 5 Essential Features of AI
+                          Medical Coding Solutions
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Artificial intelligence reshapes medical coding amidst evolving healthcare landscapes.
+                          Artificial intelligence reshapes medical coding amidst
+                          evolving healthcare landscapes.
                         </p>
                         <Link
                           href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
@@ -811,13 +822,15 @@ export default function Home() {
                         style={{ fontSize: "19px" }}
                       >
                         <p className="color-17">
-                        Risk Adjustment Programs for Providers in Value-Based Healthcare
+                          Risk Adjustment Programs for Providers in Value-Based
+                          Healthcare
                         </p>
                       </h1>
 
                       <div className="portfolio-visible-textarea margin-t">
                         <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                        Expanding value-based contracts with payers burdens clinical teams administratively.
+                          Expanding value-based contracts with payers burdens
+                          clinical teams administratively.
                         </p>
                         <Link
                           href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"

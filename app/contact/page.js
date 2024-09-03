@@ -132,17 +132,12 @@ export default function Home() {
     <>
       <Head>
         <title>Contact Us | Encipher Health</title>
-        <link rel="canonical" href="https://encipherhealth.com/contact" />
         <meta
           name="description"
           content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
         />
-        <meta property="og:title" content="Contact Us | Encipher Health" />
-        <meta
-          property="og:description"
-          content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
-        />
-        <meta property="og:url" content="https://encipherhealth.com/contact" />
+        <link rel="canonical" href="https://encipherhealth.com/contact" />
+       
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -396,3 +391,12 @@ export default function Home() {
     </>
   );
 }
+
+
+
+{/* <meta property="og:title" content="Contact Us | Encipher Health" />
+<meta
+  property="og:description"
+  content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
+/>
+<meta property="og:url" content="https://encipherhealth.com/contact" /> */}

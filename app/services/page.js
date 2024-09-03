@@ -222,15 +222,7 @@ export default function Home() {
           name="description"
           content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
         />
-        <meta
-          property="og:title"
-          content="Healthcare Risk Adjustment Coding Services"
-        />
-        <meta
-          property="og:description"
-          content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
-        />
-        <meta property="og:url" content="https://encipherhealth.com/services" />
+       
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -1990,3 +1982,13 @@ export default function Home() {
     </>
   );
 }
+
+// <meta
+// property="og:title"
+// content="Healthcare Risk Adjustment Coding Services"
+// />
+// <meta
+// property="og:description"
+// content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
+// />
+// <meta property="og:url" content="https://encipherhealth.com/services" />

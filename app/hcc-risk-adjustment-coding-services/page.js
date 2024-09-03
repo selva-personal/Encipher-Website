@@ -5,10 +5,6 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
-        />
         <title>
           HCC Risk Adjustment Coding: Enhancing Payment Accuracy | Encipher
           Health
@@ -17,17 +13,9 @@ export default function Home() {
           name="description"
           content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."
         />
-        <meta
-          property="og:title"
-          content="HCC Risk Adjustment Coding: Enhancing Payment Accuracy"
-        />
-        <meta
-          property="og:description"
-          content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -154,4 +142,19 @@ export default function Home() {
       </Layout>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="HCC Risk Adjustment Coding: Enhancing Payment Accuracy"
+/>
+<meta
+property="og:description"
+content="Mastering HCC coding is essential for healthcare providers and payers to optimize reimbursement strategies and ensure payments accurately reflect patients' health conditions."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/hcc-risk-adjustment-coding-services"
+/> */
 }

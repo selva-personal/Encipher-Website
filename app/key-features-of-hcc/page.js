@@ -5,29 +5,16 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/key-features-of-hcc"
-        />
         <title>
-          Unlock New Avenues for Optimizing Patient Care with HCC Coding |
-          Encipher Health
+        Elevate Coding Strategy: HCC Methodologies
         </title>
         <meta
           name="description"
           content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
         />
-        <meta
-          property="og:title"
-          content="Unlock New Avenues for Optimizing Patient Care with HCC Coding | Encipher Health"
-        />
-        <meta
-          property="og:description"
-          content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/key-features-of-hcc"
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/key-features-of-hcc"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -156,4 +143,19 @@ export default function Home() {
       </Layout>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="Unlock New Avenues for Optimizing Patient Care with HCC Coding | Encipher Health"
+/>
+<meta
+property="og:description"
+content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/key-features-of-hcc"
+/> */
 }

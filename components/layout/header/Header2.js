@@ -133,8 +133,8 @@ export default function Header2({ scroll }) {
                                     width: "250px",
                                   }}
                                 >
-                                  AI based Solution for concurrent,
-                                  retrospective, prospective.
+                                  AI based HCC Risk Adjustment with greater
+                                  accuracy and efficiency.
                                 </p>
                               </li>
                             </ul>

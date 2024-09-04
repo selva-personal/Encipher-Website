@@ -1,4 +1,3 @@
-import { Kumbh_Sans, Nunito, Outfit, Lora } from "next/font/google";
 import Head from "next/head";
 import "../public/assets/css/plugins/bootstrap.min.css";
 import "../public/assets/css/plugins/font-awesome-pro.css";
@@ -14,34 +13,10 @@ import "../public/assets/css/master.css";
 import "../public/assets/css/plugins/responsive.css";
 import Script from "next/script";
 
-const nunito = Nunito({
-  weight: ["300", "400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--nunito-font-family",
-  display: "swap",
-});
-const outfit = Outfit({
-  weight: ["400", "500", "600", "700", "800", "900"],
-  subsets: ["latin"],
-  variable: "--outfit-font-family",
-  display: "swap",
-});
-const kumbh = Kumbh_Sans({
-  weight: ["400", "500", "600", "700", "800", "900"],
-  subsets: ["latin"],
-  variable: "--kumbh-font-family",
-  display: "swap",
-});
-const lora = Lora({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--lora-font-family",
-  display: "swap",
-});
-
 export const metadata = {
   title: "AI-Powered Risk Adjustment Solutions for Healthcare",
-  description: "Transform healthcare coding with AI-driven insights. Enhance accuracy, boost efficiency, and empower revenue growth with Encipher Health.",
+  description:
+    "Transform healthcare coding with AI-driven insights. Enhance accuracy, boost efficiency, and empower revenue growth with Encipher Health.",
 };
 
 export default function RootLayout({ children }) {
@@ -49,10 +24,16 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <Head>
         <title>{metadata.title}</title>
-        <meta
-          name="description"
-          content={metadata.description}
+        <meta name="description" content={metadata.description} />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,300"
+          rel="stylesheet"
+          type="text/css"
         />
+
         <link rel="stylesheet" href="../public/assets/css/master.css"></link>
         <link
           rel="import"
@@ -109,12 +90,12 @@ export default function RootLayout({ children }) {
       </Head>
 
       <body
-        className={`${nunito.variable} ${outfit.variable} ${kumbh.variable} ${lora.variable}`}
         style={{
           background: "white",
           margin: 0,
           padding: 0,
           width: "100%",
+          fontFamily: "'Open Sans', sans-serif",
         }}
       >
         <noscript>

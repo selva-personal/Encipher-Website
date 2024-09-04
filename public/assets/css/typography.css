@@ -8,11 +8,12 @@ Author URI:
 Location:
 ============================
 */
-
+@import url("https://fonts.googleapis.com/css?family=Open+Sans");
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
 }
 
 input,
@@ -66,38 +67,40 @@ p {
   margin: 0;
 }
 :root {
-  --kumbh-font-family: "Kumbh Sans", sans-serif;
-  --lora-font-family: "Lora", serif;
-  --nunito-font-family: "Nunito", sans-serif;
-  --outfit-font-family: "Outfit", sans-serif;
+  --open-sans-font-family: "Open Sans", sans-serif;
 }
 
 body {
-  font-family: var(--kumbh-font-family);
-  font-family: var(--lora-font-family);
-  font-family: var(--nunito-font-family);
-  font-family: var(--outfit-font-family);
-
+  font-family: var(--open-sans-font-family);
   overflow-x: hidden;
 }
+
+/* .open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} */
 
 /* font area */
 .font-ks {
   /* font-family: var(--kumbh-font-family); */
-  font-family: var(--outfit-font-family);
+  font-family:"Open Sans", sans-serif;
 }
 
 .font-lora {
   /* font-family: var(--lora-font-family); */
-  font-family: var(--outfit-font-family);
+  font-family: "Open Sans", sans-serif;
 }
 
 .font-nunito {
-  font-family: var(--outfit-font-family);
+  font-family: "Open Sans", sans-serif;
 }
 
 .font-outfit {
-  font-family: var(--outfit-font-family);
+  font-family: "Open Sans", sans-serif;
 }
 
 .color {

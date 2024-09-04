@@ -1,7 +1,5 @@
 "use client";
-
 import Layout from "@/components/layout/Layout";
-
 import Script from "next/script";
 import dynamic from "next/dynamic";
 import Head from "next/head";
@@ -60,17 +58,14 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Encipher Health</title>
+        <title>
+          AI Transforming Healthcare Reimbursements | Encipher Health{" "}
+        </title>
+        <meta
+          name="description"
+          content="Explore the impact of AI on healthcare reimbursements, streamlining processes and improving accuracy to ensure timely payments and better patient care."
+        />
         <link rel="canonical" href="https://encipherhealth.com/" />
-        <meta
-          property="og:title"
-          content="Introduction Video: AI-Powered Touchless Transparency"
-        />
-        <meta
-          property="og:description"
-          content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."
-        />
-        <meta property="og:url" content="https://encipherhealth.com/" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics">
           {`
@@ -135,4 +130,16 @@ export default function Home() {
       </noscript>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="Introduction Video: AI-Powered Touchless Transparency"
+/>
+<meta
+property="og:description"
+content="Explore how contact-free automation, powered by state-of-the-art AI, ensures visibility and accountability in every process step."
+/>
+<meta property="og:url" content="https://encipherhealth.com/" /> */
 }

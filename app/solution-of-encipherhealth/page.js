@@ -5,10 +5,6 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/solution-of-encipherhealth"
-        />
         <title>
           Encipherhealth Solutions: Comprehensive Healthcare Solutions |
           Encipher Health
@@ -17,17 +13,9 @@ export default function Home() {
           name="description"
           content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."
         />
-        <meta
-          property="og:title"
-          content="Encipherhealth Solutions: Comprehensive Healthcare Solutions"
-        />
-        <meta
-          property="og:description"
-          content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/solution-of-encipherhealth"
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/solution-of-encipherhealth"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -159,4 +147,19 @@ export default function Home() {
       </Layout>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="Encipherhealth Solutions: Comprehensive Healthcare Solutions"
+/>
+<meta
+property="og:description"
+content="Explore Encipherhealth's tailored solution framework addressing data integration, risk identification, coding accuracy, predictive analytics, and documentation improvements in healthcare."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/solution-of-encipherhealth"
+/> */
 }

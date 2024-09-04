@@ -15,24 +15,12 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link rel="canonical" href="https://encipherhealth.com/casestudy" />
         <title>Case Study Precision Coding Challenge</title>
         <meta
           name="description"
           content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization."
         />
-        <meta
-          property="og:title"
-          content="Case Study Precision Coding Challenge"
-        />
-        <meta
-          property="og:description"
-          content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/casestudy"
-        />
+        <link rel="canonical" href="https://encipherhealth.com/casestudy" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -68,7 +56,6 @@ export default function Home() {
                       className="w-100 innerimg"
                       style={{ marginBottom: "20px" }}
                     />
-
                     <h1
                       className="font-ks fotn-10 weight-600 lineh-40 color-30 "
                       style={{
@@ -80,7 +67,6 @@ export default function Home() {
                       Precision Coding Challenge - EHR Manual Input and Revenue
                       Optimization
                     </h1>
-
                     <div className="container margin-b30 ">
                       <div className="row">
                         <div
@@ -385,7 +371,6 @@ export default function Home() {
                     >
                       Present circumstances: Introducing COGENT AI
                     </h2>
-
                     <div style={{ marginBottom: "30px" }}>
                       <Tables2 />
                     </div>
@@ -437,14 +422,10 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-
-                  \
-
+                    \
                     <div className="container" style={{ marginBottom: "30px" }}>
-                     
                       <h2
                         className="font-lora  lineh-42 weight-500 color-h7 margin-b20"
-                       
                         style={{ color: "black" }}
                       >
                         Key Benefits
@@ -453,10 +434,7 @@ export default function Home() {
                         className="row"
                         style={{ display: "flex", justifyContent: "center" }}
                       >
-                        <div
-                          className="col-lg-4 col-md-8"
-                 
-                        >
+                        <div className="col-lg-4 col-md-8">
                           <div
                             className="service-after-before"
                             // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
@@ -705,14 +683,12 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-
                     <h2
                       className="font-ks fotn-10 weight-500 lineh-26 color-30  margin-b20"
                       style={{ color: "black" }}
                     >
                       Conclusion
                     </h2>
-
                     <p className="font-ks fotn-16 weight-500 lineh-26 color-15  margin-b20">
                       The implementation of real-time risk adjustment, accurate
                       ICD-10/HCC mapping, M.E.A.T. compliance, and coder assist
@@ -724,7 +700,6 @@ export default function Home() {
                       coding, compliance, and revenue with unprecedented
                       effectiveness.
                     </p>
-
                     <div className="border30" />
                   </div>
                 </div>
@@ -738,3 +713,16 @@ export default function Home() {
     </>
   );
 }
+
+// <meta
+// property="og:title"
+// content="Case Study Precision Coding Challenge"
+// />
+// <meta
+// property="og:description"
+// content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization."
+// />
+// <meta
+// property="og:url"
+// content="https://encipherhealth.com/casestudy"
+// />

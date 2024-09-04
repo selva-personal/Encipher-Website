@@ -16,18 +16,6 @@ export default function Home() {
           name="description"
           content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence."
         />
-        <meta
-          property="og:title"
-          content="MEAT Validation: Enhance Compliance and Precision in Healthcare"
-        />
-        <meta
-          property="og:description"
-          content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/meat-validation"
-        />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -148,4 +136,19 @@ export default function Home() {
       </Layout>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="MEAT Validation: Enhance Compliance and Precision in Healthcare"
+/>
+<meta
+property="og:description"
+content="Examine clinical indicators for precise documentation and coding. Enhance compliance, mitigate risks, and improve healthcare precision with MEAT Validation excellence."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/meat-validation"
+/> */
 }

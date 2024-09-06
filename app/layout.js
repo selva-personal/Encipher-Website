@@ -95,7 +95,7 @@ export default function RootLayout({ children }) {
           margin: 0,
           padding: 0,
           width: "100%",
-          fontFamily: "'Open Sans', sans-serif",
+        
         }}
       >
         <noscript>

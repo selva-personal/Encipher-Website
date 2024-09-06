@@ -13,7 +13,7 @@ Location:
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Open Sans", sans-serif;
+  font-family: "Open_Sans variant0", Tofu;
 }
 
 input,
@@ -67,7 +67,7 @@ p {
   margin: 0;
 }
 :root {
-  --open-sans-font-family: "Open Sans", sans-serif;
+  --open-sans-font-family: "Open_Sans variant0", Tofu;
 }
 
 body {
@@ -86,21 +86,19 @@ body {
 
 /* font area */
 .font-ks {
-  /* font-family: var(--kumbh-font-family); */
-  font-family:"Open Sans", sans-serif;
+  font-family: var(--open-sans-font-family);
 }
 
 .font-lora {
-  /* font-family: var(--lora-font-family); */
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--open-sans-font-family);
 }
 
 .font-nunito {
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--open-sans-font-family);
 }
 
 .font-outfit {
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--open-sans-font-family);
 }
 
 .color {
@@ -1180,7 +1178,7 @@ body {
 }
 
 button.accordion-button.collapsed {
-  font-family: var(--outfit-font-family);
+  font-family: var(--open-sans-font-family);
 }
 input,
 .ant-form-item-label,
@@ -1205,7 +1203,7 @@ td,
 th,
 tr,
 div {
-  font-family: var(--outfit-font-family) !important;
+  font-family: var(--open-sans-font-family) !important;
 }
 button.ant-btn {
   border-radius: 30px;

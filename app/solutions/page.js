@@ -69,6 +69,8 @@ export default function Home() {
         footerStyle={2}
         breadcrumbTitle="Solution Overview"
       >
+
+        
         <div className="client3-section-area section-padding5  section-padding55 margin-b30">
           <div className="container">
             <div className="row ">
@@ -83,7 +85,7 @@ export default function Home() {
                     Integrated Digital Health Data Acquisition
                   </h1>
                   <p
-                    className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 "
+                    className="font-lora font-16 lineh-26 weight-500 color-30  margin-b30 "
                     style={{ paddingTop: "1rem" }}
                   >
                     Acquire essential data swiftly with adaptable EHR data

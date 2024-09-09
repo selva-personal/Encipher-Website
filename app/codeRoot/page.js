@@ -14,6 +14,7 @@ import GameServer from "../game-solution/page";
 import GameServices from "../game-services/page";
 import GameFeatures from "../game-features/page";
 import CyberAbout from "../cuberdesign/page";
+import ProductContent from "../product-describtion/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -178,6 +179,12 @@ export default function Home() {
         img="/"
       >
         <div>
+          {/* <GameServer /> */}
+          <ProductContent />
+
+          <GameFeatures />
+          <GameServices />
+          {/* <CyberAbout/> */}
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}
@@ -504,12 +511,6 @@ export default function Home() {
               </div>
             </div>
           </div>
-
-          <GameServer />
-          <GameServices />
-          <GameFeatures />
-          {/* <CyberAbout/> */}
-
           <div
             className="counter3-area section-padding7  "
             style={{ paddingTop: "70px 0px" }}

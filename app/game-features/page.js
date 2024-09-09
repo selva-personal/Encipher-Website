@@ -1,85 +1,179 @@
 import React from "react";
 import "./styles.css";
+import Link from "next/link";
 
 export default function GameFeatures() {
   return (
-    <section
-      className="ptb-120 position-relative overflow-hidden"
-    >
-      <div className="container">
-        <div className="row justify-content-center">
-          <div className="col-lg-6">
-            <div className="section-title mb-5 text-center">
-              <h2 className="text-white">An Amazing Control Panel</h2>
-              <p className="text-off-white">
-                Give your Website the speed, security, and uptime it deserves
-                and become part of the fastest Web Hosting.
-              </p>
+    <section className="ptb-120 position-relative overflow-hidden">
+      <div
+        className="client2-scetion-area service2-section-areas-first "
+        style={{ paddingBottom: "86px" }}
+      >
+        <div className="container">
+          <div
+            className="row align-items-center "
+            style={{ marginBottom: "25px" }}
+          >
+            <div
+              className="col-lg-6"
+              data-aos="zoom-out"
+              data-aos-duration={1000}
+            >
+              <div className="about-author-imges">
+                <div className="about1-img">
+                  <img
+                    src="/assets/images/code-root/coderoot-dashboard.jpg"
+                    alt="noImage"
+                    className="about-img"
+                    style={{ borderRadius: "20px" }}
+                  />
+                  <img
+                    src="/assets/images/cogentai/elementor4.png"
+                    alt="noImage"
+                    className="elementor-4"
+                  />
+                </div>
+                <div
+                  style={{ display: "flex", justifyContent: "center" }}
+                  className="about2-img"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <img
+                    src="assets\images\raf-totalizer\raf_logo.png"
+                    alt="noImage"
+                    className="about-img2 aniamtion-key-2 "
+                    style={{ width: "250px", borderRadius: "20px" }}
+                  />
+                </div>
+              </div>
+            </div>
+            <div className="col-lg-6">
+              <div
+                className="animation-3ss"
+                data-aos="fade-left"
+                data-aos-duration={1000}
+              >
+                <div
+                  className="service3-boxarea1 margin-b30"
+                  style={{ marginTop: "20px" }}
+                >
+                  <div className="service3-icon">
+                    <img
+                      loading="lazy"
+                      width={40}
+                      src="/assets/images/management-solution/Data-Integration.png"
+                      alt="noImage"
+                    />
+                  </div>
+                  <div className="service3-auhtor3">
+                    <div className="color-ni">
+                      <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                        Data Integration & Aggregation
+                      </h1>
+                    </div>
+                    <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
+                      Integrate data from multiple sources, such as Electronic
+                      Health Records (EHRs), claims data, lab results and other
+                      relevant healthcare systems.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="animation-3ss"
+                data-aos="fade-left"
+                data-aos-duration={1200}
+              >
+                <div className="service3-boxarea1 margin-b30">
+                  <div className="service3-icon">
+                    <img
+                      loading="lazy"
+                      width={40}
+                      src="/assets/images/management-solution/Risk -dentification.png"
+                      alt="noImage"
+                    />
+                  </div>
+                  <div className="service3-auhtor3">
+                    <div className="color-ni">
+                      <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                        Risk Identification & Stratification
+                      </h1>
+                    </div>
+                    <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
+                      Utilize algorithms and analytics to identify patients with
+                      potential chronic conditions or high-risk medical
+                      conditions.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="animation-3ss"
+                data-aos="fade-left"
+                data-aos-duration={1200}
+              >
+                <div className="service3-boxarea1 margin-b30">
+                  <div className="service3-icon">
+                    <img
+                      loading="lazy"
+                      width={40}
+                      src="/assets/images/management-solution/Risk -dentification.png"
+                      alt="noImage"
+                    />
+                  </div>
+                  <div className="service3-auhtor3">
+                    <div className="color-ni">
+                      <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                        Risk Identification & Stratification
+                      </h1>
+                    </div>
+                    <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
+                      Utilize algorithms and analytics to identify patients with
+                      potential chronic conditions or high-risk medical
+                      conditions.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                className="animatin-3ss"
+                data-aos="fade-left"
+                data-aos-duration={1400}
+              >
+                <div className="service3-boxarea1">
+                  <div className="service3-icon">
+                    <img
+                      loading="lazy"
+                      width={40}
+                      src="/assets/images/management-solution/Coding-Accuracy.png"
+                      alt="noImage"
+                    />
+                  </div>
+                  <div className="service3-auhtor3">
+                    <div className="color-ni">
+                      <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                        Coding Accuracy
+                      </h1>
+                    </div>
+                    <p className="font-16 font-nunito lineh-26 color-26 solutionmarging">
+                      AI driven capability to assign appropriate codes to
+                      patients based on their health status and medical
+                      conditions.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
-        <div className="row align-items-center">
-          <div className="col-lg-5 col-md-12 col-sm-12">
-            <div className="game-features mb-5 mb-lg-0">
-              <div className="game-feature d-flex align-items-center mb-4">
-                <div className="game-feature-icon flex-shrink-0">
-                  <img src="/ti1.png" className="img-fluid" alt="" />
-                </div>
-                <div className="ms-3">
-                  <h5 className="text-white">Easy Configuration</h5>
-                  <p className="m-0 text-off-white">
-                    Drop down menus and elegant sliders configuring server a
-                    pleasure.
-                  </p>
-                </div>
-              </div>
-              <div className="game-feature d-flex align-items-center mb-4">
-                <div className="game-feature-icon flex-shrink-0">
-                  <img src="/ti2.png" className="img-fluid" alt="" />
-                </div>
-                <div className="ms-3">
-                  <h5 className="text-white">Hostim For Experts</h5>
-                  <p className="m-0 text-off-white">
-                    Experts can utilize our text editors and full FTP access to
-                    if they choose.
-                  </p>
-                </div>
-              </div>
-              <div className="game-feature d-flex align-items-center">
-                <div className="game-feature-icon flex-shrink-0">
-                  <img src="/ti3.png" className="img-fluid" alt="" />
-                </div>
-                <div className="ms-3">
-                  <h5 className="text-white">Best Sub Users</h5>
-                  <p className="m-0 text-off-white">
-                    Experts can utilize our text editors and full FTP access to
-                    if they choose.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="col-lg-7 col-md-12 col-sm-12">
-            <div className="game-feature-img position-relative">
-              <img
-                src="/ti-img.png"
-                className="img-fluid position-relative z-2"
-                alt="laptop"
-              />
-              <img
-                src="/ellipse.png"
-                className="feature-ellipse"
-                alt="ellipse"
-              />
-            </div>
-          </div>
-        </div>
+        {/* <img
+        loading="lazy"
+        src="/assets/images/icons2/halfcircle.png"
+        alt="noImage"
+        className="elementor-7 aniamtion-key-2"
+      /> */}
       </div>
-      <img
-        src="/big-circle.png"
-        className="big-circle img-fluid"
-        alt="circle"
-      />
     </section>
   );
 }

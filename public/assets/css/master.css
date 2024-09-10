@@ -15720,3 +15720,9 @@ pre {
   border-style: solid;
   border-color: #1a237e !important;
 }
+.custom-select-version .ant-select-arrow {
+  border-left: 1px solid #d9d9d9;
+  padding-left: 8px;
+  height: 30px;
+  margin-top: -14px;
+}

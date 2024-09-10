@@ -1,0 +1,73 @@
+.ptb-120 {
+  padding: 120px 0;
+}
+.section-heading {
+  margin-bottom: 50px;
+}
+.h5,
+.h6,
+h5,
+h6 {
+  margin-bottom: 0.375rem;
+}
+.h5,
+.h6,
+h5,
+h6 {
+  font-weight: 600;
+}
+.h1,
+.h2,
+.h3,
+.h4,
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+.process-card {
+  position: relative;
+  display: block;
+  transition: all 0.3s ease-in-out;
+}
+.process-card-two:hover .process-icon {
+  background-color: #fff;
+  color: #175cff;
+}
+/* .process-card:hover {
+  background: #fff;
+} */
+.process-card:hover .process-icon {
+  background: #175cff !important;
+}
+.process-card:hover .process-icon span,
+.process-card:hover .process-icon span i {
+  color: #fff !important;
+}
+.process-icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: ll 0.3s ease-in-out;
+  margin: 0 auto 35px;
+  border-radius: 20px;
+}
+.process-card-two:hover .process-icon {
+  background-color: #fff;
+  color: #175cff;
+}
+
+.process-card:hover .process-icon {
+  background: #175cff !important;
+}
+.process-card:hover .process-icon span,
+.process-card:hover .process-icon span i {
+  color: #fff !important;
+}
+.bg-dark {
+  background-color: #0b163f;
+}

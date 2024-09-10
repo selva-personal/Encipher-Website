@@ -13,6 +13,11 @@ import Script from "next/script";
 import RafScoreCalculator from "../rafformcalculator/page";
 import RafScoreDesign from "../rafCalculationDesign/page";
 import ContactFormDesign from "../contactFormDesign/page";
+import RAFContent from "../raf-describtion/page";
+import SecondRAF from "../raf-second/page";
+import ServiceOneRAF from "../raf-third/page";
+import RAFFourth from "../raf-four/page";
+import TestimonialFive from "../raf-testimonials/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -177,6 +182,11 @@ export default function Home() {
         img="/"
       >
         <div>
+          <RAFContent />
+          <SecondRAF />
+          <ServiceOneRAF />
+          <RAFFourth />
+          <TestimonialFive />
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}

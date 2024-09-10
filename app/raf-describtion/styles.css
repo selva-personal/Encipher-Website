@@ -1,0 +1,73 @@
+.action-btns ul li div {
+  background-color: transparent;
+  border: 2px solid #9b2cfa;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bs-light);
+  padding: 10px 23px;
+  line-height: 40px;
+}
+.action-btns ul li div i {
+  font-size: 30px;
+}
+.action-btns ul li div span {
+  line-height: 14px;
+  font-weight: 400;
+  text-align: left;
+}
+.action-btns ul li div span span {
+  font-size: 16px;
+  font-weight: 700;
+  display: block;
+  line-height: 20px;
+}
+.action-btns ul li div:hover {
+  background-color: white;
+  border: 2px solid transparent;
+  color: white;
+}
+
+.animate-element {
+  list-style: none;
+  width: 100%;
+  height: 100%;
+  right: 0;
+}
+.animate-element li {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+.widget-img-1 {
+  top: 22%;
+  left: -90px;
+}
+
+.widget-img-3 {
+  top: 40%;
+  right: -100px;
+}
+.z-2 {
+  z-index: 2;
+}
+.bg-dark {
+  background-color: #0b163f;
+}
+.py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+.h-25 {
+  height: 25% !important;
+}
+
+.z--1 {
+  z-index: -1;
+}
+.right-0 {
+  right: 0;
+}
+.left-0 {
+  left: 0;
+}

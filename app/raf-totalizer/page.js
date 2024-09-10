@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Layout from "@/components/layout/Layout";
+// import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
 
@@ -13,6 +13,19 @@ import Script from "next/script";
 import RafScoreCalculator from "../rafformcalculator/page";
 import RafScoreDesign from "../rafCalculationDesign/page";
 import ContactFormDesign from "../contactFormDesign/page";
+import RAFContent from "../raf-describtion/page";
+import SecondRAF from "../raf-second/page";
+import ServiceOneRAF from "../raf-third/page";
+import RAFFourth from "../raf-four/page";
+
+import LatestBlogRAF from "../raf-blogs/page";
+import dynamic from "next/dynamic";
+import TestimonialFive  from "../raf-testimonials/page";
+
+const Layout = dynamic(() => import("../../components/layout/Layout"), {
+  ssr: false,
+});
+
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -170,13 +183,14 @@ export default function Home() {
         </Script>
       </Head>
 
-      <Layout
-        headerStyle={2}
-        footerStyle={2}
-        breadcrumbTitle="RAF Totalizer"
-        img="/"
-      >
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="RAF Totalizer">
         <div>
+          <RAFContent />
+          <SecondRAF />
+          <ServiceOneRAF />
+          <RAFFourth />
+          <TestimonialFive />
+          <LatestBlogRAF />
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}

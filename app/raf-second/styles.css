@@ -1,0 +1,45 @@
+.section-heading {
+  margin-bottom: 50px;
+  margin-top: 50px;
+}
+
+.link-with-icon {
+  display: inline-block;
+  font-size: 15px;
+  font-family: var(--bs-font-monospace);
+  font-weight: 500;
+  color: var(--body-color);
+}
+.link-with-icon i {
+  vertical-align: middle;
+  transition: all 0.2s ease;
+  padding-left: 4px;
+}
+.link-with-icon:hover i {
+  transform: translateX(3px);
+  margin-left: 3px;
+}
+.bg-dark .link-with-icon,
+.bg-gradient .link-with-icon {
+  color: white;
+}
+.bg-dark {
+  background-color: #0b163f;
+}
+.h1,
+.h2,
+.h3,
+.h4,
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+.pb-120 {
+    padding-bottom: 120px;
+  }
+
+  .textcolor{
+    color:white;
+  }

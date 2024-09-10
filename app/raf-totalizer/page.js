@@ -18,6 +18,7 @@ import SecondRAF from "../raf-second/page";
 import ServiceOneRAF from "../raf-third/page";
 import RAFFourth from "../raf-four/page";
 import TestimonialFive from "../raf-testimonials/page";
+import LatestBlogRAF from "../raf-blogs/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -187,6 +188,7 @@ export default function Home() {
           <ServiceOneRAF />
           <RAFFourth />
           <TestimonialFive />
+          <LatestBlogRAF/>
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}

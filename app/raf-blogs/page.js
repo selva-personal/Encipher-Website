@@ -1,26 +1,21 @@
 /* eslint-disable @next/next/no-img-element */
-import React from 'react';
-import Link from 'next/link';
-import Image from 'next/image';
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import "./styles.css";
 
-import SectionTitle from '../common/SectionTitle';
-import { blogFeatureData } from '../../utils/data';
+import { blogFeatureData } from "./data";
+import SectionTitle from "../section-tittle/page";
 
 const LatestBlogRAF = () => {
   return (
     <section className="related-blog-list ptb-120 bg-light">
       <div className="container">
         <div className="row align-items-center justify-content-between">
-          <div className="col-lg-4 col-md-12">
-            <SectionTitle
-              subtitle="Blog"
-              title="Check our Latest News and Update"
-            />
-          </div>
           <div className="col-lg-7 col-md-12">
             <div className="text-start text-lg-end mb-4 mb-lg-0 mb-xl-0">
               <Link href="/blogs">
-                <a className="btn btn-primary"> View All Article</a>
+                <div className="btn btn-primary"> View All Article</div>
               </Link>
             </div>
           </div>
@@ -30,14 +25,14 @@ const LatestBlogRAF = () => {
             <div key={i + 1} className="col-lg-4 col-md-6">
               <div className="single-article rounded-custom mb-4 mb-lg-0">
                 <Link href="/blog-single">
-                  <a className="article-img">
+                  <div className="article-img">
                     <Image
                       width={414}
                       height={224}
                       src={blog.image}
                       alt="article"
                     />
-                  </a>
+                  </div>
                 </Link>
                 <div className="article-content p-4">
                   <div className="article-category mb-4 d-block">
@@ -49,11 +44,11 @@ const LatestBlogRAF = () => {
                     </a>
                   </div>
                   <Link href="/blog-single">
-                    <a>
+                    <div>
                       <h2 className="h5 article-title limit-2-line-text">
                         {blog.header}
                       </h2>
-                    </a>
+                    </div>
                   </Link>
                   <p className="limit-2-line-text">{blog.info}</p>
 

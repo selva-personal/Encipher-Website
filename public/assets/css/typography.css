@@ -8,11 +8,12 @@ Author URI:
 Location:
 ============================
 */
-
+@import url("https://fonts.googleapis.com/css?family=Open+Sans");
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Open_Sans variant0", Tofu;
 }
 
 input,
@@ -66,38 +67,38 @@ p {
   margin: 0;
 }
 :root {
-  --kumbh-font-family: "Kumbh Sans", sans-serif;
-  --lora-font-family: "Lora", serif;
-  --nunito-font-family: "Nunito", sans-serif;
-  --outfit-font-family: "Outfit", sans-serif;
+  --open-sans-font-family: "Open_Sans variant0", Tofu;
 }
 
 body {
-  font-family: var(--kumbh-font-family);
-  font-family: var(--lora-font-family);
-  font-family: var(--nunito-font-family);
-  font-family: var(--outfit-font-family);
-
+  font-family: var(--open-sans-font-family);
   overflow-x: hidden;
 }
 
+/* .open-sans-<uniquifier> {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} */
+
 /* font area */
 .font-ks {
-  /* font-family: var(--kumbh-font-family); */
-  font-family: var(--outfit-font-family);
+  font-family: var(--open-sans-font-family);
 }
 
 .font-lora {
-  /* font-family: var(--lora-font-family); */
-  font-family: var(--outfit-font-family);
+  font-family: var(--open-sans-font-family);
 }
 
 .font-nunito {
-  font-family: var(--outfit-font-family);
+  font-family: var(--open-sans-font-family);
 }
 
 .font-outfit {
-  font-family: var(--outfit-font-family);
+  font-family: var(--open-sans-font-family);
 }
 
 .color {
@@ -1177,7 +1178,7 @@ body {
 }
 
 button.accordion-button.collapsed {
-  font-family: var(--outfit-font-family);
+  font-family: var(--open-sans-font-family);
 }
 input,
 .ant-form-item-label,
@@ -1202,7 +1203,7 @@ td,
 th,
 tr,
 div {
-  font-family: var(--outfit-font-family) !important;
+  font-family: var(--open-sans-font-family) !important;
 }
 button.ant-btn {
   border-radius: 30px;

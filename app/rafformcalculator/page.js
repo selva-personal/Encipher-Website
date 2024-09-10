@@ -396,7 +396,7 @@ const RafScoreCalculator = () => {
                           className="flex-grow-1"
                         >
                           <Select
-                            className={`${Style.custom}`}
+                            className={`${Style.custom} custom-select-version`}
                             name="RiskModel"
                             size="large"
                             options={modalOptions}
@@ -421,7 +421,7 @@ const RafScoreCalculator = () => {
                           className="flex-grow-1"
                         >
                           <Select
-                            className={`${Style.custom}`}
+                            className={`${Style.custom} custom-select-version`}
                             name="RiskFactor"
                             size="large"
                             options={options}
@@ -442,7 +442,7 @@ const RafScoreCalculator = () => {
                           className="flex-grow-1"
                         >
                           <Select
-                            className={`${Style.custom}`}
+                            className={`${Style.custom} custom-select-version`}
                             name="Gender"
                             size="large"
                             options={gender}

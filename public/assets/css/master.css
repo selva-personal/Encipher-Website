@@ -5458,7 +5458,7 @@ img.elementor-18 {
 }
 
 .service3-boxarea1:hover {
-  border-radius: 2px;
+  border-radius: 20px;
   background: linear-gradient(
     90deg,
     rgba(28, 8, 139, 254) 0%,
@@ -5482,7 +5482,7 @@ img.elementor-18 {
 }
 
 .service3-boxarea1:hover h1 {
-  color: #fff;
+  color: #fff !important;
   transition: all 0.4s ease-in-out;
 }
 
@@ -12470,7 +12470,7 @@ span.current {
 }
 
 .service3-boxarea1 {
-  border-radius: 2px;
+  border-radius: 20px;
   background: #f4f8ff;
   padding: 28px 20px;
   position: relative;
@@ -15500,7 +15500,7 @@ pre {
   /* overflow: auto; */
   font-size: 16px;
   white-space: pre-wrap;
-  font-family: var(--outfit-font-family) !important;
+  font-family: var(--open-sans-font-family) !important;
 }
 .solutionmarging {
   margin-bottom: 0px !important;
@@ -15788,4 +15788,26 @@ pre {
   .feature-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* .mb--200 {
+  margin-bottom: -200px;
+}
+.mt--200 {
+  margin-top: -200px;
+} */
+.game-service-margintop {
+  margin-top: 24px;
+}
+
+@media screen and (min-width: 320px) and (max-width: 1000px) {
+  .game-service-margintop {
+    margin-top: 0px;
+  }
+}
+.custom-select-version .ant-select-arrow {
+  border-left: 1px solid #d9d9d9;
+  padding-left: 8px;
+  height: 30px;
+  margin-top: -14px;
 }

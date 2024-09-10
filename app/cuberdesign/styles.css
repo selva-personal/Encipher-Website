@@ -1,0 +1,47 @@
+.cyber-about-img img {
+    border-radius: 10px;
+  }
+  .sheild-img img {
+    /* border: 20px solid #fff; */
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-left: -30px;
+  }
+  .cyber-about-count-box {
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.25);
+    border-right: 10px solid var(--bs-primary);
+    border-radius: 10px;
+  }
+  .cyber-about-box {
+    padding: 30px 20px;
+    box-shadow: 10px 10px 66px 0px rgba(136, 136, 136, 0.15);
+    background-color: #fff;
+    border-radius: 10px;
+  }
+  .cyber-about-icon {
+    margin-bottom: 25px;
+  }
+  .cyber-about-icon svg{
+    text-align: center;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 5px;
+    display: inline-block;
+    background-color: var(--bs-primary-soft);
+    color: var(--bs-primary);
+  }
+  .section-heading {
+    margin-bottom: 50px;
+  }
+  @media (min-width: 991px) and (max-width: 1199px) {
+    .action-btns.me-lg-0 {
+      margin-right: 3rem !important;
+    }
+  }
+  @media (max-width: 991px) {
+    .section-heading {
+      margin-bottom: 30px;
+    }
+  }
+ 

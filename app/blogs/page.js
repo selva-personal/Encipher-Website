@@ -23,15 +23,6 @@ export default function Home() {
           name="description"
           content="Explore the transformative influence of AI on healthcare revenue cycles, examining its role in guaranteeing coding accuracy, utilizing predictive analytics, automating claims processing, tailoring patient financial solutions, and detecting fraud, leading to a redefined landscape of revenue cycle management."
         />
-        <meta
-          property="og:title"
-          content="Blogs Covering Healthcare Technology and Industry"
-        />
-        <meta
-          property="og:description"
-          content="Explore the transformative influence of AI on healthcare revenue cycles, examining its role in guaranteeing coding accuracy, utilizing predictive analytics, automating claims processing, tailoring patient financial solutions, and detecting fraud, leading to a redefined landscape of revenue cycle management."
-        />
-        <meta property="og:url" content="https://encipherhealth.com/blogs" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -71,3 +62,13 @@ export default function Home() {
     </>
   );
 }
+
+// <meta
+// property="og:title"
+// content="Blogs Covering Healthcare Technology and Industry"
+// />
+// <meta
+// property="og:description"
+// content="Explore the transformative influence of AI on healthcare revenue cycles, examining its role in guaranteeing coding accuracy, utilizing predictive analytics, automating claims processing, tailoring patient financial solutions, and detecting fraud, leading to a redefined landscape of revenue cycle management."
+// />
+// <meta property="og:url" content="https://encipherhealth.com/blogs" />

@@ -70,7 +70,8 @@ export default function Service2() {
               </p>
               <Link
                 href="/cogentai"
-                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase  d-inline-block learn-more"
+                style={{ marginTop: "15px" }}
               >
                 LEARN MORE{" "}
                 <span>
@@ -109,7 +110,8 @@ export default function Service2() {
               </p>
               <Link
                 href="/sedateai"
-                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase margin-t32 d-inline-block learn-more"
+                className="font-16 font-outfit weight-700 color-17 lineh-26 text-uppercase  d-inline-block learn-more"
+                style={{ marginTop: "15px" }}
               >
                 LEARN MORE{" "}
                 <span>

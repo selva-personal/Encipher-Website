@@ -13,40 +13,25 @@ export default function Home() {
 
   return (
     <>
-     <Head>
-  <title>
-    About Us | Encipher Health - AI Transforming Healthcare Reimbursements
-  </title>
-  <link
-    rel="canonical"
-    href="https://encipherhealth.com/about-us"
-  />
-  <meta
-    name="description"
-    content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-  />
-  <meta
-    property="og:title"
-    content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements"
-  />
-  <meta
-    property="og:description"
-    content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-  />
-  <meta
-    property="og:url"
-    content="https://encipherhealth.com/about-us"
-  />
-  <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
-  <Script id="google-analytics" strategy="lazyOnload">
-    {`
+      <Head>
+        <title>
+          About Us | Encipher Health - AI Transforming Healthcare Reimbursements
+        </title>
+        <meta
+          name="description"
+          content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+        />
+        <link rel="canonical" href="https://encipherhealth.com/about-us" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
+        <Script id="google-analytics" strategy="lazyOnload">
+          {`
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-GJHSNQ0VR0');
     `}
-  </Script>
-  <Script type="application/ld+json">
+        </Script>
+        <Script type="application/ld+json">
           {`
          "@context": "http://www.schema.org",
          "@type": "WebSite",
@@ -55,8 +40,7 @@ export default function Home() {
           "url": "https://encipherhealth.com/"
          `}
         </Script>
-</Head>
-
+      </Head>
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
         <div>
@@ -761,4 +745,19 @@ export default function Home() {
       </noscript>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="About Us | Encipher Health - AI Transforming Healthcare Reimbursements"
+/>
+<meta
+property="og:description"
+content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/about-us"
+/> */
 }

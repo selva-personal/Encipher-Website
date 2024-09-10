@@ -5,26 +5,14 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/how-ai-helps-in-risk-management"
-        />
-        <title>How AI Helps in Risk Management | Encipher Health</title>
+        <title>How AI Helps in Risk Management</title>
         <meta
           name="description"
           content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
         />
-        <meta
-          property="og:title"
-          content="How AI Helps in Risk Management | Encipher Health"
-        />
-        <meta
-          property="og:description"
-          content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/how-ai-helps-in-risk-management"
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/how-ai-helps-in-risk-management"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -142,3 +130,16 @@ export default function Home() {
     </>
   );
 }
+
+{/* <meta
+property="og:title"
+content="How AI Helps in Risk Management | Encipher Health"
+/>
+<meta
+property="og:description"
+content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/how-ai-helps-in-risk-management"
+/> */}

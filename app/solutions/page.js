@@ -36,7 +36,6 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link rel="canonical" href="https://encipherhealth.com/solutions" />
         <title>
           Explore Our Healthcare Data Integration & Analytics Solutions
         </title>
@@ -44,18 +43,7 @@ export default function Home() {
           name="description"
           content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."
         />
-        <meta
-          property="og:title"
-          content="Explore Our Healthcare Data Integration & Analytics Solutions"
-        />
-        <meta
-          property="og:description"
-          content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/solutions"
-        />
+        <link rel="canonical" href="https://encipherhealth.com/solutions" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -81,6 +69,8 @@ export default function Home() {
         footerStyle={2}
         breadcrumbTitle="Solution Overview"
       >
+
+        
         <div className="client3-section-area section-padding5  section-padding55 margin-b30">
           <div className="container">
             <div className="row ">
@@ -95,7 +85,7 @@ export default function Home() {
                     Integrated Digital Health Data Acquisition
                   </h1>
                   <p
-                    className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 "
+                    className="font-lora font-16 lineh-26 weight-500 color-30  margin-b30 "
                     style={{ paddingTop: "1rem" }}
                   >
                     Acquire essential data swiftly with adaptable EHR data
@@ -1039,4 +1029,19 @@ export default function Home() {
       </Layout>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="Explore Our Healthcare Data Integration & Analytics Solutions"
+/>
+<meta
+property="og:description"
+content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/solutions"
+/> */
 }

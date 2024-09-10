@@ -15500,7 +15500,7 @@ pre {
   /* overflow: auto; */
   font-size: 16px;
   white-space: pre-wrap;
-  font-family: var(--outfit-font-family) !important;
+  font-family: var(--open-sans-font-family) !important;
 }
 .solutionmarging {
   margin-bottom: 0px !important;
@@ -15677,8 +15677,19 @@ pre {
   border: 0.5px solid #e5f1ff !important;
   background: #ffffff;
   border-radius: 0px 10px 10px 0px !important;
+}
 
-  /* height: px !important; */
+.serviceSelectDrop .ant-select-selector {
+  border: 0.5px solid #e5f1ff !important;
+  background: #ffffff;
+  border-radius: 10px 10px 10px 10px !important;
+}
+
+.serviceSelectDrop .ant-select-selector {
+  border: 0.5px solid #1a237e !important;
+  background: #ffffff;
+  border-radius: 10px !important;
+  height: 49px !important;
 }
 
 .textaredropdown .ant-select-selector {
@@ -15689,6 +15700,13 @@ pre {
 }
 
 .textaredropdown
+  .ant-select-outlined:not(.ant-select-disabled):not(
+    .ant-select-customize-input
+  ):not(.ant-pagination-size-changer):hover
+  .ant-select-selector {
+  border-color: #1a237e !important;
+}
+.serviceSelectDrop
   .ant-select-outlined:not(.ant-select-disabled):not(
     .ant-select-customize-input
   ):not(.ant-pagination-size-changer):hover
@@ -15717,4 +15735,10 @@ pre {
   .game-service-margintop {
     margin-top: 0px;
   }
+}
+.custom-select-version .ant-select-arrow {
+  border-left: 1px solid #d9d9d9;
+  padding-left: 8px;
+  height: 30px;
+  margin-top: -14px;
 }

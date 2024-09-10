@@ -136,15 +136,6 @@ export default function Home() {
           name="description"
           content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
         />
-        <meta
-          property="og:title"
-          content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision"
-        />
-        <meta
-          property="og:description"
-          content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
-        />
-        <meta property="og:url" content="https://encipherhealth.com/sedateai" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -1073,3 +1064,14 @@ export default function Home() {
     </>
   );
 }
+
+
+{/* <meta
+property="og:title"
+content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision"
+/>
+<meta
+property="og:description"
+content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
+/>
+<meta property="og:url" content="https://encipherhealth.com/sedateai" /> */}

@@ -13,7 +13,6 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link rel="canonical" href="https://encipherhealth.com/infographics" />
         <title>
           Maximize Risk Management Efficiency with AI and Predictive Analytics |
           Encipher Health
@@ -22,18 +21,7 @@ export default function Home() {
           name="description"
           content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."
         />
-        <meta
-          property="og:title"
-          content="Maximize Risk Management Efficiency with AI and Predictive Analytics | Encipher Health"
-        />
-        <meta
-          property="og:description"
-          content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/infographics"
-        />
+        <link rel="canonical" href="https://encipherhealth.com/infographics" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -319,4 +307,19 @@ export default function Home() {
       </Layout>
     </>
   );
+}
+
+{
+  /* <meta
+property="og:title"
+content="Maximize Risk Management Efficiency with AI and Predictive Analytics | Encipher Health"
+/>
+<meta
+property="og:description"
+content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/infographics"
+/> */
 }

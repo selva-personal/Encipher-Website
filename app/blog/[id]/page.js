@@ -188,13 +188,6 @@ export default function BlogDetails() {
             <title>{blogPost.metatitile}</title>
             <meta name="description" content={blogPost.metadiscription} />
             <link rel="canonical" href={blogPost.metalink}></link>
-            <title>{blogPost.metatitile}</title>
-            <meta property="og:title" content={blogPost.metatitile}></meta>
-            <meta
-              property="og:description"
-              content={blogPost.metadiscription}
-            />
-            <meta property="og:url" content={blogPost.metalink}></meta>
             <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
             <Script id="google-analytics" strategy="lazyOnload">
               {`
@@ -1583,4 +1576,14 @@ export default function BlogDetails() {
       />
     </>
   );
+}
+
+{
+  /* <title>{blogPost.metatitile}</title>
+<meta property="og:title" content={blogPost.metatitile}></meta>
+<meta
+  property="og:description"
+  content={blogPost.metadiscription}
+/>
+<meta property="og:url" content={blogPost.metalink}></meta> */
 }

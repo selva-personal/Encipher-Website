@@ -138,15 +138,6 @@ export default function Home() {
           name="description"
           content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
         />
-        <meta
-          property="og:title"
-          content="Efficient Healthcare Coding Enabled by Real-Time Documentation"
-        />
-        <meta
-          property="og:description"
-          content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
-        />
-        <meta property="og:url" content="https://encipherhealth.com/cogentai" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -1109,3 +1100,13 @@ export default function Home() {
     </>
   );
 }
+
+// <meta
+// property="og:title"
+// content="Efficient Healthcare Coding Enabled by Real-Time Documentation"
+// />
+// <meta
+// property="og:description"
+// content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
+// />
+// <meta property="og:url" content="https://encipherhealth.com/cogentai" />

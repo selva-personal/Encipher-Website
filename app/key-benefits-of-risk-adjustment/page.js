@@ -5,26 +5,14 @@ export default function Home() {
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/key-benefits-of-risk-adjustment"
-        />
         <title>Key Benefits of Risk Adjustment | Encipher Health</title>
         <meta
           name="description"
           content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
         />
-        <meta
-          property="og:title"
-          content="Key Benefits of Risk Adjustment | Encipher Health"
-        />
-        <meta
-          property="og:description"
-          content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
-        />
-        <meta
-          property="og:url"
-          content="https://encipherhealth.com/key-benefits-of-risk-adjustment"
+       <link
+          rel="canonical"
+          href="https://encipherhealth.com/key-benefits-of-risk-adjustment"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -140,3 +128,17 @@ export default function Home() {
     </>
   );
 }
+
+
+{/* <meta
+property="og:title"
+content="Key Benefits of Risk Adjustment | Encipher Health"
+/>
+<meta
+property="og:description"
+content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
+/>
+<meta
+property="og:url"
+content="https://encipherhealth.com/key-benefits-of-risk-adjustment"
+/> */}

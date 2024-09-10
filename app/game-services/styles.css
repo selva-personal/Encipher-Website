@@ -1,0 +1,76 @@
+/* Game Services */
+.game-service-bg {
+  /* background-image: url("/service-bg.png");
+  background-repeat: no-repeat; */
+  background-size: cover;
+  background-color: #002147;
+}
+.game-service-wrapper {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 40px 25px;
+  position: relative;
+  overflow: hidden;
+}
+@media (min-width: 320px) and (max-width: 768px) {
+  .game-services.ptb-100 {
+    padding: 0;
+  }
+  .mt--200 {
+    margin-top: 0;
+  }
+  .mb--200 {
+    margin-bottom: 0;
+  }
+}
+.game-service-wrapper::before {
+  background: linear-gradient(95.45deg, #0082f8 0.64%, #1c40f2 98.23%);
+  filter: blur(100px);
+  content: "";
+  height: 124px;
+  width: 124px;
+  border-radius: 50px;
+  position: absolute;
+  left: -127px;
+  bottom: -20px;
+}
+.game-service-wrapper::after {
+  background: linear-gradient(95.45deg, #0082f8 0.64%, #1c40f2 98.23%);
+  content: "";
+  filter: blur(100px);
+  height: 124px;
+  width: 124px;
+  border-radius: 50px;
+  position: absolute;
+  top: -127px;
+  right: -20px;
+}
+.game-service-icon {
+  width: 60px;
+  height: 60px;
+  background: #002147;
+  text-align: center;
+  border-radius: 50px;
+  line-height: 60px;
+}
+.bg-dark-black .section-title h2 {
+  color: white;
+  margin-bottom: 15px;
+}
+.bg-dark-black .section-title p {
+  color: gray;
+}
+
+.text-off-white {
+  color: rgba(255, 255, 255, 0.8);
+}
+.game-btn-mdm {
+  display: inline-block;
+  padding: 16px 35px;
+  background: linear-gradient(287.85deg, #ff0766 0%, #ff7e5d 95.32%);
+  border-radius: 50px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+}
+

@@ -1,0 +1,57 @@
+.text-off-white {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.server-list {
+  background-color: #1b1b1b;
+  position: relative;
+  padding: 25px 20px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.server-list::before {
+  background: linear-gradient(95.45deg, #0082f8 0.64%, #1c40f2 98.23%);
+  filter: blur(100px);
+  content: "";
+  height: 124px;
+  width: 124px;
+  border-radius: 50px;
+  position: absolute;
+  left: -127px;
+  bottom: -20px;
+}
+.server-list::after {
+  background: linear-gradient(95.45deg, #0082f8 0.64%, #1c40f2 98.23%);
+  content: "";
+  filter: blur(100px);
+  height: 124px;
+  width: 124px;
+  border-radius: 50px;
+  position: absolute;
+  top: -127px;
+  right: -20px;
+}
+.server-list h5 {
+  font-size: 18px;
+}
+.game-card {
+  background-color: #1b1b1b;
+  border-radius: 6px;
+}
+
+.card-top {
+  padding: 25px;
+}
+.card-top h4 {
+  color: var(--bs-white);
+  font-size: 20px;
+  font-weight: 500;
+}
+.card-bottom div {
+  background: linear-gradient(287.85deg, #ff0766 0%, #ff7e5d 95.32%);
+  text-align: center;
+  border-radius: 0 0 6px 6px;
+  padding: 16px 20px;
+  color: var(--bs-white);
+  text-decoration: none;
+}

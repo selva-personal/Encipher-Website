@@ -1,14 +1,18 @@
 import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import SwiperCore, { Navigation } from "swiper/core";
+// import SwiperCore, { Navigation } from "swiper/core";
+import { Navigation } from "swiper/modules";
 import Image from "next/image";
 import { StarFilled } from "@ant-design/icons";
+import "./styles.css";
+import "swiper/css";
+import "swiper/css/navigation";
 
-
-SwiperCore.use([Navigation]);
+// SwiperCore.use([Navigation]);
 
 const TestimonialFive = () => {
   const swiperOption = {
+    modules: [Navigation],
     slidesPerView: 3,
     speed: 700,
     spaceBetween: 30,
@@ -35,8 +39,8 @@ const TestimonialFive = () => {
       },
     },
     navigation: {
-      nextEl: ".swiper-nav-control .swiper-button-next",
-      prevEl: ".swiper-nav-control .swiper-button-prev",
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
     },
   };
   return (
@@ -59,7 +63,7 @@ const TestimonialFive = () => {
             <div className="position-relative w-100">
               <Swiper {...swiperOption}>
                 <SwiperSlide>
-                  <div className="p-4 bg-white rounded-custom position-relative shadow-sm">
+                  <div className="p-4 bg-white rounded-custom position-relative shadow-sm borderRadius">
                     <p>
                       Pellentesque nec nam aliquam sem. Ultricies lacus sed
                       turpis tincidunt id aliquet risus. Consequat nisl vel
@@ -69,7 +73,7 @@ const TestimonialFive = () => {
                     <div className="author d-flex">
                       <div className="author-img me-3">
                         <Image
-                          src="/testimonial/author3.jpg"
+                          src="/assets/images/raf-totalizer/author3.jpg"
                           alt="author "
                           className="rounded-circle"
                           width={60}
@@ -82,27 +86,27 @@ const TestimonialFive = () => {
                         <ul className="review-rate mb-0 list-unstyled list-inline">
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                         </ul>
@@ -111,7 +115,7 @@ const TestimonialFive = () => {
                   </div>
                 </SwiperSlide>
                 <SwiperSlide>
-                  <div className=" p-4 bg-white rounded-custom position-relative shadow-sm">
+                  <div className=" p-4 bg-white rounded-custom position-relative shadow-sm borderRadius">
                     <p>
                       Pellentesque nec nam aliquam sem. Ultricies lacus sed
                       turpis tincidunt id aliquet risus. Consequat nisl vel
@@ -121,7 +125,7 @@ const TestimonialFive = () => {
                     <div className="author d-flex">
                       <div className="author-img me-3">
                         <Image
-                          src="/testimonial/author1.jpg"
+                          src="/assets/images/raf-totalizer/author3.jpg"
                           alt="author "
                           className="rounded-circle"
                           width={60}
@@ -134,27 +138,27 @@ const TestimonialFive = () => {
                         <ul className="review-rate mb-0 list-unstyled list-inline">
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                         </ul>
@@ -163,7 +167,7 @@ const TestimonialFive = () => {
                   </div>
                 </SwiperSlide>
                 <SwiperSlide>
-                  <div className="p-4 bg-white rounded-custom position-relative shadow-sm">
+                  <div className="p-4 bg-white rounded-custom position-relative shadow-sm borderRadius">
                     <p>
                       Pellentesque nec nam aliquam sem. Ultricies lacus sed
                       turpis tincidunt id aliquet risus. Consequat nisl vel
@@ -173,7 +177,7 @@ const TestimonialFive = () => {
                     <div className="author d-flex">
                       <div className="author-img me-3">
                         <Image
-                          src="/testimonial/author2.jpg"
+                          src="/assets/images/raf-totalizer/author3.jpg"
                           alt="author "
                           className="rounded-circle"
                           width={60}
@@ -186,27 +190,131 @@ const TestimonialFive = () => {
                         <ul className="review-rate mb-0 list-unstyled list-inline">
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
                             </i>
                           </li>
                           <li className="list-inline-item">
                             <i className="text-warning">
-                              <StarFilled  />
+                              <StarFilled />
+                            </i>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                  <div className="p-4 bg-white rounded-custom position-relative shadow-sm borderRadius">
+                    <p>
+                      Pellentesque nec nam aliquam sem. Ultricies lacus sed
+                      turpis tincidunt id aliquet risus. Consequat nisl vel
+                      pretium lectus quam id.
+                    </p>
+
+                    <div className="author d-flex">
+                      <div className="author-img me-3">
+                        <Image
+                          src="/assets/images/raf-totalizer/author3.jpg"
+                          alt="author "
+                          className="rounded-circle"
+                          width={60}
+                          height={60}
+                        />
+                      </div>
+                      <div className="author-info">
+                        <h6 className="m-0">Neaj Morshed</h6>
+                        <span>FrontEnd Developer</span>
+                        <ul className="review-rate mb-0 list-unstyled list-inline">
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
+                <SwiperSlide>
+                  <div className="p-4 bg-white rounded-custom position-relative shadow-sm borderRadius">
+                    <p>
+                      Pellentesque nec nam aliquam sem. Ultricies lacus sed
+                      turpis tincidunt id aliquet risus. Consequat nisl vel
+                      pretium lectus quam id.
+                    </p>
+
+                    <div className="author d-flex">
+                      <div className="author-img me-3">
+                        <Image
+                          src="/assets/images/raf-totalizer/author3.jpg"
+                          alt="author "
+                          className="rounded-circle"
+                          width={60}
+                          height={60}
+                        />
+                      </div>
+                      <div className="author-info">
+                        <h6 className="m-0">Neaj Morshed</h6>
+                        <span>FrontEnd Developer</span>
+                        <ul className="review-rate mb-0 list-unstyled list-inline">
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
+                            </i>
+                          </li>
+                          <li className="list-inline-item">
+                            <i className="text-warning">
+                              <StarFilled />
                             </i>
                           </li>
                         </ul>
@@ -216,8 +324,8 @@ const TestimonialFive = () => {
                 </SwiperSlide>
               </Swiper>
               <div className="swiper-nav-control">
-                <span className="swiper-button-next"></span>
-                <span className="swiper-button-prev"></span>
+                <div className="swiper-button-next"></div>
+                <div className="swiper-button-prev"></div>
               </div>
             </div>
           </div>

@@ -15768,6 +15768,17 @@ pre {
     margin-bottom: 30px;
   }
 }
+.feature-grid {
+  display: grid;
+  display: grid;
+  width: 100%;
+  grid-auto-columns: 1fr;
+  grid-column-gap: 30px;
+  grid-row-gap: 30px;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  transition: all 0.3s ease-in-out;
+}
 @media (min-width: 767px) and (max-width: 992px) {
   .feature-grid {
     grid-template-columns: 1fr 1fr;

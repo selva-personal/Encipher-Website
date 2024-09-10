@@ -18,8 +18,8 @@ const RAFFourth = () => {
             </div>
           </div>
         </div>
-        <div className="row d-flex justify-content-between flex-nowrap ">
-          <div className="col-3">
+        <div className="row d-flex align-item-center ">
+          <div className="col-md-6 col-lg-3">
             <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0">
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">1</span>
@@ -30,8 +30,8 @@ const RAFFourth = () => {
               </p>
             </div>
           </div>
-          {/* <div className="dots-line first"></div> */}
-          <div className="col-3">
+
+          <div className="col-md-6 col-lg-3">
             <div className="process-card text-center px-4 py-lg-5 py-3 rounded-custom shadow-hover mb-2 mb-lg-0">
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">2</span>
@@ -42,8 +42,8 @@ const RAFFourth = () => {
               </p>
             </div>
           </div>
-          {/* <div className="dots-line first"></div> */}
-          <div className="col-3">
+
+          <div className="col-md-6 col-lg-3">
             <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-2 mb-lg-0 mb-md-0">
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">3</span>
@@ -54,8 +54,8 @@ const RAFFourth = () => {
               </p>
             </div>
           </div>
-          {/* <div className="dots-line first"></div> */}
-          <div className="col-3">
+
+          <div className="col-md-6 col-lg-3">
             <div className="process-card text-center px-4 py-lg-5 py-4 rounded-custom shadow-hover mb-0 mb-lg-0 mb-md-0">
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">4</span>

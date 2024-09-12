@@ -8,63 +8,214 @@ const RAFContent = () => {
   return (
     <section
       className="hero-section ptb-120 position-relative overflow-hidden"
-    //   style={{
-    //     background: "url('/shape/color-particles-2.svg') no-repeat center top",
-    //   }}
+      //   style={{
+      //     background: "url('/shape/color-particles-2.svg') no-repeat center top",
+      //   }}
     >
       <div className="container">
         <div className="row justify-content-center text-center">
-          <div className="col-xl-8 col-lg-10 mb-5">
-            <div className="hero-content-wrap">
-              <HeroTitle
-                title="Single Dashboard for All your Business Needs"
-                desc="Uniquely network business experiences for resource sucking
-                  solutions. Dynamically re-engineer cooperative networks via
-                  cross-media expertise."
-              />
-              <div className="action-btns text-center pt-4">
-                <Link href="/request-demo">
-                  <div className="btn btn-primary me-3">
-                    {" "}
-                    Start a Free Trial
+          <div className="">
+            <div className="row">
+              <div
+                className="col-lg-12"
+                data-aos="fade-down"
+                data-aos-duration={800}
+                style={{}}
+              >
+                <div
+                  className="case-study-header text-center margin-b60"
+                  style={{ marginBottom: "23px" }}
+                >
+                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                    Accurate RAF scoring ensures compliance and optimizes
+                    reimbursements
+                  </h1>
+
+                  <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
+                    Enhance value-based outcomes using AI-driven risk adjustment
+                    to reliably assess patient health at care points.
+                  </p>
+
+                  <div className="moblieviewparagraph">
+                    <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24 ">
+                      Accurately determining the Risk Adjustment Factor (RAF)
+                      Score on the initial attempt is crucial for healthcare
+                      organizations. It not only helps maintain efficient
+                      operational processes but also ensures compliance with
+                      regulations, secures appropriate reimbursements, and
+                      ultimately enhances patient well-being across all aspects
+                      of risk-adjusted care delivery.
+                    </p>
+
+                    <div>
+                      <img
+                        src="/assets/images/raf-totalizer/rams.png"
+                        alt="Alternative content for small screens"
+                        className="smallScreenImage"
+                      />
+
+                      <div className="bigScreenFormula">
+                        <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b10 colorp">
+                          The formula to calculate{" "}
+                          <b>Risk Adjusted Measure Score(RAMS)</b> is:
+                        </p>
+                        <div className="formulaContainer margin-b24">
+                          <div className="formulatTitle">
+                            {" "}
+                            <b>RAMS &#61;</b>
+                          </div>
+                          <div className="formulaborder">
+                            <div className="formulaOutcomes">
+                              <b>Expected Outcomes </b>
+                            </div>
+                            <div className="border31" />
+                            <div>
+                              <b>Actual Outcomes</b>
+                            </div>
+                          </div>
+                          <div className="formulaAverage">
+                            <b>&times; National Average</b>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
+                      By leveraging advanced tools and analytics, healthcare
+                      providers can enhance the accuracy of their RAF scores,
+                      leading to better financial and health outcomes.
+                    </p>
                   </div>
-                </Link>
-                <Link href="/contact-us">
-                  <div className="btn btn-outline-primary">Talk to Sales</div>
-                </Link>
+                </div>
               </div>
             </div>
           </div>
-          <div className="col-lg-9">
-            <div className="position-relative">
-              <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
-                <li className="layer" data-depth="0.04">
+
+          <div className="container">
+            <div className="row align-items-center">
+              <div
+                className="col-lg-7"
+                data-aos="zoom-out"
+                data-aos-duration={1000}
+              >
+                <div className="position-relative">
+                  <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
+                    <li className="layer" data-depth="0.04">
+                      <img
+                        src="/assets/images/raf-totalizer/widget-3.png"
+                        alt="widget-img"
+                        className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
+                      />
+                    </li>
+                    <li className="layer" data-depth="0.02">
+                      <img
+                        src="/assets/images/raf-totalizer/cms-hcc.png"
+                        alt="widget-img"
+                        className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom"
+                        style={{ borderRadius: "20px" }}
+                      />
+                    </li>
+                  </ul>
                   <img
-                    src="/assets/images/raf-totalizer/widget-3.png"
-                    alt="widget-img"
-                    className="img-fluid widget-img-1 position-absolute shadow-lg rounded-custom"
+                    src="/assets/images/raf-totalizer/dashboard-img.png"
+                    alt="dashboard-img"
+                    className="img-fluid position-relative rounded-custom mt-5"
                   />
-                </li>
-                <li className="layer" data-depth="0.02">
-                  <img
-                    src="/assets/images/raf-totalizer/widget-4.png"
-                    alt="widget-img"
-                    className="img-fluid widget-img-3 position-absolute shadow-lg rounded-custom"
-                  />
-                </li>
-              </ul>
-              <img
-                src="/assets/images/raf-totalizer/dashboard-img.png"
-                alt="dashboard-img"
-                className="img-fluid position-relative rounded-custom mt-5"
-              />
+                </div>
+              </div>
+              <div
+                className="col-lg-5"
+                data-aos="fade-left"
+                data-aos-duration={1000}
+              >
+                <div className="about-pages-area about-pages2-area rafdeswebview">
+                  <div className="about-textarea">
+                    <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24 ">
+                      Accurately determining the Risk Adjustment Factor (RAF)
+                      Score on the initial attempt is crucial for healthcare
+                      organizations. It not only helps maintain efficient
+                      operational processes but also ensures compliance with
+                      regulations, secures appropriate reimbursements, and
+                      ultimately enhances patient well-being across all aspects
+                      of risk-adjusted care delivery.
+                    </p>
+                    <div>
+                      <img
+                        src="/assets/images/raf-totalizer/rams.png"
+                        alt="Alternative content for small screens"
+                        className="smallScreenImage"
+                      />
+
+                      <div className="bigScreenFormula">
+                        <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b10 colorp">
+                          The formula to calculate{" "}
+                          <b>Risk Adjusted Measure Score(RAMS)</b> is:
+                        </p>
+                        <div className="formulaContainer margin-b24 font-outfit">
+                          <div className="formulatTitle">
+                            {" "}
+                            <b>RAMS &#61;</b>
+                          </div>
+                          <div className="formulaborder">
+                            <div className="formulaOutcomes">
+                              <b>Expected Outcomes </b>
+                            </div>
+                            <div className="border31" />
+                            <div>
+                              <b>Actual Outcomes</b>
+                            </div>
+                          </div>
+                          <div className="formulaAverage">
+                            <b>&times; National Average</b>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
+                      By leveraging advanced tools and analytics, healthcare
+                      providers can enhance the accuracy of their RAF scores,
+                      leading to better financial and health outcomes.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
-      <div className="bg-dark position-absolute bottom-0 h-25 bottom-0 left-0 right-0 z--1 py-5"></div>
+      <div
+        className=" position-absolute bottom-0  bottom-0 left-0 right-0 z--1 py-5"
+        style={{ height: "15%", background: "#002147" }}
+      ></div>
     </section>
   );
 };
 
 export default RAFContent;
+
+{
+  /* <div className="col-lg-12">
+<div className="position-relative">
+  <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
+    <li className="layer" data-depth="0.04">
+      <img
+        src="/assets/images/raf-totalizer/widget-3.png"
+        alt="widget-img"
+        className="img-fluid widget-img-1 position-absolute shadow-lg rounded-custom"
+      />
+    </li>
+    <li className="layer" data-depth="0.02">
+      <img
+        src="/assets/images/raf-totalizer/widget-4.png"
+        alt="widget-img"
+        className="img-fluid widget-img-3 position-absolute shadow-lg rounded-custom"
+      />
+    </li>
+  </ul>
+  <img
+    src="/assets/images/raf-totalizer/dashboard-img.png"
+    alt="dashboard-img"
+    className="img-fluid position-relative rounded-custom mt-5"
+  />
+</div>
+</div> */
+}

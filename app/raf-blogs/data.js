@@ -1,98 +1,40 @@
 //blog data
 const blogFeatureData = [
   {
-    image: "/blog/blog-1.jpg",
+    image: "/assets/images/cogentai/Elevating-Healthcare.png",
     type: "Design",
-    header: "Do you really understand the concept of product value?",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/6.jpg",
+    header:
+      "Navigating the Benifits: Risk Adjustment Programs for Providers in Value-Based Healthcare",
+    info: "Expanding value-based contracts with payers burdens clinical teams administratively.",
+    profilePic: "/assets/images/cogentai/Elevating-Healthcare.png",
     author: "Jane Martin",
     data: "April 24, 2021",
-    class: "bg-warning-soft",
+    class: "/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare",
+    
   },
   {
-    image: "/blog/blog-2.jpg",
+    image: "/assets/images/cogentai/Navigating-the-Benifits.png",
     type: "Customer",
-    header: "Why communities help you build better products for your business",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the  other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/1.jpg",
+    header:
+      "Strengthening Healthcare Security: The Vital Importance of Penetration Testing in HCC Coding and Risk Adjustment",
+    info: "Healthcare depends on electronic systems, making cybersecurity and penetration testing crucial for safeguarding patient data.",
+    profilePic: "/assets/images/cogentai/Navigating-the-Benifits.png",
     author: "Veronica P. Byrd",
     data: "April 24, 2021",
-    class: "bg-primary-soft",
+    class: "/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment",
+   
   },
   {
-    image: "/blog/blog-3.jpg",
+    image: "/assets/images/cogentai/Decoding-Reimbursement.png",
     type: "Development",
-    header: "Why communities help you build better products",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/3.jpg",
+    header: "Beyond Boundaries: The Uncharted Potential of AI in Health Plans",
+    info: "Health plans adapt, integrating AI, drastically altering operational approaches and strategies.",
+    profilePic: "/assets/images/cogentai/Decoding-Reimbursement.png",
     author: "Martin Gilbert",
     data: "May 20, 2021",
-    class: "bg-danger-soft",
-  },
-  {
-    image: "/blog/blog-4.jpg",
-    type: "Marketing",
-    header: "The role of product ops in successful distributed teams",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/4.jpg",
-    author: "Raymond H. Martin",
-    data: "June 10, 2021",
-    class: "bg-primary-soft",
-  },
-  {
-    image: "/blog/blog-5.jpg",
-    type: "UI/UX",
-    header: "The modern product manager’s tech stack",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/5.jpg",
-    author: "Luthar Martin",
-    data: "July 24, 2021",
-    class: "bg-warning-soft",
-  },
-  {
-    image: "/blog/blog-6.jpg",
-    type: "Management",
-    header: "30 product management thought leaders to follow",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/6.jpg",
-    author: "Donna Martin",
-    data: "August 25, 2021",
-    class: "bg-danger-soft",
-  },
-  {
-    image: "/blog/blog-7.jpg",
-    type: "Design",
-    header: "New analyst report: Digital product management tools and tech",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/1.jpg",
-    author: "Donna R. Book",
-    data: "September 24, 2021",
-    class: "bg-danger-soft",
-  },
-  {
-    image: "/blog/blog-8.jpg",
-    type: "Development",
-    header: "A frank discussion about diversity, inclusion, and allyship",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/3.jpg",
-    author: "Donna R. Martin",
-    data: "October 24, 2021",
-    class: "bg-primary-soft",
-  },
-  {
-    image: "/blog/blog-9.jpg",
-    type: "Design",
-    header: "4 steps for measuring the impact of product discovery",
-    info: "Society is fragmenting into two parallel realities. In one reality, you have infinite upside and opportunity. In the other reality, you’ll continue to see the gap between your standard of living and those at the top grow more and more.",
-    profilePic: "/testimonial/2.jpg",
-    author: "Martin Luthar",
-    data: "November 24, 2021",
-    class: "bg-warning-soft",
+    class: "/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans",
+
   },
 ];
 
-
-export {
-    blogFeatureData
-}
+export { blogFeatureData };

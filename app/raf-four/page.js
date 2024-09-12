@@ -3,17 +3,18 @@ import "./styles.css";
 
 const RAFFourth = () => {
   return (
-    <section className="work-process ptb-120 bg-dark text-white">
+    <section
+      className="work-process   text-white"
+      style={{ background: "rgb(0, 33, 71)" }}
+    >
       <div className="container">
         <div className="row justify-content-center">
           <div className="col-md-10 col-lg-6">
             <div className="section-heading text-center">
-              <h4 className="h5 text-primary">Process</h4>
-              <h2>We Follow Our Work Process</h2>
-              <p>
-                Conveniently mesh cooperative services via magnetic outsourcing.
-                Dynamically grow functionalized value whereas accurate
-                e-commerce.{" "}
+              <h2 className=" font-outfit mb-4">Our Work Flow</h2>
+              <p className="font-outfit">
+                Streamlined workflow for accurate RAF score determination to
+                optimize care delivery.{" "}
               </p>
             </div>
           </div>
@@ -24,9 +25,9 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">1</span>
               </div>
-              <h3 className="h5">Research</h3>
-              <p className="mb-0">
-                Uniquely pursue compelling initiatives expanded.
+              <h3 className="h5 font-outfit"> Select Risk Model</h3>
+              <p className="mb-0 font-outfit">
+                Choose the appropriate risk model, version, gender, and age.
               </p>
             </div>
           </div>
@@ -36,9 +37,9 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">2</span>
               </div>
-              <h3 className="h5">Designing</h3>
-              <p className="mb-0">
-                Uniquely pursue compelling initiatives expanded.
+              <h3 className="h5 font-outfit">Set Base Rate</h3>
+              <p className="mb-0 font-outfit">
+                Customize the base rate or use the default value of 800.
               </p>
             </div>
           </div>
@@ -48,9 +49,9 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">3</span>
               </div>
-              <h3 className="h5">Building</h3>
-              <p className="mb-0">
-                Uniquely pursue compelling initiatives expanded.
+              <h3 className="h5 font-outfit">Enter Diagnosis Codes</h3>
+              <p className="mb-0 font-outfit">
+                Fill out the required diagnosis codes.
               </p>
             </div>
           </div>
@@ -60,9 +61,10 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">4</span>
               </div>
-              <h3 className="h5">Deliver</h3>
-              <p className="mb-0">
-                Uniquely pursue compelling initiatives expanded.
+              <h3 className="h5 font-outfit">Obtain Precise RAF Score</h3>
+              <p className="mb-0 font-outfit">
+                Retrieve the precise Risk Adjustment Factor (RAF) score based on
+                the provided inputs.
               </p>
             </div>
           </div>

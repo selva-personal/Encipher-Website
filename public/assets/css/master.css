@@ -15652,6 +15652,10 @@ pre {
   border-radius: 0px 10px 10px 0px !important;
 }
 
+.popupmodal .ant-select-single.ant-select-lg .ant-select-selector {
+  border-radius: 10px 10px 10px 10px !important;
+}
+
 @media screen and (min-width: 320px) and (max-width: 381px) {
   .bigScreenFormula {
     display: none;
@@ -15677,6 +15681,11 @@ pre {
   border: 0.5px solid #e5f1ff !important;
   background: #ffffff;
   border-radius: 0px 10px 10px 0px !important;
+}
+.popmodaldrop .ant-select-selector {
+  border: 0.5px solid #1a237e !important;
+  background: #ffffff;
+  border-radius: 10px 10px 10px 10px !important;
 }
 
 .serviceSelectDrop .ant-select-selector {

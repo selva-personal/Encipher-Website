@@ -123,3 +123,21 @@
     }
   }
 }
+
+.headtypecolor {
+  background: linear-gradient(
+    130deg,
+    #1252de 0%,
+    rgba(109, 15, 221, 0.53) 100%
+  );
+}
+/* Style for the link container */
+.link-container {
+  display: inline-block;
+  transition: transform 0.3s ease; /* smooth transition for zoom effect */
+}
+
+/* On hover, apply the zoom-in effect */
+.link-container:hover {
+  transform: scale(1.1); /* zoom in by 10% */
+}

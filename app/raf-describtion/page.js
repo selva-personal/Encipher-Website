@@ -101,7 +101,7 @@ const RAFContent = () => {
                   <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
                     <li className="layer" data-depth="0.04">
                       <img
-                        src="/assets/images/raf-totalizer/widget-3.png"
+                        src="/assets/images/raf-totalizer/RAF-LOGO.png"
                         alt="widget-img"
                         className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
                       />
@@ -131,12 +131,11 @@ const RAFContent = () => {
                   <div className="about-textarea">
                     <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24 ">
                       Accurately determining the Risk Adjustment Factor (RAF)
-                      Score on the initial attempt is crucial for healthcare
-                      organizations. It not only helps maintain efficient
-                      operational processes but also ensures compliance with
-                      regulations, secures appropriate reimbursements, and
-                      ultimately enhances patient well-being across all aspects
-                      of risk-adjusted care delivery.
+                      Score is crucial for healthcare organizations. It
+                      streamlines operations, ensures regulatory compliance,
+                      secures proper reimbursements, and enhances patient care
+                      in risk-adjusted settings, ultimately improving overall
+                      healthcare delivery and efficiency.
                     </p>
                     <div>
                       <img

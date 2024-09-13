@@ -28,12 +28,14 @@ const SecondRAF = () => {
         <div className="row">
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-              <img
-                src="/fb-logo-w.svg"
-                width="130"
-                alt="facebook"
-                className="img-fluid m-auto"
-              />
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                <img
+                  src="/assets/images/raf-totalizer/Accurate-Risk-Assessment.png"
+                  width="130"
+                  alt="facebook"
+                  className="img-fluid m-auto"
+                />
+              </div>
               <div className="review-info-content mt-2 textcolor">
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts  hoverbenifit"
@@ -48,12 +50,14 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-              <img
-                src="/g-logo-w.svg"
-                width="130"
-                alt="google"
-                className="img-fluid m-auto"
-              />
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                <img
+                  src="/assets/images/raf-totalizer/Optimized-Reimbursement.png"
+                  width="130"
+                  alt="facebook"
+                  className="img-fluid m-auto"
+                />
+              </div>
               <div className="review-info-content mt-2 textcolor">
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts"
@@ -68,12 +72,14 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-              <img
-                src="/li-logo-w.svg"
-                width="130"
-                alt="linkedIn"
-                className="img-fluid m-auto"
-              />
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                <img
+                  src="/assets/images/raf-totalizer/Resource-Allocation.png"
+                  width="130"
+                  alt="facebook"
+                  className="img-fluid m-auto"
+                />
+              </div>
               <div className="review-info-content mt-2 textcolor">
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts"
@@ -88,12 +94,14 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
-              <img
-                src="/li-logo-w.svg"
-                width="130"
-                alt="linkedIn"
-                className="img-fluid m-auto"
-              />
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                <img
+                  src="/assets/images/raf-totalizer/Compliance-and-Reporting.png"
+                  width="130"
+                  alt="facebook"
+                  className="img-fluid m-auto"
+                />
+              </div>
               <div className="review-info-content mt-2 textcolor">
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts"

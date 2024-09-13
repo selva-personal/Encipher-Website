@@ -76,11 +76,7 @@ const ServiceOneRAF = ({ bgDark }) => {
                     : "bg-white"
                 }`}
               >
-                <div className="icon-box d-inline-block rounded-circle bg-primary-soft mb-32">
-                  <span className="fal">
-                    {/* <SiSimpleanalytics className="h4 text-primary" /> */}
-                  </span>
-                </div>
+                <h3 className="font-ks mb-2">Precise Risk Assessment</h3>
                 <div className="feature-content font-outfit">
                   <p>
                     Risk adjustment calculators are crucial to accurately assess
@@ -125,7 +121,7 @@ const ServiceOneRAF = ({ bgDark }) => {
               >
                 <div
                   className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ backgroundColor: "rgba(23, 92, 255, .2)" }}
+                  style={{ background: "#dce7f2" }}
                 >
                   <span className="fal">
                     <img
@@ -152,7 +148,7 @@ const ServiceOneRAF = ({ bgDark }) => {
               >
                 <div
                   className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ backgroundColor: "rgba(23, 92, 255, .2)" }}
+                  style={{ background: "#dce7f2" }}
                 >
                   <span className="fal">
                     <img
@@ -180,7 +176,7 @@ const ServiceOneRAF = ({ bgDark }) => {
               >
                 <div
                   className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ backgroundColor: "rgba(23, 92, 255, .2)" }}
+                  style={{ background: "#dce7f2" }}
                 >
                   <span className="fal">
                     <img
@@ -208,7 +204,7 @@ const ServiceOneRAF = ({ bgDark }) => {
               >
                 <div
                   className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ backgroundColor: "rgba(23, 92, 255, .2)" }}
+                  style={{ background: "#dce7f2" }}
                 >
                   <span className="">
                     <img

@@ -61,8 +61,9 @@ const CtaSubscribe = () => {
                     business revenue.
                   </p>
                 </div>
+               
                 <div
-                  className="theme-btn4  d-inline-block margn-left"
+                  className="theme-btn4  d-inline-block margn-left button_full_large"
                   data-aos="fade-up"
                   data-aos-duration={800}
                   style={{ cursor: "pointer" }}
@@ -74,7 +75,7 @@ const CtaSubscribe = () => {
                   >
                     <div className="d-flex">
                       <div>Get Start</div>
-                      <div style={{ marginTop: "-4px" }}>
+                      <div className="button_white_right_arrow" style={{ marginTop: "-4px" }}>
                         <ArrowRightOutlined />
                       </div>
                     </div>
@@ -89,7 +90,7 @@ const CtaSubscribe = () => {
         title="Start Your Free Trial"
         visible={isModalVisible}
         onCancel={handleCancel}
-        footer={null} // Remove footer buttons (OK/Cancel) if not needed
+        footer={null} 
       >
         <section className="digi-contact pt-60 pb-120 mt-4">
           <div className="container">

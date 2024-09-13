@@ -1,16 +1,13 @@
-/* eslint-disable @next/next/no-img-element */
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import "./styles.css";
-
 import { blogFeatureData } from "./data";
-import SectionTitle from "../section-tittle/page";
 import { ArrowRightOutlined } from "@ant-design/icons";
 
 const LatestBlogRAF = () => {
   return (
-    <section className="related-blog-list ptb-120 bg-light">
+    <section className=" font-outfit related-blog-list ptb-120 bg-light">
       <div className="container">
         <div className="row">
           {blogFeatureData.slice(0, 3).map((blog, i) => (
@@ -29,25 +26,25 @@ const LatestBlogRAF = () => {
                 <div className="article-content p-4">
                   <div className="article-category mb-4 d-block">
                     <div
-                      className={`d-inline-block text-dark badge headtypecolor ${blog.class}`}
+                      className={`d-inline-block font-outfit text-dark badge headtypecolor ${blog.class}`}
                     >
-                      <div className="text-white">{blog.type}</div>
+                      <div className="text-white font-outfit">{blog.type}</div>
                     </div>
                   </div>
                   <Link href={blog.class}>
                     <div className="link-container">
                       <h2
-                        className="h5 article-title limit-2-line-text"
+                        className="font-outfit h5 article-title limit-2-line-text"
                         style={{ color: "black" }}
                       >
                         {blog.header}
                       </h2>
                     </div>
                   </Link>
-                  <p className="limit-2-line-text">{blog.info}</p>
+                  <p className="font-outfit limit-2-line-text">{blog.info}</p>
                   <Link href={blog.class}>
                     <div
-                      className="link-with-icon text-decoration-none mt-3 "
+                      className="font-outfit link-with-icon text-decoration-none mt-3 "
                       style={{ fontSize: "16px" }}
                     >
                       View Details{" "}
@@ -76,7 +73,7 @@ const LatestBlogRAF = () => {
             >
               <Link
                 href="/blogs"
-                className="theme-btn5 font-outfit font-14  weight-700 "
+                className="theme-btn5 font-outfit font-14  weight-700 font-outfit"
                 style={{ marginRight: "10px" }}
               >
                 View All Article

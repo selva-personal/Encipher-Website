@@ -1,7 +1,4 @@
-/* eslint-disable @next/next/no-img-element */
 import React from "react";
-import Link from "next/link";
-// import { BsArrowRight } from "react-icons/bs";
 import "./styles.css";
 
 const SecondRAF = () => {
@@ -12,7 +9,7 @@ const SecondRAF = () => {
     >
       <div className="container">
         <div className="row">
-          <div className=" text-center textcolor d-flex justify-content-center align-item-center mb-2">
+          <div className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2">
             <h2 className="fw-medium h4 font-outfit font-44 weight-600 lineh-52 ">
               Why Choose RAF Totalizer
             </h2>
@@ -42,8 +39,9 @@ const SecondRAF = () => {
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
                   {" "}
-                  <b>Accurate Risk Assessment</b> Empowers providers to identify
-                  and manage high-risk patients effectively
+                  <b className="font-18">Accurate Risk Assessment</b> Empowers
+                  providers to identify and manage high-risk patients
+                  effectively
                 </p>
               </div>
             </div>
@@ -64,8 +62,8 @@ const SecondRAF = () => {
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
                   {" "}
-                  <b> Optimized Reimbursement</b> Providers maximize
-                  reimbursements with precise RAF score calculations
+                  <b className="font-18"> Optimized Reimbursement</b> Providers
+                  maximize reimbursements with precise RAF score calculations
                 </p>
               </div>
             </div>
@@ -86,8 +84,9 @@ const SecondRAF = () => {
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
                   {" "}
-                  <b>Resource Allocation</b> <br></br> Identifies intensive care
-                  patients for efficient resource distribution
+                  <b className="font-18">Resource Allocation</b> <br></br>{" "}
+                  Identifies intensive care patients for efficient resource
+                  distribution
                 </p>
               </div>
             </div>
@@ -107,8 +106,9 @@ const SecondRAF = () => {
                   className="font-outfit font-16 lineh-26 weight-400  ts"
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
-                  <b>Compliance and Reporting</b> <br /> Ensures CMS compliance
-                  through accurate RAF calculations, avoiding penalties
+                  <b className="font-18">Compliance and Reporting</b> <br />{" "}
+                  Ensures CMS compliance through accurate RAF calculations,
+                  avoiding penalties
                 </p>
               </div>
             </div>

@@ -1,16 +1,8 @@
 import React from "react";
 import "./styles.css";
-import Link from "next/link";
-// import { BsArrowRight } from "react-icons/bs";
-// import {
-//   HiOutlineCog,
-//   HiOutlineDocumentReport,
-//   HiOutlineUsers,
-// } from "react-icons/hi";
-// import { SiSimpleanalytics } from "react-icons/si";
-// import { IoGitCompareOutline } from "react-icons/io5";
-// import { FaCheckCircle } from "react-icons/fa";
-import SectionTitle from "../section-tittle/page";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
+
 import { RightCircleOutlined } from "@ant-design/icons";
 
 const ServiceOneRAF = ({ bgDark }) => {
@@ -83,30 +75,48 @@ const ServiceOneRAF = ({ bgDark }) => {
                     patient risk and optimize healthcare revenue.
                   </p>
 
-                  <h6 className="mt-4 font-outfit">Key Benefits:</h6>
+                  <h3 className="mt-4 font-outfit mb-3">Key Benefits:</h3>
                   <ul className="list-unstyled mb-0 font-outfit">
                     <li className="py-1 font-outfit">
-                      <RightCircleOutlined />
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                      />
                       Improved Reimbursement
                     </li>
                     <li className="py-1">
-                      <RightCircleOutlined />
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                      />
                       Reduced Denials
                     </li>
                     <li className="py-1">
-                      <RightCircleOutlined />
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                      />
                       Enhanced Compliance
                     </li>
                     <li className="py-1">
-                      <RightCircleOutlined />
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                      />
                       Informed Decisions
                     </li>
                     <li className="py-1">
-                      <RightCircleOutlined />
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                      />
                       Streamlined Workflows
                     </li>
                     <li className="py-1">
-                      <RightCircleOutlined />
+                      <FontAwesomeIcon
+                        icon={faCircleCheck}
+                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                      />
                       Increased Profitability
                     </li>
                   </ul>

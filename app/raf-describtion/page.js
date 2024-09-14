@@ -116,9 +116,10 @@ const RAFContent = () => {
                     </li>
                   </ul>
                   <img
-                    src="/assets/images/raf-totalizer/dashboard-img.png"
+                    src="/assets/images/raf-totalizer/raf-dashboard.jpg"
                     alt="dashboard-img"
                     className="img-fluid position-relative rounded-custom mt-5"
+                    style={{ borderRadius: "20px" }}
                   />
                 </div>
               </div>

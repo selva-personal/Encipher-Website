@@ -12,7 +12,7 @@ const RAFFourth = () => {
           <div className="col-md-10 col-lg-6">
             <div className="section-heading text-center">
               <h2 className=" font-outfit mt-4  mb-4">Our Work Flow</h2>
-              <p className="font-outfit">
+              <p className="font-outfit font-18">
                 Streamlined workflow for accurate RAF score determination to
                 optimize care delivery.{" "}
               </p>

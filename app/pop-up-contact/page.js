@@ -105,7 +105,7 @@ const CtaSubscribe = () => {
                     <div className="row">
                       <div className="col-lg-6">
                         <Form.Item
-                          name="firstName"
+                          name="first_name"
                           rules={[
                             {
                               required: true,
@@ -118,7 +118,7 @@ const CtaSubscribe = () => {
                       </div>
                       <div className="col-lg-6">
                         <Form.Item
-                          name="lastName"
+                          name="last_name"
                           rules={[
                             {
                               required: true,
@@ -148,7 +148,7 @@ const CtaSubscribe = () => {
                       </div>
                       <div className="col-lg-6">
                         <Form.Item
-                          name="phone"
+                          name="phone_number"
                           rules={[
                             {
                               required: true,

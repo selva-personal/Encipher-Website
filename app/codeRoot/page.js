@@ -15,6 +15,7 @@ import GameServices from "../game-services/page";
 import GameFeatures from "../game-features/page";
 import CyberAbout from "../cuberdesign/page";
 import ProductContent from "../product-describtion/page";
+import Blog7 from "../product-blogs/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -184,6 +185,7 @@ export default function Home() {
 
           <GameFeatures />
           <GameServices />
+          <Blog7/>
           {/* <CyberAbout/> */}
           <div
             className="about-section-area section-padding14 section-area-mobile"

@@ -69,13 +69,12 @@ export default function GameFeatures() {
                   <div className="service3-auhtor3">
                     <div className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
-                        Data Integration & Aggregation
+                        Streamline Code Automation
                       </h1>
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
-                      Integrate data from multiple sources, such as Electronic
-                      Health Records (EHRs), claims data, lab results and other
-                      relevant healthcare systems.
+                      Automate code assignments and ensure compliance with
+                      current standards.
                     </p>
                   </div>
                 </div>
@@ -97,13 +96,12 @@ export default function GameFeatures() {
                   <div className="service3-auhtor3">
                     <div className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
-                        Risk Identification & Stratification
+                        Optimize Workflow Efficiency
                       </h1>
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
-                      Utilize algorithms and analytics to identify patients with
-                      potential chronic conditions or high-risk medical
-                      conditions.
+                      Enhance workflows, reduce manual effort, and minimize
+                      errors.
                     </p>
                   </div>
                 </div>
@@ -125,13 +123,12 @@ export default function GameFeatures() {
                   <div className="service3-auhtor3">
                     <div className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
-                        Risk Identification & Stratification
+                        Boost Operational Performance
                       </h1>
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
-                      Utilize algorithms and analytics to identify patients with
-                      potential chronic conditions or high-risk medical
-                      conditions.
+                      Optimize coding accuracy for better reimbursements and
+                      improved financial outcomes.
                     </p>
                   </div>
                 </div>
@@ -153,13 +150,12 @@ export default function GameFeatures() {
                   <div className="service3-auhtor3">
                     <div className="color-ni">
                       <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
-                        Coding Accuracy
+                        Simplify Administrative Tasks
                       </h1>
                     </div>
                     <p className="font-16 font-nunito lineh-26 color-26 solutionmarging">
-                      AI driven capability to assign appropriate codes to
-                      patients based on their health status and medical
-                      conditions.
+                      Automate routine tasks to reduce administrative burdens
+                      and enhance patient care.
                     </p>
                   </div>
                 </div>
@@ -167,12 +163,6 @@ export default function GameFeatures() {
             </div>
           </div>
         </div>
-        {/* <img
-        loading="lazy"
-        src="/assets/images/icons2/halfcircle.png"
-        alt="noImage"
-        className="elementor-7 aniamtion-key-2"
-      /> */}
       </div>
     </section>
   );

@@ -10111,7 +10111,7 @@ a.learnmore.learnmore1:hover {
   position: relative;
 }
 
-a.link-hover:hover {
+span.link-hover:hover {
   color: #044e7c;
 }
 
@@ -10833,7 +10833,7 @@ img.elemnetors7 {
 }
 
 .blog-7-section-area {
-  background: #fff4ee;
+  background: #f5f6fe;
   position: relative;
 }
 
@@ -10941,7 +10941,7 @@ img.elementors15 {
   transition: auto;
   transition: all 0.4s ease-in-out;
   border-radius: 0px 0px 2px 2px;
-  background: #eb7c3a;
+  background: #002147;
 }
 
 .blog7boxarea:hover .blog-pdding2::after {

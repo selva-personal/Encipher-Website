@@ -2,13 +2,11 @@
 import { useEffect, useState } from "react";
 import { Carousel, Input, Select } from "antd";
 import { sendMessagePost } from "../ApiService/apiservice";
-
 import dynamic from "next/dynamic";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUser } from "@fortawesome/free-solid-svg-icons";
 import { faPhone } from "@fortawesome/free-solid-svg-icons";
 import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
-
 import { faMessage } from "@fortawesome/free-solid-svg-icons";
 import { usePathname } from "next/navigation";
 

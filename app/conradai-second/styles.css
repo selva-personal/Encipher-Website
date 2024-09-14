@@ -1,0 +1,11 @@
+.ptb-60 {
+  padding: 60px 0;
+}
+.mb--150 {
+  margin-bottom: -150px;
+}
+.single-payment-step {
+  background: #ffffff;
+  box-shadow: 50px 20px 100px rgba(116, 116, 116, 0.15);
+  border-radius: 6px;
+}

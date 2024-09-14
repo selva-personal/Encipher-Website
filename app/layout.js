@@ -1,4 +1,5 @@
 import Head from "next/head";
+import { Outfit, } from 'next/font/google'
 import "../public/assets/css/plugins/bootstrap.min.css";
 import "../public/assets/css/plugins/font-awesome-pro.css";
 import "../public/assets/css/plugins/nice-select.css";
@@ -13,6 +14,14 @@ import "../public/assets/css/master.css";
 import "../public/assets/css/plugins/responsive.css";
 import Script from "next/script";
 
+
+const outfit = Outfit({
+  weight: ['400', '500', '600', '700', '800', '900'],
+  subsets: ['latin'],
+  variable: "--outfit-font-family",
+  display: 'swap',
+})
+
 export const metadata = {
   title: "AI-Powered Risk Adjustment Solutions for Healthcare",
   description:
@@ -26,13 +35,13 @@ export default function RootLayout({ children }) {
         <title>{metadata.title}</title>
         <meta name="description" content={metadata.description} />
 
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        {/* <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,300"
           rel="stylesheet"
           type="text/css"
-        />
+        /> */}
 
         <link rel="stylesheet" href="../public/assets/css/master.css"></link>
         <link
@@ -90,6 +99,7 @@ export default function RootLayout({ children }) {
       </Head>
 
       <body
+      className={`${outfit.variable}`}
         style={{
           background: "white",
           margin: 0,

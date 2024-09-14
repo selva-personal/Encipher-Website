@@ -67,11 +67,11 @@ p {
   margin: 0;
 }
 :root {
-  --open-sans-font-family: "Open_Sans variant0", Tofu;
+  --outfit-font-family: "Outfit", sans-serif;
 }
 
 body {
-  font-family: var(--open-sans-font-family);
+  font-family: var(--outfit-font-family);
   overflow-x: hidden;
 }
 
@@ -86,19 +86,19 @@ body {
 
 /* font area */
 .font-ks {
-  font-family: var(--open-sans-font-family);
+  font-family: var(--outfit-font-family);
 }
 
 .font-lora {
-  font-family: var(--open-sans-font-family);
+  font-family: var(--outfit-font-family);
 }
 
 .font-nunito {
-  font-family: var(--open-sans-font-family);
+  font-family: var(--outfit-font-family);
 }
 
 .font-outfit {
-  font-family: var(--open-sans-font-family);
+  font-family: var(--outfit-font-family);
 }
 
 .color {
@@ -1203,7 +1203,7 @@ td,
 th,
 tr,
 div {
-  font-family: var(--open-sans-font-family) !important;
+  font-family: var(--outfit-font-family) !important;
 }
 button.ant-btn {
   border-radius: 30px;

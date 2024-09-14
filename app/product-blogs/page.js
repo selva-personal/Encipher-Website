@@ -1,3 +1,4 @@
+import { ArrowRightOutlined } from "@ant-design/icons";
 import Link from "next/link";
 
 export default function Blog7() {
@@ -26,16 +27,9 @@ export default function Blog7() {
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
-                    <img
-                      src="/assets/images/icons/vector1.png"
-                      alt=""
-                      className="ts"
-                    />
-                    <div href="#" className="color-h7">
-                      <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">
-                        02 Nov 2023
-                      </p>
-                    </div>
+                    <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
+                      <p style={{ color: "white" }}>Maximize</p>
+                    </span>
                   </div>
                   <Link
                     href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
@@ -49,12 +43,13 @@ export default function Blog7() {
                   </p>
                   <Link
                     href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
-                    className="font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block laearnmore2 ts"
+                    className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                   >
-                    Learn More{" "}
-                    <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span>
+                    Read More
+                    <ArrowRightOutlined
+                      className="icon-arrow"
+                      style={{ marginLeft: "5px" }}
+                    />
                   </Link>
                 </div>
               </div>
@@ -70,23 +65,17 @@ export default function Blog7() {
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
-                    <img
-                      src="/assets/images/icons/vector1.png"
-                      alt=""
-                      className="ts"
-                    />
-                    <div className="color-h7">
-                      <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">
-                        02 Nov 2023
-                      </p>
+                    <div className="">
+                      <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
+                        <p style={{ color: "white" }}>Maximize</p>
+                      </span>
                     </div>
                   </div>
                   <Link
                     href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Healthcare Efficiency: The 5 Essential Features of AI
-                    Medical Coding Solutions
+                    The 5 Essential Features of AI Medical Coding Solutions
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
                     Artificial intelligence reshapes medical coding amidst
@@ -94,12 +83,13 @@ export default function Blog7() {
                   </p>
                   <Link
                     href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
-                    className="font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block laearnmore2 ts"
+                    className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                   >
-                    Learn More{" "}
-                    <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span>
+                    Read More
+                    <ArrowRightOutlined
+                      className="icon-arrow"
+                      style={{ marginLeft: "5px" }}
+                    />
                   </Link>
                 </div>
               </div>
@@ -115,15 +105,10 @@ export default function Blog7() {
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
-                    <img
-                      src="/assets/images/icons/vector1.png"
-                      alt=""
-                      className="ts"
-                    />
-                    <div className="color-h7">
-                      <p className="font-ks font-16 weight-500 color-h7 lineh-26 ts">
-                        02 Nov 2023
-                      </p>
+                    <div className="">
+                      <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
+                        <p style={{ color: "white" }}>Maximize</p>
+                      </span>
                     </div>
                   </div>
                   <Link
@@ -139,12 +124,13 @@ export default function Blog7() {
                   </p>
                   <Link
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
-                    className="font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block laearnmore2 ts"
+                    className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                   >
-                    Learn More{" "}
-                    <span>
-                      <i className="fa-solid fa-arrow-right-long" />
-                    </span>
+                    Read More
+                    <ArrowRightOutlined
+                      className="icon-arrow"
+                      style={{ marginLeft: "5px" }}
+                    />
                   </Link>
                 </div>
               </div>

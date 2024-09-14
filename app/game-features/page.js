@@ -11,6 +11,38 @@ export default function GameFeatures() {
       >
         <div className="container">
           <div
+            className="col-lg-12"
+            data-aos="fade-center"
+            data-aos-duration={800}
+          >
+            <div
+              className="about-2-textarea"
+              style={{
+                textAlign: "center",
+                marginBottom: "70px",
+                marginTop: "50px",
+              }}
+            >
+              <h1
+                className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
+                data-aos="fade-left"
+                data-aos-duration={1000}
+                style={{}}
+              >
+                Why Choose CodeRoot
+              </h1>
+
+              <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
+                {" "}
+                Effortlessly manage complex coding environments with CodeRoot.
+                Automate code assignments, ensure compliance, and enhance
+                efficiency while minimizing errors, leading to improved
+                operational performance and better financial outcomes for
+                healthcare organizations.
+              </p>
+            </div>
+          </div>
+          <div
             className="row align-items-center "
             style={{ marginBottom: "25px" }}
           >
@@ -40,10 +72,14 @@ export default function GameFeatures() {
                   data-aos-duration={1200}
                 >
                   <img
-                    src="assets\images\raf-totalizer\raf_logo.png"
+                    src="/assets/images/code-root/coderootlog.png"
                     alt="noImage"
                     className="about-img2 aniamtion-key-2 "
-                    style={{ width: "250px", borderRadius: "20px" }}
+                    style={{
+                      width: "250px",
+                      borderRadius: "20px",
+                      boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                    }}
                   />
                 </div>
               </div>

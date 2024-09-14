@@ -20,7 +20,7 @@ import RAFFourth from "../raf-four/page";
 
 import LatestBlogRAF from "../raf-blogs/page";
 import dynamic from "next/dynamic";
-import TestimonialFive  from "../raf-testimonials/page";
+import TestimonialFive from "../raf-testimonials/page";
 
 const Layout = dynamic(() => import("../../components/layout/Layout"), {
   ssr: false,
@@ -183,7 +183,12 @@ export default function Home() {
         </Script>
       </Head>
 
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="RAF Totalizer">
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle="RAF Totalizer"
+        img="/"
+      >
         <div>
           <RAFContent />
           <SecondRAF />
@@ -191,6 +196,7 @@ export default function Home() {
           <RAFFourth />
           <TestimonialFive />
           <LatestBlogRAF />
+          <RafScoreCalculator />
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}
@@ -677,8 +683,6 @@ export default function Home() {
                 </div>
               </div>
             </div>
-
-            <RafScoreCalculator />
           </div>
           <div
             className="counter2-section-area-first case-study-scetion-area"

@@ -10,6 +10,9 @@ import Toaster from "../../components/toaster/page";
 
 import Head from "next/head";
 import Script from "next/script";
+import EventAbout from "../conradai-first/page";
+import WorkProcessFive from "../conradai-second/page";
+import FeatureImgContentTwo from "../conradai-third/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -174,6 +177,10 @@ export default function Home() {
         img="/"
       >
         <div>
+          <EventAbout />
+          <WorkProcessFive />
+          <FeatureImgContentTwo />
+
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}

@@ -46,7 +46,7 @@ export default function GameFeatures() {
             className="row align-items-center "
             style={{ marginBottom: "25px" }}
           >
-            <div
+            {/* <div
               className="col-lg-6"
               data-aos="zoom-out"
               data-aos-duration={1000}
@@ -83,7 +83,7 @@ export default function GameFeatures() {
                   />
                 </div>
               </div>
-            </div>
+            </div> */}
             <div className="col-lg-6">
               <div
                 className="animation-3ss"
@@ -142,6 +142,8 @@ export default function GameFeatures() {
                   </div>
                 </div>
               </div>
+            </div>
+            <div className="col-lg-6">
               <div
                 className="animation-3ss"
                 data-aos="fade-left"

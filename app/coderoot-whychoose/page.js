@@ -43,11 +43,9 @@ const FeatureImgTwo = () => {
               <div className="feature-content-wrap">
                 <SectionTitle
                   subtitle="Advanced Features"
-                  title="Actionable Sale Reports to Grow your Business"
-                  description="     Intrinsicly network transparent services whereas B2C ROI.
-                  Globally create installed base quality vectors after
-                  innovative."
-                  leftAlign
+                  title="How does CodeRoot functions"
+                  description="CodeRoot leverages advanced AI to automate code assignments, ensuring compliance with current guidelines while providing real-time validation to prevent errors, enhancing overall accuracy and efficiency in coding workflows for healthcare organizations."
+                  centerAlign
                 />
                 <div className="d-flex justify-content-end">
                   {/* <div>
@@ -74,13 +72,16 @@ const FeatureImgTwo = () => {
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box bg-primary rounded me-4">
-                        <i className="fas fa-bezier-curve text-white p-3"></i>
+                        {/* <i className="fas  text-white p-3"> */}
+                            <img src="/assets/images/code-root/enhanced_coderoot_accuracy.png" alt="enhanced_coderoot_accuracy" className="p-1"/>
+                        {/* </i> */}
                       </div>
                       <div className="icon-content">
-                        <h3 className="h5">Pixel Perfect Design one</h3>
+                        <h3 className="h5">Enhanced Adjustment Precision</h3>
                         <p>
-                          Progressively foster enterprise-wide systems whereas
-                          equity invested web-readiness harness installed.
+                          CodeRoot enhances the accuracy of patient health
+                          assessments, optimizing reimbursement processes and
+                          outcomes in medical coding.
                         </p>
                       </div>
                     </li>
@@ -89,10 +90,12 @@ const FeatureImgTwo = () => {
                         <i className="fas fa-fingerprint text-white p-3"></i>
                       </div>
                       <div className="icon-content">
-                        <h3 className="h5">Unique &amp; Minimal Design one</h3>
+                        <h3 className="h5">Advanced Coding Automation</h3>
                         <p>
-                          Dramatically administrate progressive metrics without
-                          error-free globally simplify standardized.
+                          CodeRoot's seamless system integration ensures
+                          efficient data flow, enhancing accuracy and
+                          streamlining the billing process for healthcare
+                          providers.
                         </p>
                       </div>
                     </li>
@@ -104,10 +107,12 @@ const FeatureImgTwo = () => {
                         <i className="fas fa-bezier-curve text-white p-3"></i>
                       </div>
                       <div className="icon-content">
-                        <h3 className="h5">Pixel Perfect Design two</h3>
+                        <h3 className="h5">Seamless System Integration</h3>
                         <p>
-                          Progressively foster enterprise-wide systems whereas
-                          equity invested web-readiness harness installed.
+                          CodeRoot's advanced coding automation enhances medical
+                          coding efficiency by automating tasks, reducing
+                          errors, and accelerating the billing process for
+                          healthcare providers.
                         </p>
                       </div>
                     </li>
@@ -116,10 +121,12 @@ const FeatureImgTwo = () => {
                         <i className="fas fa-fingerprint text-white p-3"></i>
                       </div>
                       <div className="icon-content">
-                        <h3 className="h5">Unique &amp; Minimal Design two</h3>
+                        <h3 className="h5">Enhanced Data Accuracy</h3>
                         <p>
-                          Dramatically administrate progressive metrics without
-                          error-free globally simplify standardized.
+                          Optimized data accuracy in healthcare ensures precise
+                          coding and billing, minimizing errors and improving
+                          patient care quality through reliable information,
+                          CodeRoot.
                         </p>
                       </div>
                     </li>

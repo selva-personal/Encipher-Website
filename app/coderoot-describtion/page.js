@@ -19,10 +19,13 @@ const HeroSectionFourth = ({ bgDark }) => {
         <div className="row align-items-center justify-content-lg-between">
           <div className="col-xl-5 col-lg-5">
             <div className="welcome2-textarea">
-              <h1 className="font-outfit font-ELogo256 weight-600 lineh-64 color-17 margin-b18">
+              <h2 className="font-outfit font-ELogo256 weight-600 lineh-64 color-17 mb-2 ">
+                CodeRoot
+              </h2>
+              <h3 className="font-outfit font-ELogo256 weight-600 lineh-35 color-17 mb-2">
                 Automate coding tasks to enhance accuracy and efficiency
-              </h1>
-              <p className="font-16 lineh-26 color-17 weight-400 font-outfit">
+              </h3>
+              <p className="font-16 lineh-26 color-17 weight-400 font-outfit mb-2">
                 Streamlining coding processes with CodeRoot significantly
                 enhances efficiency by automating code assignments and reducing
                 manual effort. This innovative solution not only boosts
@@ -32,13 +35,15 @@ const HeroSectionFourth = ({ bgDark }) => {
                 allows healthcare professionals to focus more on patient care,
                 ultimately enhancing the quality of services provided. With
                 advanced coding automation, CodeRoot offers real-time validation
-                and seamless integration with existing systems. This ensures
-                high accuracy in coding, contributing to better reimbursements
-                and fewer errors. By addressing workforce challenges and
-                managing complex coding environments efficiently, CodeRoot
-                empowers healthcare providers to optimize their operations and
-                improve overall performance, benefiting both patients and
-                organizations alike.
+                and seamless integration.
+              </p>
+              <p className="font-16 lineh-26 color-17 weight-400 font-outfit">
+                With existing systems. This ensures high accuracy in coding,
+                contributing to better reimbursements and fewer errors. By
+                addressing workforce challenges and managing complex coding
+                environments efficiently, CodeRoot empowers healthcare providers
+                to optimize their operations and improve overall performance,
+                benefiting both patients and organizations alike.
               </p>
               <div
                 className="theme-btn4 margin-t32 d-inline-block margn-left"
@@ -86,9 +91,13 @@ const HeroSectionFourth = ({ bgDark }) => {
                 <div className="hero-screen-wrap">
                   <div className="phone-screen">
                     <img
-                      src="/assets/images/code-root/phone-screen.png"
+                      src="/assets/images/code-root/coderootlog.png"
                       alt="hero"
                       className="position-relative img-fluid"
+                      style={{
+                        boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        borderRadius: "20px",
+                      }}
                     />
                   </div>
                   <div className="mac-screen">

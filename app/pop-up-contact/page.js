@@ -44,8 +44,8 @@ const CtaSubscribe = () => {
   return (
     <>
       <section
-        className="cta-subscribe  ptb-120 position-relative overflow-hidden"
-        style={{ background: "#002147" }}
+        className="cta-subscribe   position-relative overflow-hidden "
+        style={{ background: "#002147", padding:"40px 0px" }}
       >
         <div className="container">
           <div className="row justify-content-center">
@@ -61,7 +61,7 @@ const CtaSubscribe = () => {
                     business revenue.
                   </p>
                 </div>
-               
+
                 <div
                   className="theme-btn4  d-inline-block margn-left button_full_large"
                   data-aos="fade-up"
@@ -75,7 +75,10 @@ const CtaSubscribe = () => {
                   >
                     <div className="d-flex">
                       <div>Get Start</div>
-                      <div className="button_white_right_arrow" style={{ marginTop: "-4px" }}>
+                      <div
+                        className="button_white_right_arrow"
+                        style={{ marginTop: "-4px" }}
+                      >
                         <ArrowRightOutlined />
                       </div>
                     </div>
@@ -90,9 +93,10 @@ const CtaSubscribe = () => {
         title="Start Your Free Trial"
         visible={isModalVisible}
         onCancel={handleCancel}
-        footer={null} 
+        footer={null}
+        className="antmodalcontentmargin"
       >
-        <section className="digi-contact pt-60 pb-120 mt-4">
+        <section className="digi-contact pt-60  mt-4 ">
           <div className="container">
             <div className="row align-items-center">
               <div className="col-lg-12">
@@ -112,6 +116,7 @@ const CtaSubscribe = () => {
                               message: "Please enter your first name",
                             },
                           ]}
+                          className="popupinputfieldheight"
                         >
                           <Input placeholder="First Name" />
                         </Form.Item>
@@ -125,6 +130,7 @@ const CtaSubscribe = () => {
                               message: "Please enter your last name",
                             },
                           ]}
+                          className="popupinputfieldheight"
                         >
                           <Input placeholder="Last Name" />
                         </Form.Item>
@@ -142,6 +148,7 @@ const CtaSubscribe = () => {
                               message: "Please enter a valid email",
                             },
                           ]}
+                          className="popupinputfieldheight"
                         >
                           <Input placeholder="Email" />
                         </Form.Item>
@@ -155,6 +162,7 @@ const CtaSubscribe = () => {
                               message: "Please enter your phone number",
                             },
                           ]}
+                          className="popupinputfieldheight"
                         >
                           <Input placeholder="Phone" />
                         </Form.Item>
@@ -168,6 +176,7 @@ const CtaSubscribe = () => {
                               message: "Please select a product",
                             },
                           ]}
+                          className="selectpopupcontact"
                         >
                           <Select
                             mode="multiple"
@@ -198,10 +207,11 @@ const CtaSubscribe = () => {
                           <Button
                             type="primary"
                             htmlType="submit"
-                            className="theme-btn4 margin-t32 d-inline-block margn-left  font-outfit font-14  weight-700 w-100"
+                            className="theme-btn4 margin-t20 d-inline-block margn-left  font-outfit font-14  weight-700 w-100"
                             style={{
                               background:
                                 "linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%)",
+                              height: "50px",
                             }}
                           >
                             Get Start{" "}

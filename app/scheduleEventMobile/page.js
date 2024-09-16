@@ -51,7 +51,6 @@ const ScheduleEventss = ({ open, setOpen }) => {
       .tz(inputDateTime, selectedItems)
       .utc()
       .format("YYYY-MM-DD HH:mm:ss");
-    console.log(gmtDateTime, "");
     const outputDateTime = moment(gmtDateTime).toISOString();
     form.datetime = outputDateTime;
     const result = await eventSchedulePost(form);
@@ -76,7 +75,6 @@ const ScheduleEventss = ({ open, setOpen }) => {
   };
 
   const handleOnChangePicker = (date) => {
-    console.log(date);
     const dateForamt = moment(date).format("YYYY-MM-DD");
     setSelectDate(dateForamt);
     setIsTimeShow(true);

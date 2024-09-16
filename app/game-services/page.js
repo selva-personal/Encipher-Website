@@ -16,17 +16,15 @@ export default function GameServices() {
             <div className="col-lg-5 col-md-8">
               <div className="section-title mb-5 mb-lg-0">
                 <h2 className="text-white mb-4 mt-4">
-                  Why Choose Quiety Popular Game Servers.
+                  How does CodeRoot functions
                 </h2>
                 <p className="m-0 text-off-white">
-                  Give your Website the speed, security, and uptime it eserves &
-                  become part of the fastest Web Hosting.
+                  CodeRoot leverages advanced AI to automate code assignments,
+                  ensuring compliance with current guidelines while providing
+                  real-time validation to prevent errors, enhancing overall
+                  accuracy and efficiency in coding workflows for healthcare
+                  organizations.
                 </p>
-                <Link href="/">
-                  <div className="game-btn-mdm mt-4 text-white">
-                    Explore More
-                  </div>
-                </Link>
               </div>
             </div>
             <div className="col-lg-7 col-md-12">
@@ -43,11 +41,12 @@ export default function GameServices() {
                             <img src="/gs1.png" alt="icon" />
                           </div>
                           <h4 className="h5 text-dark fw-medium m-0 py-3">
-                            24/7 Fast Support
+                            Enhanced Adjustment Precision
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting
+                            CodeRoot enhances the accuracy of patient health
+                            assessments, optimizing reimbursement processes and
+                            outcomes in medical coding.
                           </p>
                         </div>
                       </div>
@@ -60,11 +59,13 @@ export default function GameServices() {
                             <img src="/gs2.png" alt="icon" />
                           </div>
                           <h4 className="h5 text-dark fw-medium m-0 py-3">
-                            DDOS Protection
+                            Advanced Coding Automation
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting
+                            CodeRoot's seamless system integration ensures
+                            efficient data flow, enhancing accuracy and
+                            streamlining the billing process for healthcare
+                            providers.
                           </p>
                         </div>
                       </div>
@@ -81,25 +82,49 @@ export default function GameServices() {
                             <img src="/gs2.png" alt="icon" />
                           </div>
                           <h4 className="h5 text-dark fw-medium m-0 py-3">
-                            1 Click Install
+                            Seamless System Integration
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting{" "}
+                            CodeRoot's advanced coding automation enhances
+                            medical coding efficiency by automating tasks,
+                            reducing errors, and accelerating the billing
+                            process for healthcare providers.
                           </p>
                         </div>
                       </div>
-                      <div className="col-lg-12 col-md-6">
+                      {/* <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4" s>
                           <div className="game-service-icon mb-2">
                             <img src="/gs4.png" alt="icon" />
                           </div>
                           <h4 className="h5 text-dark fw-medium m-0 py-3">
-                            Fast Game Servers
+                            Enhanced Data Accuracy
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting{" "}
+                            Optimized data accuracy in healthcare ensures
+                            precise coding and billing, minimizing errors and
+                            improving patient care quality through reliable
+                            information, CodeRoot.
+                          </p>
+                        </div>
+                      </div> */}
+                      <div className="col-lg-12 col-md-6">
+                        <div className="game-service-wrapper mb-4">
+                          <div className="game-service-icon mb-2">
+                            <img
+                              src="/assets/images/code-root/enhanced_coderoot_accuracy.png"
+                              alt="icon"
+                              className="service-icon-image"
+                            />
+                          </div>
+                          <h4 className="h5 text-dark fw-medium m-0 py-3">
+                            Enhanced Data Accuracy
+                          </h4>
+                          <p className="m-0 text-off-dark">
+                            Optimized data accuracy in healthcare ensures
+                            precise coding and billing, minimizing errors and
+                            improving patient care quality through reliable
+                            information, CodeRoot.
                           </p>
                         </div>
                       </div>

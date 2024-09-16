@@ -1,0 +1,150 @@
+"use client";
+import React, { useState } from "react";
+import Image from "next/image";
+import SectionTitle from "../section-tittle/page";
+import "./styles.css";
+import {
+  LeftCircleOutlined,
+  LeftOutlined,
+  RightCircleOutlined,
+  RightOutlined,
+} from "@ant-design/icons";
+
+const FeatureImgTwo = () => {
+  const [showFirstList, setShowFirstList] = useState(true);
+  const handleLeftClick = () => {
+    setShowFirstList(true);
+  };
+
+  const handleRightClick = () => {
+    setShowFirstList(false);
+  };
+  return (
+    <>
+      <section
+        className="feature-section two-bg-dark-light "
+        style={{ padding: "120px 0" }}
+      >
+        <div className="container">
+          <div className="row align-items-center justify-content-between">
+            <div className="col-lg-6 col-md-6">
+              <div className="image-wrap mb-5 mb-md-0 mb-lg-0 mb-xl-0">
+                <Image
+                  width={120}
+                  height={100}
+                  layout="responsive"
+                  src="/assets/images/code-root/dashboard-img.png"
+                  alt="feature img"
+                  className="img-fluid shadow rounded-custom"
+                />
+              </div>
+            </div>
+            <div className="col-lg-5 col-md-6">
+              <div className="feature-content-wrap">
+                <SectionTitle
+                  subtitle="Advanced Features"
+                  title="How does CodeRoot functions"
+                  description="CodeRoot leverages advanced AI to automate code assignments, ensuring compliance with current guidelines while providing real-time validation to prevent errors, enhancing overall accuracy and efficiency in coding workflows for healthcare organizations."
+                  centerAlign
+                />
+                <div className="d-flex justify-content-end">
+                  {/* <div>
+                    <LeftCircleOutlined />
+                  </div> */}
+                  <div
+                    className=" bg-danger borderradius-rounded  me-4"
+                    onClick={handleLeftClick}
+                  >
+                    <i className="fas text-white p-2">
+                      <LeftOutlined />
+                    </i>
+                  </div>
+                  <div
+                    className=" bg-danger borderradius-rounded  me-4"
+                    onClick={handleRightClick}
+                  >
+                    <i className="fas text-white p-2">
+                      <RightOutlined />
+                    </i>
+                  </div>
+                </div>
+                {showFirstList ? (
+                  <ul className="list-unstyled mt-3">
+                    <li className="d-flex align-items-start mb-4">
+                      <div className="icon-box bg-primary rounded me-4">
+                        {/* <i className="fas  text-white p-3"> */}
+                        <img
+                          src="/assets/images/code-root/enhanced_coderoot_accuracy.png"
+                          alt="enhanced_coderoot_accuracy"
+                          className="p-1"
+                        />
+                        {/* </i> */}
+                      </div>
+                      <div className="icon-content">
+                        <h3 className="h5">
+                          Enhanced Risk Adjustment Precision
+                        </h3>
+                        <p>
+                          CodeRoot enhances the accuracy of patient health
+                          assessments, optimizing reimbursement processes and
+                          outcomes in medical coding.
+                        </p>
+                      </div>
+                    </li>
+                    <li className="d-flex align-items-start mb-4">
+                      <div className="icon-box bg-danger rounded me-4">
+                        <i className="fas fa-fingerprint text-white p-3"></i>
+                      </div>
+                      <div className="icon-content">
+                        <h3 className="h5">Advanced Coding Automation</h3>
+                        <p>
+                          CodeRoot's seamless system integration ensures
+                          efficient data flow, enhancing accuracy and
+                          streamlining the billing process for healthcare
+                          providers.
+                        </p>
+                      </div>
+                    </li>
+                  </ul>
+                ) : (
+                  <ul className="list-unstyled mt-3">
+                    <li className="d-flex align-items-start mb-4">
+                      <div className="icon-box bg-primary rounded me-4">
+                        <i className="fas fa-bezier-curve text-white p-3"></i>
+                      </div>
+                      <div className="icon-content">
+                        <h3 className="h5">Seamless System Integration</h3>
+                        <p>
+                          CodeRoot's advanced coding automation enhances medical
+                          coding efficiency by automating tasks, reducing
+                          errors, and accelerating the billing process for
+                          healthcare providers.
+                        </p>
+                      </div>
+                    </li>
+                    <li className="d-flex align-items-start mb-4">
+                      <div className="icon-box bg-danger rounded me-4">
+                        <i className="fas fa-fingerprint text-white p-3"></i>
+                      </div>
+                      <div className="icon-content">
+                        <h3 className="h5">Enhanced Data Accuracy</h3>
+                        <p>
+                          Optimized data accuracy in healthcare ensures precise
+                          coding and billing, minimizing errors and improving
+                          patient care quality through reliable information,
+                          CodeRoot.
+                        </p>
+                      </div>
+                    </li>
+                  </ul>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
+
+export default FeatureImgTwo;

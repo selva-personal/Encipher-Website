@@ -4965,6 +4965,19 @@ span.aropaln22 {
   padding: 10px 16px;
   border-radius: 4px;
 }
+span.aropaln222 {
+  background: linear-gradient(
+    130deg,
+    #1252de 0%,
+    rgba(109, 15, 221, 0.53) 100%
+  );
+
+  padding: 5px 16px;
+  border-radius: 4px;
+}
+span.aropaln222 p:hover {
+  color: white;
+}
 
 .about-three__content-btn {
   position: relative;
@@ -10111,7 +10124,7 @@ a.learnmore.learnmore1:hover {
   position: relative;
 }
 
-a.link-hover:hover {
+span.link-hover:hover {
   color: #044e7c;
 }
 
@@ -10818,12 +10831,12 @@ img.elemnetors7 {
 }
 
 .blog1-boxarea.blog7boxarea:hover a {
-  color: #fff;
+  /* color: #fff; */
   transition: all 0.4s ease-in-out;
 }
 
 .blog1-boxarea.blog7boxarea:hover P {
-  color: #fff;
+  /* color: #fff; */
   transition: all 0.4s ease-in-out;
 }
 
@@ -10833,7 +10846,7 @@ img.elemnetors7 {
 }
 
 .blog-7-section-area {
-  background: #fff4ee;
+  background: #f5f6fe;
   position: relative;
 }
 
@@ -10941,7 +10954,6 @@ img.elementors15 {
   transition: auto;
   transition: all 0.4s ease-in-out;
   border-radius: 0px 0px 2px 2px;
-  background: #eb7c3a;
 }
 
 .blog7boxarea:hover .blog-pdding2::after {
@@ -10952,12 +10964,12 @@ img.elementors15 {
 }
 
 .blog7boxarea:hover p {
-  color: #fff;
+  /* color: #fff; */
   transition: all 0.4s ease-in-out;
 }
 
 .blog7boxarea:hover a {
-  color: #fff;
+  /* color: #fff; */
   transition: all 0.4s ease-in-out;
 }
 
@@ -15819,4 +15831,19 @@ pre {
   padding-left: 8px;
   height: 30px;
   margin-top: -14px;
+}
+
+.read-more-link1 {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.icon-arrow {
+  transition: transform 0.3s ease; /* Add smooth transition for movement */
+}
+
+.read-more-link1:hover .icon-arrow {
+  transform: translateX(10px); /* Moves the icon 10px to the right */
 }

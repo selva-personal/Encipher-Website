@@ -16,6 +16,8 @@ import GameFeatures from "../game-features/page";
 import CyberAbout from "../cuberdesign/page";
 import ProductContent from "../product-describtion/page";
 import Blog7 from "../product-blogs/page";
+import HeroSectionFourth from "../coderoot-describtion/page";
+import FeatureImgTwo from "../coderoot-whychoose/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -181,11 +183,13 @@ export default function Home() {
       >
         <div>
           {/* <GameServer /> */}
-          <ProductContent />
+          <HeroSectionFourth />
 
           <GameFeatures />
+          <FeatureImgTwo />
           <GameServices />
-          <Blog7/>
+          <ProductContent />
+          <Blog7 />
           {/* <CyberAbout/> */}
           <div
             className="about-section-area section-padding14 section-area-mobile"

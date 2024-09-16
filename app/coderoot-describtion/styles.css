@@ -1,0 +1,55 @@
+.hero-screen-wrap {
+  display: flex;
+  align-items: flex-end;
+  margin-right: -120px;
+}
+.hero-screen-wrap .phone-screen {
+  flex: 0 0 220px;
+  width: 220px;
+  margin-bottom: -30px;
+  margin-right: -220px;
+  z-index: 2;
+}
+.hero-screen-wrap .mac-screen {
+  flex: 0 0 885px;
+  width: 885px;
+  margin-right: -180px;
+  z-index: 1;
+}
+@media (min-width: 1480px) and (max-width: 1836px) {
+  .hero-screen-wrap {
+    margin-right: 0;
+  }
+  .hero-screen-wrap .phone-screen {
+    flex: 0 0 165px;
+  }
+  .hero-screen-wrap .mac-screen {
+    flex: 0 0 765px;
+    margin-right: 0;
+  }
+}
+@media (min-width: 320px) and (max-width: 1479px) {
+  .hero-screen-wrap {
+    margin-right: 0;
+  }
+  .hero-screen-wrap .phone-screen {
+    flex: 0 0 100px;
+    margin-right: 0;
+  }
+  .hero-screen-wrap .mac-screen {
+    flex: 0 0 465px;
+    margin-right: 0;
+  }
+}
+@media (min-width: 320px) and (max-width: 767px) {
+  .hero-screen-wrap {
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-screen-wrap .phone-screen {
+    display: none;
+  }
+  .hero-screen-wrap .mac-screen {
+    flex: auto;
+  }
+}

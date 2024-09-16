@@ -44,8 +44,9 @@ export default function GameServices() {
                             Enhanced Adjustment Precision
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting
+                            CodeRoot enhances the accuracy of patient health
+                            assessments, optimizing reimbursement processes and
+                            outcomes in medical coding.
                           </p>
                         </div>
                       </div>
@@ -61,8 +62,10 @@ export default function GameServices() {
                             Advanced Coding Automation
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting
+                            CodeRoot's seamless system integration ensures
+                            efficient data flow, enhancing accuracy and
+                            streamlining the billing process for healthcare
+                            providers.
                           </p>
                         </div>
                       </div>
@@ -82,12 +85,14 @@ export default function GameServices() {
                             Seamless System Integration
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting{" "}
+                            CodeRoot's advanced coding automation enhances
+                            medical coding efficiency by automating tasks,
+                            reducing errors, and accelerating the billing
+                            process for healthcare providers.
                           </p>
                         </div>
                       </div>
-                      <div className="col-lg-12 col-md-6">
+                      {/* <div className="col-lg-12 col-md-6">
                         <div className="game-service-wrapper mb-4" s>
                           <div className="game-service-icon mb-2">
                             <img src="/gs4.png" alt="icon" />
@@ -96,8 +101,30 @@ export default function GameServices() {
                             Enhanced Data Accuracy
                           </h4>
                           <p className="m-0 text-off-dark">
-                            Give your Website the speed, deserves and become
-                            part of the fastest Web Hosting{" "}
+                            Optimized data accuracy in healthcare ensures
+                            precise coding and billing, minimizing errors and
+                            improving patient care quality through reliable
+                            information, CodeRoot.
+                          </p>
+                        </div>
+                      </div> */}
+                      <div className="col-lg-12 col-md-6">
+                        <div className="game-service-wrapper mb-4">
+                          <div className="game-service-icon mb-2">
+                            <img
+                              src="/assets/images/code-root/enhanced_coderoot_accuracy.png"
+                              alt="icon"
+                              className="service-icon-image"
+                            />
+                          </div>
+                          <h4 className="h5 text-dark fw-medium m-0 py-3">
+                            Enhanced Data Accuracy
+                          </h4>
+                          <p className="m-0 text-off-dark">
+                            Optimized data accuracy in healthcare ensures
+                            precise coding and billing, minimizing errors and
+                            improving patient care quality through reliable
+                            information, CodeRoot.
                           </p>
                         </div>
                       </div>

@@ -73,11 +73,17 @@ const FeatureImgTwo = () => {
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box bg-primary rounded me-4">
                         {/* <i className="fas  text-white p-3"> */}
-                            <img src="/assets/images/code-root/enhanced_coderoot_accuracy.png" alt="enhanced_coderoot_accuracy" className="p-1"/>
+                        <img
+                          src="/assets/images/code-root/enhanced_coderoot_accuracy.png"
+                          alt="enhanced_coderoot_accuracy"
+                          className="p-1"
+                        />
                         {/* </i> */}
                       </div>
                       <div className="icon-content">
-                        <h3 className="h5">Enhanced Adjustment Precision</h3>
+                        <h3 className="h5">
+                          Enhanced Risk Adjustment Precision
+                        </h3>
                         <p>
                           CodeRoot enhances the accuracy of patient health
                           assessments, optimizing reimbursement processes and

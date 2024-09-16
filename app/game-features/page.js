@@ -161,12 +161,12 @@ export default function GameFeatures() {
                   <div className="service3-auhtor3">
                     <div className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
-                        Boost Operational Performance
+                        Improve Operational Performance
                       </h1>
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
-                      Optimize coding accuracy for better reimbursements and
-                      improved financial outcomes.
+                      Enhance coding accuracy for improved reimbursements and
+                      financial outcomes.
                     </p>
                   </div>
                 </div>
@@ -192,8 +192,8 @@ export default function GameFeatures() {
                       </h1>
                     </div>
                     <p className="font-16 font-nunito lineh-26 color-26 solutionmarging">
-                      Automate routine tasks to reduce administrative burdens
-                      and enhance patient care.
+                      Automate tasks to reduce administrative burdens and
+                      enhance patient care.
                     </p>
                   </div>
                 </div>

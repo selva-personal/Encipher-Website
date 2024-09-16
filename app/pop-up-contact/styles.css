@@ -1,0 +1,47 @@
+.ptb-120 {
+  padding: 120px 0;
+}
+.z-2 {
+  z-index: 2;
+}
+.section-heading {
+  margin-bottom: 30px;
+  margin-top: 0px;
+}
+.h5,
+.h6,
+h5,
+h6 {
+  margin-bottom: 0.375rem;
+  font-weight: 600;
+}
+.mw-60 {
+  max-width: 60% !important;
+}
+.ant-modal .ant-modal-header {
+  padding: 20px;
+}
+
+.button_full_large {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.button_white_right_arrow {
+  width: 0;
+  height: 20px; /* Adjust based on the icon size */
+  /* background-image: url("path-to-your-arrow-icon.svg"); */
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0; /* Initially invisible */
+  transition: width 0.3s ease, opacity 0.3s ease; /* Smooth transition for both width and opacity */
+}
+
+/* On hover, increase the width and make the icon visible */
+.button_full_large:hover .button_white_right_arrow {
+  width: 20px; /* Adjust the width as per the icon size */
+  opacity: 1; /* Fully visible */
+}

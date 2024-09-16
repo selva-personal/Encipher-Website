@@ -336,7 +336,7 @@ const RafScoreCalculator = () => {
   };
 
   return (
-    <div>
+    <div style={{ marginBottom: "80px" }}>
       <div className={`container ${Style.containerAligned}`}>
         <div className={`py-5`}>
           {/* <div className="d-flex justify-content-between"\
@@ -379,7 +379,10 @@ const RafScoreCalculator = () => {
                     className="row"
                     style={{ borderRight: "1px solid gray" }}
                   >
-                    <div className="col-12 d-flex align-items-center mb-3 hoverSelect" style={{height:"60px"}}>
+                    <div
+                      className="col-12 d-flex align-items-center mb-3 hoverSelect"
+                      style={{ height: "60px" }}
+                    >
                       <label className={Style.labelStyle}>
                         <b>Risk Model</b>{" "}
                         <span style={{ color: "red" }}>*</span>
@@ -405,7 +408,10 @@ const RafScoreCalculator = () => {
                         </Form.Item>
                       </span>
                     </div>
-                    <div className="col-12 d-flex align-items-center mb-3" style={{height:"60px"}}>
+                    <div
+                      className="col-12 d-flex align-items-center mb-3"
+                      style={{ height: "60px" }}
+                    >
                       <label className={Style.labelStyle}>
                         <b>Version</b> <span style={{ color: "red" }}>*</span>
                       </label>
@@ -429,7 +435,10 @@ const RafScoreCalculator = () => {
                         </Form.Item>
                       </span>
                     </div>
-                    <div className="col-12 d-flex align-items-center mb-3" style={{height:"60px"}}>
+                    <div
+                      className="col-12 d-flex align-items-center mb-3"
+                      style={{ height: "60px" }}
+                    >
                       <label className={Style.labelStyle}>
                         <b>Gender</b> <span style={{ color: "red" }}>*</span>
                       </label>
@@ -450,7 +459,10 @@ const RafScoreCalculator = () => {
                         </Form.Item>
                       </span>
                     </div>
-                    <div className="col-12 d-flex align-items-center " style={{height:"60px"}}>
+                    <div
+                      className="col-12 d-flex align-items-center "
+                      style={{ height: "60px" }}
+                    >
                       <label className={Style.labelStyle}>
                         <b>Age</b> <span style={{ color: "red" }}>*</span>
                       </label>
@@ -477,7 +489,10 @@ const RafScoreCalculator = () => {
                       {ageValidationMessage}
                     </div>
 
-                    <div className="col-12 d-flex align-items-center " style={{height:"80px"}}>
+                    <div
+                      className="col-12 d-flex align-items-center "
+                      style={{ height: "80px" }}
+                    >
                       <label className={Style.labelStyle}>
                         <b> Base Rate</b>
                         <span style={{ color: "red" }}>*</span>
@@ -535,7 +550,7 @@ const RafScoreCalculator = () => {
                       >
                         <label
                           style={{
-                            fontSize: "20px",
+                            fontSize: "15px",
                             marginLeft: "25px",
                             textAlign: "center",
                           }}

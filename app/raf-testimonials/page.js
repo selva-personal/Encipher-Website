@@ -5,7 +5,7 @@ import { Navigation } from "swiper/modules";
 import { StarFilled } from "@ant-design/icons";
 import "swiper/css";
 import "swiper/css/navigation";
-
+import "./styles.css";
 const TestimonialFive = () => {
   const swiperRef = useRef(null);
 
@@ -34,11 +34,24 @@ const TestimonialFive = () => {
   }, []);
 
   const testimonials = [
-    { name: "Alex Loverty", role: "Product Designer" },
-    { name: "Aminul Islam", role: "Product Designer" },
-    { name: "Neaj Morshed", role: "FrontEnd Developer" },
-    { name: "John Doe", role: "UX Designer" },
-    { name: "Jane Smith", role: "Backend Developer" },
+    {
+      name: "Vignesh Kumar Ezhilarasan",
+      role: " Founder @ ALPINE PRO HEALTH LLP",
+      paragraph:
+        "Encipher Health's automation of risk adjustment coding anesthesia coding has been a transformative addition for Alpine Pro Health. Their cutting-edge solutions not only enhance accuracy but also boost efficiency, making our coding processes more streamlined and effective. A crucial partner in advancing healthcare operations.",
+    },
+    {
+      name: "Priyadharshini",
+      role: "Coding Manager @ 247 HealthMedPro",
+      paragraph:
+        "The outcomes of streamlining our HCC code reviews and ICD-10-CM coding with Encipher Health's Cogent AI have been astounding! Every review is completed faster with the automated chart review solution, saving our productive time. Along with MEAT criteria, I also receive a thorough HCC summary report that helps with accuracy with every submission.",
+    },
+    {
+      name: "Logesh Ramesh",
+      role: "3470",
+      paragraph:
+        "Using Encipher Health’s Cogent AI has revolutionized our HCC code reviews and ICD-10-CM coding. The efficiency gained from automated chart reviews has significantly reduced turnaround time, allowing us to maximize productivity. The detailed HCC summary reports and automation in risk adjustment and anesthesia coding have greatly improved our accuracy and efficiency. Encipher Health is an invaluable partner in optimizing our healthcare operations.",
+    },
   ];
 
   return (
@@ -47,11 +60,12 @@ const TestimonialFive = () => {
         <div className="row justify-content-center align-content-center">
           <div className="col-md-10 col-lg-6">
             <div className="section-heading text-center">
-              <h4 className="h5">Testimonial</h4>
-              <h2>What's Clients Say</h2>
-              <p>
-                Credibly grow premier ideas rather than bricks-and-clicks
-                strategic theme areas distributed for stand-alone web-readiness.
+              <h4 className="h5 font-nunito">Testimonial</h4>
+              <h2 className="font-nunito">What's Clients Say</h2>
+              <p className="font-nunito">
+                Your journey to Encipher Health starts now. Schedule a
+                consultation to begin the process of Empowering Revenue Growth
+                With AI.
               </p>
             </div>
           </div>
@@ -64,13 +78,18 @@ const TestimonialFive = () => {
                   {testimonials.map((testimonial, index) => (
                     <div key={index} className="swiper-slide">
                       <div className="p-4 bg-white rounded-custom position-relative shadow-sm borderRadius">
-                        <p>
-                          Pellentesque nec nam aliquam sem. Ultricies lacus sed
-                          turpis tincidunt id aliquet risus. Consequat nisl vel
-                          pretium lectus quam id.
-                        </p>
+                        <p>{testimonial.paragraph.toString()}</p>
                         <div className="author d-flex">
-                          <div className="author-info">
+                          <div className="author-img me-3">
+                            <img
+                              src="/assets/images/raf-totalizer/author3.jpg"
+                              alt="author "
+                              className="rounded-circle"
+                              width={60}
+                              height={60}
+                            />
+                          </div>
+                          <div className="author-info author-info1">
                             <h6 className="m-0">{testimonial.name}</h6>
                             <span>{testimonial.role}</span>
                             <ul className="review-rate mb-0 list-unstyled list-inline">

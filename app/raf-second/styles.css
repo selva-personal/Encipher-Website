@@ -37,9 +37,23 @@ h4 {
   font-weight: 700;
 }
 .pb-120 {
-    padding-bottom: 120px;
-  }
+  padding-bottom: 120px;
+}
 
-  .textcolor{
-    color:white;
-  }
+.textcolor {
+  color: white;
+}
+
+.process-icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  margin: 0 auto 35px;
+}
+.review-info-wrap:hover .process-icon {
+  background: white;
+}

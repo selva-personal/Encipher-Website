@@ -137,6 +137,44 @@ export default function Header2({ scroll }) {
                                   accuracy and efficiency.
                                 </p>
                               </li>
+                              <li>
+                                <Link
+                                  href="/raf-totalizer"
+                                  className="font-ks font-16 weight-500 color"
+                                >
+                                  RAF Totalizer
+                                </Link>
+
+                                <p
+                                  style={{
+                                    color: "#787777",
+                                    marginLeft: "20px",
+                                    width: "250px",
+                                  }}
+                                >
+                                  Precision Risk Adjustment: AI-Powered
+                                  Calculator for Enhanced Revenue Cycle.
+                                </p>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/codeRoot"
+                                  className="font-ks font-16 weight-500 color"
+                                >
+                                  CodeRoot
+                                </Link>
+
+                                <p
+                                  style={{
+                                    color: "#787777",
+                                    marginLeft: "20px",
+                                    width: "250px",
+                                  }}
+                                >
+                                  ICD-10 Navigator: AI-Powered Guidance for
+                                  Accurate Code Selection.
+                                </p>
+                              </li>
                             </ul>
                           </li>
 
@@ -171,6 +209,24 @@ export default function Header2({ scroll }) {
                                 >
                                   AI based solution for anesthesia centred
                                   extraction.
+                                </p>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/conradAI"
+                                  className="font-ks font-16 weight-500 color"
+                                >
+                                  Conrad AI
+                                </Link>
+                                <p
+                                  style={{
+                                    color: "#787777",
+                                    marginLeft: "20px",
+                                    width: "250px",
+                                  }}
+                                >
+                                  Transforming Radiology Coding: AI-Driven
+                                  Accuracy, Speed, and Compliance.
                                 </p>
                               </li>
                             </ul>

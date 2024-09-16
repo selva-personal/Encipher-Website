@@ -45,8 +45,8 @@
 }
 
 .widget-img-3 {
-  top: 40%;
-  right: -100px;
+  top: 69%;
+  right: -67px;
 }
 .z-2 {
   z-index: 2;
@@ -58,9 +58,6 @@
   padding-top: 3rem !important;
   padding-bottom: 3rem !important;
 }
-.h-25 {
-  height: 25% !important;
-}
 
 .z--1 {
   z-index: -1;
@@ -70,4 +67,36 @@
 }
 .left-0 {
   left: 0;
+}
+.img-fluid1 {
+  width: auto;
+  height: 44%;
+}
+.img-fluid2 {
+  width: auto;
+  height: 44%;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 1400px) {
+  .moblieviewparagraph {
+    display: block;
+  }
+}
+
+@media only screen and (min-width: 993px) {
+  .moblieviewparagraph {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 320px) and (max-width: 1400px) {
+  .rafdeswebview {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 993px) {
+  .rafdeswebview {
+    display: block;
+  }
 }

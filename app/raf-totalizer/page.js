@@ -21,6 +21,9 @@ import RAFFourth from "../raf-four/page";
 import LatestBlogRAF from "../raf-blogs/page";
 import dynamic from "next/dynamic";
 import TestimonialFive from "../raf-testimonials/page";
+import CtaSubscribe from "../pop-up-contact/page";
+
+
 
 const Layout = dynamic(() => import("../../components/layout/Layout"), {
   ssr: false,
@@ -194,6 +197,8 @@ export default function Home() {
           <SecondRAF />
           <ServiceOneRAF />
           <RAFFourth />
+          <RafScoreCalculator />
+          <CtaSubscribe />
           <TestimonialFive />
           <LatestBlogRAF />
           <RafScoreCalculator />
@@ -908,17 +913,10 @@ export default function Home() {
               </div>
             </div>
           </div>
+
           <ContactFormDesign />
 
-          <Cta3 />
-          <div
-            className="events_main_container  case-study-scetion-area "
-            style={{
-              display: "flex",
-              justifyContent: "center",
-              backgroundImage: "none",
-            }}
-          ></div>
+         
         </div>
       </Layout>
       <Toaster

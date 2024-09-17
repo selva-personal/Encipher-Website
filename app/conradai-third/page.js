@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import Image from "next/image";
 import "./styles.css";
@@ -6,7 +7,7 @@ import {
   ExclamationCircleTwoTone,
 } from "@ant-design/icons";
 
-const FeatureImgContentTwo = ({ bgWhite }) => {
+const FeatureImgContentTwo = () => {
   return (
     <section className="feature-section-two ptb-120 bg-light">
       <div className="container">

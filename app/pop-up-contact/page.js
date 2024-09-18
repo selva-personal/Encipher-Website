@@ -45,7 +45,7 @@ const CtaSubscribe = () => {
     <>
       <section
         className="cta-subscribe   position-relative overflow-hidden "
-        style={{ background: "#002147", padding:"40px 0px" }}
+        style={{ background: "#002147", padding: "40px 0px" }}
       >
         <div className="container">
           <div className="row justify-content-center">
@@ -190,6 +190,7 @@ const CtaSubscribe = () => {
                             style={{
                               width: "100%",
                             }}
+                            defaultValue={["RAF Totalizer"]}
                             options={OPTIONS.map((item) => ({
                               value: item,
                               label: item,

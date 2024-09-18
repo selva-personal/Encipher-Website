@@ -131,7 +131,7 @@ const RafScoreCalculator = () => {
         setAgeValidationMessage("");
       }
     }
-
+    console.log(RiskModel, "RiskModel");
     const conditionList = diagnosiCode
       .split(",")
       .map((code) => code.trim().toUpperCase())
@@ -153,7 +153,7 @@ const RafScoreCalculator = () => {
       sex: Gender,
       medicAid: true,
       orec: "0",
-      baseRate: parseFloat(baseRate1),
+      baseRate: "800",
     };
 
     try {
@@ -184,6 +184,7 @@ const RafScoreCalculator = () => {
   };
 
   const handleFormChange = (changedValues, allValues) => {
+    console.log(changedValues, "changedValues", allValues, "allValues");
     if (changedValues.RiskFactor) {
       setSelectedVersion(changedValues.RiskFactor);
     }
@@ -211,26 +212,6 @@ const RafScoreCalculator = () => {
     }
   };
 
-  const useSampleData = (e) => {
-    e.preventDefault();
-    form.setFieldsValue({ diagnosiCode: "I5020,E1122,J449" });
-  };
-
-  const showModal = () => {
-    setIsModalVisible(true);
-  };
-
-  const handleCancel = () => {
-    setIsModalVisible(false);
-    setFormData({
-      firstName: "",
-      lastName: "",
-      email: "",
-      phoneNumber: "",
-      message: "",
-    });
-  };
-
   const validateAge = (value) => {
     if (
       (selectedRiskModel === "CNA" ||
@@ -245,6 +226,7 @@ const RafScoreCalculator = () => {
       setAgeValidationMessage("");
     }
   };
+
   const renderTable = () => {
     if (!selectedVersion) {
       console.warn("No version selected.");
@@ -336,7 +318,7 @@ const RafScoreCalculator = () => {
   };
 
   return (
-    <div style={{ marginBottom: "80px" }}>
+    <div style={{ paddingBottom:"50px"}}>
       <div className={`container ${Style.containerAligned}`}>
         <div className={`py-5`}>
           {/* <div className="d-flex justify-content-between"\
@@ -377,11 +359,13 @@ const RafScoreCalculator = () => {
                 <div className="col-md-5">
                   <div
                     className="row"
-                    style={{ borderRight: "1px solid gray" }}
+                    style={{
+                      borderRight: "1px solid gray",
+                    }}
                   >
                     <div
                       className="col-12 d-flex align-items-center mb-3 hoverSelect"
-                      style={{ height: "60px" }}
+                      style={{ height: "60px", marginTop: "60px" }}
                     >
                       <label className={Style.labelStyle}>
                         <b>Risk Model</b>{" "}
@@ -474,6 +458,7 @@ const RafScoreCalculator = () => {
                               required: ageValidationMessage ? false : true,
                               message: "Please enter age",
                             },
+                            // { required: { maxLength: 3, message: "max " } },
                           ]}
                           className="flex-grow-1"
                         >
@@ -481,57 +466,13 @@ const RafScoreCalculator = () => {
                             className={`${Style.custom} ${Style.age}`}
                             name="age"
                             type="number"
+                            maxLength={3}
                           />
                         </Form.Item>
                       </span>
                     </div>
-                    <div style={{ margin: "-22px 0 0 30px", color: "#ff4d4f" }}>
+                    <div style={{ margin: "3px 0 0 30px", color: "#ff4d4f" }}>
                       {ageValidationMessage}
-                    </div>
-
-                    <div
-                      className="col-12 d-flex align-items-center "
-                      style={{ height: "80px" }}
-                    >
-                      <label className={Style.labelStyle}>
-                        <b> Base Rate</b>
-                        <span style={{ color: "red" }}>*</span>
-                      </label>
-                      <span className="customSelect" style={{ width: "70%" }}>
-                        <Form.Item
-                          name="baseRate"
-                          // rules={[
-                          //   {
-                          //     required: ageValidationMessage ? false : true,
-                          //     message: "Please enter base rate",
-                          //   },
-                          // ]}
-                          className="flex-grow-1"
-                        >
-                          {/* <Input
-                            className={`${Style.custom} ${Style.age}`}
-                            name="baseRate"
-                            type="number"
-                            disabled={!isEditable}
-                            defaultValue={800}
-                          /> */}
-                          <Input
-                            className={`${Style.custom} ${Style.age}`}
-                            name="baseRate"
-                            type="number"
-                            disabled={!isEditable}
-                            value={baseRate}
-                            onChange={(e) => setBaseRate(e.target.value)}
-                            defaultValue={800}
-                          />
-                        </Form.Item>
-                      </span>
-                    </div>
-                    <div className="d-flex ">
-                      <Switch defaultChecked={false} onChange={onChange} />
-                      <p style={{ marginLeft: "10px", marginTop: "3px" }}>
-                        Enable to edit base rate
-                      </p>
                     </div>
                   </div>
                 </div>
@@ -686,55 +627,6 @@ const RafScoreCalculator = () => {
                     className={`${Style.rafTable} ${Style.table}`}
                     style={{ flex: 1, marginRight: "1rem" }}
                   >
-                    {/* <table border={1}>
-                      <thead>
-                        <tr style={{ background: "#0A99DB", color: "#fff" }}>
-                          <th>Serial No</th>
-                          <th>ICD/Category</th>
-                          <th>Codes & Descriptions</th>
-                          <th>CMS-HCC-{apiData[0].version}</th>
-                          <th>RAF Score</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {apiData
-                          .sort((a, b) => {
-                            console.log(a, b, "test");
-                            if (a.icd_code === "ICD code not available")
-                              return 1;
-                            if (b.icd_code === "ICD code not available")
-                              return -1;
-                            return 0;
-                          })
-                          .map((item, index) => (
-                            <tr key={index}>
-                              <td style={{ paddingLeft: "40px" }}>
-                                {index + 1}
-                              </td>
-                              <td>
-                                {item.icd_code === "ICD code not available"
-                                  ? "Interaction Code"
-                                  : item.icd_code}
-                              </td>
-                              <td>
-                                <Tooltip
-                                  title={item.hcc_desc}
-                                  placement="top"
-                                  color="cyan"
-                                  arrowPointAtCenter
-                                >
-                                  <span className={Style.textEllipsis}>
-                                    {item.hcc_desc}
-                                  </span>
-                                </Tooltip>
-                              </td>
-                              <td>{item.hcc_code}</td>
-                              <td>{item.hcc_raf}</td>
-                            </tr>
-                          ))}
-                      </tbody>
-                    </table> */}
-
                     <ApiData apiData={apiData} />
                   </div>
                 </>
@@ -748,3 +640,39 @@ const RafScoreCalculator = () => {
 };
 
 export default RafScoreCalculator;
+
+{
+  /* <div
+className="col-12 d-flex align-items-center "
+style={{ height: "80px" }}
+>
+<label className={Style.labelStyle}>
+  <b> Base Rate</b>
+  <span style={{ color: "red" }}>*</span>
+</label>
+<span className="customSelect" style={{ width: "70%" }}>
+  <Form.Item
+    name="baseRate"
+   
+    className="flex-grow-1"
+  >
+   
+    <Input
+      className={`${Style.custom} ${Style.age}`}
+      name="baseRate"
+      type="number"
+      disabled={!isEditable}
+      value={baseRate}
+      onChange={(e) => setBaseRate(e.target.value)}
+      defaultValue={800}
+    />
+  </Form.Item>
+</span>
+</div>
+<div className="d-flex ">
+                      <Switch defaultChecked={false} onChange={onChange} />
+                      <p style={{ marginLeft: "10px", marginTop: "3px" }}>
+                        Enable to edit base rate
+                      </p>
+                    </div> */
+}

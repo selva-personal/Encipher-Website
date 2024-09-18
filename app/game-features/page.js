@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function GameFeatures() {
   return (
-    <section className="ptb-120 position-relative overflow-hidden">
+    <section className=" position-relative overflow-hidden">
       <div
         className="client2-scetion-area service2-section-areas-first "
         style={{ paddingBottom: "86px" }}

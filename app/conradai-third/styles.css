@@ -1,6 +1,6 @@
-/* .ptb-120 {
+.ptb-120 {
   padding: 120px 0;
-} */
+}
 .bg-light {
   background-color: #f8f9fa !important;
 }
@@ -81,5 +81,5 @@ h4 {
   margin-right: 12px;
 }
 .fa-2x {
-    font-size: 2em;
-  }
+  font-size: 2em;
+}

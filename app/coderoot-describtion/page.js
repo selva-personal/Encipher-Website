@@ -7,9 +7,7 @@ import Link from "next/link";
 const HeroSectionFourth = ({ bgDark }) => {
   return (
     <section
-      className={`hero-section ptb-120 mb-5 mt-5 ${
-        bgDark ? "bg-dark" : "bg-white"
-      }`}
+      className={`hero-section  mb-5 mt-5 ${bgDark ? "bg-dark" : "bg-white"}`}
       style={{
         background:
           "url('/shape/dot-dot-wave-shape.svg')no-repeat bottom center",
@@ -78,13 +76,13 @@ const HeroSectionFourth = ({ bgDark }) => {
                       className="img-fluid position-absolute color-shape-2 z-5"
                     />
                   </li>
-                  <li className="layer" data-depth="0.03">
+                  {/* <li className="layer" data-depth="0.03">
                     <img
                       src="/color-shape/feature-3.svg"
                       alt="shape"
                       className="img-fluid position-absolute color-shape-3"
                     />
-                  </li>
+                  </li> */}
                 </ul>
               )}
               <div className="hero-img-wrap position-relative">

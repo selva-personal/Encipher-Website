@@ -380,19 +380,13 @@ export default function Home() {
                     >
                       <div className="container">
                         <div className="column align-items-center">
-                          <div
-                            className="col-lg-12"
-                            // data-aos="fade-center"
-                            // data-aos-duration={800}
-                          >
+                          <div className="col-lg-12">
                             <div
                               className="about-2-textarea"
                               style={{ textAlign: "left" }}
                             >
                               <div
                                 className="pera-background12"
-                                // data-aos="fade-left"
-                                // data-aos-duration={1200}
                                 style={{ borderLeft: "10px solid #2736FF" }}
                               >
                                 <div
@@ -422,7 +416,44 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
-                    \
+
+                    {/* <div className="about2-section-area ">
+                      <div className="container">
+                        <div className="column align-items-center">
+                          <div
+                            className="col-lg-12"
+                            data-aos="fade-center"
+                            data-aos-duration={800}
+                          >
+                            <div
+                              className="about-2-textarea"
+                              style={{
+                                textAlign: "center",
+                                marginBottom: "70px",
+                                marginTop: "70px",
+                              }}
+                            >
+                              <div
+                                className="pera-background"
+                                data-aos="fade-left"
+                                data-aos-duration={1200}
+                              >
+                                <p className="font-outfit font-16 lineh-26 color-17 weight-500 solutionmarging">
+                                  <span style={{ marginRight: "5px" }}>
+                                    <InfoCircleOutlined />
+                                  </span>
+                                  The data in the table above illustrates the
+                                  HCC weight, as well as the RAF, which was
+                                  determined using guidelines derived from
+                                  <b> 67% of V24</b> and <b>33% of V28</b>.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div> */}
+
                     <div className="container" style={{ marginBottom: "30px" }}>
                       <h2
                         className="font-lora  lineh-42 weight-500 color-h7 margin-b20"
@@ -439,7 +470,7 @@ export default function Home() {
                             className="service-after-before"
                             // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
                           >
-                            <div className="service2-icon">
+                            <div className="service2-icon ">
                               <img
                                 loading="lazy"
                                 // src="/assets/images/al-driven/cogentai-logo.png"
@@ -449,9 +480,9 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <h2 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Precise Diagnostic Code
-                              </h2>
+                              </h1>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                               Automated coding ensures accurate ICD-10 code
@@ -478,9 +509,9 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <h2 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Efficiency Gains
-                              </h2>
+                              </h1>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                               Significant reduction in manual coding time and
@@ -507,9 +538,9 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <h2 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Revenue Optimization
-                              </h2>
+                              </h1>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                               Accurate RAF scores result in enhanced revenue

@@ -4,7 +4,7 @@ import "./styles.css";
 export default function WorkProcessFive() {
   return (
     <section
-      className=""
+      className="ptb-60"
       style={{
         background:
           "url('/assets/images/conrodAI/payment-step.jpg')no-repeat center center / cover",
@@ -12,7 +12,7 @@ export default function WorkProcessFive() {
     >
       <div className="container">
         <div className="row justify-content-center">
-          <div className="col-lg-6">
+          <div className="col-lg-12">
             <div className="text-center mb-5">
               <h2 className="text-white mb-3">Why Choose Conrad AI</h2>
               <p className="text-white">

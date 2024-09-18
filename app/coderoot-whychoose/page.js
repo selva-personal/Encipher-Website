@@ -72,13 +72,13 @@ const FeatureImgTwo = () => {
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box bg-primary rounded me-4">
-                        {/* <i className="fas  text-white p-3"> */}
-                        <img
-                          src="/assets/images/code-root/enhanced_coderoot_accuracy.png"
-                          alt="enhanced_coderoot_accuracy"
-                          className="p-1"
-                        />
-                        {/* </i> */}
+                        <i className="fas p-1  text-white ">
+                          <img
+                            src="/assets/images/code-root/enhanced_coderoot_accuracy-background.png"
+                            alt="icon"
+                            style={{ width: "135px" }}
+                          />
+                        </i>
                       </div>
                       <div className="icon-content">
                         <h3 className="h5">
@@ -93,7 +93,13 @@ const FeatureImgTwo = () => {
                     </li>
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box bg-danger rounded me-4">
-                        <i className="fas fa-fingerprint text-white p-3"></i>
+                        <i className="fas p-1  text-white ">
+                          <img
+                            src="/assets/images/code-root/advanced-coding-automation-bacground.png"
+                            alt="icon"
+                            style={{ width: "150px" }}
+                          />
+                        </i>
                       </div>
                       <div className="icon-content">
                         <h3 className="h5">Advanced Coding Automation</h3>
@@ -110,7 +116,13 @@ const FeatureImgTwo = () => {
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box bg-primary rounded me-4">
-                        <i className="fas fa-bezier-curve text-white p-3"></i>
+                        <i className="fas p-1  text-white ">
+                          <img
+                            src="/assets/images/code-root/seamless_system_integration-bacground.png"
+                            alt="icon"
+                            style={{ width: "190px" }}
+                          />
+                        </i>
                       </div>
                       <div className="icon-content">
                         <h3 className="h5">Seamless System Integration</h3>
@@ -124,7 +136,13 @@ const FeatureImgTwo = () => {
                     </li>
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box bg-danger rounded me-4">
-                        <i className="fas fa-fingerprint text-white p-3"></i>
+                        <i className="fas p-1  text-white ">
+                          <img
+                            src="/assets/images/code-root/enhanced-risk-adjustment-bacground.png"
+                            alt="icon"
+                            style={{ width: "170px" }}
+                          />
+                        </i>
                       </div>
                       <div className="icon-content">
                         <h3 className="h5">Enhanced Data Accuracy</h3>

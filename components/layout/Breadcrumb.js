@@ -139,8 +139,8 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                       }}
                     >
                       <h3 className="top-head font-outfit">
-                        Transform Patient Care Delivery with Accurate Risk
-                        Adjustments
+                        Transform Patient Care Delivery with Accurate RAF
+                        Totalizer
                       </h3>
                       <p className="second-head font-outfit">
                         Optimize patient care and secure reimbursements with

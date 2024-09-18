@@ -19,6 +19,7 @@ import Blog7 from "../product-blogs/page";
 import HeroSectionFourth from "../coderoot-describtion/page";
 import FeatureImgTwo from "../coderoot-whychoose/page";
 import ContactFormDesign from "../contactFormDesign/page";
+import CtaSubscribe from "../pop-up-contact/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -183,16 +184,15 @@ export default function Home() {
         img="/"
       >
         <div>
-          {/* <GameServer /> */}
+      
           <HeroSectionFourth />
           <GameFeatures />
+          <CtaSubscribe />
           <FeatureImgTwo />
           <Blog7 />
           <ContactFormDesign />
           <Cta3 />
-          {/* <CyberAbout/> */}
-          {/* <GameServices /> */}
-          {/* <ProductContent /> */}
+        
           <div
             className="about-section-area section-padding14 section-area-mobile"
             style={{ marginBottom: "111px" }}

@@ -8,7 +8,8 @@ import { RightCircleOutlined } from "@ant-design/icons";
 const ServiceOneRAF = ({ bgDark }) => {
   return (
     <section
-      className={`feature-section ptb-120 ${bgDark ? "bg-dark" : "bg-light"}`}
+      className={`feature-section  ${bgDark ? "bg-dark" : "bg-light"}`}
+      style={{ padding: "70px 0px" }}
     >
       <div className="container">
         <div className="row">
@@ -62,7 +63,7 @@ const ServiceOneRAF = ({ bgDark }) => {
 
             <div className="feature-grid">
               <div
-                className={`shadow-sm highlight-card rounded-custom p-5 borderRadiusCard ${
+                className={`longcardhover shadow-sm highlight-card rounded-custom p-5 borderRadiusCard ${
                   bgDark
                     ? "bg-custom-light promo-border-hover border border-2 border-light text-white"
                     : "bg-white"

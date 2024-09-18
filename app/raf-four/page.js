@@ -26,9 +26,10 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">1</span>
               </div>
-              <h3 className="h5 font-outfit mb-3"> Select Risk Model</h3>
+              <h3 className="h5 font-outfit mb-3">Select Model and Gender</h3>
               <p className="mb-0 font-outfit">
-                Choose the appropriate risk model, version, gender, and age.
+                Choose the appropriate risk model version and specify the
+                patient’s gender for accurate assessment.
               </p>
             </div>
           </div>
@@ -38,9 +39,10 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">2</span>
               </div>
-              <h3 className="h5 font-outfit mb-3">Set Base Rate</h3>
+              <h3 className="h5 font-outfit mb-3"> Input Patient Age</h3>
               <p className="mb-0 font-outfit">
-                Customize the base rate or use the default value of 800.
+                Enter the patient's age to ensure the risk calculation is
+                age-appropriate and precise.
               </p>
             </div>
           </div>
@@ -52,7 +54,8 @@ const RAFFourth = () => {
               </div>
               <h3 className="h5 font-outfit mb-3">Enter Diagnosis Codes</h3>
               <p className="mb-0 font-outfit">
-                Fill out the required diagnosis codes.
+                FProvide the relevant diagnosis code to categorize the patient’s
+                conditions accurately for risk adjustment.
               </p>
             </div>
           </div>
@@ -62,10 +65,12 @@ const RAFFourth = () => {
               <div className="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <span className="h2 mb-0 text-primary fw-bold">4</span>
               </div>
-              <h3 className="h5 font-outfit mb-3">Obtain Precise RAF Score</h3>
+              <h3 className="h5 font-outfit mb-3">
+                Calculate Accurate RAF Score
+              </h3>
               <p className="mb-0 font-outfit">
-                Retrieve the precise Risk Adjustment Factor (RAF) score based on
-                the provided inputs.
+                Obtain the RAF score to evaluate the patient’s risk level and
+                optimize healthcare revenue effectively.
               </p>
             </div>
           </div>

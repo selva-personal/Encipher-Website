@@ -396,28 +396,30 @@ export default function Home() {
                     style={{
                       boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
                       borderRadius: "20px",
-                      padding: "90px 0px 20px 19px",
+                      padding: "38px 0px 20px 19px",
                     }}
                   >
-                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
-                      Next-Generation Security Solutions for Superior Data
-                      Protection{" "}
-                    </h2>
-                    {/* <div
+                    <div
                       style={{
                         display: "flex",
                         justifyContent: "center",
                         alignItems: "center",
+                        marginBottom: "20px",
                       }}
                     >
                       <img
                         loading="lazy"
-                        src="/assets/images/about-us/hippaImage.png"
+                        src="/assets/images/about-us/Untitleddesign.png"
                         alt="noImage"
-                        width={250}
-                        height={200}
+                        // width={250}
+                        // height={200}
                       />
-                    </div> */}
+                    </div>
+                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                      Next-Generation Security Solutions for Superior Data
+                      Protection{" "}
+                    </h2>
+
                     <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
                       HIPAA Compliant
                     </h3>
@@ -435,7 +437,7 @@ export default function Home() {
                       controls to ensure the confidentiality, integrity, and
                       availability of electronic PHI.
                     </p>
-                    <div style={{ width: "100%" }}>
+                    {/* <div style={{ width: "100%" }}>
                       <div
                         className="service-vectorare-about1 servicevector ts  "
                         style={{ backgroundColor: "rgb(245, 246, 254)" }}
@@ -446,45 +448,112 @@ export default function Home() {
                           // className="ts"
                         />
                       </div>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
-
                 <div
                   className="col-lg-6"
                   // data-aos="fade-left"
                   // data-aos-duration={1000}
                   style={{ padding: "20px" }}
                 >
-                  <div className="client2-textarea rectanglebox">
-                    <h2 className="font-lora  weight-600 color-ni  bottomspaceremove hippafont ">
-                      Our Partners in Patient Data Protection Platform{" "}
+                  <div
+                    className="client2-textarea"
+                    style={{
+                      boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
+                      borderRadius: "20px",
+                      padding: "38px 0px 20px 19px",
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                        marginBottom: "20px",
+                      }}
+                    >
+                      <img
+                        loading="lazy"
+                        src="/assets/images/about-us/azure.png"
+                        alt="noImage"
+                        // width={250}
+                        // height={200}
+                      />
+                    </div>
+                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                      Our Partners in Patient Data Protection Platform
                     </h2>
 
                     <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure
                     </h3>
+
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure's robust compliance certifications,
                       including HIPAA, underscore its dedication to adhering to
                       industry standards and regulatory frameworks governing
                       patient data management. Azure further aids healthcare
-                      organizations in navigating compliance requirements by
-                      offering compliance tools and resources.
+                      organizations in navigating complex compliance
+                      requirements by offering advanced compliance tools,
+                      resources, expert guidance, and continuous updates for
+                      seamless operations and enhanced data security.
                     </p>
-                    <div className="w-100" style={{ width: "100%" }}>
-                      <div
-                        className="service-vectorare-about servicevector ts "
-                        style={{ backgroundColor: "rgb(245, 246, 254)" }}
-                      >
-                        <img
-                          src="/assets/images/about-us/azure.png"
-                          alt="noImage"
-                          // className="ts"
-                        />
-                      </div>
-                    </div>
                   </div>
+                </div>
+              </div>
+              <div
+                className="row d-flex justify-content-center align-item-center "
+                style={{ marginBottom: "25px" }}
+              >
+                <div
+                  className="col-lg-6 "
+                  // data-aos="fade-left"
+                  // data-aos-duration={1000}
+                  style={{ padding: "20px" }}
+                >
+                  <div
+                    className="client2-textarea"
+                    style={{
+                      boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
+                      borderRadius: "20px",
+                      padding: "33px 0px 20px 19px",
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                      }}
+                    >
+                      <img
+                        loading="lazy"
+                        src="/assets/images/about-us/nividia.png"
+                        alt="noImage"
+                        // width={250}
+                        // height={200}
+                      />
+                    </div>
+                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                      Transforming Healthcare Data Processing with NVIDIA
+                      Technologies{" "}
+                    </h2>
+
+                    <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                      NVIDIA Technologies
+                    </h3>
+
+                    <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+                      Encipher Health harnesses the power of NVIDIA’s advanced
+                      GPU and AI technologies, transforming healthcare delivery.
+                      By leveraging these cutting-edge solutions, we enhance
+                      data processing speed and accuracy, enabling better
+                      patient outcomes. Our collaboration with NVIDIA ensures
+                      that we remain at the forefront of healthcare innovation
+                      and efficiency.
+                    </p>
+                  </div>{" "}
                 </div>
               </div>
             </div>

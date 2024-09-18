@@ -46,12 +46,12 @@ const TestimonialFive = () => {
       paragraph:
         "The outcomes of streamlining our HCC code reviews and ICD-10-CM coding with Encipher Health's Cogent AI have been astounding! Every review is completed faster with the automated chart review solution, saving our productive time. Along with MEAT criteria, I also receive a thorough HCC summary report that helps with accuracy with every submission.",
     },
-    {
-      name: "Logesh Ramesh",
-      role: "3470",
-      paragraph:
-        "Encipher Health's Cogent AI has been a game-changer for our organization. The automated chart reviews and detailed HCC summary reports have streamlined our coding processes, significantly improving accuracy and turnaround time. Encipher Health's expertise and innovative solutions have been invaluable in optimizing our healthcare operations and maximizing productivity.",
-    },
+    // {
+    //   name: "Logesh Ramesh",
+    //   role: "3470",
+    //   paragraph:
+    //     "Encipher Health's Cogent AI has been a game-changer for our organization. The automated chart reviews and detailed HCC summary reports have streamlined our coding processes, significantly improving accuracy and turnaround time. Encipher Health's expertise and innovative solutions have been invaluable in optimizing our healthcare operations and maximizing productivity.",
+    // },
   ];
 
   return (

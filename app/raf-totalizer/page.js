@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useRef, useState } from "react";
 // import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
@@ -29,6 +29,13 @@ const Layout = dynamic(() => import("../../components/layout/Layout"), {
 });
 
 export default function Home() {
+  const contactFormRef = useRef(null);
+
+  const handleScrollToContactForm = () => {
+    if (contactFormRef.current) {
+      contactFormRef.current.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   const [inputValue, setInputValue] = useState({
     first_name: "",
     last_name: "",
@@ -196,13 +203,13 @@ export default function Home() {
           <SecondRAF />
           <ServiceOneRAF />
           <RAFFourth />
-          {/* <RafScoreCalculator /> */}
-          <CtaSubscribe />
+
+          <CtaSubscribe rafBackGround />
           <TestimonialFive />
           <RAFBlogs />
-          {/* <LatestBlogRAF /> */}
-
-          <ContactFormDesign />
+          <div id="scroll-form">
+            <ContactFormDesign />
+          </div>
         </div>
       </Layout>
       <Toaster

@@ -68,15 +68,16 @@ const FeatureImgTwo = () => {
                     </i>
                   </div>
                 </div>
+
                 {showFirstList ? (
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
-                      <div className="icon-box bg-primary rounded me-4">
+                      <div className="icon-box firstCardColor rounded me-4">
                         <i className="fas p-1  text-white ">
                           <img
-                            src="/assets/images/code-root/enhanced_coderoot_accuracy-background.png"
+                            src="/assets/images/code-root/enhanced-risk-adjustment-bacground.png"
                             alt="icon"
-                            style={{ width: "135px" }}
+                            style={{ width: "141px" }}
                           />
                         </i>
                       </div>
@@ -92,7 +93,7 @@ const FeatureImgTwo = () => {
                       </div>
                     </li>
                     <li className="d-flex align-items-start mb-4">
-                      <div className="icon-box bg-danger rounded me-4">
+                      <div className="icon-box secondCardColor rounded me-4">
                         <i className="fas p-1  text-white ">
                           <img
                             src="/assets/images/code-root/advanced-coding-automation-bacground.png"
@@ -115,7 +116,7 @@ const FeatureImgTwo = () => {
                 ) : (
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
-                      <div className="icon-box bg-primary rounded me-4">
+                      <div className="icon-box thirdCardColor rounded me-4">
                         <i className="fas p-1  text-white ">
                           <img
                             src="/assets/images/code-root/seamless_system_integration-bacground.png"
@@ -135,10 +136,10 @@ const FeatureImgTwo = () => {
                       </div>
                     </li>
                     <li className="d-flex align-items-start mb-4">
-                      <div className="icon-box bg-danger rounded me-4">
+                      <div className="icon-box fourthCardColor rounded me-4">
                         <i className="fas p-1  text-white ">
                           <img
-                            src="/assets/images/code-root/enhanced-risk-adjustment-bacground.png"
+                            src="/assets/images/code-root/enhanced_coderoot_accuracy-background.png"
                             alt="icon"
                             style={{ width: "170px" }}
                           />

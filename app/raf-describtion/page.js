@@ -101,11 +101,12 @@ const RAFContent = () => {
                   <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
                     <li className="layer" data-depth="0.04">
                       <img
-                        src="/assets/images/raf-totalizer/RAF-LOGO.png"
+                        src="/assets/images/raf-totalizer/raf-logo-bacground.png"
                         alt="widget-img"
                         className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
                         style={{
                           boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                          borderRadius:"20px"
                         }}
                       />
                     </li>
@@ -185,6 +186,112 @@ const RAFContent = () => {
                       providers can enhance the accuracy of their RAF scores,
                       leading to better financial and health outcomes.
                     </p>
+                    {/* <div className="row">
+                      <div className="col-lg-6">
+                        <div className="uncommonlist">
+                          <div className="listarea1">
+                            <span>
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                              Data-Driven Insights
+                            </p>
+                          </div>
+                          <div className="listarea2">
+                            <span className="check3-icon margin-b">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                              Annual Documentation
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="col-lg-6">
+                        <div className="uncommonlist">
+                          <div className="listarea1">
+                            <span>
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                              MEAT Framework
+                            </p>
+                          </div>
+                          <div className="listarea2">
+                            <span>
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <p className="font-ks font-16 weight-600 color-h7 lineh-16">
+                              Cost Prediction
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div> */}
+                    <div className="about3-listarea">
+                      <div className="row">
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-author-list margin-t32 margin-b12">
+                            <ul>
+                              <li className="">
+                                <div className="d-flex">
+                                  <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span>
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Data-Driven Insights
+                                  </span>
+                                </div>
+                              </li>
+                              <li>
+                                <div className="d-flex">
+                                  <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span>
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Annual Documentation
+                                  </span>
+                                </div>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-author-list  subtypechhange">
+                            <ul>
+                              <li>
+                                <div className="d-flex">
+                                  <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span>
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    MEAT Framework
+                                  </span>
+                                </div>
+                              </li>
+                              <li>
+                                <div className="d-flex">
+                                  <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span>
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    MEAT Framework
+                                  </span>
+                                </div>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>

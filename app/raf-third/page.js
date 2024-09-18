@@ -4,8 +4,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 
 import { RightCircleOutlined } from "@ant-design/icons";
+import Link from "next/link";
 
-const ServiceOneRAF = ({ bgDark }) => {
+const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
   return (
     <section
       className={`feature-section  ${bgDark ? "bg-dark" : "bg-light"}`}
@@ -77,7 +78,7 @@ const ServiceOneRAF = ({ bgDark }) => {
                   </p>
 
                   <h3 className="mt-4 font-outfit mb-3">Key Benefits:</h3>
-                  <ul className="list-unstyled mb-0 font-outfit">
+                  <ul className="list-unstyled mb-0 font-outfit mb-3">
                     <li className="py-1 font-outfit">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
@@ -121,6 +122,27 @@ const ServiceOneRAF = ({ bgDark }) => {
                       Increased Profitability
                     </li>
                   </ul>
+                  <p>
+                    By leveraging comprehensive data, these tools facilitate
+                    informed decision-making, enhance compliance with
+                    regulations, and ultimately improve patient outcomes through
+                    tailored care strategies.
+                  </p>
+                  <div
+                    className="theme-btn4 margin-t32 d-inline-block margn-left"
+                    data-aos="fade-up"
+                    data-aos-duration={800}
+                    onClick={onScrollToContact}
+                  >
+                    <a href="#scroll-form" style={{ cursor: "pointer" }}>
+                      <button
+                        className="theme-btn5 font-outfit font-14  weight-700 "
+                        style={{ marginRight: "10px" }}
+                      >
+                        Get Start{" "}
+                      </button>
+                    </a>
+                  </div>
                 </div>
               </div>
               <div

@@ -31,7 +31,6 @@ export default function GameFeatures() {
               >
                 Why Choose CodeRoot
               </h1>
-
               <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
                 {" "}
                 Effortlessly manage complex coding environments with CodeRoot.
@@ -46,44 +45,6 @@ export default function GameFeatures() {
             className="row align-items-center "
             style={{ marginBottom: "25px" }}
           >
-            {/* <div
-              className="col-lg-6"
-              data-aos="zoom-out"
-              data-aos-duration={1000}
-            >
-              <div className="about-author-imges">
-                <div className="about1-img">
-                  <img
-                    src="/assets/images/code-root/coderoot-dashboard.jpg"
-                    alt="noImage"
-                    className="about-img"
-                    style={{ borderRadius: "20px" }}
-                  />
-                  <img
-                    src="/assets/images/cogentai/elementor4.png"
-                    alt="noImage"
-                    className="elementor-4"
-                  />
-                </div>
-                <div
-                  style={{ display: "flex", justifyContent: "center" }}
-                  className="about2-img"
-                  data-aos="fade-up"
-                  data-aos-duration={1200}
-                >
-                  <img
-                    src="/assets/images/code-root/coderootlog.png"
-                    alt="noImage"
-                    className="about-img2 aniamtion-key-2 "
-                    style={{
-                      width: "250px",
-                      borderRadius: "20px",
-                      boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
-                    }}
-                  />
-                </div>
-              </div>
-            </div> */}
             <div className="col-lg-6">
               <div
                 className="animation-3ss"
@@ -105,7 +66,7 @@ export default function GameFeatures() {
                   <div className="service3-auhtor3">
                     <div className="color-ni">
                       <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
-                        Streamline Code Automation
+                        Advanced Code Automation
                       </h1>
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
@@ -136,8 +97,8 @@ export default function GameFeatures() {
                       </h1>
                     </div>
                     <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
-                      Enhance workflows, reduce manual effort, and minimize
-                      errors.
+                      Improve workflows, decrease manual effort, and
+                      significantly reduce potential errors.
                     </p>
                   </div>
                 </div>

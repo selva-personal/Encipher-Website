@@ -73,3 +73,11 @@ h6 {
 
   text-align: center !important;
 }
+.backgroundcolortestimonials{
+  background: #002147;
+}
+.coderootBackgroundtestimonials{
+  background: #002147;
+  padding: 10px;
+  border-radius: 20px;
+}

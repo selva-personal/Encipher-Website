@@ -35,14 +35,70 @@ const HeroSectionFourth = ({ bgDark }) => {
                 advanced coding automation, CodeRoot offers real-time validation
                 and seamless integration.
               </p>
-              <p className="font-16 lineh-26 color-17 weight-400 font-outfit">
-                With existing systems. This ensures high accuracy in coding,
-                contributing to better reimbursements and fewer errors. By
-                addressing workforce challenges and managing complex coding
-                environments efficiently, CodeRoot empowers healthcare providers
-                to optimize their operations and improve overall performance,
-                benefiting both patients and organizations alike.
-              </p>
+              <div className="about3-listarea">
+                <div className="row">
+                  <div
+                    className="col-lg-6"
+                    data-aos="fade-left"
+                    data-aos-duration={1000}
+                  >
+                    <div className="about3-author-list margin-t32 margin-b12">
+                      <ul>
+                        <li className="">
+                          <div className="d-flex">
+                            <span className="check3-icon margin-b">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                              Increased Productivity
+                            </span>
+                          </div>
+                        </li>
+                        <li>
+                          <div className="d-flex">
+                            <span className="check3-icon margin-b">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                              Reduced Manual Effort
+                            </span>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div
+                    className="col-lg-6"
+                    data-aos="fade-left"
+                    data-aos-duration={1000}
+                  >
+                    <div className="about3-author-list  subtypechhange">
+                      <ul>
+                        <li>
+                          <div className="d-flex">
+                            <span className="check3-icon margin-b">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                              Compliance Assurance
+                            </span>
+                          </div>
+                        </li>
+                        <li>
+                          <div className="d-flex">
+                            <span className="check3-icon margin-b">
+                              <i className="fa-solid fa-check" />
+                            </span>
+                            <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                              MCompliance Assurance
+                            </span>
+                          </div>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <div
                 className="theme-btn4 margin-t32 d-inline-block margn-left"
                 data-aos="fade-up"
@@ -62,13 +118,13 @@ const HeroSectionFourth = ({ bgDark }) => {
             <div className="hero-img-wrap position-relative">
               {!bgDark && (
                 <ul className="position-absolute animate-element parallax-element shape-service hide-medium">
-                  <li className="layer" data-depth="0.03">
+                  {/* <li className="layer" data-depth="0.03">
                     <img
                       src="/color-shape/image-1.svg"
                       alt="shape"
                       className="img-fluid position-absolute color-shape-1"
                     />
-                  </li>
+                  </li> */}
                   <li className="layer" data-depth="0.02">
                     <img
                       src="/color-shape/feature-2.svg"

@@ -7,7 +7,7 @@ import TextArea from "antd/es/input/TextArea";
 import { sendMessagePost } from "../ApiService/apiservice";
 import { ArrowRightOutlined } from "@ant-design/icons";
 
-const CtaSubscribe = () => {
+const CtaSubscribe = ({ rafBackGround, codeRootBacground }) => {
   const [isModalVisible, setIsModalVisible] = useState(false);
   const [selectedItems, setSelectedItems] = useState([]);
   const [form] = Form.useForm();
@@ -44,42 +44,52 @@ const CtaSubscribe = () => {
   return (
     <>
       <section
-        className="cta-subscribe   position-relative overflow-hidden "
-        style={{ background: "#002147", padding: "40px 0px" }}
+        className={`cta-subscribe   position-relative overflow-hidden ${
+          rafBackGround ? "backgroundcolortestimonials" : ""
+        }`}
+        style={{ padding: "40px 0px" }}
       >
-        <div className="container">
-          <div className="row justify-content-center">
-            <div className="col-lg-7 col-md-8">
-              <div className="subscribe-info-wrap text-center position-relative z-2">
-                <div className="section-heading">
-                  <h4 className="h5 text-warning">
-                    Let us Try! Get Free Support
-                  </h4>
-                  <h2 className="text-white">Start Your 14-Day Free Trial</h2>
-                  <p className="text-white">
-                    We can help you to create your dream website for better
-                    business revenue.
-                  </p>
-                </div>
+        <div>
+          <div
+            className={`container ${
+              codeRootBacground ? "coderootBackgroundtestimonials" : ""
+            }`}
+          >
+            <div className="row justify-content-center">
+              <div className="col-lg-7 col-md-8">
+                <div className="subscribe-info-wrap text-center position-relative z-2">
+                  <div className="section-heading">
+                    <h4 className="h5 text-warning">
+                      Let us Try! Get Free Support
+                    </h4>
+                    <h2 className="text-white mb-3">
+                      Get Started with 5 Trials!
+                    </h2>
+                    <p className="text-white">
+                      Would you be interested in more trails? Contact us here
+                      for more information on extended access.
+                    </p>
+                  </div>
 
-                <div
-                  className="theme-btn4  d-inline-block margn-left button_full_large"
-                  data-aos="fade-up"
-                  data-aos-duration={800}
-                  style={{ cursor: "pointer" }}
-                >
                   <div
-                    className="theme-btn5 font-outfit font-14  weight-700 "
-                    style={{ marginRight: "10px" }}
-                    onClick={showModal}
+                    className="theme-btn4  d-inline-block margn-left button_full_large"
+                    data-aos="fade-up"
+                    data-aos-duration={800}
+                    style={{ cursor: "pointer" }}
                   >
-                    <div className="d-flex">
-                      <div>Get Start</div>
-                      <div
-                        className="button_white_right_arrow"
-                        style={{ marginTop: "-4px" }}
-                      >
-                        <ArrowRightOutlined />
+                    <div
+                      className="theme-btn5 font-outfit font-14  weight-700 "
+                      style={{ marginRight: "10px" }}
+                      onClick={showModal}
+                    >
+                      <div className="d-flex">
+                        <div>Get Start</div>
+                        <div
+                          className="button_white_right_arrow"
+                          style={{ marginTop: "-4px" }}
+                        >
+                          <ArrowRightOutlined />
+                        </div>
                       </div>
                     </div>
                   </div>

@@ -5,6 +5,7 @@ import Toaster from "../../components/toaster/page";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+import ContactFormDesign from "../contactFormDesign/page";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -137,7 +138,7 @@ export default function Home() {
           content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
         />
         <link rel="canonical" href="https://encipherhealth.com/contact" />
-       
+
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -164,7 +165,8 @@ export default function Home() {
         breadcrumbTitle="Get in touch with us! "
       >
         <div>
-          <div
+          <ContactFormDesign />
+          {/* <div
             className="contcatinner2-scetio-area "
             style={{ padding: "90px 0px 90px" }}
           >
@@ -369,7 +371,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </Layout>
       <noscript>
@@ -392,11 +394,11 @@ export default function Home() {
   );
 }
 
-
-
-{/* <meta property="og:title" content="Contact Us | Encipher Health" />
+{
+  /* <meta property="og:title" content="Contact Us | Encipher Health" />
 <meta
   property="og:description"
   content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
 />
-<meta property="og:url" content="https://encipherhealth.com/contact" /> */}
+<meta property="og:url" content="https://encipherhealth.com/contact" /> */
+}

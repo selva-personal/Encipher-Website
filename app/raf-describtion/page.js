@@ -26,7 +26,7 @@ const RAFContent = () => {
                   className="case-study-header text-center margin-b60"
                   style={{ marginBottom: "23px" }}
                 >
-                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 mb-4">
                     Accurate RAF scoring ensures compliance and optimizes
                     reimbursements
                   </h1>
@@ -47,7 +47,7 @@ const RAFContent = () => {
                       of risk-adjusted care delivery.
                     </p>
 
-                    <div>
+                    {/* <div>
                       <img
                         src="/assets/images/raf-totalizer/rams.png"
                         alt="Alternative content for small screens"
@@ -78,7 +78,7 @@ const RAFContent = () => {
                           </div>
                         </div>
                       </div>
-                    </div>
+                    </div> */}
                     <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
                       By leveraging advanced tools and analytics, healthcare
                       providers can enhance the accuracy of their RAF scores,
@@ -104,6 +104,9 @@ const RAFContent = () => {
                         src="/assets/images/raf-totalizer/RAF-LOGO.png"
                         alt="widget-img"
                         className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
+                        style={{
+                          boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        }}
                       />
                     </li>
                     <li className="layer" data-depth="0.02">
@@ -111,7 +114,10 @@ const RAFContent = () => {
                         src="/assets/images/raf-totalizer/cms-hcc.png"
                         alt="widget-img"
                         className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom"
-                        style={{ borderRadius: "20px" }}
+                        style={{
+                          borderRadius: "20px",
+                          boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        }}
                       />
                     </li>
                   </ul>
@@ -119,7 +125,11 @@ const RAFContent = () => {
                     src="/assets/images/raf-totalizer/raf-dashboard.jpg"
                     alt="dashboard-img"
                     className="img-fluid position-relative rounded-custom mt-5"
-                    style={{ borderRadius: "20px" }}
+                    style={{
+                      borderRadius: "20px",
+                      boxShadow:
+                        "rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px",
+                    }}
                   />
                 </div>
               </div>
@@ -138,7 +148,7 @@ const RAFContent = () => {
                       in risk-adjusted settings, ultimately improving overall
                       healthcare delivery and efficiency.
                     </p>
-                    <div>
+                    {/* <div>
                       <img
                         src="/assets/images/raf-totalizer/rams.png"
                         alt="Alternative content for small screens"
@@ -169,7 +179,7 @@ const RAFContent = () => {
                           </div>
                         </div>
                       </div>
-                    </div>
+                    </div> */}
                     <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
                       By leveraging advanced tools and analytics, healthcare
                       providers can enhance the accuracy of their RAF scores,

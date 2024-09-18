@@ -20,7 +20,6 @@ export default function Cta3() {
   };
 
   const formSubmit = async (event) => {
-    console.log(inputValue);
     event.preventDefault();
     if (inputValue.email != "") {
       const regex = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/;
@@ -48,7 +47,6 @@ export default function Cta3() {
         setError(true);
       }
     } else {
-      console.log(inputValue.email);
       setErrormsg("Place enter the email address");
       setError(true);
     }

@@ -2,7 +2,6 @@ import RegularButton from "../button";
 import "./styles.css";
 
 export default function ApiData({ apiData = [] }) {
-  console.log(apiData, "apiData");
   return (
     <div
       style={{
@@ -23,7 +22,10 @@ export default function ApiData({ apiData = [] }) {
             }}
           >
             <div className="col-12 d-flex align-items-start justify-content-start mt-3 ">
-              <span className="trust1 font-ks font-16 lineh-16 weight-600 color margin-b10 " style={{borderRadius:"10px"}}>
+              <span
+                className="trust1 font-ks font-16 lineh-16 weight-600 color margin-b10 "
+                style={{ borderRadius: "10px" }}
+              >
                 Summary
               </span>
             </div>
@@ -81,11 +83,12 @@ export default function ApiData({ apiData = [] }) {
               margin: "5px",
             }}
           >
-            
-
             <div className="col-12 d-flex align-items-start justify-content-start mt-3 ">
-              <span className="trust1 font-ks font-16 lineh-16 weight-600 color margin-b10 " style={{borderRadius:"10px"}}>
-              CMS-HCC-V24 & V28
+              <span
+                className="trust1 font-ks font-16 lineh-16 weight-600 color margin-b10 "
+                style={{ borderRadius: "10px" }}
+              >
+                CMS-HCC-V24 & V28
               </span>
             </div>
             <div className="margin-b30">

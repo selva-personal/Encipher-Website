@@ -115,8 +115,7 @@ export default function Blog7() {
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Risk Adjustment Programs for Providers in Value-Based
-                    Healthcare
+                    Risk Adjustment Programs for Providers in Value-Based care
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
                     Expanding value-based contracts with payers burdens clinical

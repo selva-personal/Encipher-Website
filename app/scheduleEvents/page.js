@@ -52,7 +52,6 @@ const ScheduleEvents = ({ open, setOpen }) => {
   ];
   const selectTime = (value) => {
     setIsTimeSelect(value);
-    console.log(value);
   };
   const onFinish = async (form) => {
     setBtnTitle("Loading...");
@@ -61,7 +60,6 @@ const ScheduleEvents = ({ open, setOpen }) => {
       .tz(inputDateTime, selectedItems)
       .utc()
       .format("YYYY-MM-DD HH:mm:ss");
-    console.log(gmtDateTime, "");
     const outputDateTime = moment(gmtDateTime).toISOString();
     form.datetime = inputDateTime;
     var result = await eventSchedulePost(form);
@@ -88,12 +86,10 @@ const ScheduleEvents = ({ open, setOpen }) => {
   };
 
   const handleOnChangePicker = (date) => {
-    console.log(date);
     var alldata = moment(date);
     var dateForamt = moment(date).format("YYYY-MM-DD");
     var day = alldata.format("ddd");
     var month = alldata.format("MMM");
-    console.log(day);
     setSelectDate(dateForamt);
     setSelectMonth(month);
     setSelectDay(day);

@@ -3,10 +3,7 @@ import "./styles.css";
 
 const SecondRAF = () => {
   return (
-    <section
-      className="customer-review pb-120 "
-      style={{ background: "#002147" }}
-    >
+    <section className="customer-review  " style={{ background: "#002147" }}>
       <div className="container">
         <div className="row">
           <div className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2">
@@ -22,9 +19,9 @@ const SecondRAF = () => {
             competitive landscape.
           </p>
         </div>
-        <div className="row">
+        <div className="row ">
           <div className="col-lg-3 col-md-3">
-            <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
               <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <img
                   src="/assets/images/raf-totalizer/Accurate-Risk-Assessment.png"
@@ -33,21 +30,21 @@ const SecondRAF = () => {
                   className="img-fluid m-auto"
                 />
               </div>
-              <div className="review-info-content mt-2 textcolor">
+              <div className="review-info-content mt-2 textcolor font-outfit">
+                <h5 className="font-outfit mb-2"> Accurate Risk Assessment</h5>
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts  hoverbenifit"
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
                   {" "}
-                  <b className="font-18">Accurate Risk Assessment</b> Empowers
-                  providers to identify and manage high-risk patients
+                  Empowers providers to identify and manage high-risk patients
                   effectively
                 </p>
               </div>
             </div>
           </div>
           <div className="col-lg-3 col-md-3">
-            <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
               <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <img
                   src="/assets/images/raf-totalizer/Optimized-Reimbursement.png"
@@ -57,19 +54,20 @@ const SecondRAF = () => {
                 />
               </div>
               <div className="review-info-content mt-2 textcolor">
+                <h5 className="font-outfit mb-2"> Optimized Reimbursement</h5>
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts"
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
                   {" "}
-                  <b className="font-18"> Optimized Reimbursement</b> Providers
-                  maximize reimbursements with precise RAF score calculations
+                  Providers maximize reimbursements with precise RAF score
+                  calculations
                 </p>
               </div>
             </div>
           </div>
           <div className="col-lg-3 col-md-3">
-            <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
               <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <img
                   src="/assets/images/raf-totalizer/Resource-Allocation.png"
@@ -79,20 +77,44 @@ const SecondRAF = () => {
                 />
               </div>
               <div className="review-info-content mt-2 textcolor">
+                <h5 className="font-outfit mb-2"> Resource Allocation</h5>
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts"
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
                   {" "}
-                  <b className="font-18">Resource Allocation</b> <br></br>{" "}
                   Identifies intensive care patients for efficient resource
                   distribution
                 </p>
               </div>
             </div>
           </div>
+          {/* <div className="col-lg-3 col-md-3">
+            <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
+                <img
+                  src="/assets/images/raf-totalizer/Resource-Allocation.png"
+                  width="130"
+                  alt="facebook"
+                  className="img-fluid m-auto"
+                />
+              </div>
+              <div className="review-info-content mt- textcolor">
+                <h5 className="font-outfit  "> Resource Allocation</h5>
+
+                <p
+                  className="font-outfit font-16 lineh-26 weight-400  ts"
+                  style={{ fontSize: "16px", marginBottom: "0px" }}
+                >
+                  {" "}
+                  Identifies intensive care patients for efficient resource
+                  distribution
+                </p>
+              </div>
+            </div>
+          </div> */}
           <div className="col-lg-3 col-md-3">
-            <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-5 p-4">
+            <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
               <div class="process-icon border border-light bg-custom-light rounded-custom p-3">
                 <img
                   src="/assets/images/raf-totalizer/Compliance-and-Reporting.png"
@@ -102,11 +124,12 @@ const SecondRAF = () => {
                 />
               </div>
               <div className="review-info-content mt-2 textcolor">
+                <h5 className="font-outfit mb-2">Compliance and Reporting</h5>
+
                 <p
                   className="font-outfit font-16 lineh-26 weight-400  ts"
                   style={{ fontSize: "16px", marginBottom: "0px" }}
                 >
-                  <b className="font-18">Compliance and Reporting</b> <br />{" "}
                   Ensures CMS compliance through accurate RAF calculations,
                   avoiding penalties
                 </p>

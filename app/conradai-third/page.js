@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import Image from "next/image";
 import "./styles.css";
@@ -6,7 +7,7 @@ import {
   ExclamationCircleTwoTone,
 } from "@ant-design/icons";
 
-const FeatureImgContentTwo = ({ bgWhite }) => {
+const FeatureImgContentTwo = () => {
   return (
     <section className="feature-section-two ptb-120 bg-light">
       <div className="container">
@@ -24,7 +25,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <li className="d-flex align-items-start mb-4">
                   <div className="icon-box bg-primary rounded me-4">
                     <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg" />
+                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
                     </span>
                   </div>
                   <div className="icon-content">
@@ -38,7 +39,7 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                 <li className="d-flex align-items-start mb-4">
                   <div className="icon-box bg-danger rounded me-4">
                     <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg" />
+                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
                     </span>
                   </div>
                   <div className="icon-content">
@@ -51,9 +52,24 @@ const FeatureImgContentTwo = ({ bgWhite }) => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-dark rounded me-4">
+                  <div className="icon-box bg-warning rounded me-4">
                     <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg" />
+                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
+                    </span>
+                  </div>
+                  <div className="icon-content">
+                    <h3 className="h5">Efficiency & Accountability</h3>
+                    <p>
+                      Objectively transition prospective collaboration and
+                      idea-sharing without focused maintain focused niche
+                      markets niches.
+                    </p>
+                  </div>
+                </li>
+                <li className="d-flex align-items-start mb-4">
+                  <div className="icon-box bg-info rounded me-4">
+                    <span className="fas text-white">
+                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
                     </span>
                   </div>
                   <div className="icon-content">

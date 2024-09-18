@@ -15847,3 +15847,7 @@ pre {
 .read-more-link1:hover .icon-arrow {
   transform: translateX(10px); /* Moves the icon 10px to the right */
 }
+
+.serviceheadhover h2:hover {
+  color:white
+}

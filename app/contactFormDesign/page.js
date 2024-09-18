@@ -160,17 +160,9 @@ export default function ContactFormDesign() {
     }
     setErrors(newErrors);
   };
-
-  console.log(value);
-
   return (
     <>
       <div id="form_details" className="contact2-section-area section-padding5">
-        <img
-          src="/assets/images/icons2/halfcircle.png"
-          alt="noImage"
-          className="elementor14 aniamtion-key-1"
-        />
         <div className="container">
           <div className="row">
             <div className="col-lg-12" style={{ marginBottom: "90px" }}>
@@ -487,11 +479,6 @@ export default function ContactFormDesign() {
             </div>
           </div>
         </div>
-        <img
-          src="/assets/images/icons2/line1(1).png"
-          className="elementor13"
-          alt="noImage"
-        />
       </div>
     </>
   );

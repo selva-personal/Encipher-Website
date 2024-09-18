@@ -175,10 +175,6 @@ export default function Home() {
     setErrors(newErrors);
   };
 
-  useEffect(() => {}, []);
-
-  console.log(value);
-
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isModalOpenMobile, setIsModalOpenMobile] = useState(false);
 

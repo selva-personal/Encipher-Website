@@ -45,3 +45,31 @@ h6 {
   width: 20px; /* Adjust the width as per the icon size */
   opacity: 1; /* Fully visible */
 }
+
+.popupinputfieldheight .ant-input-outlined {
+  height: 50px !important;
+}
+
+.selectpopupcontact .ant-select-selector {
+  cursor: text;
+  height: 50px !important;
+}
+
+/* .antmodalcontentmargin .ant-modal .ant-modal-body {
+  font-size: 14px;
+  line-height: 1.5714285714285714;
+  word-wrap: break-word;
+  padding: 0;
+  margin: 24px !important;
+} */
+.ant-modal .ant-modal-body {
+  font-size: 14px;
+  line-height: 1.5714285714285714;
+  word-wrap: break-word;
+  padding: 0;
+  margin: 24px !important;
+}
+.ant-modal .ant-modal-header {
+
+  text-align: center !important;
+}

@@ -122,7 +122,7 @@ export default function BlogDetails() {
 
     if (formValid) {
       setBtnTitle("Loading...");
-      console.log(blogidentify);
+      
       const result = await leaveaReplay(inputValue, blogidentify);
       if (result?.status == 200) {
         setInputValue({
@@ -148,16 +148,14 @@ export default function BlogDetails() {
         setToasterMessage("Send Message Failed");
       }
     }
-    console.log(blogidentify);
+   
     setBtnTitle("Submit");
     setErrors(newErrors);
   };
   const clogscomments = async (blogidentify) => {
-    console.log(blogidentify);
+   
     const result = await BlogComments(blogidentify);
     if (result?.status == 200) {
-      console.log(result);
-      console.log(result.data.leaveAReplyResponseDTOList);
       setComents(result.data.leaveAReplyResponseDTOList);
       setCount(result.data.count);
     }

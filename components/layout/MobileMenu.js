@@ -91,7 +91,6 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   style={{ color: "white" }}
                   className="submenu-button"
                   onClick={() => {
-                    console.log("click");
                     handleToggle(2);
                   }}
                 >
@@ -159,7 +158,6 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   style={{ color: "white" }}
                   className="submenu-button"
                   onClick={() => {
-                    console.log("click");
                     handleToggle(4);
                   }}
                 >

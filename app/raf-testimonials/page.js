@@ -38,7 +38,7 @@ const TestimonialFive = () => {
       name: "Vignesh Kumar Ezhilarasan",
       role: " Founder @ ALPINE PRO HEALTH LLP",
       paragraph:
-        "Encipher Health's automation of risk adjustment coding anesthesia coding has been a transformative addition for Alpine Pro Health. Their cutting-edge solutions not only enhance accuracy but also boost efficiency, making our coding processes more streamlined and effective. A crucial partner in advancing healthcare operations.",
+        "Encipher Health's automation of risk adjustment coding and anesthesia coding has been a transformative addition for Alpine Pro Health. Their cutting-edge solutions not only enhance accuracy but also boost efficiency, making our coding processes more streamlined and highly effective. A crucial partner in advancing healthcare operations",
     },
     {
       name: "Priyadharshini",
@@ -50,7 +50,7 @@ const TestimonialFive = () => {
       name: "Logesh Ramesh",
       role: "3470",
       paragraph:
-        "Using Encipher Health’s Cogent AI has revolutionized our HCC code reviews and ICD-10-CM coding. The efficiency gained from automated chart reviews has significantly reduced turnaround time, allowing us to maximize productivity. The detailed HCC summary reports and automation in risk adjustment and anesthesia coding have greatly improved our accuracy and efficiency. Encipher Health is an invaluable partner in optimizing our healthcare operations.",
+        "Encipher Health's Cogent AI has been a game-changer for our organization. The automated chart reviews and detailed HCC summary reports have streamlined our coding processes, significantly improving accuracy and turnaround time. Encipher Health's expertise and innovative solutions have been invaluable in optimizing our healthcare operations and maximizing productivity.",
     },
   ];
 
@@ -61,7 +61,7 @@ const TestimonialFive = () => {
           <div className="col-md-10 col-lg-6">
             <div className="section-heading text-center">
               <h4 className="h5 font-nunito">Testimonial</h4>
-              <h2 className="font-nunito">What's Clients Say</h2>
+              <h2 className="font-nunito">Our Customers Say it Best</h2>
               <p className="font-nunito">
                 Your journey to Encipher Health starts now. Schedule a
                 consultation to begin the process of Empowering Revenue Growth

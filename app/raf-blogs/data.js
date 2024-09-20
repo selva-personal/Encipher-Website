@@ -4,7 +4,7 @@ const blogFeatureData = [
     image: "/assets/images/cogentai/Elevating-Healthcare.png",
     type: "Design",
     header:
-      "Navigating the Benifits: Risk Adjustment Programs for Providers in Value-Based Healthcare",
+      "Risk Adjustment Programs for Providers in Value-Based Healthcare",
     info: "Expanding value-based contracts with payers burdens clinical teams administratively.",
     profilePic: "/assets/images/cogentai/Elevating-Healthcare.png",
     author: "Jane Martin",

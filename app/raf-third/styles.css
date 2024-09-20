@@ -63,3 +63,15 @@
 .longcardhover:hover {
   transform: scale(1.05);
 }
+.firstCardColor {
+  background: rgb(79, 186, 205);
+}
+.secondCardColor {
+  background: rgb(134, 13, 204);
+}
+.thirdCardColor {
+  background: rgb(39, 54, 255);
+}
+.fourthCardColor {
+  background: rgb(54, 1, 130);
+}

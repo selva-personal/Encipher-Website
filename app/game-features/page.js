@@ -4,7 +4,10 @@ import Link from "next/link";
 
 export default function GameFeatures() {
   return (
-    <section className=" position-relative overflow-hidden">
+    <section
+      className=" position-relative overflow-hidden "
+      style={{ background: "#f4f8ff" }}
+    >
       <div
         className="client2-scetion-area service2-section-areas-first "
         style={{ paddingBottom: "86px" }}
@@ -52,8 +55,12 @@ export default function GameFeatures() {
                 data-aos-duration={1000}
               >
                 <div
-                  className="service3-boxarea1 margin-b30"
-                  style={{ marginTop: "20px" }}
+                  className="service3-boxarea1 margin-b30 "
+                  style={{
+                    marginTop: "20px",
+                    boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
+                    
+                  }}
                 >
                   <div className="service3-icon">
                     <img

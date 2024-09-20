@@ -28,14 +28,14 @@ export default function Blog7() {
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
                     <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                      <p style={{ color: "white" }}>Maximize</p>
+                      <p style={{ color: "white" }}>Coding & Billing</p>
                     </span>
                   </div>
                   <Link
                     href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Investment strategies: Building wealth with confidence
+                    The Modern Approach to Medical Coding and Billing
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
                     Rapid healthcare evolution sees AI transforming medical
@@ -44,6 +44,7 @@ export default function Blog7() {
                   <Link
                     href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
+                    style={{ color: "#0d6efd" }}
                   >
                     Read More
                     <ArrowRightOutlined
@@ -67,7 +68,7 @@ export default function Blog7() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Maximize</p>
+                        <p style={{ color: "white" }}>Medical Coding</p>
                       </span>
                     </div>
                   </div>
@@ -84,6 +85,7 @@ export default function Blog7() {
                   <Link
                     href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
+                    style={{ color: "#0d6efd" }}
                   >
                     Read More
                     <ArrowRightOutlined
@@ -107,7 +109,7 @@ export default function Blog7() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Maximize</p>
+                        <p style={{ color: "white" }}>Management</p>
                       </span>
                     </div>
                   </div>
@@ -115,7 +117,7 @@ export default function Blog7() {
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Risk Adjustment Programs for Providers in Value-Based care
+                    Risk Adjustment Programs for Providers in Value-Based Care
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
                     Expanding value-based contracts with payers burdens clinical
@@ -124,6 +126,7 @@ export default function Blog7() {
                   <Link
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
+                    style={{ color: "#0d6efd" }}
                   >
                     Read More
                     <ArrowRightOutlined

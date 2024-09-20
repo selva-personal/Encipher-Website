@@ -8,7 +8,7 @@ const SecondRAF = () => {
         <div className="row">
           <div className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2">
             <h2 className="fw-medium h4 font-outfit font-44 weight-600 lineh-52 ">
-              Why Choose RAF Totalizer
+              Why Choose <span className="text-warning">RAF</span> {" "}Totalizer
             </h2>
           </div>
           <p className="mb-4 text-white d-flex justify-content-center text-center font-ks font-16 lineh-26 weight-500 colorp margin-b24">

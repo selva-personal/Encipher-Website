@@ -3,6 +3,8 @@ import React from "react";
 import Link from "next/link";
 import HeroTitle from "../herotitle/page";
 import "./styles.css";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 
 const RAFContent = () => {
   return (
@@ -27,8 +29,9 @@ const RAFContent = () => {
                   style={{ marginBottom: "23px" }}
                 >
                   <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 mb-4">
-                    Accurate RAF scoring ensures compliance and optimizes
-                    reimbursements
+                    Accurate{" "}
+                    <span style={{ color: "rgb(255, 57, 81)" }}>RAF</span>{" "}
+                    scoring ensures compliance and optimizes reimbursements
                   </h1>
 
                   <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
@@ -84,6 +87,102 @@ const RAFContent = () => {
                       providers can enhance the accuracy of their RAF scores,
                       leading to better financial and health outcomes.
                     </p>
+                    <div className="about3-listarea ">
+                      <div className="row">
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-author-list margin-t32 margin-b12 ">
+                            <ul>
+                              <li className="">
+                                <div className="d-flex">
+                                  {/* <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span> */}
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Accurate Risk Scoring
+                                  </span>
+                                </div>
+                              </li>
+                              <li>
+                                <div className="d-flex">
+                                  {/* <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span> */}
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    MEAT Validation
+                                  </span>
+                                </div>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div
+                          className="col-lg-6"
+                          data-aos="fade-left"
+                          data-aos-duration={1000}
+                        >
+                          <div className="about3-author-list  subtypechhange">
+                            <ul>
+                              <li>
+                                <div className="d-flex">
+                                  {/* <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span> */}
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Data-Driven Insights
+                                  </span>
+                                </div>
+                              </li>
+                              <li>
+                                <div className="d-flex">
+                                  {/* <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span> */}
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Financial Reimbursement
+                                  </span>
+                                </div>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -101,12 +200,12 @@ const RAFContent = () => {
                   <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
                     <li className="layer" data-depth="0.04">
                       <img
-                        src="/assets/images/raf-totalizer/raf-logo-bacground.png"
+                        src="/assets/images/raf-totalizer/logo.png"
                         alt="widget-img"
                         className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
                         style={{
                           boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
-                          borderRadius:"20px"
+                          borderRadius: "20px",
                         }}
                       />
                     </li>
@@ -141,7 +240,10 @@ const RAFContent = () => {
               >
                 <div className="about-pages-area about-pages2-area rafdeswebview">
                   <div className="about-textarea">
-                    <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24 ">
+                    <p
+                      className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24 "
+                      style={{ textAlign: "start" }}
+                    >
                       Accurately determining the Risk Adjustment Factor (RAF)
                       Score is crucial for healthcare organizations. It
                       streamlines operations, ensures regulatory compliance,
@@ -181,7 +283,10 @@ const RAFContent = () => {
                         </div>
                       </div>
                     </div> */}
-                    <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24">
+                    <p
+                      className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp margin-b24"
+                      style={{ textAlign: "start" }}
+                    >
                       By leveraging advanced tools and analytics, healthcare
                       providers can enhance the accuracy of their RAF scores,
                       leading to better financial and health outcomes.
@@ -239,21 +344,34 @@ const RAFContent = () => {
                             <ul>
                               <li className="">
                                 <div className="d-flex">
-                                  <span className="check3-icon margin-b">
+                                  {/* <span className="check3-icon margin-b">
                                     <i className="fa-solid fa-check" />
-                                  </span>
+                                  </span> */}
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Data-Driven Insights
+                                    Accurate Risk Scoring
                                   </span>
                                 </div>
                               </li>
                               <li>
                                 <div className="d-flex">
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Annual Documentation
+                                    MEAT Validation
                                   </span>
                                 </div>
                               </li>
@@ -265,25 +383,35 @@ const RAFContent = () => {
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
-                          <div className="about3-author-list  subtypechhange">
+                          <div className="about3-author-list  subtypechhange margin-t32 margin-b12">
                             <ul>
                               <li>
                                 <div className="d-flex">
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    MEAT Framework
+                                    Data-Driven Insights
                                   </span>
                                 </div>
                               </li>
                               <li>
                                 <div className="d-flex">
-                                  <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span>
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(0, 33, 71)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    MEAT Framework
+                                    Financial Reimbursement
                                   </span>
                                 </div>
                               </li>

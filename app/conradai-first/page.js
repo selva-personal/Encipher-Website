@@ -1,84 +1,183 @@
-import React from "react";
-import Link from "next/link";
+"use client";
+import React, { useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 import "./styles.css";
 
-export default function EventAbout() {
+const EventTwo = ({ bgDark }) => {
+  const [showFirstList, setShowFirstList] = useState(true);
+  const handleLeftClick = () => {
+    setShowFirstList(true);
+  };
+
+  const handleRightClick = () => {
+    setShowFirstList(false);
+  };
   return (
-    <section
-      className="event-about"
-      style={{
-        background:
-          "url('/assets/images/conrodAI/about-bg.jpg')no-repeat center center/cover",
-      }}
-    >
-      <div className="container">
-        <div className="row align-items-center">
-          <div className="col-lg-6 col-md-12">
-            <div className="ev-ab-img position-relative ms-0 ms-lg-5">
-              <img
-                src="/assets/images/conrodAI/about-img-1.png"
-                className="img-fluid z-5 position-relative"
-                alt="men"
-              />
-              <img
-                src="/assets/images/conrodAI/about-img-2.png"
-                className="img-fluid ev-about-img-one z-5"
-                alt="men"
-              />
-              <ul className="list-unstyled">
-                <li>
-                  <h4>
-                    Global Conference <span className="text-pink">2022</span>
-                  </h4>
-                </li>
-                <li></li>
-              </ul>
-            </div>
-          </div>
-          <div className="col-lg-6 col-md-12">
-            <div className="p-3">
-              <span className="text-pink fw-bold mb-3 d-inline-block">
-                About The Quiety
-              </span>
-              <h2 className="mb-4">The Digital Product Quiety is back</h2>
-              <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse varius enim in eros elementum tristique. Aenean
-                faucibus nibh et justo cursus id rutrum lorem imperdiet. Nunc ut
-                sem vitae risus tristique synergy and ethical catalysts for
-                change.
-              </p>
-              <p className="mb-4">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse varius enim in eros elementum tristique.
-              </p>
-              <div>
-                <Link href="/signup">
-                  <div className="btn btn-primary bg-pink me-3 mb-2 mb-lg-0 mb-md-0">
-                    Register Now
+    <>
+      <section
+        className={`hero-section contenttopbottom   ${
+          bgDark ? "bg-dark" : "bg-white"
+        }`}
+        style={{
+          background:
+            "url('/shape/dot-dot-wave-shape.svg')no-repeat bottom center",
+        }}
+      >
+        <div className="container">
+          <div className="row align-items-center justify-content-lg-between">
+            <div className="col-xl-5 col-lg-5">
+              <div className="welcome2-textarea">
+                <h2
+                  className="font-outfit font-ELogo256 weight-600 lineh-64 color-1 "
+                  style={{ color: "#ff3951" }}
+                >
+                  ConradAI
+                </h2>
+
+                <h3 className="font-outfit font-ELogo256 weight-600 lineh-35 color-17 mb-2">
+                  Transforming Radiology with Advanced Automation and AI
+                </h3>
+                <p className="font-16 lineh-26 color-17 weight-400 font-outfit mb-2">
+                  Conrad AI is a cutting-edge radiology automation tool designed
+                  to elevate diagnostic accuracy and streamline radiology
+                  workflows. As the healthcare landscape shifts towards
+                  value-based care, Conrad AI addresses the pressing need for
+                  efficiency and precision in radiology practices. The tool
+                  leverages advanced artificial intelligence to optimize every
+                  stage of the radiology workflow, from image acquisition and
+                  quality control to results processing and presentation.
+                </p>
+                <p className="font-16 lineh-26 color-17 weight-400 font-outfit mb-2">
+                  Radiology relies on precise documentation and coding for
+                  billing; AI tools like Conrad AI enhance accuracy and
+                  efficiency significantly.
+                </p>
+                <div className="about3-listarea">
+                  <div className="row">
+                    <div
+                      className="col-lg-6"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                    >
+                      <div className="about3-author-list margin-t32 margin-b12">
+                        <ul>
+                          <li className="">
+                            <div className="d-flex">
+                              <FontAwesomeIcon
+                                icon={faCircleCheck}
+                                style={{
+                                  marginRight: "3px",
+                                  color: "rgb(0, 33, 71)",
+                                  marginBottom: "16px",
+                                }}
+                              />
+                              <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                Enhanced Patient Care
+                              </span>
+                            </div>
+                          </li>
+                          <li>
+                            <div className="d-flex">
+                              <FontAwesomeIcon
+                                icon={faCircleCheck}
+                                style={{
+                                  marginRight: "3px",
+                                  color: "rgb(0, 33, 71)",
+                                  marginBottom: "16px",
+                                }}
+                              />
+                              <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                Streamlined Workflow
+                              </span>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div
+                      className="col-lg-6"
+                      data-aos="fade-left"
+                      data-aos-duration={1000}
+                    >
+                      <div className="about3-author-list  subtypechhange margin-t32 margin-b12">
+                        <ul>
+                          <li>
+                            <div className="d-flex">
+                              <FontAwesomeIcon
+                                icon={faCircleCheck}
+                                style={{
+                                  marginRight: "3px",
+                                  color: "rgb(0, 33, 71)",
+                                  marginBottom: "16px",
+                                }}
+                              />
+                              <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                Regulatory Compliance
+                              </span>
+                            </div>
+                          </li>
+                          <li>
+                            <div className="d-flex">
+                              <FontAwesomeIcon
+                                icon={faCircleCheck}
+                                style={{
+                                  marginRight: "3px",
+                                  color: "rgb(0, 33, 71)",
+                                  marginBottom: "16px",
+                                }}
+                              />
+                              <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                Support for Value-Based Care
+                              </span>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
                   </div>
-                </Link>
-                <Link href="/request-for-demo">
-                  <div className="btn border-pink">Download PDF</div>
-                </Link>
+                </div>
+              </div>
+            </div>
+            <div
+              className="col-lg-6"
+              data-aos="zoom-out"
+              data-aos-duration={1000}
+            >
+              <div className="about-author-imges">
+                <div className="about1-img">
+                  <img
+                    src="/assets/images/conrodAI/conrodAI-dashboard.jpg"
+                    alt="noImage"
+                    className="about-img"
+                    style={{ borderRadius: "20px" }}
+                  />
+                  <img
+                    src="/assets/images/cogentai/elementor4.png"
+                    alt="noImage"
+                    className="elementor-4"
+                  />
+                </div>
+                <div
+                  style={{ display: "flex", justifyContent: "center" }}
+                  className="about2-img"
+                  data-aos="fade-up"
+                  data-aos-duration={1200}
+                >
+                  <img
+                    src="/assets/images/conrodAI/Conrad-AI-logo.png"
+                    alt="noImage"
+                    className="about-img2 aniamtion-key-2 "
+                    style={{ width: "250px" }}
+                  />
+                </div>
               </div>
             </div>
           </div>
         </div>
-        <ul className="elements list-unstyled d-none d-xl-block">
-          <li>
-            <img src="/event/star.png" alt="star" />
-          </li>
-          <li>
-            <img
-              src="/event/human-shape.png"
-              className="img-fluid"
-              alt="human"
-            />
-          </li>
-          <li></li>
-        </ul>
-      </div>
-    </section>
+      </section>
+    </>
   );
-}
+};
+
+export default EventTwo;

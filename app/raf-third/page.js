@@ -3,8 +3,7 @@ import "./styles.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 
-import { RightCircleOutlined } from "@ant-design/icons";
-import Link from "next/link";
+
 
 const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
   return (
@@ -152,10 +151,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div
-                  className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ background: "#dce7f2" }}
-                >
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 firstCardColor">
                   <span className="fal">
                     <img
                       src="/assets/images/raf-totalizer/data-intergration.png"
@@ -179,10 +175,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div
-                  className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ background: "#dce7f2" }}
-                >
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 secondCardColor">
                   <span className="fal">
                     <img
                       src="/assets/images/raf-totalizer/hcc-grouping.png"
@@ -207,10 +200,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div
-                  className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ background: "#dce7f2" }}
-                >
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 thirdCardColor">
                   <span className="fal">
                     <img
                       src="/assets/images/raf-totalizer/automated-calculation.png"
@@ -235,10 +225,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div
-                  className="icon-box  rounded-circle bg-success-soft mb-32 w-25"
-                  style={{ background: "#dce7f2" }}
-                >
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 fourthCardColor">
                   <span className="">
                     <img
                       src="/assets/images/raf-totalizer/reporting-and-analysis.png"

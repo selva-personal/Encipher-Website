@@ -23,6 +23,7 @@ import dynamic from "next/dynamic";
 import TestimonialFive from "../raf-testimonials/page";
 import CtaSubscribe from "../pop-up-contact/page";
 import RAFBlogs from "../raf-blogs-content/page";
+import TestimonialTwo from "../two-testimonials/page";
 
 const Layout = dynamic(() => import("../../components/layout/Layout"), {
   ssr: false,
@@ -205,7 +206,7 @@ export default function Home() {
           <RAFFourth />
 
           <CtaSubscribe rafBackGround />
-          <TestimonialFive />
+          <TestimonialTwo />
           <RAFBlogs />
           <div id="scroll-form">
             <ContactFormDesign />

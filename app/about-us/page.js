@@ -517,7 +517,7 @@ export default function Home() {
                     style={{
                       boxShadow: "rgba(99, 99, 99, 0.2) 0px 2px 8px 0px",
                       borderRadius: "20px",
-                      padding: "33px 0px 20px 19px",
+                      padding: "0px 0px 20px 19px",
                     }}
                   >
                     <div

@@ -318,7 +318,7 @@ const RafScoreCalculator = () => {
   };
 
   return (
-    <div style={{ paddingBottom:"50px"}}>
+    <div style={{ paddingBottom: "50px" }}>
       <div className={`container ${Style.containerAligned}`}>
         <div className={`py-5`}>
           {/* <div className="d-flex justify-content-between"\
@@ -473,6 +473,11 @@ const RafScoreCalculator = () => {
                     </div>
                     <div style={{ margin: "3px 0 0 30px", color: "#ff4d4f" }}>
                       {ageValidationMessage}
+                    </div>
+                    <div style={{marginLeft:"10px", marginTop:"5px"}}>
+                      {" "}
+                      <span style={{ color: "red" }}>*</span>Default base rate
+                      for RAF calculation is 800
                     </div>
                   </div>
                 </div>

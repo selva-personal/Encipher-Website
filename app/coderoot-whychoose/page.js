@@ -33,9 +33,10 @@ const FeatureImgTwo = () => {
                   width={120}
                   height={100}
                   layout="responsive"
-                  src="/assets/images/code-root/dashboard-img.png"
+                  src="/assets/images/code-root/coderootDashboard.png"
                   alt="feature img"
                   className="img-fluid shadow rounded-custom"
+                  style={{borderRadius:"20px"}}
                 />
               </div>
             </div>
@@ -52,16 +53,18 @@ const FeatureImgTwo = () => {
                     <LeftCircleOutlined />
                   </div> */}
                   <div
-                    className=" bg-danger borderradius-rounded  me-4"
+                    className="borderradius-rounded  me-4"
                     onClick={handleLeftClick}
+                    style={{ background: "#0d6efd" }}
                   >
                     <i className="fas text-white p-2">
                       <LeftOutlined />
                     </i>
                   </div>
                   <div
-                    className=" bg-danger borderradius-rounded  me-4"
+                    className="borderradius-rounded  me-4"
                     onClick={handleRightClick}
+                    style={{ background: "#0d6efd" }}
                   >
                     <i className="fas text-white p-2">
                       <RightOutlined />

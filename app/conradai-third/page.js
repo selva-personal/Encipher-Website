@@ -9,12 +9,15 @@ import {
 
 const FeatureImgContentTwo = () => {
   return (
-    <section className="feature-section-two ptb-120 bg-light">
+    <section
+      className="feature-section-two  bg-light"
+      style={{ padding: "222px 0px 0px 0px" }}
+    >
       <div className="container">
         <div className="row align-items-center justify-content-center">
           <div className="col-lg-6 col-md-12">
             <div className="section-heading">
-              <h4 className="h5 text-primary">Our Values</h4>
+              <h4 className="h5 text-primary">Our Benifits</h4>
               <h2>The Core Values that Drive Everything</h2>
               <p>
                 Quickly incubate functional channels with multidisciplinary
@@ -24,56 +27,67 @@ const FeatureImgContentTwo = () => {
               <ul className="list-unstyled mt-5">
                 <li className="d-flex align-items-start mb-4">
                   <div className="icon-box bg-primary rounded me-4">
-                    <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
+                    <span className="fas text-white ">
+                      <img
+                        src="/assets/images/conrodAI/advanced-data-processing.png"
+                        alt="advanced-data-processing"
+                      />
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Pixel Perfect Design</h3>
+                    <h3 className="h5">Advance Data Processing</h3>
                     <p>
-                      Progressively foster enterprise-wide systems whereas
-                      equity invested web-readiness harness installed.
+                      Enhancing diagnosis through automation, analysis, and
+                      integration of imaging data.
                     </p>
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
                   <div className="icon-box bg-danger rounded me-4">
                     <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
+                      <img
+                        src="/assets/images/conrodAI/streamlined-workflow -integration.png"
+                        alt="advanced-data-processing"
+                      />
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Unique &amp; Minimal Design</h3>
+                    <h3 className="h5">Streamlined Workflow Integration</h3>
                     <p>
-                      Dramatically administrate progressive metrics without
-                      error-free globally simplify standardized engineer
-                      efficient strategic.
+                      Improving efficiency and patient care through integrated
+                      radiology processes.
                     </p>
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
                   <div className="icon-box bg-warning rounded me-4">
                     <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
+                      <img
+                        src="/assets/images/conrodAI/enhanced-diagnostic-support.png"
+                        alt="advanced-data-processing"
+                      />
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Efficiency & Accountability</h3>
+                    <h3 className="h5">Enhanced Diagnostic Support</h3>
                     <p>
-                      Objectively transition prospective collaboration and
-                      idea-sharing without focused maintain focused niche
-                      markets niches.
+                      Improving accuracy and efficiency in diagnosing conditions
+                      through advanced imaging.
                     </p>
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
                   <div className="icon-box bg-info rounded me-4">
                     <span className="fas text-white">
-                      <ExclamationCircleTwoTone className="fa-lg d-flex justify-content-center" />
+                      <img
+                        src="/assets/images/conrodAI/enhanced-performance-monitoring.png"
+                        alt="advanced-data-processing"
+                        style={{ width: "80%" }}
+                      />
                     </span>
                   </div>
                   <div className="icon-content">
-                    <h3 className="h5">Efficiency & Accountability</h3>
+                    <h3 className="h5">Efficient Performance Monitoring</h3>
                     <p>
                       Objectively transition prospective collaboration and
                       idea-sharing without focused maintain focused niche
@@ -89,15 +103,15 @@ const FeatureImgContentTwo = () => {
               <ul className="img-overlay-list list-unstyled position-absolute">
                 <li className="d-flex align-items-center bg-white rounded shadow-sm p-3">
                   <CheckCircleTwoTone className="fas fa-2x me-2 text-primary mb-1" />
-                  <h6 className="mb-0">Create a Free Account</h6>
+                  <h6 className="mb-0">Enhances coding accuracy</h6>
                 </li>
                 <li className="d-flex align-items-center bg-white rounded shadow-sm p-3">
                   <CheckCircleTwoTone className="fas fa-2x me-2 text-primary mb-1" />
-                  <h6 className="mb-0">Install Our Tracking Pixel</h6>
+                  <h6 className="mb-0">Improves workflow efficiency</h6>
                 </li>
                 <li className="d-flex align-items-center bg-white rounded shadow-sm p-3">
                   <CheckCircleTwoTone className="fas fa-2x me-2 text-primary mb-1" />
-                  <h6 className="mb-0">Start Tracking your Website</h6>
+                  <h6 className="mb-0">Promotes guideline adherence</h6>
                 </li>
               </ul>
               <Image

@@ -28,15 +28,14 @@ export default function RAFBlogs() {
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
                     <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                      <p style={{ color: "white" }}>Maximize</p>
+                      <p style={{ color: "white" }}>Healthcare</p>
                     </span>
                   </div>
                   <Link
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Navigating the Benifits: Risk Adjustment Programs for
-                    Providers in Value-Based Healthcare
+                    Risk Adjustment Programs for Providers in Value-Based Care
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
                     Expanding value-based contracts with payers burdens clinical
@@ -69,7 +68,7 @@ export default function RAFBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Maximize</p>
+                        <p style={{ color: "white" }}>Security</p>
                       </span>
                     </div>
                   </div>
@@ -77,13 +76,11 @@ export default function RAFBlogs() {
                     href="/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    The Vital Importance of Penetration Testing in HCC Coding
-                    and Risk Adjustment
+                    Importance of Penetration Testing in HCC Coding and RAF
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
-                    Healthcare depends on electronic systems, making
-                    cybersecurity and penetration testing crucial for
-                    safeguarding patient data.
+                    Healthcare relies on electronic systems; cybersecurity
+                    safeguards patient data.
                   </p>
                   <Link
                     href="/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
@@ -112,7 +109,9 @@ export default function RAFBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Maximize</p>
+                        <p style={{ color: "white" }}>
+                          Artificial Intelligence
+                        </p>
                       </span>
                     </div>
                   </div>

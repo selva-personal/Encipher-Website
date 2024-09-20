@@ -14,7 +14,9 @@ export default function WorkProcessFive() {
         <div className="row justify-content-center">
           <div className="col-lg-12">
             <div className="text-center mb-5">
-              <h2 className="text-white mb-3">Why Choose Conrad AI</h2>
+              <h2 className="text-white mb-3">
+                Why Choose <span style={{ color: "#ff3951" }}>Conrad AI</span>
+              </h2>
               <p className="text-white">
                 Transform your radiology practice with Conrad AI, which
                 leverages machine learning and analytics. Enhance workflow
@@ -27,8 +29,25 @@ export default function WorkProcessFive() {
         </div>
         <div className="row mb--150">
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0">
-              <img src="/assets/images/conrodAI/pi-1.png" alt="icon" />
+            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+              <div
+                style={{
+                  width: "70px",
+                  height: "70px",
+                  borderRadius: "50%",
+                  padding: "15px",
+                }}
+                className="d-flex justify-content-center align-items-center firstCardColor1"
+              >
+                <img
+                  src="/assets/images/conrodAI/Optimize-Workflow-Efficienct.png"
+                  alt="icon"
+                  style={{
+                    transition: "transform 0.3s ease",
+                  }}
+                  className="zoom-image"
+                />
+              </div>
               <h6 className="mt-3">Optimize Workflow Efficienct</h6>
               <p className="mb-0">
                 Effortlessly streamline radiology and accelerate diagnostics
@@ -36,8 +55,22 @@ export default function WorkProcessFive() {
             </div>
           </div>
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0">
-              <img src="/assets/images/conrodAI/pi-1.png" alt="icon" />
+            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+              <div
+                style={{
+                  width: "70px",
+                  height: "70px",
+                  borderRadius: "50%",
+                  padding: "10px",
+                }}
+                className="d-flex justify-content-center align-items-center secondCardColor2"
+              >
+                <img
+                  src="/assets/images/conrodAI/Enhance-Diagnostic-Accuracy-white.png"
+                  alt="icon"
+                />
+              </div>
+
               <h6 className="mt-3">Enhance Diagnostic Accuracy</h6>
               <p className="mb-0">
                 Enhance diagnostic precision with advanced AI algorithms
@@ -45,8 +78,21 @@ export default function WorkProcessFive() {
             </div>
           </div>
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0">
-              <img src="/assets/images/conrodAI/pi-1.png" alt="icon" />
+            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+              <div
+                style={{
+                  width: "70px",
+                  height: "70px",
+                  borderRadius: "50%",
+                  padding: "10px",
+                }}
+                className="d-flex justify-content-center align-items-center thirdCardColor3"
+              >
+                <img
+                  src="/assets/images/conrodAI/Radiologist-Burnout.png"
+                  alt="icon"
+                />
+              </div>
               <h6 className="mt-3">Reduce Radiologist Burnout</h6>
               <p className="mb-0">
                 Reduces radiologist workload and prevents burnout
@@ -54,9 +100,22 @@ export default function WorkProcessFive() {
             </div>
           </div>
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0">
-              <img src="/assets/images/conrodAI/pi-1.png" alt="icon" />
-              <h6 className="mt-3">Comprehensive Performance Monitoring</h6>
+            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+              <div
+                style={{
+                  width: "70px",
+                  height: "70px",
+                  borderRadius: "50%",
+                  padding: "10px",
+                }}
+                className="d-flex justify-content-center align-items-center fourthCardColor4"
+              >
+                <img
+                  src="/assets/images/conrodAI/Complete-Performance-Review.png"
+                  alt="icon"
+                />
+              </div>
+              <h6 className="mt-3">Complete Performance Review</h6>
               <p className="mb-0">
                 Continuously monitor for quality care and operational excellence
               </p>

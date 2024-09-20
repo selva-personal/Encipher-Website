@@ -1,5 +1,5 @@
-.ptb-120 {
-  padding: 120px 0;
+.ptb-1200 {
+  padding: 222px 0 0px 0px 0px;
 }
 .bg-light {
   background-color: #f8f9fa !important;
@@ -45,9 +45,9 @@ h4 {
   margin-bottom: 30px;
 }
 .icon-box span {
-  width: 55px;
-  height: 55px;
-  line-height: 55px;
+  width: 65px;
+  height: 65px;
+  line-height: 60px;
   text-align: center;
   font-size: 22px;
 }

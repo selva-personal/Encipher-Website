@@ -34,8 +34,8 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                 style={{
                   width: "100%",
                   marginTop: "70px",
-                  marginRight: "auto", // Use auto for centering on mobile
-                  marginLeft: "auto", // Use auto for centering on mobile
+                  marginRight: "auto", 
+                  marginLeft: "auto", 
                   color: "white",
                   padding: "0 20px",
                 }}
@@ -77,7 +77,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                           >
                             <div>
                               <Link
-                                href="/contact"
+                                href="#form_details"
                                 className="font-outfit font-16 weight-700 theme-btn57"
                               >
                                 TALK TO AN EXPERT
@@ -116,7 +116,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         >
                           <div style={{ marginTop: "30px" }}>
                             <Link
-                              href="/contact"
+                              href="#form_details"
                               className="font-outfit font-16 weight-700 theme-btn57"
                             >
                               TALK TO AN EXPERT
@@ -155,7 +155,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         >
                           <div style={{ marginTop: "30px" }}>
                             <Link
-                              href="/contact"
+                              href="#form_details"
                               className="font-outfit font-16 weight-700 theme-btn57"
                             >
                               TALK TO AN EXPERT
@@ -194,7 +194,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         >
                           <div style={{ marginTop: "30px" }}>
                             <Link
-                              href="/contact"
+                              href="#form_details"
                               className="font-outfit font-16 weight-700 theme-btn57"
                             >
                               TALK TO AN EXPERT
@@ -233,7 +233,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         >
                           <div style={{ marginTop: "30px" }}>
                             <Link
-                              href="/contact"
+                              href="#form_details"
                               className="font-outfit font-16 weight-700 theme-btn57"
                             >
                               TALK TO AN EXPERT

@@ -6,8 +6,8 @@
 .hero-screen-wrap .phone-screen {
   flex: 0 0 220px;
   width: 220px;
-  margin-bottom: -30px;
-  margin-right: -220px;
+  margin-bottom: -61px;
+  margin-right: -241px;
   z-index: 2;
 }
 .hero-screen-wrap .mac-screen {
@@ -51,5 +51,14 @@
   }
   .hero-screen-wrap .mac-screen {
     flex: auto;
+  }
+}
+.contenttopbottom {
+  margin-top: 80px;
+  margin-bottom: 117px;
+}
+@media (min-width: 320px) and (max-width: 1000px) {
+  .contenttopbottom {
+    margin-bottom: 80px;
   }
 }

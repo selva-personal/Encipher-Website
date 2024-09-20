@@ -59,7 +59,7 @@ const CtaSubscribe = ({ rafBackGround, codeRootBacground }) => {
               <div className="col-lg-7 col-md-8">
                 <div className="subscribe-info-wrap text-center position-relative z-2">
                   <div className="section-heading">
-                    <h4 className="h5 text-warning">
+                    <h4 className="h5 text-warning mt-3">
                       Let us Try! Get Free Support
                     </h4>
                     <h2 className="text-white mb-3">
@@ -223,6 +223,7 @@ const CtaSubscribe = ({ rafBackGround, codeRootBacground }) => {
                               background:
                                 "linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%)",
                               height: "50px",
+                              fontSize:"23px"
                             }}
                           >
                             Get Start{" "}

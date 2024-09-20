@@ -1,0 +1,138 @@
+.pb-60 {
+  padding-bottom: 60px;
+}
+.span-arrow {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #ff3951;
+  font-weight: 600;
+}
+.digi-service-single {
+  img {
+    /* margin-bottom: 24px; */
+  }
+  background-color: #fff;
+  border-radius: 8px;
+  /* border: 1px solid #e7e7e780; */
+  padding: 48px 24px 30px 24px;
+
+  p {
+    font-size: 16px;
+  }
+
+  a {
+    font-size: 14px;
+    color: #575757;
+    font-weight: 600;
+  }
+
+  &:hover {
+    background-color: #fff;
+    border: 1px solid transparent;
+    box-shadow: 14px 14px 56px rgba(33, 38, 106, 0.1);
+  }
+}
+.firstCardColor {
+  border: 1px solid white;
+  transition: transform 0.3s ease;
+}
+.firstCardColor:hover {
+  border: 1px solid rgb(79, 186, 205);
+  transform: scale(1.05);
+}
+.secondCardColor {
+  border: 1px solid white;
+  transition: transform 0.3s ease;
+}
+.secondCardColor:hover {
+  border: 1px solid rgb(134, 13, 204);
+  transform: scale(1.05);
+}
+.thirdCardColor {
+  border: 1px solid white;
+  transition: transform 0.3s ease;
+}
+.thirdCardColor:hover {
+  border: 1px solid rgb(39, 54, 255);
+  transform: scale(1.05);
+}
+.fourthCardColor {
+  border: 1px solid white;
+  transition: transform 0.3s ease;
+}
+.fourthCardColor:hover {
+  border: 1px solid rgb(54, 1, 130);
+  transform: scale(1.05);
+}
+
+.firstCardColor1 {
+  background: rgb(79, 186, 205);
+}
+.secondCardColor2 {
+  background: rgb(134, 13, 204);
+}
+.thirdCardColor3 {
+  background: rgb(39, 54, 255);
+}
+.fourthCardColor4 {
+  background: rgb(54, 1, 130);
+}
+.read-more-link {
+  font-weight: 600;
+
+  font-size: 16px;
+  i {
+    vertical-align: middle;
+    transition: all 0.3s ease-in-out;
+  }
+  &:hover {
+    i {
+      transform: translateX(3px);
+      margin-left: 10px;
+    }
+  }
+}
+.support-article-list li a:hover .read-more-link i {
+  transform: translateX(3px);
+  margin-left: 10px;
+}
+.support-article-list li a:hover .read-more-link {
+  opacity: 0.9;
+}
+.support-article-list li a:hover p {
+  color: #575757;
+}
+.blog-grid .featured-post-wrapper .blog-item .read-more-link,
+.blog-grid .posts-wrapper .blog-item .read-more-link {
+  display: inline-block;
+}
+.blog-grid .featured-post-wrapper .blog-item .read-more-link a,
+.blog-grid .posts-wrapper .blog-item .read-more-link a {
+  transition: all 0.3s ease;
+  transform: translateX(-15px);
+  background-color: transparent;
+  color: #175cff;
+}
+.blog-grid .featured-post-wrapper .blog-item .read-more-link a i,
+.blog-grid .posts-wrapper .blog-item .read-more-link a i {
+  margin-left: 10px;
+  margin-right: 0;
+  font-size: 14px;
+  line-height: 14px;
+  position: relative;
+  text-align: left;
+  margin-top: 3px;
+}
+.blog-grid .featured-post-wrapper .blog-item:hover .read-more-link a,
+.blog-grid .posts-wrapper .blog-item:hover .read-more-link a {
+  transition: all 0.3s ease;
+  transform: translateX(0);
+  background-color: #175cff;
+  color: #ffffff;
+}
+.blog-grid .featured-post-wrapper .blog-item .read-more-link a {
+  transition: all 0.3s ease;
+  transform: translateX(0);
+  background-color: #175cff;
+  color: #ffffff;
+}

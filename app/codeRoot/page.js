@@ -20,6 +20,8 @@ import HeroSectionFourth from "../coderoot-describtion/page";
 import FeatureImgTwo from "../coderoot-whychoose/page";
 import ContactFormDesign from "../contactFormDesign/page";
 import CtaSubscribe from "../pop-up-contact/page";
+import TestimonialTwo from "../two-testimonials/page";
+import DigiSerives from "../coderoot-cardchoose/page";
 // import TestimonialTwo from "../two-testimonials/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
@@ -186,17 +188,14 @@ export default function Home() {
       >
         <div>
           <HeroSectionFourth />
-          <GameFeatures />
+          {/* <GameFeatures /> */}
+          <DigiSerives />
           <CtaSubscribe codeRootBacground />
-          
           <FeatureImgTwo />
           <Blog7 />
-          {/* <TestimonialTwo
-            sectionBgClass="bg-dark"
-            swiperBgClass="bg-custom-light text-white"
-          /> */}
+          <TestimonialTwo />
           <div id="scroll-div">
-          <ContactFormDesign />
+            <ContactFormDesign />
           </div>
 
           <Cta3 />

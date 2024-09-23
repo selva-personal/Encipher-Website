@@ -75,7 +75,7 @@ export default function Testimonial6() {
                 className="font-lora font-44 lineh-52 weight-600 colorwel margin-b"
                 style={{ fontSize: "30px" }}
               >
-                Our Customers Say it Best
+                Our Customers Say it Best!
               </h1>
               <p className="font-nunito font16 weight-500 color-nuni lineh-26 margin-b30">
                 Your journey to Encipher Health starts now. Schedule a
@@ -215,6 +215,69 @@ export default function Testimonial6() {
                     </h1>
                     <p className="font-14 weight-500 color-26 font-nunito ">
                       Coding Manager @ 247 HealthMedPro
+                    </p>
+                  </div>
+                </div>
+              </SwiperSlide>
+              <SwiperSlide
+                className="testimonial-autor-area"
+                style={{ display: "flex", flexDirection: "column" }}
+              >
+                <div className="qutio1 margin-b">
+                  {/* <img src="/assets/images/icons/quito12.png" alt="noImage" /> */}
+                </div>
+                <div className="star-list">
+                  <ul>
+                    <li>
+                      <span className="color-24">
+                        <i className="fa-solid fa-star" />
+                      </span>
+                    </li>
+                    <li>
+                      <span className="color-24">
+                        <i className="fa-solid fa-star" />
+                      </span>
+                    </li>
+                    <li>
+                      <span className="color-24">
+                        <i className="fa-solid fa-star" />
+                      </span>
+                    </li>
+                    <li>
+                      <span className="color-24">
+                        <i className="fa-solid fa-star" />
+                      </span>
+                    </li>
+                    <li>
+                      <span className="color33">
+                        <i className="fa-solid fa-star" />
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+                <p className="font-nunito font-18 lineh-28 weight-600 color37 margin-b24 margin-t">
+                  “Encipher Health's automation of risk adjustment coding and
+                  anesthesia coding has been a transformative and game-changing
+                  addition for Alpine Pro Health. Their cutting-edge solutions
+                  not only enhance accuracy but also significantly boost
+                  efficiency, making our coding processes more streamlined,
+                  reliable, and highly effective. A crucial and invaluable
+                  partner in advancing healthcare operations.”
+                </p>
+                <div className="border-4 margin-b24" />
+                <div className="mans-author">
+                  <div className="mans">
+                    {/* <img src="/assets/images/sectionimg/Untitled design 7.png" alt="noImage" /> */}
+                  </div>
+                  <div className="names-text">
+                    <h1
+                      className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11"
+                      style={{ textAlign: "left" }}
+                    >
+                      Logesh Ramesh
+                    </h1>
+                    <p className="font-14 weight-500 color-26 font-nunito ">
+                      Manger @ 3470
                     </p>
                   </div>
                 </div>

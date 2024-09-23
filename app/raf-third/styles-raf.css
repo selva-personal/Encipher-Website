@@ -75,3 +75,27 @@
 .fourthCardColor {
   background: rgb(54, 1, 130);
 }
+
+.button_full_large {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* padding: 10px 20px; */
+  text-decoration: none;
+}
+
+.button_white_right_arrow {
+  width: 0;
+  height: 20px; /* Adjust based on the icon size */
+  /* background-image: url("path-to-your-arrow-icon.svg"); */
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0; /* Initially invisible */
+  transition: width 0.3s ease, opacity 0.3s ease; /* Smooth transition for both width and opacity */
+}
+
+/* On hover, increase the width and make the icon visible */
+.button_full_large:hover .button_white_right_arrow {
+  width: 20px; /* Adjust the width as per the icon size */
+  opacity: 1; /* Fully visible */
+}

@@ -29,7 +29,10 @@ export default function WorkProcessFive() {
         </div>
         <div className="row mb--150">
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+            <div
+              className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent"
+              style={{ boxShadow: "rgba(0, 0, 0, 0.24) 0px 3px 8px" }}
+            >
               <div
                 style={{
                   width: "70px",
@@ -55,7 +58,10 @@ export default function WorkProcessFive() {
             </div>
           </div>
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+            <div
+              className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent"
+              style={{ boxShadow: "rgba(0, 0, 0, 0.24) 0px 3px 8px" }}
+            >
               <div
                 style={{
                   width: "70px",
@@ -78,7 +84,10 @@ export default function WorkProcessFive() {
             </div>
           </div>
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+            <div
+              className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent "
+              style={{ boxShadow: "rgba(0, 0, 0, 0.24) 0px 3px 8px" }}
+            >
               <div
                 style={{
                   width: "70px",
@@ -100,7 +109,10 @@ export default function WorkProcessFive() {
             </div>
           </div>
           <div className="col-lg-3 col-md-6 col-sm-12">
-            <div className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent">
+            <div
+              className="single-payment-step p-4 mb-4 mb-lg-0 zoom-parent"
+              style={{ boxShadow: "rgba(0, 0, 0, 0.24) 0px 3px 8px" }}
+            >
               <div
                 style={{
                   width: "70px",

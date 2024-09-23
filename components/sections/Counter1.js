@@ -6,7 +6,7 @@ export default function Counter1() {
   const [count2, setCount2] = useState(0);
   const [count3, setCount3] = useState(0);
 
-  const targetCount = 95;
+  const targetCount = 98;
   const targetCount1 = 10;
   const targetCount2 = 300;
   const targetCount3 = 70;

@@ -204,10 +204,10 @@ export default function Home() {
           <SecondRAF />
           <ServiceOneRAF />
           <RAFFourth />
-
-          <CtaSubscribe rafBackGround />
-          <TestimonialTwo />
+          <CtaSubscribe rafBackGround defaultValueRAF/>
           <RAFBlogs />
+          <TestimonialTwo />
+
           <div id="scroll-form">
             <ContactFormDesign />
           </div>

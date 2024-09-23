@@ -12,9 +12,10 @@ const RAFFourth = () => {
         <div className="row justify-content-center">
           <div className="col-md-10 col-lg-7">
             <div className="section-heading text-center">
-              <h2 className=" font-outfit mt-5  mb-2">Our Work Flow</h2>
+              <h2 className=" font-outfit mt-5  mb-3 font-44">Our Work Flow</h2>
               <p className="font-outfit font-18">
-                Streamlined workflow for accurate RAF score determination to
+                Streamlined workflow for accurate{" "}
+                <span className="text-warning">RAF</span> score determination to
                 optimize care delivery.{" "}
               </p>
             </div>
@@ -28,7 +29,7 @@ const RAFFourth = () => {
               </div>
               <h3 className="h5 font-outfit mb-3">Select Model and Gender</h3>
               <p className="mb-0 font-outfit">
-                Choose the appropriate risk model version and specify the
+                Choose the appropriate risk model, version and specify the
                 patient’s gender for accurate assessment.
               </p>
             </div>
@@ -54,7 +55,7 @@ const RAFFourth = () => {
               </div>
               <h3 className="h5 font-outfit mb-3">Enter Diagnosis Codes</h3>
               <p className="mb-0 font-outfit">
-                FProvide the relevant diagnosis code to categorize the patient’s
+                Provide the relevant diagnosis code to categorize the patient’s
                 conditions accurately for risk adjustment.
               </p>
             </div>

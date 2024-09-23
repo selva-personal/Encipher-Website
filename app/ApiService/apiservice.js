@@ -22,14 +22,14 @@ export const eventSchedulePost = async (data) => {
   }
 };
 
-export const sendMessagePost = async (data, blogidentify) => {
+export const sendMessagePost = async (data) => {
   try {
     const response = await axios.post(
       `${API_ENDPOINT}/sendMessage`,
 
       {
         ...data,
-        products: blogidentify ? blogidentify : ["none"],
+        products: data?.products?.length ? data?.products : ["none"],
         emailRequestedFor: "WEBSITE",
       }
     );

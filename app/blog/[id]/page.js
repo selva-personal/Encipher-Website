@@ -122,7 +122,7 @@ export default function BlogDetails() {
 
     if (formValid) {
       setBtnTitle("Loading...");
-      
+
       const result = await leaveaReplay(inputValue, blogidentify);
       if (result?.status == 200) {
         setInputValue({
@@ -148,12 +148,11 @@ export default function BlogDetails() {
         setToasterMessage("Send Message Failed");
       }
     }
-   
+
     setBtnTitle("Submit");
     setErrors(newErrors);
   };
   const clogscomments = async (blogidentify) => {
-   
     const result = await BlogComments(blogidentify);
     if (result?.status == 200) {
       setComents(result.data.leaveAReplyResponseDTOList);
@@ -316,7 +315,9 @@ export default function BlogDetails() {
                             />
                             <div className="color-29">
                               <p className="font-ks font-16 lineh-24 weight-600 color-29 spaceChange ">
-                                Healthcare
+                                {blogPost.colorTag
+                                  ? blogPost.colorTag
+                                  : "HealthCare"}
                               </p>
                             </div>
                           </div>

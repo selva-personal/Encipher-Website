@@ -33,38 +33,50 @@ const FeatureImgTwo = () => {
                   width={120}
                   height={100}
                   layout="responsive"
-                  src="/assets/images/code-root/coderootDashboard.png"
+                  src="/assets/images/code-root/Frame123.png"
                   alt="feature img"
                   className="img-fluid shadow rounded-custom"
-                  style={{borderRadius:"20px"}}
+                  style={{ borderRadius: "20px" }}
                 />
               </div>
             </div>
             <div className="col-lg-5 col-md-6">
               <div className="feature-content-wrap">
-                <SectionTitle
+                {/* <SectionTitle
                   subtitle="Advanced Features"
                   title="How does CodeRoot functions"
                   description="CodeRoot leverages advanced AI to automate code assignments, ensuring compliance with current guidelines while providing real-time validation to prevent errors, enhancing overall accuracy and efficiency in coding workflows for healthcare organizations."
                   centerAlign
-                />
+                /> */}
+
+                <h4 className="text-primary mb-1">Advanced Features</h4>
+                <h2 className="mb-3">
+                  How does{" "}
+                  <span style={{ color: "rgb(255, 57, 81)" }}> CodeRoot</span>{" "}
+                  functions
+                </h2>
+                <p>
+                  CodeRoot leverages advanced AI to automate code assignments,
+                  ensuring compliance with current guidelines while providing
+                  real-time validation to prevent errors, enhancing overall
+                  accuracy and efficiency in coding workflows for healthcare
+                  organizations.
+                </p>
+
                 <div className="d-flex justify-content-end">
-                  {/* <div>
-                    <LeftCircleOutlined />
-                  </div> */}
                   <div
-                    className="borderradius-rounded  me-4"
+                    className="borderradius-rounded  me-4 zoom-icon"
                     onClick={handleLeftClick}
-                    style={{ background: "#0d6efd" }}
+                    style={{ background: "#0d6efd", cursor: "pointer" }}
                   >
                     <i className="fas text-white p-2">
                       <LeftOutlined />
                     </i>
                   </div>
                   <div
-                    className="borderradius-rounded  me-4"
+                    className="borderradius-rounded  me-4 zoom-icon"
                     onClick={handleRightClick}
-                    style={{ background: "#0d6efd" }}
+                    style={{ background: "#0d6efd", cursor: "pointer" }}
                   >
                     <i className="fas text-white p-2">
                       <RightOutlined />

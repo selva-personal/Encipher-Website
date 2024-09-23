@@ -18,15 +18,20 @@ const FeatureImgContentTwo = () => {
           <div className="col-lg-6 col-md-12">
             <div className="section-heading">
               <h4 className="h5 text-primary">Our Benifits</h4>
-              <h2>The Core Values that Drive Everything</h2>
+              <h2>
+                How does{" "}
+                <span style={{ color: "rgb(255, 57, 81)" }}>Conrad AI</span>{" "}
+                functions
+              </h2>
               <p>
-                Quickly incubate functional channels with multidisciplinary
-                architectures. Authoritatively fabricate formulate exceptional
-                innovation.
+                Discover how Conrad AI enhances radiology practices by
+                automating processes and improving documentation accuracy.
+                Perfect for the shift towards value-based care, it brings
+                efficiency and precision to diagnostics.
               </p>
               <ul className="list-unstyled mt-5">
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-primary rounded me-4">
+                  <div className="icon-box rounded me-4 firstCardColor1">
                     <span className="fas text-white ">
                       <img
                         src="/assets/images/conrodAI/advanced-data-processing.png"
@@ -43,7 +48,7 @@ const FeatureImgContentTwo = () => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-danger rounded me-4">
+                  <div className="icon-box  rounded me-4 secondCardColor2">
                     <span className="fas text-white">
                       <img
                         src="/assets/images/conrodAI/streamlined-workflow -integration.png"
@@ -60,7 +65,7 @@ const FeatureImgContentTwo = () => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-warning rounded me-4">
+                  <div className="icon-box  rounded me-4 thirdCardColor3">
                     <span className="fas text-white">
                       <img
                         src="/assets/images/conrodAI/enhanced-diagnostic-support.png"
@@ -77,7 +82,7 @@ const FeatureImgContentTwo = () => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box bg-info rounded me-4">
+                  <div className="icon-box  rounded me-4 fourthCardColor4">
                     <span className="fas text-white">
                       <img
                         src="/assets/images/conrodAI/enhanced-performance-monitoring.png"
@@ -89,9 +94,9 @@ const FeatureImgContentTwo = () => {
                   <div className="icon-content">
                     <h3 className="h5">Efficient Performance Monitoring</h3>
                     <p>
-                      Objectively transition prospective collaboration and
-                      idea-sharing without focused maintain focused niche
-                      markets niches.
+                      Enhance radiology coding accuracy through efficient
+                      performance monitoring and targeted collaboration
+                      strategies.
                     </p>
                   </div>
                 </li>

@@ -9,7 +9,7 @@ export default function ConradAIBlogs() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="blog-7-header text-center margin-b60">
-                <h1 className="font-lora font-44 lineh-52 weight-500 color-h7 margin-b20">
+                <h1 className="font-lora font-44 lineh-52 weight-500  margin-b20">
                   Our Latest Blog News
                 </h1>
               </div>
@@ -35,8 +35,8 @@ export default function ConradAIBlogs() {
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Risk Adjustment Programs for Providers in Value-Based
-                    Healthcare
+                    Risk Adjustment Programs for Providers in Value-Based{" "}
+                    <br></br> Care
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
                     Expanding value-based contracts with payers burdens clinical
@@ -69,7 +69,7 @@ export default function ConradAIBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Security</p>
+                        <p style={{ color: "white" }}>HCC Coding</p>
                       </span>
                     </div>
                   </div>
@@ -111,9 +111,7 @@ export default function ConradAIBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>
-                          Artificial Intelligence
-                        </p>
+                        <p style={{ color: "white" }}>AI Technology</p>
                       </span>
                     </div>
                   </div>

@@ -196,10 +196,14 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/cogentai/cogentai-logo.png"
+                        src="/assets/images/raf-totalizer/1.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2 "
-                        style={{ width: "250px" }}
+                        style={{
+                          width: "250px",
+                          borderRadius: "20px",
+                          boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        }}
                       />
                     </div>
                   </div>
@@ -694,9 +698,6 @@ export default function Home() {
               className="elementor-3 aniamtion-key-2"
             /> */}
           </div>
-
-
-
 
           <div
             className="case-study-scetion-area "

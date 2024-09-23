@@ -47,7 +47,7 @@ h4 {
 .icon-box span {
   width: 65px;
   height: 65px;
-  line-height: 60px;
+  line-height: 64px;
   text-align: center;
   font-size: 22px;
 }
@@ -82,4 +82,16 @@ h4 {
 }
 .fa-2x {
   font-size: 2em;
+}
+.firstCardColor1 {
+  background: rgb(79, 186, 205);
+}
+.secondCardColor2 {
+  background: rgb(134, 13, 204);
+}
+.thirdCardColor3 {
+  background: rgb(39, 54, 255);
+}
+.fourthCardColor4 {
+  background: rgb(54, 1, 130);
 }

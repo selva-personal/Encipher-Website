@@ -55,7 +55,7 @@ h4 {
   transition: ll 0.3s ease-in-out;
   margin: 0 auto 35px;
   border-radius: 20px;
-  background: #ffffff;
+  /* background: #ffffff; */
 }
 .process-card-two:hover .process-icon {
   background-color: #fff;

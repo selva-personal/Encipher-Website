@@ -32,7 +32,7 @@ const EventTwo = ({ bgDark }) => {
                   className="font-outfit font-ELogo256 weight-600 lineh-64 color-1 "
                   style={{ color: "#ff3951" }}
                 >
-                  ConradAI
+                  Conrad AI
                 </h2>
 
                 <h3 className="font-outfit font-ELogo256 weight-600 lineh-35 color-17 mb-2">
@@ -147,7 +147,7 @@ const EventTwo = ({ bgDark }) => {
               <div className="about-author-imges">
                 <div className="about1-img">
                   <img
-                    src="/assets/images/conrodAI/conrodAI-dashboard.jpg"
+                    src="/assets/images/conrodAI/conrad-description -image.png"
                     alt="noImage"
                     className="about-img"
                     style={{ borderRadius: "20px" }}

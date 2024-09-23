@@ -1,9 +1,8 @@
 import React from "react";
-import "./styles.css";
+import "./styles-raf.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
-
-
+import { ArrowRightOutlined } from "@ant-design/icons";
 
 const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
   return (
@@ -26,7 +25,11 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                   style={{ marginBottom: "23px" }}
                 >
                   <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
-                    How does RAF Totalizer functions
+                    How does{" "}
+                    <span style={{ color: "rgb(255, 57, 81)" }}>
+                      RAF Totalizer
+                    </span>{" "}
+                    functions
                   </h1>
                 </div>
               </div>
@@ -128,17 +131,26 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     tailored care strategies.
                   </p>
                   <div
-                    className="theme-btn4 margin-t32 d-inline-block margn-left"
+                    className="theme-btn4 margin-t32 d-inline-block margn-left button_full_large"
                     data-aos="fade-up"
                     data-aos-duration={800}
                     onClick={onScrollToContact}
+                    style={{ cursor: "pointer" }}
                   >
                     <a href="#scroll-form" style={{ cursor: "pointer" }}>
                       <button
                         className="theme-btn5 font-outfit font-14  weight-700 "
                         style={{ marginRight: "10px" }}
                       >
-                        Get Start{" "}
+                        <div className="d-flex">
+                          <div>Get Start</div>
+                          <div
+                            className="button_white_right_arrow"
+                            style={{ marginTop: "-4px" }}
+                          >
+                            <ArrowRightOutlined />
+                          </div>
+                        </div>
                       </button>
                     </a>
                   </div>
@@ -154,7 +166,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                 <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 firstCardColor">
                   <span className="fal">
                     <img
-                      src="/assets/images/raf-totalizer/data-intergration.png"
+                      src="/assets/images/raf-totalizer/Data-Integration.png"
                       alt="data-intergration"
                       style={{ padding: "15px" }}
                     />
@@ -178,7 +190,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                 <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 secondCardColor">
                   <span className="fal">
                     <img
-                      src="/assets/images/raf-totalizer/hcc-grouping.png"
+                      src="/assets/images/raf-totalizer/HCC-Grouping.png"
                       alt="data-intergration"
                       style={{ padding: "15px" }}
                     />
@@ -203,7 +215,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                 <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 thirdCardColor">
                   <span className="fal">
                     <img
-                      src="/assets/images/raf-totalizer/automated-calculation.png"
+                      src="/assets/images/raf-totalizer/Automated-Calculations.png"
                       alt="data-intergration"
                       style={{ padding: "15px" }}
                     />
@@ -228,7 +240,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                 <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 fourthCardColor">
                   <span className="">
                     <img
-                      src="/assets/images/raf-totalizer/reporting-and-analysis.png"
+                      src="/assets/images/raf-totalizer/Report-and-Analysis.png"
                       alt="data-intergration"
                       style={{ padding: "15px" }}
                     />

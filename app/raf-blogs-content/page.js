@@ -9,7 +9,7 @@ export default function RAFBlogs() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="blog-7-header text-center margin-b60">
-                <h1 className="font-lora font-44 lineh-52 weight-500 color-h7 margin-b20">
+                <h1 className="font-lora font-44 lineh-52 weight-500  margin-b20">
                   Our Latest Blog News
                 </h1>
               </div>

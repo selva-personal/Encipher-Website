@@ -13,7 +13,6 @@ Location:
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Open_Sans variant0", Tofu;
 }
 
 input,
@@ -281,7 +280,7 @@ body {
 }
 
 .color-h7 {
-  color: #5f5f5f;
+  color: black;
 }
 
 .color-h8 {

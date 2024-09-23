@@ -200,7 +200,7 @@ const RAFContent = () => {
                   <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
                     <li className="layer" data-depth="0.04">
                       <img
-                        src="/assets/images/raf-totalizer/logo.png"
+                        src="/assets/images/raf-totalizer/3.png"
                         alt="widget-img"
                         className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
                         style={{

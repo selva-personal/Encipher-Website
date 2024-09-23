@@ -17,6 +17,7 @@ import EventTwo from "../conradai-first/page";
 import ContactFormDesign from "../contactFormDesign/page";
 import ConradAIBlogs from "../conradai-blogs/page";
 import TestimonialTwo from "../two-testimonials/page";
+import CtaSubscribe from "../pop-up-contact/page";
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -184,10 +185,10 @@ export default function Home() {
           <EventTwo />
           <WorkProcessFive />
           <FeatureImgContentTwo />
-          <TestimonialTwo />
+          <CtaSubscribe codeRootBacground defaultValueConradAI />
           <ConradAIBlogs />
+          <TestimonialTwo />
           <ContactFormDesign />
-
           <Cta3 />
         </div>
       </Layout>

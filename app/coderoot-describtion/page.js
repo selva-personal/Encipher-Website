@@ -168,7 +168,7 @@ const HeroSectionFourth = ({ bgDark }) => {
             <div className="about-author-imges">
               <div className="about1-img">
                 <img
-                  src="/assets/images/code-root/coderoot-desription -mage.png"
+                  src="/assets/images/code-root/coderoot-description-image.png"
                   alt="noImage"
                   className="about-img"
                   style={{

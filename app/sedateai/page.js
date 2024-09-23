@@ -194,9 +194,13 @@ export default function Home() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/sedateai/sedateai-logo.png"
+                        src="/assets/images/sedateai/sedateAI-logo.png"
                         alt="noImage"
                         className="about-img2 aniamtion-key-2"
+                        style={{
+                          borderRadius: "20px",
+                          boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        }}
                       />
                     </div>
                   </div>
@@ -1065,8 +1069,8 @@ export default function Home() {
   );
 }
 
-
-{/* <meta
+{
+  /* <meta
 property="og:title"
 content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision"
 />
@@ -1074,4 +1078,5 @@ content="Precise Anesthesia Coding with Sedate AI: ASA Code Precision"
 property="og:description"
 content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
 />
-<meta property="og:url" content="https://encipherhealth.com/sedateai" /> */}
+<meta property="og:url" content="https://encipherhealth.com/sedateai" /> */
+}

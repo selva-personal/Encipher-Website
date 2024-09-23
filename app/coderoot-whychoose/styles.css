@@ -85,3 +85,10 @@ h4 {
 .fourthCardColor {
   background: rgb(54, 1, 130);
 }
+.zoom-icon {
+  transition: transform 0.3s ease-in-out; /* Smooth zoom transition */
+}
+
+.zoom-icon:hover {
+  transform: scale(1.2); /* Zoom in the icon when hovered */
+}

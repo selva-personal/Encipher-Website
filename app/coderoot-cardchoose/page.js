@@ -14,7 +14,7 @@ export default function DigiSerives() {
           <div className="col-lg-12">
             <div className="text-center mb-5">
               <div className="mb-3 mt-3">
-                <span className="span-arrow ">Best Digital Agency</span>
+                <span className="span-arrow ">Automated Coding Mangement</span>
               </div>
               <h2 className="mb-3">
                 Why Choose <span style={{ color: "#ff3951" }}>CodeRoot</span>{" "}
@@ -43,7 +43,7 @@ export default function DigiSerives() {
                 <img
                   loading="lazy"
                   width={40}
-                  src="/assets/images/management-solution/Data-Integration.png"
+                  src="/assets/images/code-root/Advanced-Coding-Automation.png"
                   alt="noImage"
                 />
               </div>
@@ -115,7 +115,7 @@ export default function DigiSerives() {
                 <img
                   loading="lazy"
                   width={40}
-                  src="/assets/images/code-root/Simplify-Administrative-Tasks-white.png"
+                  src="/assets/images/code-root/Simplify-Administrative-Tasks.png"
                   alt="noImage"
                 />
               </div>

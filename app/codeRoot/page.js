@@ -190,7 +190,7 @@ export default function Home() {
           <HeroSectionFourth />
           {/* <GameFeatures /> */}
           <DigiSerives />
-          <CtaSubscribe codeRootBacground />
+          <CtaSubscribe codeRootBacground defaultValueCodeRoot />
           <FeatureImgTwo />
           <Blog7 />
           <TestimonialTwo />

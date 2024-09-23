@@ -17,6 +17,7 @@ import RegularButton from "../button";
 import Style from "./style.module.css";
 import { Switch } from "antd";
 import ApiData from "../rafCalculationDesign/page";
+import CustomButton from "../button";
 
 const { TextArea } = Input;
 const modalOptions = [
@@ -474,10 +475,10 @@ const RafScoreCalculator = () => {
                     <div style={{ margin: "3px 0 0 30px", color: "#ff4d4f" }}>
                       {ageValidationMessage}
                     </div>
-                    <div style={{marginLeft:"10px", marginTop:"5px"}}>
+                    <div style={{ marginLeft: "10px", marginTop: "10px" }}>
                       {" "}
-                      <span style={{ color: "red" }}>*</span>Default base rate
-                      for RAF calculation is 800
+                      <span style={{ color: "red" }}>*</span>Default{" "}
+                      <b>base rate</b> for RAF calculation is <b>800</b>
                     </div>
                   </div>
                 </div>
@@ -558,16 +559,27 @@ const RafScoreCalculator = () => {
                       </Form.Item>
                     </div>
 
-                    <div className="col-12 d-flex align-items-center justify-content-center mt-3 ">
+                    {/* <div className="col-12 d-flex align-items-center justify-content-center mt-3 ">
                       <RegularButton
                         name="Get RAF"
                         disabled={load}
                         loading={load}
                         width={"100%"}
-                        height={"40px"}
+                        height={"50px"}
                         fontSize={"20px"}
                       />
+                    </div> */}
+                    <div className="col-12 d-flex align-items-center justify-content-center mt-3 w-100">
+                      <CustomButton
+                        name="Get Start"
+                        width={"100%"}
+                        height={"50px"}
+                        fontSize={"20px"}
+                        disabled={load}
+                        loading={load}
+                      />
                     </div>
+
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3">
                       <p>
                         Free Trail <b style={{ color: "blue" }}>0/5</b> times

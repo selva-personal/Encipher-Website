@@ -29,7 +29,10 @@ export default function Client3() {
                   className="success font-44 lineh-54 color-25"
                   style={{ border: "none" }}
                 >
-                  <a href="/solutions" className="color-25"> Solutions</a>
+                  <a href="/solutions" className="color-25">
+                    {" "}
+                    Solutions
+                  </a>
                 </span>
               </h1>
               <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
@@ -83,9 +86,9 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h2 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                       Data Integration & Aggregation
-                    </h2>
+                    </h1>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
                     Integrate data from multiple sources, such as Electronic
@@ -111,9 +114,9 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h2 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                       Risk Identification & Stratification
-                    </h2>
+                    </h1>
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
                     Utilize algorithms and analytics to identify patients with
@@ -139,9 +142,9 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h2 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
                       Coding Accuracy
-                    </h2>
+                    </h1>
                   </div>
                   <p className="font-16 font-nunito lineh-26 color-26 solutionmarging">
                     AI driven capability to assign appropriate codes to patients

@@ -137,7 +137,7 @@ export default function Header2({ scroll }) {
                                   accuracy and efficiency.
                                 </p>
                               </li>
-                              <li>
+                              {/* <li>
                                 <Link
                                   href="/raf-totalizer"
                                   className="font-ks font-16 weight-500 color"
@@ -174,7 +174,7 @@ export default function Header2({ scroll }) {
                                   ICD-10 Navigator: AI-Powered Guidance for
                                   Accurate Code Selection.
                                 </p>
-                              </li>
+                              </li> */}
                             </ul>
                           </li>
 
@@ -193,7 +193,7 @@ export default function Header2({ scroll }) {
                               </span>
                             </a>
                             <ul>
-                              <li>
+                              {/* <li>
                                 <Link
                                   href="/sedateai"
                                   className="font-ks font-16 weight-500 color"
@@ -210,7 +210,7 @@ export default function Header2({ scroll }) {
                                   AI based solution for anesthesia centred
                                   extraction.
                                 </p>
-                              </li>
+                              </li> */}
                               <li>
                                 <Link
                                   href="/conradAI"

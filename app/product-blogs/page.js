@@ -28,7 +28,7 @@ export default function Blog7() {
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
                     <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                      <p style={{ color: "white" }}>Coding & Billing</p>
+                      <p style={{ color: "white", marginBottom:"0px" }}>Coding & Billing</p>
                     </span>
                   </div>
                   <Link
@@ -68,7 +68,7 @@ export default function Blog7() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Medical Coding</p>
+                        <p style={{ color: "white", marginBottom:"0px" }}>Medical Coding</p>
                       </span>
                     </div>
                   </div>
@@ -109,7 +109,7 @@ export default function Blog7() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Management</p>
+                        <p style={{ color: "white", marginBottom:"0px" }}>Management</p>
                       </span>
                     </div>
                   </div>

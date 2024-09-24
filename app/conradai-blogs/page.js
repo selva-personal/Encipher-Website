@@ -28,7 +28,9 @@ export default function ConradAIBlogs() {
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
                     <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                      <p style={{ color: "white" }}>Healthcare</p>
+                      <p style={{ color: "white", marginBottom: "0px" }}>
+                        Healthcare
+                      </p>
                     </span>
                   </div>
                   <Link
@@ -69,7 +71,9 @@ export default function ConradAIBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>HCC Coding</p>
+                        <p style={{ color: "white", marginBottom: "0px" }}>
+                          HCC Coding
+                        </p>
                       </span>
                     </div>
                   </div>
@@ -111,7 +115,9 @@ export default function ConradAIBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>AI Technology</p>
+                        <p style={{ color: "white", marginBottom: "0px" }}>
+                          AI Technology
+                        </p>
                       </span>
                     </div>
                   </div>

@@ -28,7 +28,9 @@ export default function RAFBlogs() {
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
                     <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                      <p style={{ color: "white" }}>Healthcare</p>
+                      <p style={{ color: "white", marginBottom: "0px" }}>
+                        Healthcare
+                      </p>
                     </span>
                   </div>
                   <Link
@@ -68,7 +70,9 @@ export default function RAFBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>Security</p>
+                        <p style={{ color: "white", marginBottom: "0px" }}>
+                          Security
+                        </p>
                       </span>
                     </div>
                   </div>
@@ -109,7 +113,7 @@ export default function RAFBlogs() {
                   <div className="blog1-text">
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
-                        <p style={{ color: "white" }}>
+                        <p style={{ color: "white", marginBottom: "0px" }}>
                           Artificial Intelligence
                         </p>
                       </span>

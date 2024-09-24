@@ -166,7 +166,7 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <lable>
+                              <lable style={{ marginBottom: "5px" }}>
                                 Email<span style={{ color: "red" }}>*</span>{" "}
                               </lable>
                               <Form.Item
@@ -181,6 +181,7 @@ export default function ContactFormDesign() {
                                     message: "Please enter a valid email!",
                                   },
                                 ]}
+                                style={{ marginTop: "5px" }}
                               >
                                 <Input
                                   type="email"
@@ -188,7 +189,9 @@ export default function ContactFormDesign() {
                                   suffix={
                                     <FontAwesomeIcon
                                       icon={faEnvelope}
-                                      style={{ color: "#1a237e" }}
+                                      style={{
+                                        color: "#1a237e",
+                                      }}
                                     />
                                   }
                                 />

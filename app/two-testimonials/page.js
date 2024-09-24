@@ -62,7 +62,7 @@ const TestimonialTwo = () => {
       id: 3,
       authorImg: "/assets/images/code-root/1.jpg",
       authorName: "Logesh Ramesh",
-      authorTitle: "Manger @ 3470",
+      authorTitle: "Technical Manger @ 3470",
       // quoteTitle: "The Best Template You Got to Have it!",
       authorQuote:
         "Encipher Health's automation of risk adjustment coding and anesthesia coding has been a transformative and game-changing addition for Alpine Pro Health. Their cutting-edge solutions not only enhance accuracy but also significantly boost efficiency, making our coding processes more streamlined, reliable, and highly effective. A crucial and invaluable partner in advancing healthcare operations.",

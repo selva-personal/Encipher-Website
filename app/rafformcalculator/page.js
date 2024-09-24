@@ -82,7 +82,7 @@ const RafScoreCalculator = () => {
       e.preventDefault();
     }
   };
-  console.log(countAPI);
+
   const generateRAf = async (data) => {
     try {
       const response = await fetch(
@@ -139,6 +139,76 @@ const RafScoreCalculator = () => {
     }
   };
 
+  const handleSave = async (values) => {
+    const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
+
+    const isAgeValid =
+      (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") &&
+      age > 75;
+
+    if (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") {
+      if (!isAgeValid) {
+        setAgeValidationMessage(
+          "Age must be greater than 75 for the selected risk model**"
+        );
+        return;
+      } else {
+        setAgeValidationMessage("");
+      }
+    }
+
+    const conditionList = diagnosiCode
+      .split(",")
+      .map((code) => code.trim().toUpperCase())
+      .filter((code) => code !== "");
+
+    if (conditionList.length > 0) {
+      const lastItem = conditionList[conditionList.length - 1];
+      if (lastItem.endsWith(",")) {
+        conditionList[conditionList.length - 1] = lastItem.slice(0, -1);
+      }
+    }
+
+    const data = {
+      conditionList,
+      calculationYear: 2024,
+      age: parseInt(age, 10),
+      model: RiskModel,
+      version: RiskFactor,
+      sex: Gender,
+      medicAid: true,
+      orec: "0",
+      // baseRate: "800",
+    };
+
+    try {
+      setLoad(true);
+      setError(false);
+      const response = await generateRAf(data);
+
+      if (response.status === "SUCCESS") {
+        console.log(response, "response.response");
+        setApiData(response.response.response);
+        setBaseRate(baseRate - 1);
+        notification.success({
+          description: "Generated successfully!",
+          duration: 2,
+        });
+      } else {
+        setError(true);
+        console.log(error, "error");
+        notification.error({
+          description: "Please check the code!",
+          duration: 1,
+        });
+      }
+    } catch (error) {
+      setError(true);
+      console.error("There was an error making the API request", error);
+    } finally {
+      setLoad(false);
+    }
+  };
   // const handleSave = async (values) => {
   //   const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
 
@@ -193,9 +263,14 @@ const RafScoreCalculator = () => {
   //         description: "Generated successfully!",
   //         duration: 2,
   //       });
+  //     } else if (response.status === "USER_DEFINED_ERROR") {
+  //       // Display custom backend error message
+  //       notification.error({
+  //         description: response.message || "An error occurred.",
+  //         duration: 3,
+  //       });
   //     } else {
   //       setError(true);
-  //       console.log(error, "error");
   //       notification.error({
   //         description: "Please check the code!",
   //         duration: 1,
@@ -204,91 +279,16 @@ const RafScoreCalculator = () => {
   //   } catch (error) {
   //     setError(true);
   //     console.error("There was an error making the API request", error);
+  //     notification.error({
+  //       description: "An unexpected error occurred. Please try again later.",
+  //       duration: 3,
+  //     });
   //   } finally {
   //     setLoad(false);
   //   }
   // };
-  const handleSave = async (values) => {
-    const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
-
-    const isAgeValid =
-      (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") &&
-      age > 75;
-
-    if (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") {
-      if (!isAgeValid) {
-        setAgeValidationMessage(
-          "Age must be greater than 75 for the selected risk model**"
-        );
-        return;
-      } else {
-        setAgeValidationMessage("");
-      }
-    }
-    console.log(RiskModel, "RiskModel");
-    const conditionList = diagnosiCode
-      .split(",")
-      .map((code) => code.trim().toUpperCase())
-      .filter((code) => code !== "");
-
-    if (conditionList.length > 0) {
-      const lastItem = conditionList[conditionList.length - 1];
-      if (lastItem.endsWith(",")) {
-        conditionList[conditionList.length - 1] = lastItem.slice(0, -1);
-      }
-    }
-
-    const data = {
-      conditionList,
-      calculationYear: 2024,
-      age: parseInt(age, 10),
-      model: RiskModel,
-      version: RiskFactor,
-      sex: Gender,
-      medicAid: true,
-      orec: "0",
-      // baseRate: "800",
-    };
-
-    try {
-      setLoad(true);
-      setError(false);
-      const response = await generateRAf(data);
-
-      if (response.status === "success") {
-        setApiData(response.response);
-        setBaseRate(baseRate - 1);
-        notification.success({
-          description: "Generated successfully!",
-          duration: 2,
-        });
-      } else if (response.status === "USER_DEFINED_ERROR") {
-        // Display custom backend error message
-        notification.error({
-          description: response.message || "An error occurred.",
-          duration: 3,
-        });
-      } else {
-        setError(true);
-        notification.error({
-          description: "Please check the code!",
-          duration: 1,
-        });
-      }
-    } catch (error) {
-      setError(true);
-      console.error("There was an error making the API request", error);
-      notification.error({
-        description: "An unexpected error occurred. Please try again later.",
-        duration: 3,
-      });
-    } finally {
-      setLoad(false);
-    }
-  };
 
   const handleFormChange = (changedValues, allValues) => {
-    console.log(changedValues, "changedValues", allValues, "allValues");
     if (changedValues.RiskFactor) {
       setSelectedVersion(changedValues.RiskFactor);
     }
@@ -315,7 +315,7 @@ const RafScoreCalculator = () => {
       validateAge(changedValues.age);
     }
   };
-
+  console.log(apiData, "apiDataapiData");
   const validateAge = (value) => {
     if (
       (selectedRiskModel === "CNA" ||

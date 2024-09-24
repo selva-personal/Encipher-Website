@@ -141,7 +141,7 @@ export default function WhoWeServe() {
                             className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                             // data-aos="fade-left"
                             // data-aos-duration={1200}
-                            style={{ textAlign: "justify" }}
+                            // style={{ textAlign: "justify" }}
                           >
                             Enhance Operational Precision and Efficiency through
                             AI
@@ -150,7 +150,7 @@ export default function WhoWeServe() {
 
                         <p
                           className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24"
-                          style={{ textAlign: "justify" }}
+                          // style={{ textAlign: "justify" }}
                         >
                           Health plan operations face growing complexity due to
                           diverse performance programs. AI-driven Risk
@@ -265,7 +265,7 @@ export default function WhoWeServe() {
                         <h2 style={{ marginBottom: "10px" }}>Providers</h2>
                         <h4
                           className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
-                          style={{ textAlign: "justify" }}
+                          // style={{ textAlign: "justify" }}
                           data-aos="fade-left"
                           data-aos-duration={1200}
                         >
@@ -273,7 +273,7 @@ export default function WhoWeServe() {
                         </h4>
                         <p
                           className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24"
-                          style={{ textAlign: "justify" }}
+                          // style={{ textAlign: "justify" }}
                         >
                           Healthcare providers can utilize technology to enhance
                           documentation, bridge diagnosis discrepancies, and
@@ -388,7 +388,7 @@ export default function WhoWeServe() {
                         <h2 style={{ marginBottom: "10px" }}>ACO's</h2>
                         <h4
                           className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
-                          style={{ textAlign: "justify" }}
+                          // style={{ textAlign: "justify" }}
                           data-aos="fade-left"
                           data-aos-duration={1200}
                         >
@@ -396,7 +396,7 @@ export default function WhoWeServe() {
                         </h4>
                         <p
                           className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24"
-                          style={{ textAlign: "justify" }}
+                          // style={{ textAlign: "justify" }}
                         >
                           Successful ACOs require efficient risk capture during
                           patient care. Encipher Health's AI-driven prospective

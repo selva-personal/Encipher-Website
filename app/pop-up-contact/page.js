@@ -15,15 +15,7 @@ const CtaSubscribe = ({
   defaultValueConradAI,
 }) => {
   const [isModalVisible, setIsModalVisible] = useState(false);
-  // const [selectedItems, setSelectedItems] = useState([]);
-  const [selectedItems, setSelectedItems] = useState(() => {
-    const defaultValues = [];
-    if (defaultValueRAF) defaultValues.push("RAF Totalizer");
-    if (defaultValueCodeRoot) defaultValues.push("Code Root");
-    if (defaultValueConradAI) defaultValues.push("Conrad AI");
-    return defaultValues;
-  });
-  console.log(selectedItems, "selectedItems");
+
   const [form] = Form.useForm();
 
   const showModal = () => {
@@ -42,11 +34,9 @@ const CtaSubscribe = ({
     "Code Root",
     "Conrad AI",
   ];
-  const handilservice = (selectedItems) => {
-    setSelectedItems(selectedItems);
-  };
+
   const handleSubmit = async (values) => {
-    console.log("values", values)
+    console.log("values", values);
     try {
       const response = await sendMessagePost(values);
       setIsModalVisible(false);
@@ -56,9 +46,30 @@ const CtaSubscribe = ({
       console.error("Error submitting the form: ", error);
     }
   };
+  const getDefaultValue = () => {
+    if (defaultValueRAF) return "RAF Totalizer";
+    if (defaultValueCodeRoot) return "Code Root";
+    return "ConradAI";
+  };
+  const [selectedProducts, setSelectedProducts] = useState([getDefaultValue()]);
+
+  const handleProductChange = (values) => {
+    const defaultValue = getDefaultValue();
+    if (!values.includes(defaultValue)) {
+      values.push(defaultValue);
+    }
+    setSelectedProducts(values);
+    form.setFieldsValue({ products: values });
+  };
 
   useEffect(() => {
-    form.setFieldsValue({ products: "RAF Totalizer" });
+    form.setFieldsValue({
+      products: defaultValueRAF
+        ? "RAF Totalizer"
+        : defaultValueCodeRoot
+        ? "Code Root"
+        : "Conrad AI",
+    });
   }, []);
 
   return (
@@ -220,26 +231,21 @@ const CtaSubscribe = ({
                           <Select
                             mode="multiple"
                             maxTagCount={2}
-                            allowClear
                             placeholder="Select Products"
-                            // value={selectedItems}
-                            // onChange={(selectedItems) =>
-                            //   handilservice(selectedItems)
-                            // }
                             style={{
                               width: "100%",
                             }}
-                            // defaultValue={[
-                            //   defaultValueRAF
-                            //     ? "RAF Totalizer"
-                            //     : defaultValueCodeRoot
-                            //     ? "Code Root"
-                            //     : "ConradAI",
-                            // ]}
+                            value={selectedProducts}
+                            onChange={handleProductChange}
                             options={OPTIONS.map((item) => ({
                               value: item,
                               label: item,
                             }))}
+                            removeIcon={(value) => {
+                              return value !== getDefaultValue() ? (
+                                <span>×</span>
+                              ) : null;
+                            }}
                           />
                         </Form.Item>
                       </div>

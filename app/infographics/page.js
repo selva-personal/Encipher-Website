@@ -87,6 +87,7 @@ export default function Home() {
                       <Link
                         href="/key-benefits-of-risk-adjustment"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                        style={{ color: "rgb(10, 88, 202)" }}
                       >
                         LEARN MORE{" "}
                         <span>
@@ -126,6 +127,7 @@ export default function Home() {
                       </p>
                       <Link
                         href="/how-i-helps-in-risk-management"
+                        style={{ color: "rgb(10, 88, 202)" }}
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
                         LEARN MORE{" "}
@@ -155,8 +157,8 @@ export default function Home() {
                       <div className="color-17">Key Features of HCC</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-29 font-16">
-                      Unveil the power of <a href="/">HCC coding</a>! Accurate
-                      risk stratification for patient populations. Capture
+                      Unveil the power of HCC coding! Accurate risk
+                      stratification for patient populations. Capture
                       comprehensive health data for optimal reimbursement.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
@@ -167,6 +169,7 @@ export default function Home() {
                       <Link
                         href="/key-features-of-hcc"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                        style={{ color: "rgb(10, 88, 202)" }}
                       >
                         LEARN MORE{" "}
                         <span>
@@ -195,10 +198,9 @@ export default function Home() {
                       <div className="color-17">MEAT Validation</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
-                      <a href="/">MEAT Validation</a> Unleashed! Scrutinize the
-                      clinical indicators - Monitor, Evaluate, Assess,
-                      Treat.Transform your validation process with MEAT
-                      excellence!.{" "}
+                      MEAT Validation Unleashed! Scrutinize the clinical
+                      indicators - Monitor, Evaluate, Assess, Treat.Transform
+                      your validation process with MEAT excellence!.{" "}
                     </p>
                     <div className="portfolio-visible-textarea margin-t">
                       <p className="font-outfit weight-400 color-17 lineh-26 font-16">
@@ -208,6 +210,7 @@ export default function Home() {
                       <Link
                         href="/meat-validation"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
+                        style={{ color: "rgb(10, 88, 202)" }}
                       >
                         LEARN MORE{" "}
                         <span>

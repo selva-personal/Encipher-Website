@@ -199,21 +199,24 @@ const RAFContent = () => {
                 <div className="position-relative">
                   <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
                     <li className="layer" data-depth="0.04">
-                      <img
-                        src="/assets/images/raf-totalizer/3.png"
-                        alt="widget-img"
-                        className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom"
-                        style={{
-                          boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
-                          borderRadius: "20px",
-                        }}
-                      />
+                      <div>
+                        {" "}
+                        <img
+                          src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
+                          alt="widget-img"
+                          className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom slide-animation"
+                          style={{
+                            boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                            borderRadius: "20px",
+                          }}
+                        />
+                      </div>
                     </li>
                     <li className="layer" data-depth="0.02">
                       <img
                         src="/assets/images/raf-totalizer/cms-hcc.png"
                         alt="widget-img"
-                        className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom"
+                        className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom slide-animation"
                         style={{
                           borderRadius: "20px",
                           boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",

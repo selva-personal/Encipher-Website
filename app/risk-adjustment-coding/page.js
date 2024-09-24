@@ -47,7 +47,7 @@ export default function Home() {
                   >
                     <a
                       href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
-                      style={{ color: "#091693" }}
+                      style={{ color: "rgb(39, 54, 255)" }}
                     >
                       Risk Adjustment Coding
                     </a>{" "}

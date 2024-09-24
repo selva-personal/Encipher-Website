@@ -3,6 +3,9 @@
 import Head from "next/head";
 import Script from "next/script";
 import { useState } from "react";
+
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 export default function WhoWeServe() {
   const [value, setValue] = useState("one");
 
@@ -165,9 +168,13 @@ export default function WhoWeServe() {
                               <div className="listarea1">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                    <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -185,9 +192,13 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                    <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -205,9 +216,13 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                  <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -289,9 +304,13 @@ export default function WhoWeServe() {
                               <div className="listarea1">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                    <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -309,9 +328,13 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                    <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -328,9 +351,13 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                    <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -410,9 +437,13 @@ export default function WhoWeServe() {
                               <div className="listarea1">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                  <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -429,9 +460,13 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                  <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{
@@ -448,9 +483,13 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                    <span>
-                                      <i className="fa-solid fa-check" />
-                                    </span>
+                                    <FontAwesomeIcon
+                                      icon={faCircleCheck}
+                                      style={{
+                                        marginRight: "8px",
+                                        color: "rgb(39, 54, 255)",
+                                      }}
+                                    />
                                   </div>
                                   <div
                                     style={{

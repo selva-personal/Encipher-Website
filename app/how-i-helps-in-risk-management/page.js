@@ -65,7 +65,7 @@ export default function Home() {
                       Revolutionize{" "}
                       <a
                         href="/cogentai"
-                        style={{ color: "#091693", marginRight: "3px" }}
+                        style={{ color: "rgb(39, 54, 255)", marginRight: "3px" }}
                       >
                         risk management
                       </a>{" "}

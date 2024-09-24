@@ -84,42 +84,60 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     <li className="py-1 font-outfit">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
-                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                        style={{
+                          marginRight: "8px",
+                          color: "rgb(39, 54, 255)",
+                        }}
                       />
                       Improved Reimbursement
                     </li>
                     <li className="py-1">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
-                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                        style={{
+                          marginRight: "8px",
+                          color: "rgb(39, 54, 255)",
+                        }}
                       />
                       Reduced Denials
                     </li>
                     <li className="py-1">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
-                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                        style={{
+                          marginRight: "8px",
+                          color: "rgb(39, 54, 255)",
+                        }}
                       />
                       Enhanced Compliance
                     </li>
                     <li className="py-1">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
-                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                        style={{
+                          marginRight: "8px",
+                          color: "rgb(39, 54, 255)",
+                        }}
                       />
                       Informed Decisions
                     </li>
                     <li className="py-1">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
-                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                        style={{
+                          marginRight: "8px",
+                          color: "rgb(39, 54, 255)",
+                        }}
                       />
                       Streamlined Workflows
                     </li>
                     <li className="py-1">
                       <FontAwesomeIcon
                         icon={faCircleCheck}
-                        style={{ marginRight: "8px", color: "rgb(0, 33, 71)" }}
+                        style={{
+                          marginRight: "8px",
+                          color: "rgb(39, 54, 255)",
+                        }}
                       />
                       Increased Profitability
                     </li>

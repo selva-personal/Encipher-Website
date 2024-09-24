@@ -80,3 +80,11 @@ h6 {
   padding: 10px;
   border-radius: 20px;
 }
+.theme-btn44 {
+  transition: all 0.3s ease-in-out; /* Smooth transition for all properties */
+}
+
+.theme-btn44:hover {
+  border: 1px solid #860dcc !important;
+  background: white;
+}

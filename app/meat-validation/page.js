@@ -61,7 +61,7 @@ export default function Home() {
                     </div>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       Unlock the potential of{"  "}
-                      <a href="/" style={{ color: "#091693" }}>
+                      <a href="/" style={{ color: "rgb(39, 54, 255)" }}>
                         MEAT Validation!
                       </a>
                       {"  "}

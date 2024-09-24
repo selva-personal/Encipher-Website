@@ -74,7 +74,7 @@ export default function Home() {
                       improves risk adjustment methodologies, resulting in
                       heightened payment accuracy. For healthcare providers and
                       payers alike, mastering{" "}
-                      <a href="/services" style={{ color: "#091693" }}>
+                      <a href="/services" style={{ color: "rgb(39, 54, 255)" }}>
                         HCC coding
                       </a>{" "}
                       is indispensable for optimizing reimbursement strategies.

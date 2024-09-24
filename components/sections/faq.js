@@ -288,13 +288,13 @@ export default function FaQuestion() {
                         className="font-outfit font-16 lineh-26 color-17 weight-500"
                         style={{ color: "white", textAlign: "start" }}
                       >
-                        Drop us a note and we’ll get back to you soon
+                        Drop us a note and we’ll get back to you soon.
                       </p>
                     </div>
                     <div className="thirdcards">
                       <div className="getintouch">
                         <Link
-                          href="/contact"
+                          href="#form_details"
                           className="theme-btn5 font-outfit font-14  weight-700 "
                         >
                           Get in Touch{" "}

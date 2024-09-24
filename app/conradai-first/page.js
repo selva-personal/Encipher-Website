@@ -68,7 +68,7 @@ const EventTwo = ({ bgDark }) => {
                                 icon={faCircleCheck}
                                 style={{
                                   marginRight: "3px",
-                                  color: "rgb(0, 33, 71)",
+                                  color: "rgb(39, 54, 255)",
                                   marginBottom: "16px",
                                 }}
                               />
@@ -83,7 +83,7 @@ const EventTwo = ({ bgDark }) => {
                                 icon={faCircleCheck}
                                 style={{
                                   marginRight: "3px",
-                                  color: "rgb(0, 33, 71)",
+                                  color: "rgb(39, 54, 255)",
                                   marginBottom: "16px",
                                 }}
                               />
@@ -108,7 +108,7 @@ const EventTwo = ({ bgDark }) => {
                                 icon={faCircleCheck}
                                 style={{
                                   marginRight: "3px",
-                                  color: "rgb(0, 33, 71)",
+                                  color: "rgb(39, 54, 255)",
                                   marginBottom: "16px",
                                 }}
                               />
@@ -123,7 +123,7 @@ const EventTwo = ({ bgDark }) => {
                                 icon={faCircleCheck}
                                 style={{
                                   marginRight: "3px",
-                                  color: "rgb(0, 33, 71)",
+                                  color: "rgb(39, 54, 255)",
                                   marginBottom: "16px",
                                 }}
                               />

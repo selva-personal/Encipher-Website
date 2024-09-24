@@ -45,7 +45,7 @@ export default function Home() {
                   >
                     <a
                       href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
-                      style={{ color: "#091693" }}
+                      style={{ color: "rgb(39, 54, 255)" }}
                     >
                       Multi-Specialty Coding
                     </a>{" "}

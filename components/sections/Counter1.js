@@ -98,13 +98,19 @@ export default function Counter1() {
             data-aos-duration={800}
             ref={counterRef}
           >
-            <div className="countre2-boxarea text-center">
+            <div
+              className="countre2-boxarea text-center"
+              style={{
+                borderRadius: "20px",
+                boxShadow: "rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px",
+              }}
+            >
               <div className="counter-box">
                 <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={95} />  */}
                   <span>{count}%</span>
                 </h1>
-                <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
+                <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Accuracy
                 </p>
               </div>
@@ -116,13 +122,19 @@ export default function Counter1() {
             data-aos-duration={1000}
             ref={counterRef}
           >
-            <div className="countre2-boxarea text-center">
+            <div
+              className="countre2-boxarea text-center"
+              style={{
+                borderRadius: "20px",
+                boxShadow: "rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px",
+              }}
+            >
               <div className="counter-box">
                 <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={10} /> */}
                   <span>{count1}X</span>
                 </h1>
-                <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
+                <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Faster
                 </p>
               </div>
@@ -134,13 +146,19 @@ export default function Counter1() {
             data-aos-duration={1200}
             ref={counterRef}
           >
-            <div className="countre2-boxarea text-center">
+            <div
+              className="countre2-boxarea text-center"
+              style={{
+                borderRadius: "20px",
+                boxShadow: "rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px",
+              }}
+            >
               <div className="counter-box">
                 <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={300} /> */}
                   <span>{count2}%</span>
                 </h1>
-                <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
+                <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Increase in the productivity
                 </p>
               </div>
@@ -152,14 +170,20 @@ export default function Counter1() {
             data-aos-duration={1400}
             ref={counterRef}
           >
-            <div className="countre2-boxarea text-center">
+            <div
+              className="countre2-boxarea text-center"
+              style={{
+                borderRadius: "20px",
+                boxShadow: "rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px",
+              }}
+            >
               <div className="counter-box">
                 <h1 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={70} /> */}
                   <span>{count3}%</span>
                 </h1>
-                <p className="font-outfit font-16 lineh-16 color-15 weight-400 margin-t">
-                  More gaps and care revealed
+                <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
+                  Gaps and Care Revealed
                 </p>
               </div>
             </div>

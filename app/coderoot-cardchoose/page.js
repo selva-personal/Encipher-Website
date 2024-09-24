@@ -31,7 +31,10 @@ export default function DigiSerives() {
         </div>
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-6 col-xl-3">
-            <div className="digi-service-single mb-4 mb-xl-0 firstCardColor">
+            <div
+              className="digi-service-single mb-4 mb-xl-0 firstCardColor"
+              style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+            >
               <div
                 className="mb-4  firstCardColor d-flex justify-content-center align-items-center"
                 style={{
@@ -55,7 +58,10 @@ export default function DigiSerives() {
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
-            <div className="digi-service-single mb-4 mb-xl-0 secondCardColor  ">
+            <div
+              className="digi-service-single mb-4 mb-xl-0 secondCardColor  "
+              style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+            >
               <div
                 className="mb-4  secondCardColor d-flex justify-content-center align-items-center"
                 style={{
@@ -79,7 +85,10 @@ export default function DigiSerives() {
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
-            <div className="digi-service-single mb-4 mb-xl-0 thirdCardColor">
+            <div
+              className="digi-service-single mb-4 mb-xl-0 thirdCardColor"
+              style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+            >
               <div
                 className="mb-4  thirdCardColor d-flex justify-content-center align-items-center"
                 style={{
@@ -103,7 +112,10 @@ export default function DigiSerives() {
             </div>
           </div>
           <div className="col-lg-6 col-md-6 col-xl-3">
-            <div className="digi-service-single mb-4 mb-xl-0 fourthCardColor">
+            <div
+              className="digi-service-single mb-4 mb-xl-0 fourthCardColor"
+              style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+            >
               <div
                 className="mb-4  fourthCardColor d-flex justify-content-center align-items-center"
                 style={{

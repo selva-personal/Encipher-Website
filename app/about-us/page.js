@@ -85,6 +85,7 @@ export default function Home() {
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
                       We aim to provide:
                     </p>
+
                     <ul style={{ paddingLeft: "2rem" }}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
@@ -430,7 +431,7 @@ export default function Home() {
                       for robust security measures to safeguard patient data
                       against unauthorized access, breaches, or cyberattacks.
                       The Health Insurance Portability and Accountability Act
-                      <a href="/cogentai" style={{ color: "#091693" }}>
+                      <a href="/cogentai" style={{ color: "rgb(39, 54, 255)" }}>
                         (HIPAA)
                       </a>{" "}
                       furnishes guidelines for establishing safeguards and
@@ -594,7 +595,7 @@ export default function Home() {
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{
-                          marginLeft: "4px",
+                          marginLeft: "15px",
                           padding: "19px",
                           background:
                             "linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%)",
@@ -676,7 +677,10 @@ export default function Home() {
                         </ul>
                       </div>
                     </div>
-                    <div className="team11-textarea">
+                    <div
+                      className="team11-textarea"
+                      style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+                    >
                       <div className="teamsname">
                         <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
                           {" "}
@@ -738,6 +742,7 @@ export default function Home() {
                         position: "absolute",
                         width: "381px",
                         left: "4%",
+                        boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
                       }}
                     >
                       <div className="teamsname">
@@ -786,7 +791,10 @@ export default function Home() {
                         </ul>
                       </div>
                     </div>
-                    <div className="team11-textarea ">
+                    <div
+                      className="team11-textarea "
+                      style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+                    >
                       <div className="teamsname">
                         <p className="font-outfit font-20 lineh-26 weight-600 colorhp12 d-inline-block margin-b12">
                           Mike Lazar

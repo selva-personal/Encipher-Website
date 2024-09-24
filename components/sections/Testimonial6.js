@@ -277,7 +277,7 @@ export default function Testimonial6() {
                       Logesh Ramesh
                     </h1>
                     <p className="font-14 weight-500 color-26 font-nunito ">
-                      Tecnical Manger @ 3470
+                      Technical Manger @ 3470
                     </p>
                   </div>
                 </div>

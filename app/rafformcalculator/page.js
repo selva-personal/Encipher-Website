@@ -55,6 +55,7 @@ const RafScoreCalculator = () => {
   const [load, setLoad] = useState(false);
   const [isEditable, setIsEditable] = useState(false);
   const [showModals, setShowModal] = useState(false);
+  const [countAPI, setCountAPI] = useState("");
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -67,6 +68,7 @@ const RafScoreCalculator = () => {
     if (!localStorage.getItem("hitCount")) {
       localStorage.setItem("hitCount", "0");
     }
+    fetchRAFCount();
   }, []);
 
   const incrementHitCount = () => {
@@ -80,11 +82,11 @@ const RafScoreCalculator = () => {
       e.preventDefault();
     }
   };
-
+  console.log(countAPI);
   const generateRAf = async (data) => {
     try {
       const response = await fetch(
-        "https://rafscore.encipherhealth.com/raf_calculator",
+        "https://encipherhealth.com/api/raf_calculator",
         {
           method: "POST",
           headers: {
@@ -102,19 +104,110 @@ const RafScoreCalculator = () => {
       throw error;
     }
   };
+  const fetchRAFCount = async () => {
+    try {
+      const response = await fetch(
+        "https://encipherhealth.com/api/get/raf_calculator/ip/Count",
+        {
+          method: "GET",
+          headers: {
+            "Content-Type": "application/json",
+          },
+        }
+      );
 
-  const [baseRate1, setBaseRate1] = useState(8000); // Initialize with the default value
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
 
-  const onChange = (checked) => {
-    setIsEditable(checked); // Update the editable state based on switch
-    if (!checked) {
-      setBaseRate1(800); // Reset to default if switch is turned off
+      const result = await response.json();
+
+      setCountAPI(result);
+      return result;
+    } catch (error) {
+      console.error("Error fetching RAF count:", error);
+      throw error;
     }
   };
-  // const onChange = (checked) => {
-  //   setIsEditable(checked);
-  // };
 
+  const [baseRate1, setBaseRate1] = useState(8000);
+
+  const onChange = (checked) => {
+    setIsEditable(checked);
+    if (!checked) {
+      setBaseRate1(800);
+    }
+  };
+
+  // const handleSave = async (values) => {
+  //   const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
+
+  //   const isAgeValid =
+  //     (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") &&
+  //     age > 75;
+
+  //   if (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") {
+  //     if (!isAgeValid) {
+  //       setAgeValidationMessage(
+  //         "Age must be greater than 75 for the selected risk model**"
+  //       );
+  //       return;
+  //     } else {
+  //       setAgeValidationMessage("");
+  //     }
+  //   }
+  //   console.log(RiskModel, "RiskModel");
+  //   const conditionList = diagnosiCode
+  //     .split(",")
+  //     .map((code) => code.trim().toUpperCase())
+  //     .filter((code) => code !== "");
+
+  //   if (conditionList.length > 0) {
+  //     const lastItem = conditionList[conditionList.length - 1];
+  //     if (lastItem.endsWith(",")) {
+  //       conditionList[conditionList.length - 1] = lastItem.slice(0, -1);
+  //     }
+  //   }
+
+  //   const data = {
+  //     conditionList,
+  //     calculationYear: 2024,
+  //     age: parseInt(age, 10),
+  //     model: RiskModel,
+  //     version: RiskFactor,
+  //     sex: Gender,
+  //     medicAid: true,
+  //     orec: "0",
+  //     // baseRate: "800",
+  //   };
+
+  //   try {
+  //     setLoad(true);
+  //     setError(false);
+  //     const response = await generateRAf(data);
+
+  //     if (response.status === "success") {
+  //       setApiData(response.response);
+  //       setBaseRate(baseRate - 1);
+  //       notification.success({
+  //         description: "Generated successfully!",
+  //         duration: 2,
+  //       });
+  //     } else {
+  //       setError(true);
+  //       console.log(error, "error");
+  //       notification.error({
+  //         description: "Please check the code!",
+  //         duration: 1,
+  //       });
+  //     }
+  //   } catch (error) {
+  //     setError(true);
+  //     console.error("There was an error making the API request", error);
+  //   } finally {
+  //     setLoad(false);
+  //   }
+  // };
   const handleSave = async (values) => {
     const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
 
@@ -154,7 +247,7 @@ const RafScoreCalculator = () => {
       sex: Gender,
       medicAid: true,
       orec: "0",
-      baseRate: "800",
+      // baseRate: "800",
     };
 
     try {
@@ -169,6 +262,12 @@ const RafScoreCalculator = () => {
           description: "Generated successfully!",
           duration: 2,
         });
+      } else if (response.status === "USER_DEFINED_ERROR") {
+        // Display custom backend error message
+        notification.error({
+          description: response.message || "An error occurred.",
+          duration: 3,
+        });
       } else {
         setError(true);
         notification.error({
@@ -179,6 +278,10 @@ const RafScoreCalculator = () => {
     } catch (error) {
       setError(true);
       console.error("There was an error making the API request", error);
+      notification.error({
+        description: "An unexpected error occurred. Please try again later.",
+        duration: 3,
+      });
     } finally {
       setLoad(false);
     }
@@ -582,7 +685,9 @@ const RafScoreCalculator = () => {
 
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3">
                       <p>
-                        Free Trail <b style={{ color: "blue" }}>0/5</b> times
+                        Free Trail{" "}
+                        <b style={{ color: "blue" }}>{countAPI.response}/5</b>{" "}
+                        times
                       </p>
                     </div>
                   </div>

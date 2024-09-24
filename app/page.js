@@ -53,6 +53,9 @@ const Testimonial6 = dynamic(
 const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
   ssr: false,
 });
+const HomeBlogs = dynamic(() => import("../app/home-blogs/page"), {
+  ssr: false,
+});
 
 export default function Home() {
   return (
@@ -108,7 +111,8 @@ export default function Home() {
         <Client6 />
         <Video />
         <Certificate />
-        <Casestudy1 />
+        {/* <Casestudy1 /> */}
+        <HomeBlogs />
         {/* <Pricing1 /> */}
         <Testimonial6 />
         <Testimonial2 />

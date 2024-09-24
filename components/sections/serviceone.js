@@ -51,7 +51,7 @@ export default function ServiceOne() {
                 <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                   <a
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
-                    style={{ color: "#091693" }}
+                    style={{ color: "rgb(39, 54, 255)" }}
                   >
                     Risk Adjustment Coding
                   </a>{" "}

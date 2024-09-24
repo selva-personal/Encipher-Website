@@ -29,7 +29,7 @@ export default function Video() {
           >
             <div className="client2-textarea">
               <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
-                AI-Enhanced Touchless Transparency{" "}
+                AI-Enhanced Touchless Transparency {" "}
               </h1>
               <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                 Touchless automation, empowered by the latest AI progress,

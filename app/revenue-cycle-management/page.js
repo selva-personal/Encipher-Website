@@ -45,7 +45,7 @@ export default function Home() {
                   >
                     <a
                       href="/blog/ai-advancements-in-revenue-cycle-management"
-                      style={{ color: "#091693" }}
+                      style={{ color: "rgb(39, 54, 255)" }}
                     >
                       Revenue cycle management (RCM)
                     </a>{" "}

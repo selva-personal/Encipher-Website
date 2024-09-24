@@ -75,7 +75,7 @@ export default function Home() {
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
                       Implementing{" "}
-                      <a href="/cogentai" style={{ color: "#091693" }}>
+                      <a href="/cogentai" style={{ color: "rgb(39, 54, 255)" }}>
                         Risk Adjustment
                       </a>{" "}
                       not only secures financial health but also empowers

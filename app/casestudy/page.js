@@ -8,6 +8,9 @@ import Script from "next/script";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
+
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
@@ -197,7 +200,7 @@ export default function Home() {
                               </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 A healthcare provider faced challenges in manual
-                                coding within Electr onic Health Record (EHR)
+                                coding within Electronic Health Record (EHR)
                                 clinical notes, leading to inaccurate Risk
                                 Adjustment Factor (RAF) scores. This hindered
                                 revenue optimization and precise patient risk
@@ -318,7 +321,7 @@ export default function Home() {
                                 Automated{" "}
                                 <a
                                   href="/sedateai"
-                                  style={{ color: "#091693" }}
+                                  style={{ color: "rgb(39, 54, 255)" }}
                                 >
                                   Coding Accuracy
                                 </a>{" "}
@@ -374,50 +377,8 @@ export default function Home() {
                     <div style={{ marginBottom: "30px" }}>
                       <Tables2 />
                     </div>
-                    <div
-                      className="about2-section-area "
-                      style={{ marginBottom: "30px" }}
-                    >
-                      <div className="container">
-                        <div className="column align-items-center">
-                          <div className="col-lg-12">
-                            <div
-                              className="about-2-textarea"
-                              style={{ textAlign: "left" }}
-                            >
-                              <div
-                                className="pera-background12"
-                                style={{ borderLeft: "10px solid #2736FF" }}
-                              >
-                                <div
-                                  className="font-ks fotn-16 weight-500 lineh-26 color-17 "
-                                  style={{ display: "flex" }}
-                                >
-                                  <div style={{ marginRight: "5px" }}>
-                                    {" "}
-                                    <span>
-                                      <InfoCircleOutlined />
-                                    </span>
-                                  </div>
-                                  <div
-                                    className="hoverparagraph"
-                                    style={{ fontSize: "14px" }}
-                                  >
-                                    {" "}
-                                    The data in the table above illustrates the
-                                    HCC weight, as well as the RAF, which was
-                                    determined using guidelines derived from
-                                    <b> 67% of V24</b> and <b>33% of V28</b>.
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
 
-                    {/* <div className="about2-section-area ">
+                    <div className="about2-section-area ">
                       <div className="container">
                         <div className="column align-items-center">
                           <div
@@ -439,20 +400,25 @@ export default function Home() {
                                 data-aos-duration={1200}
                               >
                                 <p className="font-outfit font-16 lineh-26 color-17 weight-500 solutionmarging">
-                                  <span style={{ marginRight: "5px" }}>
-                                    <InfoCircleOutlined />
-                                  </span>
-                                  The data in the table above illustrates the
-                                  HCC weight, as well as the RAF, which was
-                                  determined using guidelines derived from
-                                  <b> 67% of V24</b> and <b>33% of V28</b>.
+                                  <div className="d-flex">
+                                    <span style={{ marginRight: "5px" }}>
+                                      <InfoCircleOutlined />
+                                    </span>
+                                    <span>
+                                      The data in the table above illustrates
+                                      the HCC weight, as well as the RAF, which
+                                      was determined using guidelines derived
+                                      from
+                                      <b> 67% of V24</b> and <b>33% of V28</b>.
+                                    </span>
+                                  </div>
                                 </p>
                               </div>
                             </div>
                           </div>
                         </div>
                       </div>
-                    </div> */}
+                    </div>
 
                     <div className="container" style={{ marginBottom: "30px" }}>
                       <h2
@@ -572,10 +538,12 @@ export default function Home() {
                             <ul>
                               <li className="font-ks font-16 lineh-16 weigth-600 color-h9 margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="font-ks font-16 lineh-16 weigth-500 color-h9 solutionmarging">
@@ -584,10 +552,12 @@ export default function Home() {
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -596,10 +566,12 @@ export default function Home() {
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -608,20 +580,24 @@ export default function Home() {
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">Coder Assist</p>
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -640,10 +616,12 @@ export default function Home() {
                             <ul>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -652,10 +630,12 @@ export default function Home() {
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -664,10 +644,12 @@ export default function Home() {
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -677,10 +659,12 @@ export default function Home() {
                               </li>
                               <li className=" margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -690,10 +674,12 @@ export default function Home() {
                               </li>
                               <li className="margin-b24 ts">
                                 <span>
-                                  {/* <i className="fa-solid fa-check" /> */}
-                                  <img
-                                    src="/assets/images/caseStudy/circle-arrow_12857732.png"
-                                    alt="icons"
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "8px",
+                                      color: "rgb(39, 54, 255)",
+                                    }}
                                   />
                                 </span>
                                 <p className="solutionmarging">
@@ -701,7 +687,7 @@ export default function Home() {
                                   Net{" "}
                                   <a
                                     href="/cogentai"
-                                    style={{ color: "rgb(9, 22, 147)" }}
+                                    style={{ color: "rgb(39, 54, 255)" }}
                                   >
                                     {" "}
                                     Risk Adjustment Factor{" "}

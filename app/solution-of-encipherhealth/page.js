@@ -50,7 +50,7 @@ export default function Home() {
                 <div className="col-lg-10">
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
                     Addressing the challenges related to{" "}
-                    <a href="/solutions" style={{ color: "#091693" }}>
+                    <a href="/solutions" style={{ color: "rgb(39, 54, 255)" }}>
                       data integration,
                     </a>{" "}
                     aggregation, risk identification, coding accuracy,

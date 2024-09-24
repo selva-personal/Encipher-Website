@@ -256,19 +256,23 @@ const CtaSubscribe = ({
                       </div>
                       <div className="col-12">
                         <Form.Item>
-                          <Button
-                            type="primary"
-                            htmlType="submit"
-                            className="theme-btn4 margin-t20 d-inline-block margn-left  font-outfit font-14  weight-700 w-100"
+                          <div
+                            className="theme55-btn"
                             style={{
-                              background:
-                                "linear-gradient(90deg, rgba(28, 8, 139, 254) 0%, rgba(0, 94, 224, 238) 100%)",
-                              height: "50px",
-                              fontSize: "23px",
+                              display: "flex",
+                              height: "46px",
+                              width: "100%",
+                              justifyContent: "center",
                             }}
                           >
-                            SUBMIT{" "}
-                          </Button>
+                            <button
+                              className="font-16 weight-700 lineh-16 color font-outfit"
+                              type="primary"
+                              htmlType="submit"
+                            >
+                              SUBMIT
+                            </button>
+                          </div>
                         </Form.Item>
                       </div>
                     </div>

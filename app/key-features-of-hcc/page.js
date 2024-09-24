@@ -68,7 +68,7 @@ export default function Home() {
                       Discover the transformative potential of{" "}
                       <a
                         href="/sedateai"
-                        style={{ color: "#091693", marginRight: "3px" }}
+                        style={{ color: "rgb(39, 54, 255)", marginRight: "3px" }}
                       >
                         HCC coding!
                       </a>{" "}

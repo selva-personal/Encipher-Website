@@ -100,3 +100,18 @@
     display: block;
   }
 }
+@keyframes slideUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.slide-animation {
+  animation: slideUpDown 3s ease-in-out infinite;
+}

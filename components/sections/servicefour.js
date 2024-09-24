@@ -38,7 +38,7 @@ export default function () {
                 <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                   <a
                     href="/blog/ai-advancements-in-revenue-cycle-management"
-                    style={{ color: "#091693" }}
+                    style={{ color: "rgb(39, 54, 255)" }}
                   >
                     Revenue Cycle Management
                   </a>{" "}

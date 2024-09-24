@@ -34,7 +34,7 @@ export default function Welcome2() {
                   Get Start{" "}
                 </Link>
                 <Link
-                  href="#videowork"
+                  href="/#videowork"
                   className="theme-btn5 font-outfit font-14  weight-700 "
                 >
                   Watch Now{" "}

@@ -72,7 +72,7 @@ export default function HomeBlogs() {
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
                         <p style={{ color: "white", marginBottom: "0px" }}>
-                          HCC Coding
+                          Medical Coding
                         </p>
                       </span>
                     </div>
@@ -116,7 +116,7 @@ export default function HomeBlogs() {
                     <div className="">
                       <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
                         <p style={{ color: "white", marginBottom: "0px" }}>
-                          AI Technology
+                          Security
                         </p>
                       </span>
                     </div>
@@ -148,25 +148,25 @@ export default function HomeBlogs() {
             </div>
           </div>
           <div className="row">
-          <div
-            className="col-lg-12 text-center"
-            data-aos="fade-up"
-            data-aos-duration={1200}
-            style={{}}
-          >
             <div
-              className="theme-btn4  d-inline-block margin-left service-center"
-              style={{ marginBottom: "61px" }}
+              className="col-lg-12 text-center"
+              data-aos="fade-up"
+              data-aos-duration={1200}
+              style={{}}
             >
-              <Link
-                href="/blogs"
-                className="theme-btn5 font-outfit font-16  weight-700 margin-t10"
+              <div
+                className="theme-btn4  d-inline-block margin-left service-center"
+                style={{ marginBottom: "61px" }}
               >
-                View More{" "}
-              </Link>
+                <Link
+                  href="/blogs"
+                  className="theme-btn5 font-outfit font-16  weight-700 margin-t10"
+                >
+                  View More{" "}
+                </Link>
+              </div>
             </div>
           </div>
-        </div>
         </div>
       </div>
     </>

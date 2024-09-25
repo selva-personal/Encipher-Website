@@ -18,6 +18,7 @@ import Style from "./style.module.css";
 import { Switch } from "antd";
 import ApiData from "../rafCalculationDesign/page";
 import CustomButton from "../button";
+import Swal from "sweetalert2";
 
 const { TextArea } = Input;
 const modalOptions = [
@@ -190,25 +191,39 @@ const RafScoreCalculator = () => {
         console.log(response, "response.response");
         setApiData(response.response.response);
         setBaseRate(baseRate - 1);
-        notification.success({
-          description: "Generated successfully!",
-          duration: 2,
+
+        Swal.fire({
+          icon: "success",
+          title: "Generated successfully!",
+          showConfirmButton: false,
+          timer: 2000,
         });
       } else {
         setError(true);
         console.log(error, "error");
-        notification.error({
-          description: "Please check the code!",
-          duration: 1,
+
+        Swal.fire({
+          icon: "error",
+          title: "Error!",
+          text: "Please check the code!",
+          showConfirmButton: true,
         });
       }
     } catch (error) {
       setError(true);
       console.error("There was an error making the API request", error);
+
+      Swal.fire({
+        icon: "error",
+        title: "API Error!",
+        text: "There was an error making the API request.",
+        showConfirmButton: true,
+      });
     } finally {
       setLoad(false);
     }
   };
+
   // const handleSave = async (values) => {
   //   const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
 

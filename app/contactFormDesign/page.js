@@ -46,6 +46,7 @@ export default function ContactFormDesign() {
     console.log("values", values);
     try {
       const response = await sendMessagePost(values);
+      form.resetFields();
     } catch (error) {
       console.error("Error submitting the form: ", error);
     }
@@ -90,6 +91,11 @@ export default function ContactFormDesign() {
                                     required: true,
                                     message: "Please input your first name!",
                                   },
+                                  {
+                                    pattern: /^[a-zA-Z\s]+$/,
+                                    message:
+                                      "First name cannot contain special characters, numbers, or punctuation!",
+                                  },
                                 ]}
                               >
                                 <Input
@@ -119,6 +125,11 @@ export default function ContactFormDesign() {
                                     required: true,
                                     message: "Please input your last name!",
                                   },
+                                  {
+                                    pattern: /^[a-zA-Z\s]+$/,
+                                    message:
+                                      "Last name cannot contain special characters, numbers, or punctuation!",
+                                  },
                                 ]}
                               >
                                 <Input
@@ -147,11 +158,17 @@ export default function ContactFormDesign() {
                                     required: false,
                                     message: "Please input your phone number!",
                                   },
+                                  {
+                                    pattern: /^[0-9]{10}$/,
+                                    message:
+                                      "Phone number must be exactly 10 digits!",
+                                  },
                                 ]}
                               >
                                 <Input
                                   type="tel"
                                   placeholder="Phone Number"
+                                  maxLength={10}
                                   suffix={
                                     <FontAwesomeIcon
                                       icon={faPhone}
@@ -164,11 +181,12 @@ export default function ContactFormDesign() {
                               </Form.Item>
                             </div>
                           </div>
+
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <lable style={{ marginBottom: "5px" }}>
-                                Email<span style={{ color: "red" }}>*</span>{" "}
-                              </lable>
+                              <label style={{ marginBottom: "5px" }}>
+                                Email<span style={{ color: "red" }}>*</span>
+                              </label>
                               <Form.Item
                                 name="email"
                                 rules={[
@@ -179,6 +197,12 @@ export default function ContactFormDesign() {
                                   {
                                     type: "email",
                                     message: "Please enter a valid email!",
+                                  },
+                                  {
+                                    pattern:
+                                      /^[a-z0-9]+@[a-z0-9]+\.[a-z]{2,4}$/,
+                                    message:
+                                      "Email can only contain lowercase letters, numbers, and @",
                                   },
                                 ]}
                                 style={{ marginTop: "5px" }}

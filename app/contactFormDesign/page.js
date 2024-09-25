@@ -10,7 +10,7 @@ import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 import { faMessage } from "@fortawesome/free-solid-svg-icons";
 import { usePathname } from "next/navigation";
 import TextArea from "antd/es/input/TextArea";
-
+import DOMPurify from "dompurify";
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
@@ -41,6 +41,13 @@ export default function ContactFormDesign() {
   ];
 
   const [form] = Form.useForm();
+  const sanitizeInput = (input) => {
+    const clean = DOMPurify.sanitize(input);
+    if (clean !== input) {
+      return Promise.reject(new Error("Input cannot contain HTML tags."));
+    }
+    return Promise.resolve();
+  };
 
   const handleSubmit = async (values) => {
     console.log("values", values);
@@ -263,9 +270,22 @@ export default function ContactFormDesign() {
                             <label style={{ marginBottom: "5px" }}>
                               Message
                             </label>
-                            <Form.Item name="message">
-                              <TextArea placeholder="Message" rows={4} />
-                              <FontAwesomeIcon
+                            <Form.Item
+                              name="message"
+                              rules={[
+                                {
+                                  required: true,
+                                  message: "Please input your message!",
+                                },
+                                {
+                                  validator: (_, value) => sanitizeInput(value),
+                                },
+                              ]}
+                            >
+                              <Input.TextArea placeholder="Message" rows={4} />
+                            </Form.Item>
+                          </div>
+                          {/* <FontAwesomeIcon
                                 icon={faMessage}
                                 style={{
                                   position: "absolute",
@@ -274,10 +294,7 @@ export default function ContactFormDesign() {
                                   transform: "translateY(-50%)",
                                   color: "#1a237e",
                                 }}
-                              />
-                            </Form.Item>
-                          </div>
-
+                              /> */}
                           <div className="col-lg-12">
                             <Form.Item>
                               <div

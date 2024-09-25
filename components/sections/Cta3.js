@@ -54,72 +54,6 @@ export default function Cta3() {
 
   return (
     <div className="  ">
-      {/* <div
-        className="row "
-        style={{
-        
-          display: "flex",
-          justifyContent: "center",
-        }}
-      >
-        <div className="col-lg-6 sub_container">
-          <div className="cta2-textarea">
-            <h1
-              className="font-outfit font-26  color weight-600 margin-b"
-              style={{ lineHeight: "36px" }}
-            >
-              Don't Miss Out on Important News and Insights
-            </h1>
-            <p
-              className="font-outfit font-16 lineh-26 weight-400 color"
-             
-            >
-              Unlock the future of healthcare coding with our AI-Driven Risk
-              Adjustment Solutions. Let us simplify your ICD-10 and HCC coding
-              challenges!
-            </p>
-          </div>
-        </div>
-        <div
-          className="col-lg-6 sub_container"
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-          }}
-        >
-          <div
-            className="cta2-from-area form-align-cta"
-            style={{ display: "flex", flexDirection: "column" }}
-          >
-            <form onSubmit={formSubmit}>
-              <div className="input1-area">
-                <input
-                  required
-                  type="email"
-                  placeholder="Email Address"
-                  value={inputValue.email}
-                  id="email"
-                  name="email"
-                  onChange={handleChange}
-                />
-              </div>
-              <div
-                className="theme5-btn"
-                style={{ display: "flex", height: "46px" }}
-              >
-                <button className="font-16 weight-700 lineh-16 color font-outfit">
-                  {btnTitle}
-                  <span className="ml-10">
-                    <i className="fa-solid fa-arrow-right-long" />
-                  </span>
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div> */}
-
       <div className="cta2-section-area " style={{ padding: "50px 0 50px" }}>
         <div className="container">
           <div className="row align-items-center">
@@ -180,11 +114,7 @@ export default function Cta3() {
             </div>
           </div>
         </div>
-        {/* <img
-          src="/assets/images/elementor/elementor13.png"
-          alt="noImage"
-          className="elementor-13"
-        /> */}
+     
       </div>
     </div>
   );

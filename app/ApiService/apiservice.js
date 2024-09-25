@@ -15,34 +15,41 @@ export const eventSchedulePost = async (data) => {
 
     return response;
   } catch (err) {
+    const errorMessage =
+      err.response?.data?.message || "Message submission failed!";
     Swal.fire({
       icon: "error",
       title: "Schedule demo failed!",
+      text: errorMessage,
     });
   }
 };
 
 export const sendMessagePost = async (data) => {
   try {
-    const response = await axios.post(
-      `${API_ENDPOINT}/sendMessage`,
+    const response = await axios.post(`${API_ENDPOINT}/sendMessage`, {
+      ...data,
+      products: data?.products?.length ? data?.products : ["none"],
+      emailRequestedFor: "WEBSITE",
+    });
 
-      {
-        ...data,
-        products: data?.products?.length ? data?.products : ["none"],
-        emailRequestedFor: "WEBSITE",
-      }
-    );
     Swal.fire({
       icon: "success",
       title: "Message submitted successfully!",
     });
+
     return response;
   } catch (err) {
+    const errorMessage =
+      err.response?.data?.message || "Message submission failed!";
+
     Swal.fire({
       icon: "error",
-      title: "Message submitted failed!",
+      title: "Message submission failed!",
+      text: errorMessage,
     });
+
+    throw err; // Uncomment this line if you want to propagate the error further
   }
 };
 
@@ -62,15 +69,16 @@ export const leaveaReplay = async (data, blogidentify) => {
     Swal.fire({
       icon: "error",
       title: "Leave a Reply failed!",
+      text: errorMessage,
     });
   }
 };
 
-export const servicemassage = async (data, service) => {
+export const servicemassage = async (data) => {
   try {
     const response = await axios.post(`${API_ENDPOINT}/leaveareplytwo`, {
       ...data,
-      services: service,
+
       emailRequestedFor: "WEBSITE",
     });
     Swal.fire({
@@ -79,9 +87,12 @@ export const servicemassage = async (data, service) => {
     });
     return response;
   } catch (err) {
+    const errorMessage =
+      err.response?.data?.message || "Message submission failed!";
     Swal.fire({
       icon: "error",
       title: "Submit failed!",
+      text: errorMessage,
     });
   }
 };
@@ -98,9 +109,12 @@ export const subscribePost = async (data) => {
     });
     return response;
   } catch (err) {
+    const errorMessage =
+      err.response?.data?.message || "Message submission failed!";
     Swal.fire({
       icon: "error",
       title: "Subscription failed!",
+      text: errorMessage,
     });
   }
 };

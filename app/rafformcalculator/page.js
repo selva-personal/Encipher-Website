@@ -179,7 +179,6 @@ const RafScoreCalculator = () => {
       sex: Gender,
       medicAid: true,
       orec: "0",
-      // baseRate: "800",
     };
 
     try {
@@ -191,16 +190,26 @@ const RafScoreCalculator = () => {
         console.log(response, "response.response");
         setApiData(response.response.response);
         setBaseRate(baseRate - 1);
-
+        fetchRAFCount();
         Swal.fire({
           icon: "success",
           title: "Generated successfully!",
           showConfirmButton: false,
           timer: 2000,
         });
+      } else if (response.status === "USER_DEFINED_ERROR") {
+        setError(true);
+        console.log(response.message, "user-defined error message");
+
+        Swal.fire({
+          icon: "error",
+          title: "Error!",
+          text: response.message, // Show the specific error message from the response
+          showConfirmButton: true,
+        });
       } else {
         setError(true);
-        console.log(error, "error");
+        console.log("An unexpected error occurred");
 
         Swal.fire({
           icon: "error",

@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { Carousel, Input, Select } from "antd";
+import { Carousel } from "antd";
 import { servicemassage } from "../ApiService/apiservice";
 import Link from "next/link";
 import ScheduleEvents from "@/app/scheduleEvents/page";
@@ -13,9 +13,9 @@ import { faMessage } from "@fortawesome/free-solid-svg-icons";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
-
+import { Form, Input, Select, Button } from "antd";
 import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
-
+import DOMPurify from "dompurify";
 import {
   BackwardOutlined,
   ForwardOutlined,
@@ -59,6 +59,35 @@ const contentStyle = {
 export default function Home() {
   const [selectedItems, setSelectedItems] = useState([]);
   const [value, setValue] = useState(1);
+
+  const [form] = Form.useForm();
+
+  // const onFinish = (values) => {
+  //   console.log("Form values:", values);
+  // };
+  const sanitizeInput = (input) => {
+    const clean = DOMPurify.sanitize(input);
+    if (clean !== input) {
+      return Promise.reject(new Error("Input cannot contain HTML tags."));
+    }
+    return Promise.resolve();
+  };
+  const onFinish = async (values) => {
+    setBtnTitle("Loading...");
+
+    // Replace inputValue with values from the form submission
+    const result = await servicemassage(values);
+
+    if (result?.status === 200) {
+      setToasterOpen(true);
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Send Message Successfully");
+    } else {
+      setToasterOpen(true);
+      setToasterCondition("FAILURE");
+      setToasterMessage("Send Message Failed");
+    }
+  };
 
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -1797,226 +1826,256 @@ export default function Home() {
                           hours
                         </p>
                         <div className="contact-from-area">
-                          <div className="row">
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <label style={{ marginBottom: "5px" }}>
-                                  First Name
+                          <Form
+                            form={form}
+                            onFinish={onFinish}
+                            layout="vertical"
+                          >
+                            <div className="row">
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <label style={{ marginBottom: "5px" }}>
+                                    First Name
+                                    <span style={{ color: "red" }}>*</span>
+                                  </label>
+                                  <Form.Item
+                                    name="firstName"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "First Name is required",
+                                      },
+                                      {
+                                        pattern: /^[a-zA-Z\s]+$/,
+                                        message:
+                                          "First name cannot contain special characters, numbers, or punctuation!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input
+                                      placeholder="First Name"
+                                      suffix={
+                                        <FontAwesomeIcon
+                                          icon={faUser}
+                                          style={{ color: "#1a237e" }}
+                                        />
+                                      }
+                                    />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <label style={{ marginBottom: "5px" }}>
+                                    Last Name{" "}
+                                    <span style={{ color: "red" }}>*</span>{" "}
+                                  </label>
+                                  <Form.Item
+                                    name="lastName"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Last Name is required",
+                                      },
+                                      {
+                                        pattern: /^[a-zA-Z\s]+$/,
+                                        message:
+                                          "Last name cannot contain special characters, numbers, or punctuation!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input
+                                      placeholder="Last Name"
+                                      suffix={
+                                        <FontAwesomeIcon
+                                          icon={faUser}
+                                          style={{ color: "#1a237e" }}
+                                        />
+                                      }
+                                    />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <label style={{ marginBottom: "5px" }}>
+                                    Phone{" "}
+                                  </label>
+                                  <Form.Item
+                                    name="phone_number"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Phone Number is required",
+                                      },
+                                      {
+                                        pattern: /^[0-9]{10}$/,
+                                        message:
+                                          "Phone number must be exactly 10 digits!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input
+                                      type="number"
+                                      placeholder="Phone Number"
+                                      maxLength={10}
+                                      suffix={
+                                        <FontAwesomeIcon
+                                          icon={faPhone}
+                                          style={{ color: "#1a237e" }}
+                                        />
+                                      }
+                                    />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="first-input">
+                                  <lable>
+                                    Email<span style={{ color: "red" }}>*</span>{" "}
+                                  </lable>
+                                  <Form.Item
+                                    name="email"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        type: "email",
+                                        message: "Please enter a valid email",
+                                      },
+                                      {
+                                        pattern:
+                                          /^[a-z0-9]+@[a-z0-9]+\.[a-z]{2,4}$/,
+                                        message:
+                                          "Email can only contain lowercase letters, numbers, and @",
+                                      },
+                                    ]}
+                                  >
+                                    <Input
+                                      type="email"
+                                      placeholder="Email Address"
+                                      suffix={
+                                        <FontAwesomeIcon
+                                          icon={faEnvelope}
+                                          style={{ color: "#1a237e" }}
+                                        />
+                                      }
+                                    />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-12">
+                                <label style={{ marginTop: "8px" }}>
+                                  Select Service
                                   <span style={{ color: "red" }}>*</span>
                                 </label>
-                                <Input
-                                  type="text"
-                                  placeholder="First Name"
-                                  value={inputValue.first_name}
-                                  id="first_name"
-                                  name="first_name"
-                                  onChange={handleChange}
-                                  suffix={
-                                    <FontAwesomeIcon
-                                      icon={faUser}
-                                      style={{
-                                        color: "#1a237e",
-                                      }}
-                                    />
-                                  }
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.first_name}
-                                </span>
-                              </div>
-                            </div>
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <label style={{ marginBottom: "5px" }}>
-                                  Last Name{" "}
-                                  <span style={{ color: "red" }}>*</span>{" "}
-                                </label>
-                                <Input
-                                  type="text"
-                                  placeholder="Last Name"
-                                  id="last_name"
-                                  name="last_name"
-                                  value={inputValue.last_name}
-                                  onChange={handleChange}
-                                  suffix={
-                                    <FontAwesomeIcon
-                                      icon={faUser}
-                                      style={{
-                                        color: "#1a237e",
-                                      }}
-                                    />
-                                  }
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.last_name}
-                                </span>
-                              </div>
-                            </div>
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <label style={{ marginBottom: "5px" }}>
-                                  Phone{" "}
-                                </label>
-                                <Input
-                                  type="number"
-                                  placeholder="Phone Number"
-                                  id="phone_number"
-                                  name="phone_number"
-                                  value={inputValue.phone_number}
-                                  onChange={handleChange}
-                                  suffix={
-                                    <FontAwesomeIcon
-                                      icon={faPhone}
-                                      style={{
-                                        color: "#1a237e",
-                                      }}
-                                    />
-                                  }
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.phone_number}
-                                </span>
-                              </div>
-                            </div>
-                            <div className="col-lg-6">
-                              <div className="first-input">
-                                <lable>
-                                  Email<span style={{ color: "red" }}>*</span>{" "}
-                                </lable>
-                                <Input
-                                  type="email"
-                                  placeholder="Email Address"
-                                  id="email"
-                                  name="email"
-                                  value={inputValue.email}
-                                  onChange={handleChange}
-                                  suffix={
-                                    <FontAwesomeIcon
-                                      icon={faEnvelope}
-                                      style={{ color: "#1a237e" }}
-                                    />
-                                  }
+                                <div
+                                  className="textarea serviceSelectDrop"
                                   style={{ marginTop: "5px" }}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
                                 >
-                                  {errors.email}
-                                </span>
-                              </div>
-                            </div>
-                            <div className="col-lg-12">
-                              <label style={{ marginTop: "8px" }}>
-                                Select Service
-                                <span style={{ color: "red" }}>*</span>
-                              </label>
-                              <div
-                                className="textarea serviceSelectDrop"
-                                style={{ marginTop: "5px" }}
-                              >
-                                <Select
-                                  mode="multiple"
-                                  maxTagCount={2}
-                                  allowClear
-                                  placeholder={
-                                    <div
-                                      style={{
-                                        color: "#727272",
-
-                                        fontSize: "16px",
-
-                                        paddingLeft: "7px",
-                                      }}
-                                    >
-                                      Select Service
-                                    </div>
-                                  }
-                                  // placeholder="Inserted are removed"
-                                  value={selectedItems}
-                                  onChange={(selectedItems) =>
-                                    handilservice(selectedItems)
-                                  }
-                                  style={{ width: "100%", height: "50px" }}
-                                  options={OPTIONS.map((item) => ({
-                                    value: item,
-                                    label: item,
-                                  }))}
-                                />
-                                {suberror === true ? (
-                                  <span
-                                    style={{ color: "red" }}
-                                    className="error"
+                                  <Form.Item
+                                    name="services"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message:
+                                          "Please select at least one service",
+                                      },
+                                    ]}
                                   >
-                                    *service is required
-                                  </span>
-                                ) : (
-                                  ""
-                                )}
+                                    <Select
+                                      mode="multiple"
+                                      allowClear
+                                      placeholder="Select Service"
+                                      options={OPTIONS.map((item) => ({
+                                        value: item,
+                                        label: item,
+                                      }))}
+                                    />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
 
-                            <div className="col-lg-12">
-                              <label style={{ marginBottom: "5px" }}>
-                                Message
-                              </label>
-                              <div
-                                className="textarea-wrapper"
-                                style={{ position: "relative" }}
-                              >
-                                <Input.TextArea
-                                  value={inputValue.message}
-                                  id="message"
-                                  name="message"
-                                  placeholder="Message"
-                                  onChange={handleChange}
-                                  rows={10}
-                                  style={{
-                                    paddingRight: "40px",
-                                    height: "100px",
-                                  }} // Add padding to avoid overlap with the icon
-                                />
-                                <FontAwesomeIcon
-                                  icon={faMessage}
-                                  style={{
-                                    position: "absolute",
-                                    right: "10px", // Adjust as needed
-                                    top: "50%",
-                                    transform: "translateY(-50%)",
-                                    color: "#1a237e",
-                                  }}
-                                />
-                              </div>
-                              <span style={{ color: "red" }} className="error">
-                                {errors.message}
-                              </span>
-                            </div>
-
-                            <div className="col-lg-12">
-                              <div className="contact5-btn5 margin-t32 text-left">
-                                <button
-                                  className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
-                                  type="submit"
-                                  style={{
-                                    background:
-                                      "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
-                                  }}
-                                  onClick={() => formSubmit()}
+                              <div className="col-lg-12">
+                                <label style={{ marginBottom: "5px" }}>
+                                  Message
+                                </label>
+                                <div
+                                  className="textarea-wrapper"
+                                  style={{ position: "relative" }}
                                 >
-                                  {btnTitle}
-                                </button>
+                                  <Form.Item
+                                    name="message"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your message!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input.TextArea
+                                      placeholder="Message"
+                                      rows={4}
+                                      suffix={
+                                        <FontAwesomeIcon
+                                          icon={faMessage}
+                                          style={{
+                                            position: "absolute",
+                                            right: "10px",
+                                            top: "50%",
+                                            transform: "translateY(-50%)",
+                                            color: "#1a237e",
+                                          }}
+                                        />
+                                      }
+                                    />
+                                  </Form.Item>
+                                  <FontAwesomeIcon
+                                    icon={faMessage}
+                                    style={{
+                                      position: "absolute",
+                                      right: "10px", // Adjust as needed
+                                      top: "50%",
+                                      transform: "translateY(-50%)",
+                                      color: "#1a237e",
+                                    }}
+                                  />
+                                </div>
+                              </div>
+
+                              <div className="col-lg-12">
+                                <div className="contact5-btn5 margin-t32 text-left">
+                                  <Form.Item>
+                                    <button
+                                      type="primary"
+                                      htmlType="submit"
+                                      style={{
+                                        background:
+                                          "linear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
+                                      }}
+                                      className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                    >
+                                      Submit
+                                    </button>
+                                  </Form.Item>
+                                  {/* <button
+                                    className="font-ks font-16 lineh-16 weight-700 color margin-t32 contcat5"
+                                    type="submit"
+                                    style={{
+                                      background:
+                                        "inear-gradient(90deg, rgba(28,8,139,254) 0%, rgba(0,94,224,238) 100%)",
+                                    }}
+                                    onClick={() => formSubmit()}
+                                  >
+                                    {btnTitle}
+                                  </button> */}
+                                </div>
                               </div>
                             </div>
-                          </div>
+                          </Form>
                         </div>
                       </div>
                     </div>

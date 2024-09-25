@@ -6,7 +6,7 @@ import "./styles.css";
 import TextArea from "antd/es/input/TextArea";
 import { sendMessagePost } from "../ApiService/apiservice";
 import { ArrowRightOutlined } from "@ant-design/icons";
-
+import DOMPurify from "dompurify";
 const CtaSubscribe = ({
   rafBackGround,
   codeRootBacground,
@@ -34,9 +34,16 @@ const CtaSubscribe = ({
     "Code Root",
     "Conrad AI",
   ];
-
+  const sanitizeInput = (input) => {
+    const clean = DOMPurify.sanitize(input);
+    if (clean !== input) {
+      return Promise.reject(new Error("Input cannot contain HTML tags."));
+    }
+    return Promise.resolve();
+  };
   const handleSubmit = async (values) => {
-    console.log("values", values);
+   
+    values.products = Array.isArray(values.products) ? values.products : [values.products];
     try {
       const response = await sendMessagePost(values);
       setIsModalVisible(false);
@@ -165,6 +172,11 @@ const CtaSubscribe = ({
                               required: true,
                               message: "Please enter your first name",
                             },
+                            {
+                              pattern: /^[a-zA-Z\s]+$/,
+                              message:
+                                "First name cannot contain special characters, numbers, or punctuation!",
+                            },
                           ]}
                           className="popupinputfieldheight"
                         >
@@ -178,6 +190,11 @@ const CtaSubscribe = ({
                             {
                               required: true,
                               message: "Please enter your last name",
+                            },
+                            {
+                              pattern: /^[a-zA-Z\s]+$/,
+                              message:
+                                "Last name cannot contain special characters, numbers, or punctuation!",
                             },
                           ]}
                           className="popupinputfieldheight"
@@ -197,6 +214,11 @@ const CtaSubscribe = ({
                               type: "email",
                               message: "Please enter a valid email",
                             },
+                            {
+                              pattern: /^[a-z0-9]+@[a-z0-9]+\.[a-z]{2,4}$/,
+                              message:
+                                "Email can only contain lowercase letters, numbers, and @",
+                            },
                           ]}
                           className="popupinputfieldheight"
                         >
@@ -214,7 +236,7 @@ const CtaSubscribe = ({
                           ]}
                           className="popupinputfieldheight"
                         >
-                          <Input placeholder="Phone" />
+                          <Input placeholder="Phone" maxLength={10} />
                         </Form.Item>
                       </div>
                       <div className="col-lg-12 popmodaldrop">
@@ -250,8 +272,19 @@ const CtaSubscribe = ({
                         </Form.Item>
                       </div>
                       <div className="col-12">
-                        <Form.Item name="message">
-                          <TextArea rows={5} placeholder="Message..." />
+                        <Form.Item
+                          name="message"
+                          rules={[
+                            {
+                              required: true,
+                              message: "Please input your message!",
+                            },
+                            {
+                              validator: (_, value) => sanitizeInput(value),
+                            },
+                          ]}
+                        >
+                          <Input.TextArea placeholder="Message" rows={4} />
                         </Form.Item>
                       </div>
                       <div className="col-12">

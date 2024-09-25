@@ -1,9 +1,9 @@
 "use client";
 
 import { leaveaReplay, BlogComments } from "../../ApiService/apiservice";
-
+import { Form, Input, Button } from "antd";
 import Toaster from "@/components/toaster/page";
-
+import DOMPurify from "dompurify";
 import data from "@/util/blog.json";
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -177,6 +177,41 @@ export default function BlogDetails() {
   //   /Enhanced Accuracy/,
   //   "<a href='/about-us' style='color: red;'>Enhanced Accuracy</a>"
   // );
+  const [form] = Form.useForm();
+
+  const sanitizeInput = (input) => {
+    const clean = DOMPurify.sanitize(input);
+    if (clean !== input) {
+      return Promise.reject(new Error("Input cannot contain HTML tags."));
+    }
+    return Promise.resolve();
+  };
+  const onFinish = async (values) => {
+    console.log("Received values:", values);
+
+    setBtnTitle("Loading...");
+
+    const result = await leaveaReplay(values, blogidentify);
+    if (result?.status === 200) {
+      // Reset the form
+      form.resetFields();
+
+      setToasterOpen(true);
+      setToasterCondition("SUCCESS");
+      setToasterMessage("Message sent successfully!");
+      setBtnTitle("Submit");
+
+      setTimeout(() => {
+        clogscomments(blogidentify);
+      }, 1000);
+    } else {
+      setBtnTitle("Submit");
+      setToasterOpen(true);
+      setToasterCondition("FAILURE");
+      setToasterMessage("Failed to send message.");
+    }
+    // setErrors(newErrors);
+  };
   return (
     <>
       {blogPost && (
@@ -1416,137 +1451,326 @@ export default function BlogDetails() {
                             Provide clear contact information, including phone
                             number, email, and address.
                           </p>
-                          <div className="row">
-                            <div className="col-lg-6">
-                              <div className="bloginput">
-                                <input
-                                  type="text"
-                                  placeholder="First Name"
-                                  value={inputValue.firstName}
-                                  id="firstName"
-                                  name="firstName"
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.firstName}
-                                </span>
+                          {/* <Form
+                            form={form}
+                            layout="vertical"
+                            onFinish={onFinish}
+                            className="row"
+                          >
+                            <div className="row">
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="firstName"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message:
+                                          "Please input your first name!",
+                                      },
+                                      {
+                                        pattern: /^[A-Za-z]+$/,
+                                        message:
+                                          "First name can only contain letters!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="First Name" />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
-                            <div className="col-lg-6">
-                              <div className="bloginput">
-                                <input
-                                  type="text"
-                                  placeholder="Last Name"
-                                  className="font-ks"
-                                  id="lastName"
-                                  name="lastName"
-                                  value={inputValue.lastName}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.lastName}
-                                </span>
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="lastName"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your last name!",
+                                      },
+                                      {
+                                        pattern: /^[A-Za-z]+$/,
+                                        message:
+                                          "Last name can only contain letters!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="Last Name" />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
-                            <div className="col-lg-6">
-                              <div className="bloginput">
-                                <input
-                                  type="email"
-                                  placeholder="Email"
-                                  className="font-ks"
-                                  id="email"
-                                  name="email"
-                                  value={inputValue.email}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.email}
-                                </span>
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="email"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your email!",
+                                      },
+                                      {
+                                        type: "email",
+                                        message:
+                                          "The input is not valid E-mail!",
+                                      },
+                                      {
+                                        pattern:
+                                          /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/,
+                                        message:
+                                          "Email must be in lowercase and valid!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="Email" />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
-                            <div className="col-lg-6">
-                              <div className="bloginput">
-                                <input
-                                  type="number"
-                                  placeholder="Phone"
-                                  className="font-ks"
-                                  id="phone"
-                                  name="phone"
-                                  value={inputValue.phone}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.phone}
-                                </span>
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="phone"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message:
+                                          "Please input your phone number!",
+                                      },
+                                      {
+                                        pattern: /^\d{10}$/,
+                                        message:
+                                          "Phone number must be 10 digits!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input type="tel" placeholder="Phone" />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
-                            <div className="col-lg-12">
-                              <div className="bloginput">
-                                <input
-                                  type="text"
-                                  placeholder="Subject"
-                                  className="font-ks"
-                                  id="subjectBody"
-                                  name="subjectBody"
-                                  value={inputValue.subjectBody}
-                                  onChange={handleChange}
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.subjectBody}
-                                </span>
+                              <div className="col-lg-12">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="subjectBody"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input the subject!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="Subject" />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
-                            <div className="col-lg-12">
-                              <div className="bloginput">
-                                <textarea
-                                  value={inputValue.message}
-                                  cols={30}
-                                  rows={10}
-                                  id="message"
-                                  name="message"
-                                  placeholder="Message"
-                                  onChange={handleChange}
-                                  className="font-ks"
-                                />
-                                <span
-                                  style={{ color: "red" }}
-                                  className="error"
-                                >
-                                  {errors.message}
-                                </span>
+                              <div className="col-lg-12">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="message"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your message!",
+                                      },
+                                    ]}
+                                  >
+                                    <Input.TextArea
+                                      placeholder="Message"
+                                      rows={4}
+                                    />
+                                  </Form.Item>
+                                </div>
                               </div>
-                            </div>
 
-                            <div className="col-lg-12">
-                              <div
-                                className="theme-btn4 margin-t32 margn-left"
-                                data-aos="fade-left"
-                                data-aos-duration={1200}
-                              >
-                                <button
-                                  onClick={() => formSubmit()}
-                                  className="schedule_btn theme-btn5 font-outfit font-16  weight-700 "
+                              <div className="col-lg-12">
+                                <div
+                                  className="theme-btn4 margin-t32 margn-left"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1200}
                                 >
-                                  {btnTitle}
-                                </button>
+                               
+                                  <Form.Item>
+                                    <button
+                                      type="primary"
+                                      htmlType="submit"
+                                      className="schedule_btn theme-btn5 font-outfit font-16 weight-700"
+                                    >
+                                      Submit
+                                    </button>
+                                  </Form.Item>
+                                </div>
                               </div>
                             </div>
-                          </div>
+                          </Form> */}
+                          <Form
+                            form={form}
+                            layout="vertical"
+                            onFinish={onFinish}
+                            className="row"
+                          >
+                            <div className="row">
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="firstName"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message:
+                                          "Please input your first name!",
+                                      },
+                                      {
+                                        pattern: /^[A-Za-z]+$/,
+                                        message:
+                                          "First name can only contain letters!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="First Name" />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="lastName"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your last name!",
+                                      },
+                                      {
+                                        pattern: /^[A-Za-z]+$/,
+                                        message:
+                                          "Last name can only contain letters!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="Last Name" />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="email"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your email!",
+                                      },
+                                      {
+                                        type: "email",
+                                        message:
+                                          "The input is not valid E-mail!",
+                                      },
+                                      {
+                                        pattern:
+                                          /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/,
+                                        message:
+                                          "Email must be in lowercase and valid!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="Email" />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-6">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="phone"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message:
+                                          "Please input your phone number!",
+                                      },
+                                      {
+                                        pattern: /^\d{10}$/,
+                                        message:
+                                          "Phone number must be 10 digits!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input type="tel" placeholder="Phone" />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-12">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="subjectBody"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input the subject!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input placeholder="Subject" />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-12">
+                                <div className="bloginput">
+                                  <Form.Item
+                                    name="message"
+                                    rules={[
+                                      {
+                                        required: true,
+                                        message: "Please input your message!",
+                                      },
+                                      {
+                                        validator: (_, value) =>
+                                          sanitizeInput(value),
+                                      },
+                                    ]}
+                                  >
+                                    <Input.TextArea
+                                      placeholder="Message"
+                                      rows={4}
+                                    />
+                                  </Form.Item>
+                                </div>
+                              </div>
+                              <div className="col-lg-12">
+                                <div
+                                  className="theme-btn4 margin-t32 margn-left"
+                                  data-aos="fade-left"
+                                  data-aos-duration={1200}
+                                >
+                                  <Form.Item>
+                                    <button
+                                      type="primary"
+                                      htmlType="submit"
+                                      className="schedule_btn theme-btn5 font-outfit font-16 weight-700"
+                                    >
+                                      Submit
+                                    </button>
+                                  </Form.Item>
+                                </div>
+                              </div>
+                            </div>
+                          </Form>
                         </div>
                       </div>
                     </div>

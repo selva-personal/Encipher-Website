@@ -11,6 +11,9 @@ import { faMessage } from "@fortawesome/free-solid-svg-icons";
 import { usePathname } from "next/navigation";
 import TextArea from "antd/es/input/TextArea";
 import DOMPurify from "dompurify";
+import PhoneInput from "react-phone-input-2";
+import "react-phone-input-2/lib/style.css";
+import "./contactStyle.css";
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
@@ -32,6 +35,12 @@ const contentStyle = {
 
 export default function ContactFormDesign() {
   const pathname = usePathname();
+  const [phone, setPhone] = useState("");
+
+  const handleChange = (value) => {
+    setPhone(value);
+  };
+
   const validPaths = [
     "/cogentai",
     "/sedateai",
@@ -165,11 +174,11 @@ export default function ContactFormDesign() {
                                     required: false,
                                     message: "Please input your phone number!",
                                   },
-                                  {
-                                    pattern: /^[0-9]{10}$/,
-                                    message:
-                                      "Phone number must be exactly 10 digits!",
-                                  },
+                                  // {
+                                  //   pattern: /^[0-9]{10}$/,
+                                  //   message:
+                                  //     "Phone number must be exactly 10 digits!",
+                                  // },
                                 ]}
                               >
                                 <Input
@@ -185,6 +194,13 @@ export default function ContactFormDesign() {
                                     />
                                   }
                                 />
+                                {/* <PhoneInput
+                                  country={"us"}
+                                  value={phone}
+                                  onChange={handleChange}
+                                  enableSearch={true}
+                              
+                                /> */}
                               </Form.Item>
                             </div>
                           </div>
@@ -273,9 +289,15 @@ export default function ContactFormDesign() {
                             <Form.Item
                               name="message"
                               rules={[
+                                // {
+                                //   required: true,
+                                //   message: "Please input your message!",
+                                // },
+
                                 {
-                                  required: true,
-                                  message: "Please input your message!",
+                                  pattern: /^[a-zA-Z0-9 .]*$/,
+                                  message:
+                                    "Message can only contain letters, numbers, spaces, and periods.",
                                 },
                                 {
                                   validator: (_, value) => sanitizeInput(value),

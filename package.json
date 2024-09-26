@@ -29,6 +29,7 @@
     "react-datepicker": "^6.1.0",
     "react-dom": "18.2.0",
     "react-modal-video": "^2.0.1",
+    "react-phone-input-2": "^2.15.1",
     "sass": "^1.69.5",
     "sweetalert2": "^11.10.5",
     "swiper": "^11.1.12",

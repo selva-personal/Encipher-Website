@@ -1,4 +1,6 @@
 import Layout from "@/components/layout/Layout";
+import { HomeOutlined, UserAddOutlined } from "@ant-design/icons";
+import { Breadcrumb } from "antd";
 import Head from "next/head";
 import Script from "next/script";
 export default function Home() {
@@ -10,7 +12,7 @@ export default function Home() {
           name="description"
           content="Embrace AI to enhance risk management. Utilize predictive analytics and real-time insights for efficiency and accuracy in tackling emerging challenges."
         />
-       <link
+        <link
           rel="canonical"
           href="https://encipherhealth.com/key-benefits-of-risk-adjustment"
         />
@@ -45,6 +47,30 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
+                  <div className="breadlittle1">
+                    <div className="breadlittle">
+                      <Breadcrumb
+                        items={[
+                          {
+                            href: "/",
+                            title: <HomeOutlined />,
+                          },
+                          {
+                            href: "/infographics",
+                            title: (
+                              <>
+                                <UserAddOutlined />
+                                <span>Infographics</span>
+                              </>
+                            ),
+                          },
+                          {
+                            title: "Key Benefits of Risk Adjustment",
+                          },
+                        ]}
+                      />
+                    </div>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20 ">
                     Optimise healthcare with Risk Adjustment! Boost financial
                     stability, ensure accurate reimbursement, and enhance
@@ -129,8 +155,8 @@ export default function Home() {
   );
 }
 
-
-{/* <meta
+{
+  /* <meta
 property="og:title"
 content="Key Benefits of Risk Adjustment | Encipher Health"
 />
@@ -141,4 +167,5 @@ content="Embrace AI to enhance risk management. Utilize predictive analytics and
 <meta
 property="og:url"
 content="https://encipherhealth.com/key-benefits-of-risk-adjustment"
-/> */}
+/> */
+}

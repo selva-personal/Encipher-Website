@@ -1,4 +1,6 @@
 import Layout from "@/components/layout/Layout";
+import { HomeOutlined, UserAddOutlined } from "@ant-design/icons";
+import { Breadcrumb } from "antd";
 import Head from "next/head";
 import Script from "next/script";
 export default function Home() {
@@ -45,6 +47,30 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
+                  <div className="breadlittle1">
+                    <div className="breadlittle">
+                      <Breadcrumb
+                        items={[
+                          {
+                            href: "/",
+                            title: <HomeOutlined />,
+                          },
+                          {
+                            href: "/infographics",
+                            title: (
+                              <>
+                                <UserAddOutlined />
+                                <span>Infographics</span>
+                              </>
+                            ),
+                          },
+                          {
+                            title: "How AI helps in Risk Management",
+                          },
+                        ]}
+                      />
+                    </div>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
                     Transform risk management with AI! Harness predictive
                     analytics for proactive threat identification. Enhance
@@ -65,7 +91,10 @@ export default function Home() {
                       Revolutionize{" "}
                       <a
                         href="/cogentai"
-                        style={{ color: "rgb(39, 54, 255)", marginRight: "3px" }}
+                        style={{
+                          color: "rgb(39, 54, 255)",
+                          marginRight: "3px",
+                        }}
                       >
                         risk management
                       </a>{" "}
@@ -131,7 +160,8 @@ export default function Home() {
   );
 }
 
-{/* <meta
+{
+  /* <meta
 property="og:title"
 content="How AI Helps in Risk Management | Encipher Health"
 />
@@ -142,4 +172,5 @@ content="Embrace AI to fortify risk management. Utilize predictive analytics and
 <meta
 property="og:url"
 content="https://encipherhealth.com/how-ai-helps-in-risk-management"
-/> */}
+/> */
+}

@@ -16,6 +16,7 @@ import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
 import { Breadcrumb } from "antd";
+import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -190,6 +191,7 @@ export default function BlogDetails() {
     console.log("Received values:", values);
 
     setBtnTitle("Loading...");
+    console.log(blogidentify, "blogidentify");
 
     const result = await leaveaReplay(values, blogidentify);
     if (result?.status === 200) {
@@ -253,37 +255,6 @@ export default function BlogDetails() {
                     <div className="col-lg-10">
                       <div className="blogleftinner3-area p-0">
                         <div className="breadlittle1">
-                          {/* <div className="breadlittle">
-                            <Link
-                              href="/"
-                              style={{ marginRight: "10px" }}
-                              className="font-ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2 bloginnerhover"
-                            >
-                              Home
-                            </Link>{" "}
-                            /
-                            <Link
-                              href="/blogs"
-                              className="font-ks font-16 lineh-16 color-29 weight-700  d-inline-block laearnmore2 bloginnerhover"
-                              style={{
-                                marginRight: "10px",
-                                marginLeft: "10px",
-                              }}
-                            >
-                              Blogs
-                            </Link>
-                            /
-                            <div
-                              style={{
-                                marginRight: "10px",
-                                marginLeft: "10px",
-                                color: "black",
-                              }}
-                              className="font-ks font-16 lineh-16    d-inline-block laearnmore2 bloginnerhover"
-                            >
-                              {blogPost.title}
-                            </div>
-                          </div> */}
                           <div className="breadlittle">
                             <Breadcrumb
                               items={[
@@ -310,8 +281,7 @@ export default function BlogDetails() {
                         <img
                           loading="lazy"
                           //
-                          // src={`/assets/images/sectionimg/${blogPost.img}`}
-                          src={`/assets/images/sedateai/${blogPost.img}`}
+                          src={`/assets/images/sectionimg/${blogPost.img}`}
                           alt="noImage"
                           className="w-100 innerimg"
                         />
@@ -423,7 +393,7 @@ export default function BlogDetails() {
                         {blogPost.question11010 && (
                           <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                             {" "}
-                            {}
+                            {blogPost.question11010}
                           </h3>
                         )}
 
@@ -1445,6 +1415,8 @@ export default function BlogDetails() {
                           </div>
                         </div>
 
+                        <ContactFormDesignBlogs blogidentify={blogidentify}/>
+
                         <div className="blogontact-section-area">
                           <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                             Leave a Reply
@@ -1453,155 +1425,7 @@ export default function BlogDetails() {
                             Provide clear contact information, including phone
                             number, email, and address.
                           </p>
-                          {/* <Form
-                            form={form}
-                            layout="vertical"
-                            onFinish={onFinish}
-                            className="row"
-                          >
-                            <div className="row">
-                              <div className="col-lg-6">
-                                <div className="bloginput">
-                                  <Form.Item
-                                    name="firstName"
-                                    rules={[
-                                      {
-                                        required: true,
-                                        message:
-                                          "Please input your first name!",
-                                      },
-                                      {
-                                        pattern: /^[A-Za-z]+$/,
-                                        message:
-                                          "First name can only contain letters!",
-                                      },
-                                    ]}
-                                  >
-                                    <Input placeholder="First Name" />
-                                  </Form.Item>
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="bloginput">
-                                  <Form.Item
-                                    name="lastName"
-                                    rules={[
-                                      {
-                                        required: true,
-                                        message: "Please input your last name!",
-                                      },
-                                      {
-                                        pattern: /^[A-Za-z]+$/,
-                                        message:
-                                          "Last name can only contain letters!",
-                                      },
-                                    ]}
-                                  >
-                                    <Input placeholder="Last Name" />
-                                  </Form.Item>
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="bloginput">
-                                  <Form.Item
-                                    name="email"
-                                    rules={[
-                                      {
-                                        required: true,
-                                        message: "Please input your email!",
-                                      },
-                                      {
-                                        type: "email",
-                                        message:
-                                          "The input is not valid E-mail!",
-                                      },
-                                      {
-                                        pattern:
-                                          /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/,
-                                        message:
-                                          "Email must be in lowercase and valid!",
-                                      },
-                                    ]}
-                                  >
-                                    <Input placeholder="Email" />
-                                  </Form.Item>
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="bloginput">
-                                  <Form.Item
-                                    name="phone"
-                                    rules={[
-                                      {
-                                        required: true,
-                                        message:
-                                          "Please input your phone number!",
-                                      },
-                                      {
-                                        pattern: /^\d{10}$/,
-                                        message:
-                                          "Phone number must be 10 digits!",
-                                      },
-                                    ]}
-                                  >
-                                    <Input type="tel" placeholder="Phone" />
-                                  </Form.Item>
-                                </div>
-                              </div>
-                              <div className="col-lg-12">
-                                <div className="bloginput">
-                                  <Form.Item
-                                    name="subjectBody"
-                                    rules={[
-                                      {
-                                        required: true,
-                                        message: "Please input the subject!",
-                                      },
-                                    ]}
-                                  >
-                                    <Input placeholder="Subject" />
-                                  </Form.Item>
-                                </div>
-                              </div>
-                              <div className="col-lg-12">
-                                <div className="bloginput">
-                                  <Form.Item
-                                    name="message"
-                                    rules={[
-                                      {
-                                        required: true,
-                                        message: "Please input your message!",
-                                      },
-                                    ]}
-                                  >
-                                    <Input.TextArea
-                                      placeholder="Message"
-                                      rows={4}
-                                    />
-                                  </Form.Item>
-                                </div>
-                              </div>
 
-                              <div className="col-lg-12">
-                                <div
-                                  className="theme-btn4 margin-t32 margn-left"
-                                  data-aos="fade-left"
-                                  data-aos-duration={1200}
-                                >
-                               
-                                  <Form.Item>
-                                    <button
-                                      type="primary"
-                                      htmlType="submit"
-                                      className="schedule_btn theme-btn5 font-outfit font-16 weight-700"
-                                    >
-                                      Submit
-                                    </button>
-                                  </Form.Item>
-                                </div>
-                              </div>
-                            </div>
-                          </Form> */}
                           <Form
                             form={form}
                             layout="vertical"
@@ -1725,7 +1549,7 @@ export default function BlogDetails() {
                                       {
                                         pattern: /^[a-zA-Z0-9 .]*$/,
                                         message:
-                                          "Message can only contain letters, numbers, spaces, and periods.",
+                                          "Message can only contain letters, numbers, spaces.",
                                       },
                                       {
                                         validator: (_, value) =>

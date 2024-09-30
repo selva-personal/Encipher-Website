@@ -737,6 +737,10 @@ Description:
     padding: 0;
     margin-top: 30px;
   }
+  .missiontextarea1 {
+    padding: 0;
+    margin-top: 30px;
+  }
   .vissionimages {
     margin-top: 30px;
   }
@@ -2608,6 +2612,10 @@ Description:
     padding: 0;
     margin-top: 30px;
   }
+  .missiontextarea1 {
+    padding: 0;
+    margin-top: 30px;
+  }
 
   .missiontextarea h1 {
     font-size: 35px;
@@ -4190,6 +4198,10 @@ Description:
     padding: 0;
     margin-top: 30px;
   }
+  .missiontextarea1 {
+    padding: 0;
+    margin-top: 30px;
+  }
 
   .missiontextarea h1 {
     font-size: 35px;
@@ -5646,7 +5658,7 @@ Description:
   text-align: center;
 }
 .breadlittle {
-  margin-bottom: 50px;
+  margin-bottom: 25px;
 }
 @media screen and (min-width: 320px) and (max-width: 1000px) {
   .breadlittle1 {

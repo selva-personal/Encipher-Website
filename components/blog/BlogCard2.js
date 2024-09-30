@@ -13,7 +13,7 @@ export default function BlogCard2({ item }) {
         style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
       >
         <div className="blog1-img">
-          <img src={`assets/images/sedateai/${item.img}`} alt="NoImage" />
+          <img src={`/assets/images/sectionimg/${item.img}`} alt="NoImage" />
         </div>
         <div className=" blog-pdding2">
           <div className="blog1-text">

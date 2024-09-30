@@ -310,7 +310,8 @@ export default function BlogDetails() {
                         <img
                           loading="lazy"
                           //
-                          src={`/assets/images/sectionimg/${blogPost.img}`}
+                          // src={`/assets/images/sectionimg/${blogPost.img}`}
+                          src={`/assets/images/sedateai/${blogPost.img}`}
                           alt="noImage"
                           className="w-100 innerimg"
                         />

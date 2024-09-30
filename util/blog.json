@@ -2,11 +2,11 @@
   {
     "id": "essential-audit-tips-for-radiology-coding",
     "idname": "essentialaudittips",
-    "title": "Essential Audit Tips for Radiology Coding",
     "img": "Essential-Audit-Tips-for-Radiology-Coding.png",
+    "title": "10 Essential Audit Tips for Radiology Coding",
     "category": "AI integration transforms healthcare, driving efficiency and precision.",
     "author": "Rasiga Elagovan",
-    "date": "03 January 2024",
+    "date": "03 Septamber 2024",
     "question1": "1. Understand the Basics of Radiology Coding",
     "answer1": "Before diving into the specifics of audits, it’s vital to have a solid understanding of radiology coding. Radiology coding involves the assignment of codes to medical procedures and diagnoses derived from radiological studies. Familiarize yourself with the Current Procedural Terminology (CPT) codes, International Classification of Diseases (ICD) codes, and modifiers. Awareness of the coding guidelines laid out by the American Medical Association (AMA) and the Centers for Medicare & Medicaid Services (CMS) is essential for compliance.",
     "question2": "2. Stay Updated with Coding Changes",
@@ -46,7 +46,7 @@
     "idname": "howtoavoidpainpointsinradiologycoding",
     "title": "How to Avoid Pain Points in Radiology Coding",
     "img": "how-to-avoid-pain-points-in-radiology-coding.png",
-    "category": "Healthcare depends on electronic systems, making cybersecurity and penetration testing crucial for safeguarding patient data.",
+    "category": "Radiology coding ensures accurate billing and addresses evolving healthcare challenges. ",
     "author": "Rasiga Elagovan",
     "date": "27 August 2024",
     "blog9head": "Understanding Radiology Coding",
@@ -131,8 +131,11 @@
     "smartTitle": "Security",
     "colorTag": "Security",
     "title": "Importance of Penetration Testing in HCC Coding and RAF",
+
     "img": "Penetration-Testing.png",
-    "category": "Healthcare depends on electronic systems, making cybersecurity and penetration testing crucial for safeguarding patient data.",
+
+    "category": "Cybersecurity and penetration testing are vital for safeguarding healthcare data.",
+
     "author": "Rasiga Elagovan",
     "date": "01 April 2024",
     "blog9head": "Types of Penetration Testing",

@@ -42,8 +42,9 @@ const CtaSubscribe = ({
     return Promise.resolve();
   };
   const handleSubmit = async (values) => {
-   
-    values.products = Array.isArray(values.products) ? values.products : [values.products];
+    values.products = Array.isArray(values.products)
+      ? values.products
+      : [values.products];
     try {
       const response = await sendMessagePost(values);
       setIsModalVisible(false);
@@ -278,6 +279,11 @@ const CtaSubscribe = ({
                             {
                               required: true,
                               message: "Please input your message!",
+                            },
+                            {
+                              pattern: /^[a-zA-Z0-9 .]*$/,
+                              message:
+                                "Message can only contain letters, numbers, spaces, and periods.",
                             },
                             {
                               validator: (_, value) => sanitizeInput(value),

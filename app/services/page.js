@@ -2011,6 +2011,11 @@ export default function Home() {
                                         message: "Please input your message!",
                                       },
                                       {
+                                        pattern: /^[a-zA-Z0-9 .]*$/,
+                                        message:
+                                          "Message can only contain letters, numbers, spaces, and periods.",
+                                      },
+                                      {
                                         validator: (_, value) =>
                                           sanitizeInput(value),
                                       },

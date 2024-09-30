@@ -256,8 +256,7 @@ export default function ContactFormDesignBlogs({ blogidentify }) {
                               style={{ marginTop: "8px" }}
                             >
                               <Form.Item
-                                name="subjectBody
-"
+                                name="subjectBody"
                                 rules={[
                                   {
                                     required: true,

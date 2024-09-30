@@ -1415,9 +1415,9 @@ export default function BlogDetails() {
                           </div>
                         </div>
 
-                        <ContactFormDesignBlogs blogidentify={blogidentify}/>
+                        <ContactFormDesignBlogs blogidentify={blogidentify} />
 
-                        <div className="blogontact-section-area">
+                        {/* <div className="blogontact-section-area">
                           <h1 className="font-24 weight-600 color-29 font-lora margin-b">
                             Leave a Reply
                           </h1>
@@ -1607,7 +1607,7 @@ export default function BlogDetails() {
                               </div>
                             </div>
                           </Form>
-                        </div>
+                        </div> */}
                       </div>
                     </div>
                   </div>

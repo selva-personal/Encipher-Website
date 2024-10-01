@@ -7,6 +7,8 @@ import TextArea from "antd/es/input/TextArea";
 import { sendMessagePost } from "../ApiService/apiservice";
 import { ArrowRightOutlined } from "@ant-design/icons";
 import DOMPurify from "dompurify";
+import PhoneInput from "react-phone-input-2";
+import "react-phone-input-2/lib/style.css";
 const CtaSubscribe = ({
   rafBackGround,
   codeRootBacground,
@@ -17,6 +19,11 @@ const CtaSubscribe = ({
   const [isModalVisible, setIsModalVisible] = useState(false);
 
   const [form] = Form.useForm();
+  const [phone, setPhone] = useState("");
+
+  const handleChange = (value) => {
+    setPhone(value);
+  };
 
   const showModal = () => {
     setIsModalVisible(true);
@@ -237,7 +244,14 @@ const CtaSubscribe = ({
                           ]}
                           className="popupinputfieldheight"
                         >
-                          <Input placeholder="Phone" maxLength={10} />
+                          {/* <Input placeholder="Phone" maxLength={10} /> */}
+                          <PhoneInput
+                            country={"us"}
+                            value={phone}
+                            onChange={handleChange}
+                            enableSearch={true}
+                            placeholder="phone number"
+                          />
                         </Form.Item>
                       </div>
                       <div className="col-lg-12 popmodaldrop">

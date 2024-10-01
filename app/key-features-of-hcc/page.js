@@ -1,13 +1,13 @@
 import Layout from "@/components/layout/Layout";
+import { HomeOutlined, UserAddOutlined } from "@ant-design/icons";
+import { Breadcrumb } from "antd";
 import Head from "next/head";
 import Script from "next/script";
 export default function Home() {
   return (
     <>
       <Head>
-        <title>
-        Elevate Coding Strategy: HCC Methodologies
-        </title>
+        <title>Elevate Coding Strategy: HCC Methodologies</title>
         <meta
           name="description"
           content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
@@ -47,6 +47,30 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
+                  <div className="breadlittle1">
+                    <div className="breadlittle">
+                      <Breadcrumb
+                        items={[
+                          {
+                            href: "/",
+                            title: <HomeOutlined />,
+                          },
+                          {
+                            href: "/infographics",
+                            title: (
+                              <>
+                                <UserAddOutlined />
+                                <span>Infographics</span>
+                              </>
+                            ),
+                          },
+                          {
+                            title: "Key Features of HCCcoding",
+                          },
+                        ]}
+                      />
+                    </div>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
                     Unveil the power of HCC coding! Accurate risk stratification
                     for patient populations. Capture comprehensive health data
@@ -68,7 +92,10 @@ export default function Home() {
                       Discover the transformative potential of{" "}
                       <a
                         href="/sedateai"
-                        style={{ color: "rgb(39, 54, 255)", marginRight: "3px" }}
+                        style={{
+                          color: "rgb(39, 54, 255)",
+                          marginRight: "3px",
+                        }}
                       >
                         HCC coding!
                       </a>{" "}

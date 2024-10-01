@@ -431,7 +431,7 @@ export default function Home() {
                         className="row"
                         style={{ display: "flex", justifyContent: "center" }}
                       >
-                        <div className="col-lg-4 col-md-8">
+                        <div className="col-lg-4 ">
                           <div
                             className="service-after-before"
                             // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
@@ -457,7 +457,7 @@ export default function Home() {
                           </div>
                         </div>
                         <div
-                          className="col-lg-4 col-md-8"
+                          className="col-lg-4 "
                           // data-aos="fade-down"
                           // data-aos-duration={1200}
                         >
@@ -485,15 +485,8 @@ export default function Home() {
                             </p>
                           </div>
                         </div>
-                        <div
-                          className="col-lg-4 col-md-8"
-                          // data-aos="fade-down"
-                          // data-aos-duration={1200}
-                        >
-                          <div
-                            className="service-after-before"
-                            // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
-                          >
+                        <div className="col-lg-4 ">
+                          <div className="service-after-before">
                             <div className="service2-icon">
                               <img
                                 loading="lazy"
@@ -517,183 +510,153 @@ export default function Home() {
                       </div>
                     </div>
                     <div className="container">
-                      <div
-                        className="row"
-                        // style={{ display: "flex", justifyContent: "start" }}
-                      >
+                      <div className="row">
                         <h2
                           className="font-lora  lineh-42 weight-500 color-h7 margin-b20"
-                          // data-aos="fade-left"
-                          // data-aos-duration={1200}
                           style={{ color: "black" }}
                         >
                           Net Impact
                         </h2>
-                        <div
-                          className="col-lg-6"
-                          // data-aos="fade-down"
-                          // data-aos-duration={800}
-                        >
-                          <div className="features9 ">
-                            <ul>
-                              <li className="font-ks font-16 lineh-16 weigth-600 color-h9 margin-b24 ts">
+                        <div className="col-lg-6">
+                          <div className="missiontextarea1">
+                            <ul style={{ paddingLeft: "2rem" }}>
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                                 <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
+                                  <img
+                                    loading="lazy"
+                                    src="/assets/images/icons/check1.png"
+                                    alt="noImage"
                                   />
-                                </span>
-                                <p className="font-ks font-16 lineh-16 weigth-500 color-h9 solutionmarging">
-                                  Real-Time Risk Adjustment
-                                </p>
+                                </span>{" "}
+                                Real-Time Risk Adjustment
                               </li>
-                              <li className="margin-b24 ts">
-                                <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
-                                  />
-                                </span>
-                                <p className="solutionmarging">
-                                  Accurate ICD-10/HCC Mapping
-                                </p>
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                                <div style={{ display: "flex" }}>
+                                  <div>
+                                    <span>
+                                      <img
+                                        loading="lazy"
+                                        src="/assets/images/icons/check1.png"
+                                        alt="noImage"
+                                      />
+                                    </span>
+                                  </div>
+
+                                  <div> Accurate ICD-10/HCC Mapping</div>
+                                </div>
                               </li>
-                              <li className="margin-b24 ts">
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                                 <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
+                                  <img
+                                    loading="lazy"
+                                    src="/assets/images/icons/check1.png"
+                                    alt="noImage"
                                   />
-                                </span>
-                                <p className="solutionmarging">
-                                  M.E.A.T Compliance
-                                </p>
+                                </span>{" "}
+                                M.E.A.T Compliance
                               </li>
-                              <li className="margin-b24 ts">
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                                 <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
+                                  <img
+                                    loading="lazy"
+                                    src="/assets/images/icons/check1.png"
+                                    alt="noImage"
                                   />
-                                </span>
-                                <p className="solutionmarging">Coder Assist</p>
+                                </span>{" "}
+                                Coder Assist
                               </li>
-                              <li className="margin-b24 ts">
-                                <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
-                                  />
-                                </span>
-                                <p className="solutionmarging">
-                                  3X+ Increase in Coder Productivity
-                                </p>
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                                <div style={{ display: "flex" }}>
+                                  <div>
+                                    <span>
+                                      <img
+                                        loading="lazy"
+                                        src="/assets/images/icons/check1.png"
+                                        alt="noImage"
+                                      />
+                                    </span>
+                                  </div>
+
+                                  <div> 3X+ Increase in Coder Productivity</div>
+                                </div>
                               </li>
                             </ul>
                           </div>
                         </div>
-                        <div
-                          className="col-lg-6"
-                          // data-aos="fade-down"
-                          // data-aos-duration={800}
-                        >
-                          <div className="features9 ">
-                            <ul>
-                              <li className=" margin-b24 ts">
+                        <div className="col-lg-6">
+                          <div className="missiontextarea1">
+                            <ul style={{ paddingLeft: "2rem" }}>
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                                 <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
+                                  <img
+                                    loading="lazy"
+                                    src="/assets/images/icons/check1.png"
+                                    alt="noImage"
                                   />
-                                </span>
-                                <p className="solutionmarging">
-                                  Provider Revenue Impact
-                                </p>
+                                </span>{" "}
+                                Provider Revenue Impact
                               </li>
-                              <li className=" margin-b24 ts">
-                                <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
-                                  />
-                                </span>
-                                <p className="solutionmarging">
-                                  Elimination of Provider Abrasion
-                                </p>
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
+                                <div style={{ display: "flex" }}>
+                                  <div>
+                                    <span>
+                                      <img
+                                        loading="lazy"
+                                        src="/assets/images/icons/check1.png"
+                                        alt="noImage"
+                                      />
+                                    </span>
+                                  </div>
+
+                                  <div> Elimination of Provider Abrasion</div>
+                                </div>
                               </li>
-                              <li className=" margin-b24 ts">
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                                 <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
+                                  <img
+                                    loading="lazy"
+                                    src="/assets/images/icons/check1.png"
+                                    alt="noImage"
                                   />
-                                </span>
-                                <p className="solutionmarging">
-                                  Less than 10 Minutes per Member per Year to
-                                  Close Gaps in EHR
-                                </p>
+                                </span>{" "}
+                                Agnostic In-App Concurrent to Patient Encounter
                               </li>
-                              <li className=" margin-b24 ts">
+                              <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                                 <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
+                                  <img
+                                    loading="lazy"
+                                    src="/assets/images/icons/check1.png"
+                                    alt="noImage"
                                   />
-                                </span>
-                                <p className="solutionmarging">
-                                  Agnostic In-App Concurrent to Patient
-                                  Encounter
-                                </p>
-                              </li>
-                              <li className="margin-b24 ts">
-                                <span>
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "8px",
-                                      color: "rgb(39, 54, 255)",
-                                    }}
-                                  />
-                                </span>
-                                <p className="solutionmarging">
+                                </span>{" "}
+                                Net{" "}
+                                <a
+                                  href="/cogentai"
+                                  style={{ color: "rgb(39, 54, 255)" }}
+                                >
                                   {" "}
-                                  Net{" "}
-                                  <a
-                                    href="/cogentai"
-                                    style={{ color: "rgb(39, 54, 255)" }}
-                                  >
+                                  Risk Adjustment Factor{" "}
+                                </a>{" "}
+                                ~$10K per Patient
+                              </li>
+                              <li className="font-ks font-16 lineh-18 weight-600 color-17 margin-b20">
+                                <div style={{ display: "flex" }}>
+                                  <div>
+                                    <span>
+                                      <img
+                                        loading="lazy"
+                                        src="/assets/images/icons/check1.png"
+                                        alt="noImage"
+                                      />
+                                    </span>
+                                  </div>
+
+                                  <div>
                                     {" "}
-                                    Risk Adjustment Factor{" "}
-                                  </a>
-                                  ~$10K per Patient
-                                </p>
+                                    Less than 10 Minutes per Member per Year to
+                                    Close Gaps in EHR
+                                  </div>
+                                </div>
                               </li>
                             </ul>
                           </div>

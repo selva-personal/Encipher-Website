@@ -130,7 +130,7 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label style={{ marginBottom: "5px" }}>
+                              <label style={{ marginBottom: "11px" }}>
                                 Last Name{" "}
                                 <span style={{ color: "red" }}>*</span>{" "}
                               </label>
@@ -164,7 +164,7 @@ export default function ContactFormDesign() {
                           </div>
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label style={{ marginBottom: "5px" }}>
+                              <label style={{ marginBottom: "10px" }}>
                                 Phone{" "}
                               </label>
                               <Form.Item
@@ -181,7 +181,7 @@ export default function ContactFormDesign() {
                                   // },
                                 ]}
                               >
-                                <Input
+                                {/* <Input
                                   type="tel"
                                   placeholder="Phone Number"
                                   maxLength={10}
@@ -193,14 +193,14 @@ export default function ContactFormDesign() {
                                       }}
                                     />
                                   }
-                                />
-                                {/* <PhoneInput
+                                /> */}
+                                <PhoneInput
                                   country={"us"}
                                   value={phone}
                                   onChange={handleChange}
                                   enableSearch={true}
-                              
-                                /> */}
+                                  placeholder="Enter your phone number"
+                                />
                               </Form.Item>
                             </div>
                           </div>

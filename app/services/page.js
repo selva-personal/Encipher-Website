@@ -27,6 +27,7 @@ import {
 import FaQuestion from "@/components/sections/faq";
 import Testimonial6 from "@/components/sections/Testimonial6";
 import ContactFormDesign from "../contactFormDesign/page";
+import PhoneInput from "react-phone-input-2";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -106,6 +107,7 @@ export default function Home() {
 
   const [suberror, setSuberror] = useState(false);
   const [btnTitle, setBtnTitle] = useState("Submit");
+  const [phone, setPhone] = useState("");
 
   const handilservice = (selectedItems) => {
     setSuberror(false);
@@ -239,6 +241,10 @@ export default function Home() {
       }
     }
   }, []);
+
+  const handleChange2 = (value) => {
+    setPhone(value);
+  };
 
   return (
     <>
@@ -1908,14 +1914,14 @@ export default function Home() {
                                         required: true,
                                         message: "Phone Number is required",
                                       },
-                                      {
-                                        pattern: /^[0-9]{10}$/,
-                                        message:
-                                          "Phone number must be exactly 10 digits!",
-                                      },
+                                      // {
+                                      //   pattern: /^[0-9]{10}$/,
+                                      //   message:
+                                      //     "Phone number must be exactly 10 digits!",
+                                      // },
                                     ]}
                                   >
-                                    <Input
+                                    {/* <Input
                                       type="number"
                                       placeholder="Phone Number"
                                       maxLength={10}
@@ -1925,6 +1931,12 @@ export default function Home() {
                                           style={{ color: "#1a237e" }}
                                         />
                                       }
+                                    /> */}
+                                    <PhoneInput
+                                      country={"us"}
+                                      value={phone}
+                                      onChange={handleChange2}
+                                      enableSearch={true}
                                     />
                                   </Form.Item>
                                 </div>
@@ -1952,6 +1964,7 @@ export default function Home() {
                                   >
                                     <Input
                                       type="email"
+                                      style={{ marginTop: "5px" }}
                                       placeholder="Email Address"
                                       suffix={
                                         <FontAwesomeIcon

@@ -1,4 +1,6 @@
 import Layout from "@/components/layout/Layout";
+import { HomeOutlined, UserAddOutlined } from "@ant-design/icons";
+import { Breadcrumb } from "antd";
 import Head from "next/head";
 import Script from "next/script";
 export default function Home() {
@@ -48,6 +50,30 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-1" />
                 <div className="col-lg-10">
+                  <div className="breadlittle1">
+                    <div className="breadlittle">
+                      <Breadcrumb
+                        items={[
+                          {
+                            href: "/",
+                            title: <HomeOutlined />,
+                          },
+                          {
+                            href: "/infographics",
+                            title: (
+                              <>
+                                <UserAddOutlined />
+                                <span>Infographics</span>
+                              </>
+                            ),
+                          },
+                          {
+                            title: "Solution of Encipherhealth",
+                          },
+                        ]}
+                      />
+                    </div>
+                  </div>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
                     Addressing the challenges related to{" "}
                     <a href="/solutions" style={{ color: "rgb(39, 54, 255)" }}>

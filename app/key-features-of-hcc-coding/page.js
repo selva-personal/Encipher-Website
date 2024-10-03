@@ -14,7 +14,7 @@ export default function Home() {
         />
         <link
           rel="canonical"
-          href="https://encipherhealth.com/key-features-of-hcc"
+          href="https://encipherhealth.com/key-features-of-hcc-coding"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -39,7 +39,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Key Features of HCCcoding"
+        breadcrumbTitle="Key Features of HCC Coding"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -59,7 +59,7 @@ export default function Home() {
                             href: "/infographics",
                             title: (
                               <>
-                                <UserAddOutlined />
+                                {/* <UserAddOutlined /> */}
                                 <span>Infographics</span>
                               </>
                             ),

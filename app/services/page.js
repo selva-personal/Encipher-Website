@@ -964,7 +964,7 @@ export default function Home() {
                               </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 <a
-                                  href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                                  href="blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                                   style={{ color: "rgb(39, 54, 255)" }}
                                 >
                                   Risk Adjustment Coding

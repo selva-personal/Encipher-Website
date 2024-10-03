@@ -158,7 +158,7 @@ export default function Header2({ scroll }) {
                               </li>
                               <li>
                                 <Link
-                                  href="/codeRoot"
+                                  href="/coderoot"
                                   className="font-ks font-16 weight-500 color"
                                 >
                                   CodeRoot
@@ -213,7 +213,7 @@ export default function Header2({ scroll }) {
                               </li>
                               {/* <li>
                                 <Link
-                                  href="/conradAI"
+                                  href="/conradai"
                                   className="font-ks font-16 weight-500 color"
                                 >
                                   Conrad AI

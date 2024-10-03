@@ -41,9 +41,9 @@ export default function Blog() {
         </Script>
       </Head>
 
-      <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="title">
-        <BlogPost showItem={13} style={1} showPagination />
-      </Layout>
+      {/* <Layout headerStyle={1} footerStyle={1} breadcrumbTitle="title"> */}
+      <BlogPost showItem={13} style={1} showPagination />
+      {/* </Layout> */}
     </>
   );
 }

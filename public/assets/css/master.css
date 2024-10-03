@@ -4061,6 +4061,7 @@ span.check3-icon {
 
 span.freedom {
   padding-left: 8px;
+  text-align: left !important;
 }
 
 .about3-textarea {
@@ -12585,11 +12586,11 @@ button.accordion-button.collapsed {
 
 .accordion-button:not(.collapsed) {
   border-radius: 2px;
-  background: var(--main-color, #1d2940);
+  /* background: var(--main-color, #1d2940); */
 }
 
 .accordion-button:not(.collapsed) {
-  color: #fff;
+  /* color: #fff; */
   font-family: var(--outfit-font-family);
   font-size: 20px;
   font-style: normal;
@@ -12622,7 +12623,7 @@ h2.accordion-header {
 
 .accordion-button:not(.collapsed)::after {
   color: #fff;
-  filter: brightness(0) invert(1);
+  filter: brightness(1) invert(0);
 }
 
 .accordion-item {
@@ -15612,6 +15613,9 @@ pre {
 .solutionmarging {
   margin-bottom: 0px !important;
   /* padding-top: 1rem; */
+}
+.margintopzero {
+  margin-top: 0px !important;
 }
 .discriptionparrent {
   background-color: white;

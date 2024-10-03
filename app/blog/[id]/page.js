@@ -17,10 +17,11 @@ import Script from "next/script";
 import dynamic from "next/dynamic";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
+import Layout from "@/components/layout/Layout";
 
-const Layout = dynamic(() => import("@/components/layout/Layout"), {
-  ssr: false,
-});
+// const Layout = dynamic(() => import("@/components/layout/Layout"), {
+//   ssr: false,
+// });
 
 export default function BlogDetails() {
   let Router = useParams();
@@ -28,7 +29,7 @@ export default function BlogDetails() {
   const [blogidentify, setBlogidentify] = useState("");
   const [click, setClick] = useState(false);
   const id = Router.id;
-
+  console.log(blogPost, "blogPost");
   const [count, setCount] = useState(0);
 
   const [inputValue, setInputValue] = useState({
@@ -168,16 +169,13 @@ export default function BlogDetails() {
       clogscomments(`${blogPost?.idname}`);
     }
   }, [blogPost]);
-
+  console.log(Router, "id");
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
 
     setComentssetup(true);
   }, [id]);
-  // const modifiedQuestion1 = blogPost.question1.replace(
-  //   /Enhanced Accuracy/,
-  //   "<a href='/about-us' style='color: red;'>Enhanced Accuracy</a>"
-  // );
+
   const [form] = Form.useForm();
 
   const sanitizeInput = (input) => {
@@ -266,7 +264,7 @@ export default function BlogDetails() {
                                   href: "/blogs",
                                   title: (
                                     <>
-                                      <UserAddOutlined />
+                                      {/* <UserAddOutlined /> */}
                                       <span>Blogs</span>
                                     </>
                                   ),

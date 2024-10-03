@@ -7,7 +7,7 @@ const SecondRAF = () => {
       <div className="container">
         <div className="row">
           <div className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2">
-            <h2 className="fw-medium h4 font-outfit font-44 weight-600 lineh-52 ">
+            <h2 className="fw-medium  font-outfit font-44 weight-600 lineh-52 ">
               Why Choose{" "}
               <span style={{ color: "rgb(255, 57, 81)" }}>RAF Totalizer</span>
             </h2>

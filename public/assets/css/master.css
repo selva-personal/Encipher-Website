@@ -4061,6 +4061,7 @@ span.check3-icon {
 
 span.freedom {
   padding-left: 8px;
+  text-align: left !important;
 }
 
 .about3-textarea {

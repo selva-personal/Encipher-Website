@@ -7,14 +7,14 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Elevate Coding Strategy: HCC Methodologies</title>
+        <title>How AI Helps in Risk Management</title>
         <meta
           name="description"
-          content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
+          content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
         />
         <link
           rel="canonical"
-          href="https://encipherhealth.com/key-features-of-hcc"
+          href="https://encipherhealth.com/how-ai-helps-in-risk-management"
         />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -39,7 +39,7 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Key Features of HCCcoding"
+        breadcrumbTitle="How AI helps in Risk Management"
       >
         <div>
           <div className="serviceleft-section-area section-padding5">
@@ -59,63 +59,60 @@ export default function Home() {
                             href: "/infographics",
                             title: (
                               <>
-                                <UserAddOutlined />
+                                {/* <UserAddOutlined /> */}
                                 <span>Infographics</span>
                               </>
                             ),
                           },
                           {
-                            title: "Key Features of HCCcoding",
+                            title: "How AI helps in Risk Management",
                           },
                         ]}
                       />
                     </div>
                   </div>
                   <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b30">
-                    Unveil the power of HCC coding! Accurate risk stratification
-                    for patient populations. Capture comprehensive health data
-                    for optimal reimbursement. Leverage AI-assisted coding for
-                    precision and efficiency. Ensure compliance with evolving
-                    healthcare regulations. Transform your coding strategy with
-                    HCC excellence!
+                    Transform risk management with AI! Harness predictive
+                    analytics for proactive threat identification. Enhance
+                    decision-making through real-time insights. Improve
+                    efficiency and accuracy in risk assessment. Embrace AI to
+                    safeguard your future.
                   </p>{" "}
-                  <div className="serviceauthior-area p-0 serviceauthior-area34">
+                  <div className="serviceauthior-area p-0 serviceauthior-area34 ">
                     <div style={{ display: "flex", justifyContent: "center" }}>
                       <img
                         loading="lazy"
-                        src="/assets/images/infographics/key-features-of-hcc.png"
+                        src="/assets/images/infographics/how-ai-helps-in-risk-management.png"
                         alt="noImage"
                         style={{ marginBottom: "20px" }}
                       />
                     </div>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Discover the transformative potential of{" "}
+                      Revolutionize{" "}
                       <a
-                        href="/sedateai"
+                        href="/cogentai"
                         style={{
                           color: "rgb(39, 54, 255)",
                           marginRight: "3px",
                         }}
                       >
-                        HCC coding!
+                        risk management
                       </a>{" "}
-                      Implement precise risk stratification techniques to
-                      effectively gauge patient populations' healthcare needs.
-                      Capture comprehensive health data to maximize
-                      reimbursement opportunities while ensuring accuracy and
-                      compliance. Embrace AI-assisted coding to streamline
-                      processes, enhancing precision and efficiency in
-                      documentation. Stay abreast of evolving healthcare
-                      regulations to maintain compliance standards.
+                      with AI! Employ predictive analytics for proactive threat
+                      detection, enabling swift response to potential risks.
+                      Leverage real-time insights to enhance decision-making,
+                      ensuring agile adaptation to evolving scenarios. Boost
+                      efficiency and accuracy in risk assessment, mitigating
+                      vulnerabilities effectively. Embrace AI as your strategic
+                      ally in safeguarding your organization's future. By
+                      harnessing the power of artificial intelligence, you can
+                      stay ahead of threats, optimize operations, and maintain
+                      resilience in the face of uncertainty.
                     </p>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b20">
-                      Elevate your coding strategy to excellence with HCC
-                      methodologies, unlocking new avenues for optimizing
-                      patient care and financial stability. By harnessing the
-                      power of HCC coding, healthcare providers can achieve
-                      greater accuracy, efficiency, and compliance, ultimately
-                      fostering improved outcomes for both patients and
-                      organizations alike.
+                      Embrace this transformative technology to elevate your
+                      risk management capabilities and fortify your organization
+                      against emerging challenges.
                     </p>{" "}
                     <div
                       className="postsocial-area"
@@ -132,29 +129,20 @@ export default function Home() {
                         <div>
                           <div className="font-ks font-16 lineh-16 weight-500 color-30 flex-direction-column">
                             <div style={{ marginBottom: "10px" }}>
-                              HCC Coding&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
-                              &nbsp;&nbsp;&nbsp;&nbsp;
-                            </div>
-                            <div style={{ marginBottom: "10px" }}>
-                              {" "}
-                              Risk Stratification&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              Risk Adjustment&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Health Data&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
-                              &nbsp;&nbsp;&nbsp;&nbsp;
-                            </div>
-                            <div style={{ marginBottom: "10px" }}>
-                              {" "}
-                              Reimbursement&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              Coding Accuracy&nbsp;&nbsp;&nbsp;&nbsp;{" "}
                               <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                             <div style={{ marginBottom: "10px" }}>
                               {" "}
-                              Compliance&nbsp;&nbsp;&nbsp;&nbsp; <span>|</span>
+                              Data Integration&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+                              <span>|</span>
                               &nbsp;&nbsp;&nbsp;&nbsp;
                             </div>
                           </div>
@@ -175,14 +163,14 @@ export default function Home() {
 {
   /* <meta
 property="og:title"
-content="Unlock New Avenues for Optimizing Patient Care with HCC Coding | Encipher Health"
+content="How AI Helps in Risk Management | Encipher Health"
 />
 <meta
 property="og:description"
-content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
+content="Embrace AI to fortify risk management. Utilize predictive analytics and real-time insights for proactive threat detection and agile adaptation."
 />
 <meta
 property="og:url"
-content="https://encipherhealth.com/key-features-of-hcc"
+content="https://encipherhealth.com/how-ai-helps-in-risk-management"
 /> */
 }

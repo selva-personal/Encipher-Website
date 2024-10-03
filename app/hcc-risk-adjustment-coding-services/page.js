@@ -62,7 +62,7 @@ export default function Home() {
                             href: "/infographics",
                             title: (
                               <>
-                                <UserAddOutlined />
+                                {/* <UserAddOutlined /> */}
                                 <span>Infographics</span>
                               </>
                             ),

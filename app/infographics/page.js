@@ -126,7 +126,7 @@ export default function Home() {
                         Embrace AI to safeguard your future.
                       </p>
                       <Link
-                        href="/how-i-helps-in-risk-management"
+                        href="/how-ai-helps-in-risk-management"
                         style={{ color: "rgb(10, 88, 202)" }}
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                       >
@@ -154,7 +154,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-24 color-17 margin-b14">
-                      <div className="color-17">Key Features of HCC</div>
+                      <div className="color-17">Key Features of HCC Coding</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-29 font-16">
                       Unveil the power of HCC coding! Accurate risk
@@ -167,7 +167,7 @@ export default function Home() {
                         efficiency.
                       </p>
                       <Link
-                        href="/key-features-of-hcc"
+                        href="/key-features-of-hcc-coding"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         style={{ color: "rgb(10, 88, 202)" }}
                       >
@@ -195,7 +195,7 @@ export default function Home() {
                   </div>
                   <div className="portfolio-textarea">
                     <h1 className="font-24 weight-600 font-outfit lineh-29 color-17 margin-b14">
-                      <div className="color-17">MEAT Validation</div>
+                      <div className="color-17">MEAT Criteria</div>
                     </h1>
                     <p className="font-outfit weight-400 color-17 lineh-26 font-16">
                       MEAT Validation Unleashed! Scrutinize the clinical
@@ -208,7 +208,7 @@ export default function Home() {
                         precision.
                       </p>
                       <Link
-                        href="/meat-validation"
+                        href="/meat-criteria"
                         className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                         style={{ color: "rgb(10, 88, 202)" }}
                       >

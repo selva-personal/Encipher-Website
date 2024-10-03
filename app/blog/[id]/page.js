@@ -6,7 +6,7 @@ import Toaster from "@/components/toaster/page";
 import DOMPurify from "dompurify";
 import data from "@/util/blog.json";
 import Link from "next/link";
-import { useParams, useRouter } from "next/navigation";
+import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { HomeOutlined, UserAddOutlined, UserOutlined } from "@ant-design/icons";
@@ -17,24 +17,19 @@ import Script from "next/script";
 import dynamic from "next/dynamic";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
+import Layout from "@/components/layout/Layout";
 
-const Layout = dynamic(() => import("@/components/layout/Layout"), {
-  ssr: false,
-});
+// const Layout = dynamic(() => import("@/components/layout/Layout"), {
+//   ssr: false,
+// });
 
 export default function BlogDetails() {
   let Router = useParams();
-  const router = useRouter();
-
-  const [blogPost, setBlogPost] = useState("");
-
-
-  console.log(blogPost?.id, "blogPost?.id");
-
+  const [blogPost, setBlogPost] = useState(null);
   const [blogidentify, setBlogidentify] = useState("");
   const [click, setClick] = useState(false);
   const id = Router.id;
-
+  console.log(blogPost, "blogPost");
   const [count, setCount] = useState(0);
 
   const [inputValue, setInputValue] = useState({
@@ -169,18 +164,18 @@ export default function BlogDetails() {
 
   useEffect(() => {
     setBlogidentify(`${blogPost?.idname}`);
+
     if (comentssetup === true) {
       clogscomments(`${blogPost?.idname}`);
     }
   }, [blogPost]);
-
+  console.log(Router, "id");
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
-    setComentssetup(true);
 
-   
+    setComentssetup(true);
   }, [id]);
- 
+
   const [form] = Form.useForm();
 
   const sanitizeInput = (input) => {
@@ -217,7 +212,6 @@ export default function BlogDetails() {
     }
     // setErrors(newErrors);
   };
-  console.log(blogPost?.id, "id");
   return (
     <>
       {blogPost && (
@@ -270,7 +264,7 @@ export default function BlogDetails() {
                                   href: "/blogs",
                                   title: (
                                     <>
-                                      <UserAddOutlined />
+                                      {/* <UserAddOutlined /> */}
                                       <span>Blogs</span>
                                     </>
                                   ),

@@ -64,11 +64,7 @@ export default function Home() {
         </Script>
       </Head>
 
-      <Layout
-        headerStyle={2}
-        footerStyle={2}
-        breadcrumbTitle="Solution Overview"
-      >
+      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solutions">
         <div className="client3-section-area section-padding5  section-padding55 margin-b30">
           <div className="container">
             <div className="row ">

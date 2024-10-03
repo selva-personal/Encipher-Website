@@ -4,10 +4,8 @@ import { useEffect, useState } from "react";
 import BackToTop from "../elements/BackToTop";
 import Breadcrumb from "./Breadcrumb";
 import MobileMenu from "./MobileMenu";
-
 import Script from "next/script";
 import Head from "next/head";
-
 import dynamic from "next/dynamic";
 
 const Header2 = dynamic(() => import("./header/Header2"), {

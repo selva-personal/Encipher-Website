@@ -26,12 +26,11 @@ export default function BlogDetails() {
   let Router = useParams();
   const router = useRouter();
 
-  const [blogPost, setBlogPost] = useState(null);
+  const [blogPost, setBlogPost] = useState("");
 
-  if (!blogPost?.id) {
-    router.push("/not-found");
-    return null;
-  }
+
+  console.log(blogPost?.id, "blogPost?.id");
+
   const [blogidentify, setBlogidentify] = useState("");
   const [click, setClick] = useState(false);
   const id = Router.id;
@@ -170,7 +169,6 @@ export default function BlogDetails() {
 
   useEffect(() => {
     setBlogidentify(`${blogPost?.idname}`);
-
     if (comentssetup === true) {
       clogscomments(`${blogPost?.idname}`);
     }
@@ -178,13 +176,11 @@ export default function BlogDetails() {
 
   useEffect(() => {
     setBlogPost(data.find((data) => data.id == id));
-
     setComentssetup(true);
+
+   
   }, [id]);
-  // const modifiedQuestion1 = blogPost.question1.replace(
-  //   /Enhanced Accuracy/,
-  //   "<a href='/about-us' style='color: red;'>Enhanced Accuracy</a>"
-  // );
+ 
   const [form] = Form.useForm();
 
   const sanitizeInput = (input) => {

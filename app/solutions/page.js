@@ -69,8 +69,6 @@ export default function Home() {
         footerStyle={2}
         breadcrumbTitle="Solution Overview"
       >
-
-        
         <div className="client3-section-area section-padding5  section-padding55 margin-b30">
           <div className="container">
             <div className="row ">
@@ -132,7 +130,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero ">
                               Integrate data from multiple sources, such as
                               Electronic Health Records (EHRs), claims data, lab
                               results and other relevant healthcare systems.
@@ -174,7 +172,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging  margintopzero">
                               Utilize algorithms and analytics to identify
                               patients with potential chronic conditions or
                               high-risk medical conditions.
@@ -216,7 +214,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               AI driven capability to assign appropriate codes
                               to patients based on their health status and
                               medical conditions.
@@ -258,7 +256,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Support proactive interventions and care
                               management strategies based on{" "}
                               <a
@@ -305,7 +303,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Facilitate better documentation practices to
                               capture all relevant information for risk
                               adjustment.
@@ -347,7 +345,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Features that support compliance with regulatory
                               requirements and guidelines, such as those set by
                               CMS.
@@ -389,7 +387,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Help providers understand their patient
                               population's risk distribution and potential areas
                               for improvement.
@@ -503,7 +501,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Encipher's HCC Indicator is a platform designed
                               for retrospective risk adjustment coding and
                               quality assurance. It utilizes established
@@ -547,7 +545,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Encipher's HCC scrutinizer is a cloud-based
                               platform for risk adjustment auditing,
                               incorporating state-of-the-art AI algorithms to
@@ -592,7 +590,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               HCC Comprehensive is a platform for risk
                               adjustment coding and auditing that empowers teams
                               to conduct comprehensive chart reviews
@@ -674,7 +672,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
                               Encipher Data Factory is a healthcare data
                               interoperability platform that effectively and
                               securely acquires both structured and unstructured

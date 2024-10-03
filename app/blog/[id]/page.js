@@ -6,7 +6,7 @@ import Toaster from "@/components/toaster/page";
 import DOMPurify from "dompurify";
 import data from "@/util/blog.json";
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { HomeOutlined, UserAddOutlined, UserOutlined } from "@ant-design/icons";
@@ -24,7 +24,14 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
 
 export default function BlogDetails() {
   let Router = useParams();
+  const router = useRouter();
+
   const [blogPost, setBlogPost] = useState(null);
+
+  if (!blogPost?.id) {
+    router.push("/not-found");
+    return null;
+  }
   const [blogidentify, setBlogidentify] = useState("");
   const [click, setClick] = useState(false);
   const id = Router.id;
@@ -214,6 +221,7 @@ export default function BlogDetails() {
     }
     // setErrors(newErrors);
   };
+  console.log(blogPost?.id, "id");
   return (
     <>
       {blogPost && (

@@ -221,7 +221,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div
+              {/* <div
                 className="col-lg-4"
                 data-aos="fade-up"
                 data-aos-duration={800}
@@ -259,7 +259,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              </div>
+              </div> */}
               <div
                 className="col-lg-4"
                 data-aos="fade-up"

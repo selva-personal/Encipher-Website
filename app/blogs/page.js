@@ -1,19 +1,18 @@
 import Head from "next/head";
-
+import data from "../../util/blog.json";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+import { ArrowRightOutlined } from "@ant-design/icons";
+import Link from "next/link";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
-  ssr: false,
-});
-const BlogPost = dynamic(() => import("@/components/blog/BlogPost"), {
   ssr: false,
 });
 const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
   ssr: false,
 });
 
-export default function Home() {
+export default function Home({ item }) {
   return (
     <>
       <Head>
@@ -51,11 +50,57 @@ export default function Home() {
               style={{ marginTop: "80px", marginBottom: "80px" }}
             >
               <div className="row">
-                <BlogPost showItem={13} style={2} showPagination />
+                {data.map((item) => (
+                  <div
+                    className="col-lg-4 col-md-6"
+                    data-aos="fade-right"
+                    data-aos-duration={1200}
+                  >
+                    <div
+                      className=" blog7boxarea"
+                      style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
+                    >
+                      <div className="blog1-img">
+                        <img
+                          src={`/assets/images/sectionimg/${item.img}`}
+                          alt="NoImage"
+                        />
+                      </div>
+                      <div className=" blog-pdding2">
+                        <div className="blog1-text">
+                          <span className="font-outfit font-16 lineh-16 weight-500  aropaln222 d-inline-block  ">
+                            <p style={{ color: "white", marginBottom: "0px" }}>
+                              {item.colorTag ? item.colorTag : "Health Care"}
+                            </p>
+                          </span>
+                        </div>
+                        <Link
+                          href={item.id}
+                          className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
+                        >
+                          {item.title}
+                        </Link>
+                        <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                          {item.category}
+                        </p>
+                        <Link
+                          href={item.id}
+                          className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
+                          style={{ color: "#0a58ca" }}
+                        >
+                          Learn More
+                          <ArrowRightOutlined
+                            className="icon-arrow"
+                            style={{ marginLeft: "5px" }}
+                          />
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
-
           <Cta3 />
         </div>
       </Layout>

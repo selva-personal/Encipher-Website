@@ -220,19 +220,19 @@ export default function Home() {
                         data-aos-duration={1200}
                       >
                         <div style={{ width: "100%" }}>
-                          <h1 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                          <h2 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
                             Sedate AI
-                          </h1>
+                          </h2>
                         </div>
                       </div>
-                      <h2
+                      <h3
                         className="font-lora font-22 lineh-17 weight-500 margin-b24 color-17"
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
                         Enhanced Anesthesia Coding: Sedate AI Ensures ASA Code
                         Precision
-                      </h2>
+                      </h3>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
                         Sedate AI efficiently identifies essential anesthesia
                         components, ensuring precise ASA code determination from
@@ -275,12 +275,12 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "20px" }}
                   >
-                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                    <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Why Choose{" "}
                       <span style={{ color: "rgb(255, 57, 81)" }}>
                         Sedate AI
                       </span>
-                    </h1>
+                    </h2>
                   </div>
                 </div>
               </div>
@@ -344,9 +344,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         1
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
@@ -384,9 +384,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         2
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
@@ -422,9 +422,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         3
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
@@ -462,9 +462,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         4
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
@@ -502,13 +502,13 @@ export default function Home() {
                     className="case-study-header text-center"
                     style={{ marginBottom: "23px" }}
                   >
-                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                    <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       How does{" "}
                       <span style={{ color: "rgb(255, 57, 81)" }}>
                         Sedate AI
                       </span>{" "}
                       functions
-                    </h1>
+                    </h2>
                   </div>
                 </div>
               </div>

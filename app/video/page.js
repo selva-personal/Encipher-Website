@@ -58,9 +58,9 @@ export default function Home() {
                     style={{ marginTop: "30px" }}
                   >
                     <div className="case-study-header text-center ">
-                      <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                         AI-Enhanced Touchless Transparency
-                      </h1>
+                      </h2>
                     </div>
                   </div>
                 </div>
@@ -76,7 +76,7 @@ export default function Home() {
                       className="case-study-header text-center margin-b60"
                       style={{ marginBottom: "30px" }}
                     >
-                      <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+                      <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b"  style={{ textAlign: "justify" }}>
                         Touchless automation, empowered by the latest AI
                         progress, ensures that every step of the process is
                         visible and accountable, thanks to its ability to

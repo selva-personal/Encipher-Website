@@ -59,7 +59,7 @@ export default function Home() {
                       className="w-100 innerimg"
                       style={{ marginBottom: "20px" }}
                     />
-                    <h1
+                    <h2
                       className="font-ks fotn-10 weight-600 lineh-40 color-30 "
                       style={{
                         color: "black",
@@ -69,7 +69,7 @@ export default function Home() {
                     >
                       Precision Coding Challenge - EHR Manual Input and Revenue
                       Optimization
-                    </h1>
+                    </h2>
                     <div className="container margin-b30 ">
                       <div className="row">
                         <div
@@ -79,7 +79,7 @@ export default function Home() {
                         >
                           <div className="countre22-boxarea text-center">
                             <div className="counter-box">
-                              <h1 className="font-outfit font-20 lineh-52 color-17 weight-400 counterCenter1 ">
+                              <h2 className="font-outfit font-20 lineh-52 color-17 weight-400 counterCenter1 ">
                                 <img
                                   loading="lazy"
                                   src="/assets/images/caseStudy/Customer.jpeg"
@@ -87,7 +87,7 @@ export default function Home() {
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Customer
-                              </h1>
+                              </h2>
                               <p className="font-outfit font-16 lineh-16 color-15 weight-400 counterCenter ">
                                 US Healthcare Providers<br></br> & Medical
                                 Coders
@@ -102,7 +102,7 @@ export default function Home() {
                         >
                           <div className="countre22-boxarea text-center">
                             <div className="counter-box">
-                              <h1
+                              <h2
                                 className="font-outfit font-20 lineh-52 color-17 weight-400"
                                 style={{ textAlign: "left" }}
                               >
@@ -113,7 +113,7 @@ export default function Home() {
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Company
-                              </h1>
+                              </h2>
                               <p
                                 className="font-outfit font-16 lineh-16 color-15 weight-400 "
                                 style={{ textAlign: "left" }}
@@ -130,7 +130,7 @@ export default function Home() {
                         >
                           <div className="countre22-boxarea Industry-boxarea text-center">
                             <div className="counter-box">
-                              <h1
+                              <h2
                                 className="font-outfit font-20 lineh-52 color-17 weight-400"
                                 style={{ textAlign: "left" }}
                               >
@@ -141,7 +141,7 @@ export default function Home() {
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Industry
-                              </h1>
+                              </h2>
                               <p
                                 className="font-outfit font-16 lineh-16 color-15 weight-400 "
                                 style={{ textAlign: "left" }}
@@ -158,7 +158,7 @@ export default function Home() {
                         >
                           <div className="countre22-boxarea Author-boxarea text-center">
                             <div className="counter-box">
-                              <h1
+                              <h2
                                 className="font-outfit font-20 lineh-52 color-17 weight-400"
                                 style={{ textAlign: "left" }}
                               >
@@ -169,7 +169,7 @@ export default function Home() {
                                   style={{ marginRight: "10px" }}
                                 />{" "}
                                 Author
-                              </h1>
+                              </h2>
                               <p
                                 className="font-outfit font-16 lineh-16 color-15 weight-400 "
                                 style={{ textAlign: "left" }}
@@ -446,9 +446,9 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <p className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Precise Diagnostic Code
-                              </h1>
+                              </p>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                               Automated coding ensures accurate ICD-10 code
@@ -475,9 +475,10 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <p
+                               className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Efficiency Gains
-                              </h1>
+                              </p>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                               Significant reduction in manual coding time and
@@ -497,9 +498,9 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <p className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Revenue Optimization
-                              </h1>
+                              </p>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                               Accurate RAF scores result in enhanced revenue

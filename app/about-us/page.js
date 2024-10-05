@@ -65,9 +65,9 @@ export default function Home() {
                 </div>
                 <div className="col-lg-6">
                   <div className="missiontextarea">
-                    <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">
+                    <h2 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20">
                       Our Vision
-                    </h1>
+                    </h2>
                     <p className="font-ks font-16 lineh-26 weight-500 color-30 margin-b">
                       Connected Health Ecosystem to provide accurate and real
                       time information which helps identify risk on a timely
@@ -147,19 +147,6 @@ export default function Home() {
             }}
           >
             <div className="container">
-              {/* <div className="row">
-              <div
-                className="col-lg-12"
-                data-aos="fade-up"
-                data-aos-duration={800}
-              >
-                <div className="service-4-textarea4 text-center margin-b60">
-                  <h1 className="font-lora font-48 lineh-56 weight-600 " style={{color:"white"}}>
-                    Our Expertise
-                  </h1>
-                </div>
-              </div>
-            </div> */}
               <div
                 className="row"
                 style={{
@@ -178,12 +165,12 @@ export default function Home() {
                   }}
                 >
                   <div className="service-4-textarea4 text-center ">
-                    <h1
+                    <h2
                       className="font-lora font-31 lineh-56 weight-600 "
                       style={{ color: "white", marginBottom: "30px" }}
                     >
                       Our Expertise
-                    </h1>
+                    </h2>
                   </div>
                 </div>
                 <div
@@ -331,14 +318,14 @@ export default function Home() {
                       marginTop: "30px",
                     }}
                   >
-                    <h1
+                    <h2
                       className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
                       data-aos="fade-left"
                       data-aos-duration={1000}
                       style={{}}
                     >
                       Our Dedication to Protecting Patient Data
-                    </h1>
+                    </h2>
 
                     <p className="font-outfit font-16 lineh-26 color-17 weight-500">
                       At Encipher Health, we are dedicated to ensuring the
@@ -416,14 +403,14 @@ export default function Home() {
                         // height={200}
                       />
                     </div>
-                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                    <h3 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
                       Next-Generation Security Solutions for Superior Data
                       Protection{" "}
-                    </h2>
-
-                    <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
-                      HIPAA Compliant
                     </h3>
+
+                    <h4 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                      HIPAA Compliant
+                    </h4>
 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       As electronic health records (EHRs) and digital health
@@ -482,13 +469,13 @@ export default function Home() {
                         // height={200}
                       />
                     </div>
-                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                    <h3 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
                       Our Partners in Patient Data Protection Platform
-                    </h2>
-
-                    <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
-                      Microsoft Azure
                     </h3>
+
+                    <h4 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                      Microsoft Azure
+                    </h4>
 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       Microsoft Azure's robust compliance certifications,
@@ -536,14 +523,14 @@ export default function Home() {
                         // height={200}
                       />
                     </div>
-                    <h2 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
+                    <h3 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">
                       Transforming Healthcare Data Processing with NVIDIA
                       Technologies{" "}
-                    </h2>
-
-                    <h3 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
-                      NVIDIA Technologies
                     </h3>
+
+                    <h4 className="font-outfit font-20 lineh-26 color-26 weight-500 margin-b">
+                      NVIDIA Technologies
+                    </h4>
 
                     <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
                       Encipher Health harnesses the power of NVIDIA’s advanced
@@ -574,7 +561,7 @@ export default function Home() {
                       textAlign: "center",
                     }}
                   >
-                    <h1
+                    <h2
                       className="font-outfit font-30 weight-400  color-17 margin-b20 speaktoanexpert"
                       data-aos="fade-left"
                       data-aos-duration={1000}
@@ -608,7 +595,7 @@ export default function Home() {
                       >
                         SPEAK TO AN EXPERT
                       </a>
-                    </h1>
+                    </h2>
                   </div>
                 </div>
               </div>
@@ -620,9 +607,9 @@ export default function Home() {
               <div className="row">
                 <div className="col-lg-12">
                   <div className="team-section-textarea text-center margin-b60">
-                    <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                    <h2 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                       Meet Our Core Team
-                    </h1>
+                    </h2>
                   </div>
                 </div>
               </div>

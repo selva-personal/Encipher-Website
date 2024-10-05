@@ -92,7 +92,10 @@ const TestimonialTwo = () => {
                 <h2 className="font-nunito text-white mb-3">
                   Our Customers Say it Best!
                 </h2>
-                <p className="font-nunito text-white">
+                <p
+                  className="font-nunito text-white text-justify"
+                  style={{ textAlign: "justify" }}
+                >
                   Your journey to Encipher Health starts now. Schedule a
                   consultation to begin the process of Empowering Revenue Growth
                   With AI.

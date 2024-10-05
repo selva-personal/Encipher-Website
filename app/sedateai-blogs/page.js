@@ -9,9 +9,9 @@ export default function SedateAIBlogs() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="blog-7-header text-center margin-b60">
-                <h1 className="font-lora font-44 lineh-52 weight-500  margin-b20">
+                <h2 className="font-lora font-44 lineh-52 weight-500  margin-b20">
                   Our Latest Blog News
-                </h1>
+                </h2>
               </div>
             </div>
           </div>
@@ -39,7 +39,7 @@ export default function SedateAIBlogs() {
                   >
                     The 5 Essential Features of AI Medical Coding Solutions
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Artificial intelligence reshapes medical coding amidst
                     evolving healthcare landscapes.
                   </p>

@@ -1,7 +1,7 @@
 "use client";
 // import "./styles.css";
 import { BlogComments } from "../ApiService/apiservice";
-import data from "../elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies/blogrevaolution.json";
+// import data from "../elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies/blogrevaolution.json";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";

@@ -1,5 +1,5 @@
 "use client";
-import data from "../elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies/blogrevaolution.json";
+import data from "../how-encipher-ai-ensures-healthcare-law-compliance/how-encipher.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -18,14 +18,14 @@ export default function BlogDetails() {
     <>
       <>
         <Head>
-          <title>AI Revolution in Risk Adjustment: 8 Strategies</title>
+          <title>How ENCIPHER AI Ensures Healthcare Law Compliance</title>
           <meta
             name="description"
-            content="Discover how AI is transforming prospective risk adjustment in healthcare, from predictive analytics to real-time monitoring and automated documentation."
+            content="Explore how ENCIPHER AI ensures healthcare law compliance: precise coding, real-time checks, automated audits, HIPAA adherence, fraud prevention."
           />
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+            href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"
           ></link>
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
@@ -50,7 +50,7 @@ export default function BlogDetails() {
         <Layout
           headerStyle={2}
           footerStyle={2}
-          breadcrumbTitle="8 AI Revolution in Prospective Risk Adjustment Strategies"
+          breadcrumbTitle="ICD-10: What Medical Coders Need to Know"
         >
           <>
             <div className="blogleft-section-area section-padding5">
@@ -148,6 +148,7 @@ export default function BlogDetails() {
                         </div>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.paragraph} */}
                           <pre
                             dangerouslySetInnerHTML={{
                               __html: blogPost.paragraph,
@@ -168,10 +169,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question2}
-                        </h2>
+                          {blogPost.question2222}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -181,10 +182,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question3}
-                        </h2>
+                          {blogPost.question3333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -194,10 +195,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question4}
-                        </h2>
+                          {blogPost.question4333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -207,10 +208,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question5}
-                        </h2>
+                          {blogPost.question5333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer5} */}
@@ -221,12 +222,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        {blogPost.question6 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question6}
-                          </h2>
-                        )}
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                          {" "}
+                          {blogPost.question6333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer6} */}
@@ -237,10 +236,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question7}
-                        </h2>
+                          {blogPost.question7333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -250,10 +249,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question8}
-                        </h2>
+                          {blogPost.question8333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -263,16 +262,30 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question9}
-                        </h2>
+                          {blogPost.question9333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer9} */}
                           <pre
                             dangerouslySetInnerHTML={{
                               __html: blogPost.answer9,
+                            }}
+                          ></pre>
+                        </p>
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                          {" "}
+                          {blogPost.question10333}
+                        </h3>
+
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer10} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer10,
                             }}
                           ></pre>
                         </p>
@@ -323,8 +336,8 @@ export default function BlogDetails() {
                             </div>
                           </div>
                         </div>
-                        <BlogDetailsComments blogCommentsIDName="elevatinghealthcare" />
-                        <ContactFormDesignBlogs blogidentify="elevatinghealthcare" />
+                        <BlogDetailsComments blogCommentsIDName="encipherai" />
+                        <ContactFormDesignBlogs blogidentify="encipherai" />
                       </div>
                     ))}
                   </div>

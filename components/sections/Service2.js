@@ -30,9 +30,9 @@ export default function Service2() {
             // data-aos-duration={800}
           >
             <div className="service-haeder-text text-center margin-b60">
-              <h1 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
+              <h2 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20">
                 AI Driven HCC Risk Adjustment Coding Product
-              </h1>
+              </h2>
             </div>
           </div>
         </div>
@@ -58,11 +58,11 @@ export default function Service2() {
                   alt="noImage"
                 />
               </div>
-              <div>
-                <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                  Cogent AI
-                </h1>
-              </div>
+
+              <p className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b whitechange">
+                Cogent AI
+              </p>
+
               <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                 Cogent AI, a Provider Assistant tool designed for concurrent
                 assessment of clinical documentation within Electronic Health
@@ -98,11 +98,11 @@ export default function Service2() {
                   alt="noImage"
                 />
               </div>
-              <div>
-                <h1 className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                  Sedate AI
-                </h1>
-              </div>
+
+              <p className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b whitechange">
+                Sedate AI
+              </p>
+
               <p className="font-outfit font-16 lineh-26 weight-400 color-15">
                 Sedate AI, swiftly identifies crucial components including the
                 Anesthesia Procedure, Diagnosis, Postoperative Pain Blocks, and

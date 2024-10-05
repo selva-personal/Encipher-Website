@@ -96,7 +96,7 @@ export default function ContactFormDesign() {
                         <div className="row">
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label style={{ marginBottom: "5px" }}>
+                              <label style={{ marginBottom: "10px" }}>
                                 First Name
                                 <span style={{ color: "red" }}>*</span>
                               </label>

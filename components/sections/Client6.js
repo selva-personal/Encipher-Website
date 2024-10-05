@@ -38,9 +38,9 @@ export default function Client6() {
                 style={{ marginTop: "15px" }}
               >
                 <div className="case-study-header text-center ">
-                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                     MEAT Validation
-                  </h1>
+                  </h2>
                 </div>
               </div>
             </div>

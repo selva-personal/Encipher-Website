@@ -16,14 +16,14 @@ export default function About2() {
                 marginTop: "70px",
               }}
             >
-              <h1
+              <h2
                 className="font-outfit font-44 weight-600 lineh-52 color-17 margin-b20"
                 data-aos="fade-left"
                 data-aos-duration={1000}
                 style={{}}
               >
                 Modern AI-Powered Risk Adjustment Solution Provider
-              </h1>
+              </h2>
               <div
                 className="pera-background"
                 data-aos="fade-left"

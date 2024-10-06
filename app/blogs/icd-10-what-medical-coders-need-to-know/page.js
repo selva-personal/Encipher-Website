@@ -1,5 +1,5 @@
 "use client";
-import data from "../navigating-the-transition-from-v24-to-v28-risk-adjustment-model/risk-adjustment-model.json";
+import data from "./icd-10.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -7,7 +7,7 @@ import Script from "next/script";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
-import BlogDetailsComments from "../blogComments/page";
+import BlogDetailsComments from "../../blogComments/page";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
@@ -18,14 +18,14 @@ export default function BlogDetails() {
     <>
       <>
         <Head>
-          <title>AI Advancements in Revenue Cycle Management</title>
+          <title>ICD-10: Essential Guide for Medical Coders</title>
           <meta
             name="description"
-            content="Explore AI's impact on healthcare revenue cycles: accurate coding, predictive analytics, automated claims, personalized patient finances, fraud detection."
+            content="Learn about the transition to ICD-10 and its impact on medical coding. Discover key features, challenges, training needs, and future developments."
           />
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/ai-advancements-in-revenue-cycle-management"
+            href="https://encipherhealth.com/blog/icd-10-what-medical-coders-need-to-know"
           ></link>
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
@@ -50,7 +50,7 @@ export default function BlogDetails() {
         <Layout
           headerStyle={2}
           footerStyle={2}
-          breadcrumbTitle="Navigating the Transition from V24 to V28 Risk Adjustment Model"
+          breadcrumbTitle="ICD-10: What Medical Coders Need to Know"
         >
           <>
             <div className="blogleft-section-area section-padding5">
@@ -195,10 +195,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
-                          {blogPost.question44444}
-                        </h3>
+                          {blogPost.question4}
+                        </h2>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -208,10 +208,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
-                          {blogPost.question555555}
-                        </h3>
+                          {blogPost.question5}
+                        </h2>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer5} */}
@@ -224,7 +224,7 @@ export default function BlogDetails() {
 
                         <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                           {" "}
-                          {blogPost.question6666}
+                          {blogPost.question666}
                         </h4>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
@@ -236,23 +236,15 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question77777}
-                        </h2>
+                          {blogPost.question777}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
                             dangerouslySetInnerHTML={{
                               __html: blogPost.answer7,
-                            }}
-                          ></pre>
-                        </p>
-
-                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                          <pre
-                            dangerouslySetInnerHTML={{
-                              __html: blogPost.subanswer,
                             }}
                           ></pre>
                         </p>
@@ -303,8 +295,8 @@ export default function BlogDetails() {
                             </div>
                           </div>
                         </div>
-                        <BlogDetailsComments blogCommentsIDName="adjustmentmodel" />
-                        <ContactFormDesignBlogs blogidentify="adjustmentmodel" />
+                        <BlogDetailsComments blogCommentsIDName="medicalcoders" />
+                        <ContactFormDesignBlogs blogidentify="medicalcoders" />
                       </div>
                     ))}
                   </div>

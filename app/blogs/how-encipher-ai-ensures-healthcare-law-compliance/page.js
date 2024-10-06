@@ -1,5 +1,5 @@
 "use client";
-import data from "../icd-10-what-medical-coders-need-to-know/icd-10.json";
+import data from "./how-encipher.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -7,7 +7,7 @@ import Script from "next/script";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
-import BlogDetailsComments from "../blogComments/page";
+import BlogDetailsComments from "../../blogComments/page";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
@@ -18,14 +18,14 @@ export default function BlogDetails() {
     <>
       <>
         <Head>
-          <title>ICD-10: Essential Guide for Medical Coders</title>
+          <title>How ENCIPHER AI Ensures Healthcare Law Compliance</title>
           <meta
             name="description"
-            content="Learn about the transition to ICD-10 and its impact on medical coding. Discover key features, challenges, training needs, and future developments."
+            content="Explore how ENCIPHER AI ensures healthcare law compliance: precise coding, real-time checks, automated audits, HIPAA adherence, fraud prevention."
           />
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/icd-10-what-medical-coders-need-to-know"
+            href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"
           ></link>
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
@@ -195,10 +195,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question4}
-                        </h2>
+                          {blogPost.question4333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
@@ -208,10 +208,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question5}
-                        </h2>
+                          {blogPost.question5333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer5} */}
@@ -222,10 +222,10 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question666}
-                        </h4>
+                          {blogPost.question6333}
+                        </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           {/* {blogPost.answer6} */}
@@ -238,13 +238,54 @@ export default function BlogDetails() {
 
                         <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                           {" "}
-                          {blogPost.question777}
+                          {blogPost.question7333}
                         </h3>
 
                         <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                           <pre
                             dangerouslySetInnerHTML={{
                               __html: blogPost.answer7,
+                            }}
+                          ></pre>
+                        </p>
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                          {" "}
+                          {blogPost.question8333}
+                        </h3>
+
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer8,
+                            }}
+                          ></pre>
+                        </p>
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                          {" "}
+                          {blogPost.question9333}
+                        </h3>
+
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer9} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer9,
+                            }}
+                          ></pre>
+                        </p>
+
+                        <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
+                          {" "}
+                          {blogPost.question10333}
+                        </h3>
+
+                        <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
+                          {/* {blogPost.answer10} */}
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer10,
                             }}
                           ></pre>
                         </p>
@@ -295,8 +336,8 @@ export default function BlogDetails() {
                             </div>
                           </div>
                         </div>
-                        <BlogDetailsComments blogCommentsIDName="medicalcoders" />
-                        <ContactFormDesignBlogs blogidentify="medicalcoders" />
+                        <BlogDetailsComments blogCommentsIDName="encipherai" />
+                        <ContactFormDesignBlogs blogidentify="encipherai" />
                       </div>
                     ))}
                   </div>

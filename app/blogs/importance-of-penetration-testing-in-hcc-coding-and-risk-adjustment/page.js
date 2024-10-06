@@ -1,5 +1,5 @@
 "use client";
-import data from "./8-ai-revolution.json";
+import data from "./importance-of-penetration.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -7,7 +7,7 @@ import Script from "next/script";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
-import BlogDetailsComments from "../blogComments/page";
+import BlogDetailsComments from "../../blogComments/page";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
@@ -18,14 +18,16 @@ export default function BlogDetails() {
     <>
       <>
         <Head>
-          <title>AI Revolution in Risk Adjustment: 8 Strategies</title>
+          <title>
+            HCC Coding & Risk Adjustment: Strengthen Healthcare Security
+          </title>
           <meta
             name="description"
-            content="Discover how AI is transforming prospective risk adjustment in healthcare, from predictive analytics to real-time monitoring and automated documentation."
+            content="Discover the vital role of penetration testing in HCC coding and risk adjustment to enhance healthcare security and compliance. Click to learn more!"
           />
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"
+            href="https://encipherhealth.com/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
           ></link>
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
@@ -50,7 +52,7 @@ export default function BlogDetails() {
         <Layout
           headerStyle={2}
           footerStyle={2}
-          breadcrumbTitle="8 AI Revolution in Prospective Risk Adjustment Strategies"
+          breadcrumbTitle="Importance of Penetration Testing in HCC Coding and RAF"
         >
           <>
             <div className="blogleft-section-area section-padding5">
@@ -1050,8 +1052,8 @@ export default function BlogDetails() {
                             </div>
                           </div>
                         </div>
-                        <BlogDetailsComments blogCommentsIDName="elevatinghealthcare" />
-                        <ContactFormDesignBlogs blogidentify="elevatinghealthcare" />
+                        <BlogDetailsComments blogCommentsIDName="strengtheninghealthcare" />
+                        <ContactFormDesignBlogs blogidentify="strengtheninghealthcare" />
                       </div>
                     ))}
                   </div>

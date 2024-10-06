@@ -1,5 +1,5 @@
 "use client";
-import data from "./risk-adjustment-programs.json";
+import data from "./beyond-boundaries.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -7,7 +7,7 @@ import Script from "next/script";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
-import BlogDetailsComments from "../blogComments/page";
+import BlogDetailsComments from "../../blogComments/page";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
@@ -18,10 +18,12 @@ export default function BlogDetails() {
     <>
       <>
         <Head>
-          <title>Provider Benefits of Risk Adjustment Programs</title>
+          <title>
+            Beyond Boundaries: The Uncharted Potential of AI in Health Plans
+          </title>
           <meta
             name="description"
-            content="Explore the advantages of participating in risk adjustment programs for healthcare providers, from increased diagnosis accuracy to enhanced care management efficiency."
+            content="Explore AI's influence on health plans: predictive analytics, engaging members, fraud prevention, personalized care. Transform your strategy today!"
           />
           <link
             rel="canonical"
@@ -50,7 +52,7 @@ export default function BlogDetails() {
         <Layout
           headerStyle={2}
           footerStyle={2}
-          breadcrumbTitle="Risk Adjustment Programs for Providers in Value-Based Care"
+          breadcrumbTitle="Beyond Boundaries: The Uncharted Potential of AI in Health Plans"
         >
           <>
             <div className="blogleft-section-area section-padding5">
@@ -1050,8 +1052,8 @@ export default function BlogDetails() {
                             </div>
                           </div>
                         </div>
-                        <BlogDetailsComments blogCommentsIDName="ai-poweredprecision" />
-                        <ContactFormDesignBlogs blogidentify="ai-poweredprecision" />
+                        <BlogDetailsComments blogCommentsIDName="beyondboundaries" />
+                        <ContactFormDesignBlogs blogidentify="beyondboundaries" />
                       </div>
                     ))}
                   </div>

@@ -1,5 +1,5 @@
 "use client";
-import data from "../ai-advancements-in-revenue-cycle-management/revenue-cycle-management.json";
+import data from "./revenue-cycle-management.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -7,7 +7,7 @@ import Script from "next/script";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
-import BlogDetailsComments from "../blogComments/page";
+import BlogDetailsComments from "../../blogComments/page";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,

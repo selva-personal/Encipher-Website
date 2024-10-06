@@ -1,4 +1,5 @@
-[{
+[
+  {
     "id": "risk-adjustment-programs-for-providers-in-value-based-healthcare",
     "idname": "riskadjustment",
     "colorTag": "Value-Based Care",
@@ -28,4 +29,5 @@
     "metatitile": "Provider Benefits of Risk Adjustment Programs",
     "metadiscription": "Explore the advantages of participating in risk adjustment programs for healthcare providers, from increased diagnosis accuracy to enhanced care management efficiency.",
     "metalink": "https://encipherhealth.com/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
-  }]
+  }
+]

@@ -45,8 +45,8 @@ export default function ContactFormDesign() {
     "/cogentai",
     "/sedateai",
     "/raf-totalizer",
-    "/codeRoot",
-    "/conradAI",
+    "/coderoot",
+    "/conradai",
   ];
 
   const [form] = Form.useForm();

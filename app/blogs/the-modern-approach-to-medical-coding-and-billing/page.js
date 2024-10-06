@@ -1,5 +1,5 @@
 "use client";
-import data from "../healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions/healthcare-efficiency.json";
+import data from "./ai-powered-precision.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
 import Head from "next/head";
@@ -7,7 +7,7 @@ import Script from "next/script";
 import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
-import BlogDetailsComments from "../blogComments/page";
+import BlogDetailsComments from "../../blogComments/page";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
@@ -18,14 +18,14 @@ export default function BlogDetails() {
     <>
       <>
         <Head>
-          <title>Essential Features of AI Medical Coding</title>
+          <title>AI Precision in Medical Coding & Billing</title>
           <meta
             name="description"
-            content="Discover the key components of AI medical coding, including NLP, machine learning, EHR integration, real-time feedback, and strong security."
+            content="Explore the transformative impact of AI in healthcare finance, from enhanced accuracy and streamlined workflow to fraud prevention and compliance assurance."
           />
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
+            href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"
           ></link>
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
@@ -50,7 +50,7 @@ export default function BlogDetails() {
         <Layout
           headerStyle={2}
           footerStyle={2}
-          breadcrumbTitle="ICD-10: What Medical Coders Need to Know"
+          breadcrumbTitle="The Modern Approach to Medical Coding and Billing"
         >
           <>
             <div className="blogleft-section-area section-padding5">
@@ -1050,8 +1050,8 @@ export default function BlogDetails() {
                             </div>
                           </div>
                         </div>
-                        <BlogDetailsComments blogCommentsIDName="healthcareefficiency" />
-                        <ContactFormDesignBlogs blogidentify="healthcareefficiency" />
+                        <BlogDetailsComments blogCommentsIDName="riskadjustment" />
+                        <ContactFormDesignBlogs blogidentify="riskadjustment" />
                       </div>
                     ))}
                   </div>

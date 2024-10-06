@@ -75,7 +75,7 @@ export default function Home({ item }) {
                           </span>
                         </div>
                         <Link
-                          href={item.id}
+                          href={`/blogs/${item.id}`}
                           className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                         >
                           {item.title}
@@ -84,7 +84,7 @@ export default function Home({ item }) {
                           {item.category}
                         </p>
                         <Link
-                          href={item.id}
+                          href={`/blogs/${item.id}`}
                           className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                           style={{ color: "#0a58ca" }}
                         >
@@ -107,13 +107,3 @@ export default function Home({ item }) {
     </>
   );
 }
-
-// <meta
-// property="og:title"
-// content="Blogs Covering Healthcare Technology and Industry"
-// />
-// <meta
-// property="og:description"
-// content="Explore the transformative influence of AI on healthcare revenue cycles, examining its role in guaranteeing coding accuracy, utilizing predictive analytics, automating claims processing, tailoring patient financial solutions, and detecting fraud, leading to a redefined landscape of revenue cycle management."
-// />
-// <meta property="og:url" content="https://encipherhealth.com/blogs" />

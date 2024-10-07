@@ -493,7 +493,10 @@ const RafScoreCalculator = () => {
                   >
                     <div
                       className="col-12 d-flex align-items-center mb-3 hoverSelect"
-                      style={{ height: "60px", marginTop: "60px" }}
+                      style={{
+                        height: "60px",
+                        marginTop: "60px",
+                      }}
                     >
                       <label className={Style.labelStyle}>
                         <b>Risk Model</b>{" "}
@@ -698,10 +701,10 @@ const RafScoreCalculator = () => {
                     </div> */}
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3 w-100">
                       <CustomButton
-                        name="Get Start"
+                        name="Get RAF"
                         width={"100%"}
                         height={"50px"}
-                        fontSize={"20px"}
+                        fontSize={"16px"}
                         disabled={load}
                         loading={load}
                       />

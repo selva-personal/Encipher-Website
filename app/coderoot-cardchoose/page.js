@@ -13,10 +13,7 @@ export default function DigiSerives() {
         <div className="row justify-content-center">
           <div className="col-lg-12">
             <div className="text-center mb-5">
-              <div className="mb-3 mt-3">
-                <span className="span-arrow ">Automated Coding Mangement</span>
-              </div>
-              <h2 className="mb-3">
+              <h2 className="mb-3" style={{ marginTop: "50px" }}>
                 Why Choose <span style={{ color: "#ff3951" }}>CodeRoot</span>{" "}
               </h2>
               <p>

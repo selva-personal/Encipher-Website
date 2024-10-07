@@ -49,7 +49,7 @@ const FeatureImgTwo = () => {
                   centerAlign
                 /> */}
 
-                <h4 className="text-primary mb-1">Advanced Features</h4>
+                {/* <h4 className="text-primary mb-1">Advanced Features</h4> */}
                 <h2 className="mb-3">
                   How does{" "}
                   <span style={{ color: "rgb(255, 57, 81)" }}> CodeRoot</span>{" "}

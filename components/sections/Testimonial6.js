@@ -127,7 +127,7 @@ export default function Testimonial6() {
                       </span>
                     </li>
                     <li>
-                      <span className="color33">
+                      <span className="color-24">
                         <i className="fa-solid fa-star" />
                       </span>
                     </li>
@@ -189,7 +189,7 @@ export default function Testimonial6() {
                       </span>
                     </li>
                     <li>
-                      <span className="color33">
+                      <span className="color-24">
                         <i className="fa-solid fa-star" />
                       </span>
                     </li>
@@ -252,7 +252,7 @@ export default function Testimonial6() {
                       </span>
                     </li>
                     <li>
-                      <span className="color33">
+                      <span className="color-24">
                         <i className="fa-solid fa-star" />
                       </span>
                     </li>

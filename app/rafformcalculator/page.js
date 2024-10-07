@@ -575,7 +575,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center "
+                      className="col-12 d-flex align-items-center agehovereffect"
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>

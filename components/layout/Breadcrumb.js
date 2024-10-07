@@ -28,14 +28,14 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
             {pathname == "/cogentai" ||
             pathname == "/sedateai" ||
             pathname == "/raf-totalizer" ||
-            pathname == "/conradAI" ||
-            pathname == "/codeRoot" ? (
+            pathname == "/conradai" ||
+            pathname == "/coderoot" ? (
               <div
                 style={{
                   width: "100%",
                   marginTop: "70px",
-                  marginRight: "auto", 
-                  marginLeft: "auto", 
+                  marginRight: "auto",
+                  marginLeft: "auto",
                   color: "white",
                   padding: "0 20px",
                 }}
@@ -165,7 +165,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                       </div>
                     </div>
                   </div>
-                ) : pathname == "/conradAI" ? (
+                ) : pathname == "/conradai" ? (
                   <div className="about-pages-area breadcrub-page-one main-content-area2">
                     <div
                       className="about-textarea font-outfit main-content-area"
@@ -204,7 +204,7 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                       </div>
                     </div>
                   </div>
-                ) : pathname == "/codeRoot" ? (
+                ) : pathname == "/coderoot" ? (
                   <div className="about-pages-area breadcrub-page-one main-content-area2">
                     <div
                       className="about-textarea font-outfit main-content-area"

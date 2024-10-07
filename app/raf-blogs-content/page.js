@@ -34,7 +34,7 @@ export default function RAFBlogs() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                    href="blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Risk Adjustment Programs for Providers in Value-Based Care
@@ -44,7 +44,7 @@ export default function RAFBlogs() {
                     teams administratively.
                   </p>
                   <Link
-                    href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                    href="blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -77,7 +77,7 @@ export default function RAFBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
+                    href="blogs/importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Importance of Penetration Testing in HCC Coding and RAF
@@ -87,7 +87,7 @@ export default function RAFBlogs() {
                     safeguards patient data.
                   </p>
                   <Link
-                    href="/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
+                    href="blogs/importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -120,7 +120,7 @@ export default function RAFBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
+                    href="blogs/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Beyond Boundaries: The Uncharted Potential of AI in Health
@@ -131,7 +131,7 @@ export default function RAFBlogs() {
                     operational approaches and strategies.
                   </p>
                   <Link
-                    href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
+                    href="blogs/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >

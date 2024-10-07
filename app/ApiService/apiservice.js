@@ -49,7 +49,7 @@ export const sendMessagePost = async (data) => {
       text: errorMessage,
     });
 
-    throw err; // Uncomment this line if you want to propagate the error further
+    throw err;
   }
 };
 

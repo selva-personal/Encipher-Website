@@ -37,8 +37,7 @@ export default function ConradAIBlogs() {
                     href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Risk Adjustment Programs for Providers in Value-Based{" "}
-                    <br></br> Care
+                    Risk Adjustment Programs for Providers in Value-Based Care
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Expanding value-based contracts with payers burdens clinical
@@ -78,10 +77,10 @@ export default function ConradAIBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                    href="blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Decoding Reimbursement: The Crucial Role of HCC Coding in
+                    The Crucial Role of HCC Coding in
                     Health Plans
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
@@ -89,7 +88,7 @@ export default function ConradAIBlogs() {
                     intelligence (AI) is playing a crucial role.
                   </p>
                   <Link
-                    href="/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                    href="blogs/the-crucial-role-of-hcc-coding-in-health-plans"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -122,10 +121,10 @@ export default function ConradAIBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+                    href="blogs/8-ai-revolution-in-prospective-risk-adjustment-strategies"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
-                    Elevating Healthcare: 8 AI Revolution in Prospective Risk
+                    8 AI Revolution in Prospective Risk
                     Adjustment Strategies
                   </Link>
                   <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
@@ -133,7 +132,7 @@ export default function ConradAIBlogs() {
                     precision.
                   </p>
                   <Link
-                    href="/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
+                    href="blogs/8-ai-revolution-in-prospective-risk-adjustment-strategies"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >

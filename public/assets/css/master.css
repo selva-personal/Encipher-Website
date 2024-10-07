@@ -15640,7 +15640,7 @@ pre {
   margin-top: 0;
   margin-bottom: 1rem;
   /* overflow: auto; */
-  font-size: 16px;
+  font-size: 18px;
   white-space: pre-wrap;
   font-family: var(--open-sans-font-family) !important;
 }
@@ -15983,6 +15983,9 @@ pre {
 
 .serviceheadhover h2:hover {
   color: white;
+}
+.h3fontsize {
+  font-size: 25px;
 }
 
 .textalignjustify {

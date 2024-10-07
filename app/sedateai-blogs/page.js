@@ -34,7 +34,7 @@ export default function SedateAIBlogs() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
+                    href="blogs/the-5-essential-features-of-ai-medical-coding-solutions"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     The 5 Essential Features of AI Medical Coding Solutions
@@ -44,7 +44,7 @@ export default function SedateAIBlogs() {
                     evolving healthcare landscapes.
                   </p>
                   <Link
-                    href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
+                    href="blogs/the-5-essential-features-of-ai-medical-coding-solutions"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -77,7 +77,7 @@ export default function SedateAIBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="blogs/icd-10-what-medical-coders-need-to-know"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     ICD-10: What Medical Coders Need to Know
@@ -87,7 +87,7 @@ export default function SedateAIBlogs() {
                     classification.
                   </p>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="blogs/icd-10-what-medical-coders-need-to-know"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -120,7 +120,7 @@ export default function SedateAIBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                    href="blogs/the-modern-approach-to-medical-coding-and-billing"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     The Modern Approach to Medical Coding and Billing
@@ -130,7 +130,7 @@ export default function SedateAIBlogs() {
                     coding and billing.
                   </p>
                   <Link
-                    href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                    href="blogs/the-modern-approach-to-medical-coding-and-billing"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >

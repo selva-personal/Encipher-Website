@@ -23,7 +23,7 @@ export default function Client3() {
             // data-aos-duration={1000}
           >
             <div className="client2-textarea">
-              <h1 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
+              <h2 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
                 Healthcare Data Integration: Enhancing Information Management{" "}
                 <span
                   className="success font-44 lineh-54 color-25"
@@ -34,8 +34,11 @@ export default function Client3() {
                     Solutions
                   </a>
                 </span>
-              </h1>
-              <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b">
+              </h2>
+              <p
+                className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b"
+                style={{ textAlign: "justify" }}
+              >
                 AI-driven coding enhances documentation accuracy, while
                 predictive analytics support proactive interventions and
                 personalized care management strategies. These practices not
@@ -44,7 +47,10 @@ export default function Client3() {
                 patient population's risk distribution and areas for
                 improvement.
               </p>
-              <p className="font-outfit font-16 lineh-26 color-26 weight-500">
+              <p
+                className="font-outfit font-16 lineh-26 color-26 weight-500"
+                style={{ textAlign: "justify" }}
+              >
                 By employing algorithms and analytics, healthcare providers can
                 efficiently identify patients at risk for chronic conditions or
                 high-risk medical issues.
@@ -86,11 +92,14 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h3 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                       Data Integration & Aggregation
-                    </h1>
+                    </h3>
                   </div>
-                  <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
+                  <p
+                    className="font-16 font-outfit lineh-26 color-26 solutionmarging"
+                    style={{ textAlign: "justify" }}
+                  >
                     Integrate data from multiple sources, such as Electronic
                     Health Records (EHRs), claims data, lab results and other
                     relevant healthcare systems.
@@ -114,11 +123,14 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h3 className="font-outfit font-24 lineh-30 weight-600 color-ni margin-b">
                       Risk Identification & Stratification
-                    </h1>
+                    </h3>
                   </div>
-                  <p className="font-16 font-outfit lineh-26 color-26 solutionmarging">
+                  <p
+                    className="font-16 font-outfit lineh-26 color-26 solutionmarging"
+                    style={{ textAlign: "justify" }}
+                  >
                     Utilize algorithms and analytics to identify patients with
                     potential chronic conditions or high-risk medical
                     conditions.
@@ -142,11 +154,14 @@ export default function Client3() {
                 </div>
                 <div className="service3-auhtor3">
                   <div className="color-ni">
-                    <h1 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
+                    <h3 className="font-lora font-24 lineh-30 weight-600 color-ni margin-b">
                       Coding Accuracy
-                    </h1>
+                    </h3>
                   </div>
-                  <p className="font-16 font-nunito lineh-26 color-26 solutionmarging">
+                  <p
+                    className="font-16 font-nunito lineh-26 color-26 solutionmarging"
+                    style={{ textAlign: "justify" }}
+                  >
                     AI driven capability to assign appropriate codes to patients
                     based on their health status and medical conditions.
                   </p>

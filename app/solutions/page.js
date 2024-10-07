@@ -74,12 +74,12 @@ export default function Home() {
                 data-aos-duration={800}
               >
                 <div className="client3-section-textarea">
-                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                  <h2 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                     {" "}
                     Integrated Digital Health Data Acquisition
-                  </h1>
+                  </h2>
                   <p
-                    className="font-lora font-16 lineh-26 weight-500 color-30  margin-b30 "
+                    className="font-lora font-16 lineh-26 weight-500 color-30  margin-b30 textalignjustify"
                     style={{ paddingTop: "1rem" }}
                   >
                     Acquire essential data swiftly with adaptable EHR data
@@ -97,7 +97,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={800}
                       >
-                        <h2
+                        <h3
                           className="accordion-header "
                           onClick={() => handleClick(1)}
                         >
@@ -115,7 +115,7 @@ export default function Home() {
                           >
                             Data Integration & Aggregation
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseOne"
                           className={
@@ -126,7 +126,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero ">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Integrate data from multiple sources, such as
                               Electronic Health Records (EHRs), claims data, lab
                               results and other relevant healthcare systems.
@@ -139,7 +139,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={1000}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(2)}
                         >
@@ -157,7 +157,7 @@ export default function Home() {
                           >
                             Risk Identification & Stratification
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseTwo"
                           className={
@@ -168,7 +168,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging  margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging  margintopzero textalignjustify">
                               Utilize algorithms and analytics to identify
                               patients with potential chronic conditions or
                               high-risk medical conditions.
@@ -210,7 +210,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               AI driven capability to assign appropriate codes
                               to patients based on their health status and
                               medical conditions.
@@ -223,7 +223,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={1400}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(4)}
                         >
@@ -241,7 +241,7 @@ export default function Home() {
                           >
                             Predictive Analytics
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseFour"
                           className={
@@ -252,7 +252,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Support proactive interventions and care
                               management strategies based on{" "}
                               <a
@@ -270,7 +270,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={1600}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(5)}
                         >
@@ -288,7 +288,7 @@ export default function Home() {
                           >
                             Documentation Improvements
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseFour"
                           className={
@@ -299,7 +299,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Facilitate better documentation practices to
                               capture all relevant information for risk
                               adjustment.
@@ -312,7 +312,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={1800}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(6)}
                         >
@@ -330,7 +330,7 @@ export default function Home() {
                           >
                             Compliance & Auditing
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseFour"
                           className={
@@ -341,7 +341,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Features that support compliance with regulatory
                               requirements and guidelines, such as those set by
                               CMS.
@@ -354,7 +354,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={2000}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(7)}
                         >
@@ -372,7 +372,7 @@ export default function Home() {
                           >
                             Reporting and Analytics
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseFour"
                           className={
@@ -383,7 +383,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Help providers understand their patient
                               population's risk distribution and potential areas
                               for improvement.
@@ -450,10 +450,10 @@ export default function Home() {
                 data-aos-duration={800}
               >
                 <div className="client3-section-textarea">
-                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                  <h2 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                     Risk Adjustment
-                  </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30">
+                  </h2>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 textalignjustify">
                     <a href="/cogentai" style={{ color: "rgb(39, 54, 255)" }}>
                       Risk Adjustment
                     </a>{" "}
@@ -468,7 +468,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={800}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(8)}
                         >
@@ -486,7 +486,7 @@ export default function Home() {
                           >
                             HCC Indicator
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseOne"
                           className={
@@ -497,7 +497,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Encipher's HCC Indicator is a platform designed
                               for retrospective risk adjustment coding and
                               quality assurance. It utilizes established
@@ -512,7 +512,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={1000}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(9)}
                         >
@@ -530,7 +530,7 @@ export default function Home() {
                           >
                             HCC Scrutinizer
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseTwo"
                           className={
@@ -541,7 +541,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Encipher's HCC scrutinizer is a cloud-based
                               platform for risk adjustment auditing,
                               incorporating state-of-the-art AI algorithms to
@@ -557,7 +557,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={1200}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(10)}
                         >
@@ -575,7 +575,7 @@ export default function Home() {
                           >
                             HCC Comprehensive
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseThree"
                           className={
@@ -586,7 +586,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               HCC Comprehensive is a platform for risk
                               adjustment coding and auditing that empowers teams
                               to conduct comprehensive chart reviews
@@ -624,10 +624,10 @@ export default function Home() {
                 data-aos-duration={800}
               >
                 <div className="client3-section-textarea">
-                  <h1 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
+                  <h2 className="font-lora font-48 lineh-56 weight-600 color-29 margin-b20 clienth2">
                     Interoperability
-                  </h1>
-                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 ">
+                  </h2>
+                  <p className="font-ks font-16 lineh-26 weight-500 color-30  margin-b30 textalignjustify">
                     Obtaining timely access to healthcare data and insights has
                     remained a persistent challenge for both payers and
                     providers.
@@ -639,7 +639,7 @@ export default function Home() {
                         data-aos="fade-right"
                         data-aos-duration={800}
                       >
-                        <h2
+                        <h3
                           className="accordion-header"
                           onClick={() => handleClick(16)}
                         >
@@ -657,7 +657,7 @@ export default function Home() {
                           >
                             Encipher Data Factory
                           </button>
-                        </h2>
+                        </h3>
                         <div
                           id="collapseOne"
                           className={
@@ -668,7 +668,7 @@ export default function Home() {
                           data-bs-parent="#accordionExample"
                         >
                           <div className="accordion-body">
-                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero">
+                            <p className="font-ks font-16 lineh-26 weight-500 color-30 solutionmarging margintopzero textalignjustify">
                               Encipher Data Factory is a healthcare data
                               interoperability platform that effectively and
                               securely acquires both structured and unstructured
@@ -710,19 +710,6 @@ export default function Home() {
           }}
         >
           <div className="container">
-            {/* <div className="row">
-              <div
-                className="col-lg-12"
-                data-aos="fade-up"
-                data-aos-duration={800}
-              >
-                <div className="service-4-textarea4 text-center margin-b60">
-                  <h1 className="font-lora font-48 lineh-56 weight-600 " style={{color:"white"}}>
-                    Our Expertise
-                  </h1>
-                </div>
-              </div>
-            </div> */}
             <div
               className="row"
               style={{
@@ -741,12 +728,12 @@ export default function Home() {
                 }}
               >
                 <div className="service-4-textarea4 text-center ">
-                  <h1
+                  <h2
                     className="font-lora font-31 lineh-56 weight-600 "
                     style={{ color: "white", marginBottom: "30px" }}
                   >
                     Our Expertise
-                  </h1>
+                  </h2>
                 </div>
               </div>
               <div
@@ -894,9 +881,9 @@ export default function Home() {
                     style={{ marginTop: "30px" }}
                   >
                     <div className="case-study-header text-center ">
-                      <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                      <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                         AI-Enhanced Touchless Transparency
-                      </h1>
+                      </h2>
                     </div>
                   </div>
                 </div>

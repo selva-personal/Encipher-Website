@@ -71,13 +71,16 @@ export default function Testimonial6() {
                 Testimonials
               </span>
               {/* <span className="trusts font-16 lineh-16 font-nunito weight-600 color-h5 d-inline-block">Testimonials</span> */}
-              <h1
+              <h2
                 className="font-lora font-44 lineh-52 weight-600 colorwel margin-b"
                 style={{ fontSize: "30px" }}
               >
                 Our Customers Say it Best!
-              </h1>
-              <p className="font-nunito font16 weight-500 color-nuni lineh-26 margin-b30">
+              </h2>
+              <p
+                className="font-nunito font16 weight-500 color-nuni lineh-26 margin-b30"
+                style={{ textAlign: "justify" }}
+              >
                 Your journey to Encipher Health starts now. Schedule a
                 consultation to begin the process of Empowering Revenue Growth
                 With AI.

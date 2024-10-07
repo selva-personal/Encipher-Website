@@ -81,9 +81,9 @@ export default function ContactFormDesign() {
                 <div className="row align-items-center">
                   <div className="col-lg-6">
                     <div className="contact2-maincontact">
-                      <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
+                      <h2 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
                         Send Us A Message
-                      </h1>
+                      </h2>
                       <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
                         Our response time is within 30 minutes during business
                         hours
@@ -96,7 +96,7 @@ export default function ContactFormDesign() {
                         <div className="row">
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label style={{ marginBottom: "5px" }}>
+                              <label style={{ marginBottom: "10px" }}>
                                 First Name
                                 <span style={{ color: "red" }}>*</span>
                               </label>
@@ -354,9 +354,9 @@ export default function ContactFormDesign() {
                         </div>
 
                         <div className="contact-location">
-                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                          <h2 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                             Contact us
-                          </h1>
+                          </h2>
                           <p>USA Address</p>
                           <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
                             1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
@@ -380,9 +380,9 @@ export default function ContactFormDesign() {
                           />
                         </div>
                         <div className="contact-location">
-                          <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                          <h2 className="font-20 font-lora lineh-24 color weight-600 margin-b">
                             Call or text
-                          </h1>
+                          </h2>
                           <p className="font-ks font-16 lineh-26 color weight-400 ">
                             <p className="color">+1 (302) 956-4566</p>
                           </p>
@@ -398,9 +398,9 @@ export default function ContactFormDesign() {
                           />
                         </div>
                         <div className="contact-location">
-                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                          <h2 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                             Email us today
-                          </h1>
+                          </h2>
                           <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
                             <p className="color-17">
                               contact@encipherhealth.com

@@ -34,7 +34,7 @@ export default function HomeBlogs() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/ai-advancements-in-revenue-cycle-management"
+                    href="blogs/ai-advancements-in-revenue-cycle-management"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     AI Advancements in Revenue Cycle Management
@@ -48,7 +48,7 @@ export default function HomeBlogs() {
                     efficiency of this process.
                   </p>
                   <Link
-                    href="/blog/ai-advancements-in-revenue-cycle-management"
+                    href="blogs/ai-advancements-in-revenue-cycle-management"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -81,7 +81,7 @@ export default function HomeBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="blogs/icd-10-what-medical-coders-need-to-know"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     ICD-10: What Medical Coders Need to Know
@@ -96,7 +96,7 @@ export default function HomeBlogs() {
                     classification.
                   </p>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="blogs/icd-10-what-medical-coders-need-to-know"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -129,7 +129,7 @@ export default function HomeBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/how-encipher-ai-ensures-healthcare-law-compliance"
+                    href="blogs/how-encipher-ai-ensures-healthcare-law-compliance"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     How ENCIPHER AI Ensures Healthcare Law Compliance
@@ -143,7 +143,7 @@ export default function HomeBlogs() {
                     of the health index.
                   </p>
                   <Link
-                    href="/blog/how-encipher-ai-ensures-healthcare-law-compliance"
+                    href="blogs/how-encipher-ai-ensures-healthcare-law-compliance"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >

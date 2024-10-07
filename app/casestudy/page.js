@@ -433,7 +433,7 @@ export default function Home() {
                       >
                         <div className="col-lg-4 ">
                           <div
-                            className="service-after-before"
+                            className="service-after-beforecase"
                             // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
                           >
                             <div className="service2-icon ">
@@ -447,7 +447,7 @@ export default function Home() {
                             </div>
                             <div>
                               <p className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
-                                Precise Diagnostic Code
+                                Precise Code
                               </p>
                             </div>
                             <p className="font-outfit font-16 lineh-26 weight-400 color-15">
@@ -462,7 +462,7 @@ export default function Home() {
                           // data-aos-duration={1200}
                         >
                           <div
-                            className="service-after-before"
+                            className="service-after-beforecase"
                             // style={{ boxShadow: "0px 0px 16px 0px #888888" }}
                           >
                             <div className="service2-icon">
@@ -475,8 +475,7 @@ export default function Home() {
                               />
                             </div>
                             <div>
-                              <p
-                               className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
+                              <p className="font-outfit font-22 weight-600 lineh-22 color-17 margin-b">
                                 Efficiency Gains
                               </p>
                             </div>
@@ -487,7 +486,7 @@ export default function Home() {
                           </div>
                         </div>
                         <div className="col-lg-4 ">
-                          <div className="service-after-before">
+                          <div className="service-after-beforecase">
                             <div className="service2-icon">
                               <img
                                 loading="lazy"

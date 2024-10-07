@@ -1,9 +1,10 @@
-[ {
+[
+  {
     "id": "decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans",
     "idname": "decodingreimbursement",
     "colorTag": "HCC Coding",
     "title": "The Crucial Role of HCC Coding in Health Plans",
-    "img": "HowtoAvoidPainPointsinRadiologyCoding55.png",
+    "img": "TheCrucialRoleofHCCCodinginHealthPlans.png",
     "category": "In a swiftly changing healthcare environment, AI revolutionizes medical coding and billing procedures.",
     "author": "Rasiga Elagovan",
     "date": "25 February 2024",
@@ -37,4 +38,5 @@
     "metatitile": "Decoding HCC Coding: Vital Role in Health Plans",
     "metadiscription": "Discover how HCC coding contributes to precise payments, facilitates risk adjustment, and improves patient care coordination within health plans.",
     "metalink": "https://encipherhealth.com/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
-  }]
+  }
+]

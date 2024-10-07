@@ -5374,7 +5374,6 @@ span.tax-palnning {
 @media screen and (min-width: 357px) and (max-width: 461px) {
   .service-after-beforecase::after {
     height: 250px;
-   
   }
 }
 @media screen and (min-width: 478px) and (max-width: 767px) {
@@ -11060,6 +11059,7 @@ img.elementors15 {
 
 .blog-pdding2 {
   padding: 24px 20px;
+  border-radius: 0px 0px 20px 20px;
   background: #fff;
   position: relative;
   z-index: 1;

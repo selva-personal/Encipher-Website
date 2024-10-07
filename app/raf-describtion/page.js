@@ -9,7 +9,8 @@ import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 const RAFContent = () => {
   return (
     <section
-      className="hero-section ptb-120 position-relative overflow-hidden"
+      className="hero-section  position-relative overflow-hidden"
+      style={{ padding: "80px 0px 120px 0px" }}
       //   style={{
       //     background: "url('/shape/color-particles-2.svg') no-repeat center top",
       //   }}
@@ -113,7 +114,7 @@ const RAFContent = () => {
                                     className="freedom font-nunito font-16 lineh-16 color-ni weight-600"
                                     style={{ textAlign: "start" }}
                                   >
-                                    Accurate Risk Scoring
+                                    Financial Reimbursement
                                   </span>
                                 </div>
                               </li>
@@ -186,7 +187,7 @@ const RAFContent = () => {
                                     className="freedom font-nunito font-16 lineh-16 color-ni weight-600"
                                     style={{ textAlign: "left" }}
                                   >
-                                    Financial Reimbursement
+                                    Accurate Risk Scoring
                                   </span>
                                 </div>
                               </li>
@@ -214,7 +215,7 @@ const RAFContent = () => {
                       <div>
                         {" "}
                         <img
-                          src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
+                          src="/assets/images/raf-totalizer/cms-hcc.png"
                           alt="widget-img"
                           className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom slide-animation"
                           style={{
@@ -226,7 +227,7 @@ const RAFContent = () => {
                     </li>
                     <li className="layer" data-depth="0.02">
                       <img
-                        src="/assets/images/raf-totalizer/cms-hcc.png"
+                        src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
                         alt="widget-img"
                         className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom slide-animation"
                         style={{
@@ -237,7 +238,7 @@ const RAFContent = () => {
                     </li>
                   </ul>
                   <img
-                    src="/assets/images/raf-totalizer/raf-dashboard.jpg"
+                    src="/assets/images/raf-totalizer/raf-totalizer-landing-page.png"
                     alt="dashboard-img"
                     className="img-fluid position-relative rounded-custom mt-5"
                     style={{
@@ -442,10 +443,10 @@ const RAFContent = () => {
           </div>
         </div>
       </div>
-      <div
+      {/* <div
         className=" position-absolute bottom-0  bottom-0 left-0 right-0 z--1 py-5"
         style={{ height: "15%", background: "#002147" }}
-      ></div>
+      ></div> */}
     </section>
   );
 };

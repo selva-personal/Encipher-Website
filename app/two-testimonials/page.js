@@ -94,10 +94,10 @@ const TestimonialTwo = () => {
                 </h2>
                 <p
                   className="font-nunito text-white text-justify"
-                  style={{ textAlign: "justify" }}
+                  // style={{ textAlign: "justify" }}
                 >
                   Your journey to Encipher Health starts now. Schedule a
-                  consultation to begin the process of Empowering Revenue Growth
+                  consultation to begin the process of empowering revenue growth
                   With AI.
                 </p>
               </div>

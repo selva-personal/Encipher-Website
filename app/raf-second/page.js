@@ -6,7 +6,10 @@ const SecondRAF = () => {
     <section className="customer-review  " style={{ background: "#002147" }}>
       <div className="container">
         <div className="row">
-          <div className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2">
+          <div
+            className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2 "
+            style={{ margin: "60px" }}
+          >
             <h2 className="fw-medium  font-outfit font-44 weight-600 lineh-52 ">
               Why Choose{" "}
               <span style={{ color: "rgb(255, 57, 81)" }}>RAF Totalizer</span>
@@ -20,7 +23,7 @@ const SecondRAF = () => {
             competitive landscape.
           </p>
         </div>
-        <div className="row ">
+        <div className="row " style={{ paddingBottom: "40px" }}>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
               <div class="process-icon border border-light bg-custom-light rounded-custom p-3 firstCardColor">

@@ -40,7 +40,7 @@ export default function WorkProcessFive() {
                   borderRadius: "50%",
                   padding: "15px",
                 }}
-                className="d-flex justify-content-center align-items-center firstCardColor1"
+                className="d-flex justify-content-center align-items-center firstCardColor1 zoom-image"
               >
                 <img
                   src="/assets/images/conrodAI/Optimize-Workflow-Efficienct.png"
@@ -69,7 +69,7 @@ export default function WorkProcessFive() {
                   borderRadius: "50%",
                   padding: "10px",
                 }}
-                className="d-flex justify-content-center align-items-center secondCardColor2"
+                className="d-flex justify-content-center align-items-center secondCardColor2 zoom-image"
               >
                 <img
                   src="/assets/images/conrodAI/Enhance-Diagnostic-Accuracy-white.png"
@@ -95,7 +95,7 @@ export default function WorkProcessFive() {
                   borderRadius: "50%",
                   padding: "10px",
                 }}
-                className="d-flex justify-content-center align-items-center thirdCardColor3"
+                className="d-flex justify-content-center align-items-center thirdCardColor3 zoom-image"
               >
                 <img
                   src="/assets/images/conrodAI/Radiologist-Burnout.png"
@@ -120,7 +120,7 @@ export default function WorkProcessFive() {
                   borderRadius: "50%",
                   padding: "10px",
                 }}
-                className="d-flex justify-content-center align-items-center fourthCardColor4"
+                className="d-flex justify-content-center align-items-center fourthCardColor4 zoom-image"
               >
                 <img
                   src="/assets/images/conrodAI/Complete-Performance-Review.png"

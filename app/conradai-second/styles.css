@@ -30,3 +30,15 @@
 .zoom-parent:hover {
   transform: scale(1.05); /* Slightly zoom in the entire card on hover */
 }
+.single-payment-step:hover .zoom-image {
+  transform: scale(1.1); /* Zoom in on hover */
+}
+
+.zoom-image {
+  transition: transform 0.3s ease-in-out; /* Smooth transition for zoom effect */
+}
+
+.single-payment-step .zoom-image {
+  transform: scale(1); /* Reset to normal size when not hovered */
+}
+

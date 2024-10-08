@@ -181,7 +181,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 firstCardColor">
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 firstCardColor zoomDiv">
                   <span className="fal">
                     <img
                       src="/assets/images/raf-totalizer/Data-Integration.png"
@@ -205,7 +205,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 secondCardColor">
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 secondCardColor zoomDiv">
                   <span className="fal">
                     <img
                       src="/assets/images/raf-totalizer/HCC-Grouping.png"
@@ -230,7 +230,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 thirdCardColor">
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 thirdCardColor zoomDiv">
                   <span className="fal">
                     <img
                       src="/assets/images/raf-totalizer/Automated-Calculations.png"
@@ -255,7 +255,7 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                     : "bg-white"
                 }`}
               >
-                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 fourthCardColor">
+                <div className="icon-box  rounded-circle bg-success-soft mb-32 w-25 fourthCardColor zoomDiv">
                   <span className="">
                     <img
                       src="/assets/images/raf-totalizer/Report-and-Analysis.png"

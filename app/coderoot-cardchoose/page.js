@@ -33,7 +33,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  firstCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  firstCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",
@@ -60,7 +60,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  secondCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  secondCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",
@@ -87,7 +87,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  thirdCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  thirdCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",
@@ -114,7 +114,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  fourthCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  fourthCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",

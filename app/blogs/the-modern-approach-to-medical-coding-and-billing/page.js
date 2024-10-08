@@ -156,110 +156,25 @@ export default function BlogDetails() {
                           ></pre>
                         </p>
 
-                        {blogPost.blog9head && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.blog9head}
-                          </h2>
-                        )}
-                        {blogPost.blog12subhead && (
-                          <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                            {/* {blogPost.paragraph} */}
-                            <pre
-                              dangerouslySetInnerHTML={{
-                                __html: blogPost.blog12subhead,
-                              }}
-                            ></pre>
-                          </p>
-                        )}
+                        <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
+                          {" "}
+                          {blogPost.question1}
+                        </h2>
 
-                        {blogPost.blog12head2 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b10 h3fontsize">
-                            {" "}
-                            {blogPost.blog12head2}
-                          </h3>
-                        )}
+                        <p className="font-ks  weight-500 lineh-26 color-30  margin-b20">
+                          <pre
+                            dangerouslySetInnerHTML={{
+                              __html: blogPost.answer1,
+                            }}
+                          ></pre>
+                        </p>
 
-                        {blogPost.blo912para && (
-                          <p className="font-ks  weight-500 lineh-26 color-30  margin-b20">
-                            <pre
-                              dangerouslySetInnerHTML={{
-                                __html: blogPost.blo912para,
-                              }}
-                            ></pre>
-                          </p>
-                        )}
-
-                        {blogPost.question1 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question1}
-                          </h2>
-                        )}
-                        {blogPost.question11010 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question11010}
-                          </h3>
-                        )}
-
-                        {blogPost.answer1 && (
-                          <p className="font-ks  weight-500 lineh-26 color-30  margin-b20">
-                            <pre
-                              dangerouslySetInnerHTML={{
-                                __html: blogPost.answer1,
-                              }}
-                            ></pre>
-                          </p>
-                        )}
-
-                        {blogPost.question2 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question2}
-                          </h2>
-                        )}
-                        {blogPost.question21010 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question21010}
-                          </h3>
-                        )}
-                        {blogPost.question2888 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question2888}
-                          </h3>
-                        )}
-                        {blogPost.question2666 && (
                           <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
                             {" "}
                             {blogPost.question2666}
                           </h3>
-                        )}
-                        {blogPost.question2555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question2555}
-                          </h3>
-                        )}
-                        {blogPost.question2222 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question2222}
-                          </h3>
-                        )}
-                        {blogPost.id ===
-                          "navigating-the-transition-from-v24-to-v28-risk-adjustment-model" && (
-                          <img
-                            loading="lazy"
-                            //
-                            src={`/assets/images/sectionimg/${blogPost.img2}`}
-                            alt=""
-                            className="w-100 innerimg"
-                          />
-                        )}
-                        {blogPost.answer2 && (
+                        
+                    
                           <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                             <pre
                               dangerouslySetInnerHTML={{
@@ -267,46 +182,10 @@ export default function BlogDetails() {
                               }}
                             ></pre>
                           </p>
-                        )}
+                      
 
-                        {blogPost.question3 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question3}
-                          </h2>
-                        )}
-                        {blogPost.question3666 && (
-                          <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question3666}
-                          </h4>
-                        )}
-                        {blogPost.question31010 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question31010}
-                          </h3>
-                        )}
-                        {blogPost.question3555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question3555}
-                          </h3>
-                        )}
-                        {blogPost.question3888 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question3888}
-                          </h3>
-                        )}
-
-                        {blogPost.question3333 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question3333}
-                          </h3>
-                        )}
-                        {blogPost.answer3 && (
+                       
+                      
                           <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                             <pre
                               dangerouslySetInnerHTML={{
@@ -314,56 +193,16 @@ export default function BlogDetails() {
                               }}
                             ></pre>
                           </p>
-                        )}
-                        {blogPost.blog12common && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.blog12common}
-                          </h2>
-                        )}
-                        {blogPost.question4 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question4}
-                          </h2>
-                        )}
-                        {blogPost.question4666 && (
+                     
+                      
+                      
                           <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                             {" "}
                             {blogPost.question4666}
                           </h4>
-                        )}
-                        {blogPost.question44444 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question44444}
-                          </h3>
-                        )}
-                        {blogPost.question4555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question4555}
-                          </h3>
-                        )}
-                        {blogPost.question41010 && (
-                          <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question41010}
-                          </h4>
-                        )}
-                        {blogPost.question4888 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question4888}
-                          </h3>
-                        )}
-                        {blogPost.question4333 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question4333}
-                          </h3>
-                        )}
-                        {blogPost.answer4 && (
+                      
+                   
+                       
                           <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                             <pre
                               dangerouslySetInnerHTML={{
@@ -371,127 +210,35 @@ export default function BlogDetails() {
                               }}
                             ></pre>
                           </p>
-                        )}
-                        {blogPost.blog12common2 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.blog12common2}
-                          </h3>
-                        )}
-                        {blogPost.subhead2 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.subhead2}
-                          </h2>
-                        )}
-                        {blogPost.question5 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question5}
-                          </h2>
-                        )}
-                        {blogPost.question5666 && (
+                      
+                       
+                      
                           <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                             {" "}
                             {blogPost.question5666}
                           </h4>
-                        )}
-                        {blogPost.question5888 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question5888}
-                          </h3>
-                        )}
-                        {blogPost.question555555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question555555}
-                          </h3>
-                        )}
-                        {blogPost.question51010 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question51010}
-                          </h3>
-                        )}
-
-                        {blogPost.question5555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question5555}
-                          </h3>
-                        )}
-                        {blogPost.question5333 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question5333}
-                          </h3>
-                        )}
-                        {blogPost.answer5 && (
+                        
+                       
+                       
+                       
                           <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                            {/* {blogPost.answer5} */}
+                            
                             <pre
                               dangerouslySetInnerHTML={{
                                 __html: blogPost.answer5,
                               }}
                             ></pre>
                           </p>
-                        )}
-                        {blogPost.blog12common3 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.blog12common3}
-                          </h3>
-                        )}
-                        {blogPost.question6 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question6}
-                          </h2>
-                        )}
-                        {blogPost.question6666 && (
+                       
+                      
+                        
                           <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                             {" "}
                             {blogPost.question6666}
                           </h4>
-                        )}
-                        {blogPost.question6555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question6555}
-                          </h3>
-                        )}
-                        {blogPost.question61010 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question61010}
-                          </h3>
-                        )}
-                        {blogPost.question6888 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question6888}
-                          </h3>
-                        )}
-                        {blogPost.question6444 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question6444}
-                          </h3>
-                        )}
-                        {blogPost.question666 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question666}
-                          </h3>
-                        )}
-                        {blogPost.question6333 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question6333}
-                          </h3>
-                        )}
-                        {blogPost.answer6 && (
+                     
+                       
+                        
                           <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                             {/* {blogPost.answer6} */}
                             <pre
@@ -500,63 +247,16 @@ export default function BlogDetails() {
                               }}
                             ></pre>
                           </p>
-                        )}
-                        {blogPost.question7 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question7}
-                          </h2>
-                        )}
-                        {blogPost.question77777 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question77777}
-                          </h2>
-                        )}
-                        {blogPost.question7666 && (
+                      
+                     
                           <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                             {" "}
                             {blogPost.question7666}
                           </h4>
-                        )}
-                        {blogPost.question7555 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question7555}
-                          </h3>
-                        )}
-                        {blogPost.question71010 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question71010}
-                          </h3>
-                        )}
-                        {blogPost.question7888 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question7888}
-                          </h3>
-                        )}
-
-                        {blogPost.question777 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question777}
-                          </h3>
-                        )}
-                        {blogPost.question7333 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.question7333}
-                          </h3>
-                        )}
-                        {blogPost.blog12common4 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.blog12common4}
-                          </h3>
-                        )}
-                        {blogPost.answer7 && (
+                      
+                      
+                     
+                        
                           <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
                             <pre
                               dangerouslySetInnerHTML={{
@@ -564,35 +264,8 @@ export default function BlogDetails() {
                               }}
                             ></pre>
                           </p>
-                        )}
-                        {blogPost.subanswer && (
-                          <p className="font-ks fotn-16 weight-500 lineh-26 color-30  margin-b20">
-                            <pre
-                              dangerouslySetInnerHTML={{
-                                __html: blogPost.subanswer,
-                              }}
-                            ></pre>
-                          </p>
-                        )}
-                        {blogPost.blog12common5 && (
-                          <h3 className="font-lora  lineh-50 weight-600 color-29 margin-b20 h3fontsize">
-                            {" "}
-                            {blogPost.blog12common5}
-                          </h3>
-                        )}
-                        {blogPost.subhead3 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.subhead3}
-                          </h2>
-                        )}
-
-                        {blogPost.question8 && (
-                          <h2 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
-                            {" "}
-                            {blogPost.question8}
-                          </h2>
-                        )}
+                        
+                      
                         {blogPost.question8666 && (
                           <h4 className="font-lora  lineh-50 weight-600 color-29 margin-b20">
                             {" "}

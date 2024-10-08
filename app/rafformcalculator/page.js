@@ -492,7 +492,8 @@ const RafScoreCalculator = () => {
                     }}
                   >
                     <div
-                      className="col-12 d-flex align-items-center mb-3 hoverSelect"
+                      // className="col-12 d-flex align-items-center mb-3 hoverSelect"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
                       style={{
                         height: "60px",
                         marginTop: "60px",
@@ -524,7 +525,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center mb-3"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -551,7 +552,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center mb-3"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -575,7 +576,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center agehovereffect"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -637,15 +638,7 @@ const RafScoreCalculator = () => {
                         </label>
                       </div>
                     </div>
-                    <div
-                      className="col-11 align-items-center mb-3"
-                      style={{
-                        marginTop: "14px",
-                        background: "#E5F1FF",
-                        borderRadius: "10px",
-                        marginLeft: "25px",
-                      }}
-                    >
+                    <div className="col-11 align-items-center mb-3 raftextareahovereffect">
                       <div
                         style={{
                           marginBottom: "10px",
@@ -689,16 +682,7 @@ const RafScoreCalculator = () => {
                       </Form.Item>
                     </div>
 
-                    {/* <div className="col-12 d-flex align-items-center justify-content-center mt-3 ">
-                      <RegularButton
-                        name="Get RAF"
-                        disabled={load}
-                        loading={load}
-                        width={"100%"}
-                        height={"50px"}
-                        fontSize={"20px"}
-                      />
-                    </div> */}
+                   
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3 w-100">
                       <CustomButton
                         name="Get RAF"

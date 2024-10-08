@@ -26,7 +26,7 @@ const SecondRAF = () => {
         <div className="row " style={{ paddingBottom: "40px" }}>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 firstCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 firstCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Accurate-Risk-Assessment.png"
                   width="130"
@@ -49,7 +49,7 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 secondCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 secondCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Optimized-Reimbursement.png"
                   width="130"
@@ -72,7 +72,7 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 thirdCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 thirdCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Resource-Allocation.png"
                   width="130"
@@ -96,7 +96,7 @@ const SecondRAF = () => {
 
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 fourthCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 fourthCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Compliance-and-Reporting.png"
                   width="130"

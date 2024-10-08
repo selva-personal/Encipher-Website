@@ -93,7 +93,14 @@ export default function ContactFormDesign() {
                         onFinish={onFinish}
                         className="contact-form-area"
                       >
-                        <div className="row">
+                        <div
+                          className="row"
+                          style={{
+                            boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                            padding: "20px",
+                            borderRadius: "20px",
+                          }}
+                        >
                           <div className="col-lg-6">
                             <div className="first-input">
                               <label style={{ marginBottom: "10px" }}>
@@ -320,7 +327,7 @@ export default function ContactFormDesign() {
                           <div className="col-lg-12">
                             <Form.Item>
                               <div
-                                className="theme-btn4 margin-t32 d-inline-block margn-left sidehover"
+                                className="theme-btn4  d-inline-block margn-left sidehover"
                                 data-aos="fade-up"
                                 data-aos-duration={800}
                               >
@@ -344,7 +351,10 @@ export default function ContactFormDesign() {
                     </div>
                   </div>
                   <div className="col-lg-6">
-                    <div className="contact-padding">
+                    <div
+                      className="contact-padding"
+                      style={{ marginTop: "97px" }}
+                    >
                       <div className="contact2-auhtor-section contacrtblogbg">
                         <div className="clock-area">
                           <img

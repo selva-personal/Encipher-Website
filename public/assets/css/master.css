@@ -16044,3 +16044,16 @@ pre {
   border: 1px solid #cacaca;
   border-radius: 3px 0 0 3px;
 } */
+.raftextareahovereffect {
+  margin-top: 14px;
+  background: #e5f1ff;
+  border-radius: 10px;
+  margin-left: 25px;
+}
+
+.raftextareahovereffect:hover {
+  background-color: blue;
+}
+.raftextareahovereffect:hover b {
+  color: #ffffff;
+}

@@ -426,7 +426,7 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600 ">
                                     Financial Reimbursement
                                   </span>
                                 </div>

@@ -640,7 +640,6 @@ const RafScoreCalculator = () => {
                     </div>
                     <div
                       className="col-11 align-items-center mb-3"
-                      
                       style={{
                         marginTop: "14px",
                         background: "#E5F1FF",

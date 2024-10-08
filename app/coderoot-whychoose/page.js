@@ -1,34 +1,33 @@
 "use client";
 import React, { useState } from "react";
 import Image from "next/image";
-import SectionTitle from "../section-tittle/page";
 import "./styles.css";
-import {
-  LeftCircleOutlined,
-  LeftOutlined,
-  RightCircleOutlined,
-  RightOutlined,
-} from "@ant-design/icons";
+import { LeftOutlined, RightOutlined } from "@ant-design/icons";
 
 const FeatureImgTwo = () => {
   const [showFirstList, setShowFirstList] = useState(true);
+  const [isRightDisabled, setIsRightDisabled] = useState(false);
+
   const handleLeftClick = () => {
     setShowFirstList(true);
+    setIsRightDisabled(false); 
   };
 
   const handleRightClick = () => {
     setShowFirstList(false);
+    setIsRightDisabled(true); 
   };
+
   return (
     <>
       <section
-        className="feature-section two-bg-dark-light "
+        className="feature-section two-bg-dark-light"
         style={{ padding: "120px 0" }}
       >
         <div className="container">
           <div className="row align-items-center justify-content-between">
             <div className="col-lg-6 col-md-6">
-              <div className="image-wrap mb-5 mb-md-0 mb-lg-0 mb-xl-0">
+              <div className="image-wrap mb-5 mb-md-0">
                 <Image
                   width={120}
                   height={100}
@@ -42,18 +41,10 @@ const FeatureImgTwo = () => {
             </div>
             <div className="col-lg-5 col-md-6">
               <div className="feature-content-wrap">
-                {/* <SectionTitle
-                  subtitle="Advanced Features"
-                  title="How does CodeRoot functions"
-                  description="CodeRoot leverages advanced AI to automate code assignments, ensuring compliance with current guidelines while providing real-time validation to prevent errors, enhancing overall accuracy and efficiency in coding workflows for healthcare organizations."
-                  centerAlign
-                /> */}
-
-                {/* <h4 className="text-primary mb-1">Advanced Features</h4> */}
                 <h2 className="mb-3">
                   How does{" "}
                   <span style={{ color: "rgb(255, 57, 81)" }}> CodeRoot</span>{" "}
-                  functions
+                  function
                 </h2>
                 <p>
                   CodeRoot leverages advanced AI to automate code assignments,
@@ -65,7 +56,7 @@ const FeatureImgTwo = () => {
 
                 <div className="d-flex justify-content-end">
                   <div
-                    className="borderradius-rounded  me-4 zoom-icon"
+                    className="borderradius-rounded me-4 zoom-icon"
                     onClick={handleLeftClick}
                     style={{ background: "#0d6efd", cursor: "pointer" }}
                   >
@@ -74,9 +65,14 @@ const FeatureImgTwo = () => {
                     </i>
                   </div>
                   <div
-                    className="borderradius-rounded  me-4 zoom-icon"
-                    onClick={handleRightClick}
-                    style={{ background: "#0d6efd", cursor: "pointer" }}
+                    className={`borderradius-rounded me-4 zoom-icon ${
+                      isRightDisabled ? "disabled" : ""
+                    }`}
+                    onClick={!isRightDisabled ? handleRightClick : null}
+                    style={{
+                      background: isRightDisabled ? "#ccc" : "#0d6efd",
+                      cursor: isRightDisabled ? "not-allowed" : "pointer",
+                    }}
                   >
                     <i className="fas text-white p-2">
                       <RightOutlined />
@@ -88,7 +84,7 @@ const FeatureImgTwo = () => {
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box firstCardColor rounded me-4">
-                        <i className="fas p-1  text-white ">
+                        <i className="fas p-1 text-white">
                           <img
                             src="/assets/images/code-root/enhanced-risk-adjustment-bacground.png"
                             alt="icon"
@@ -109,7 +105,7 @@ const FeatureImgTwo = () => {
                     </li>
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box secondCardColor rounded me-4">
-                        <i className="fas p-1  text-white ">
+                        <i className="fas p-1 text-white">
                           <img
                             src="/assets/images/code-root/advanced-coding-automation-bacground.png"
                             alt="icon"
@@ -132,7 +128,7 @@ const FeatureImgTwo = () => {
                   <ul className="list-unstyled mt-3">
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box thirdCardColor rounded me-4">
-                        <i className="fas p-1  text-white ">
+                        <i className="fas p-1 text-white">
                           <img
                             src="/assets/images/code-root/seamless_system_integration-bacground.png"
                             alt="icon"
@@ -152,7 +148,7 @@ const FeatureImgTwo = () => {
                     </li>
                     <li className="d-flex align-items-start mb-4">
                       <div className="icon-box fourthCardColor rounded me-4">
-                        <i className="fas p-1  text-white ">
+                        <i className="fas p-1 text-white">
                           <img
                             src="/assets/images/code-root/enhanced_coderoot_accuracy-background.png"
                             alt="icon"
@@ -165,7 +161,7 @@ const FeatureImgTwo = () => {
                         <p>
                           Optimized data accuracy in healthcare ensures precise
                           coding and billing, minimizing errors and improving
-                          patient care quality through reliable information,
+                          patient care quality through reliable information with
                           CodeRoot.
                         </p>
                       </div>

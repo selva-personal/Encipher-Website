@@ -86,7 +86,7 @@ export default function Home() {
                       We aim to provide:
                     </p>
 
-                    <ul style={{ paddingLeft: "2rem" }}>
+                    <ul style={{}}>
                       <li className="font-ks font-16 lineh-16 weight-600 color-17 margin-b20">
                         <span>
                           <img loading="lazy" src={check1} alt="noImage" />
@@ -517,10 +517,14 @@ export default function Home() {
                     >
                       <img
                         loading="lazy"
-                        src="/assets/images/about-us/nividia.png"
+                        src="/assets/images/about-us/nvidia-inception-program-badge-rgb-for-screen.jpg"
                         alt="noImage"
                         // width={250}
                         // height={200}
+                        style={{
+                          margin: "20px 0px 20px 0px",
+                          borderRadius: "20px",
+                        }}
                       />
                     </div>
                     <h3 className="font-lora  weight-600 color-ni  hippafont margin-b28 ">

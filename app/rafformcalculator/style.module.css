@@ -48,6 +48,9 @@
   font-size: 16px;
   border-radius: 10px 0px 0px 10px;
 }
+.agehovereffect:hover .labelStyle {
+  background: red !important;
+}
 
 .hoverSelect:hover .labelStyle {
   background: blue !important;

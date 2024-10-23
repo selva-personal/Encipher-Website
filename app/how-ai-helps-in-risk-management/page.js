@@ -82,7 +82,7 @@ export default function Home() {
                     <div style={{ display: "flex", justifyContent: "center" }}>
                       <img
                         loading="lazy"
-                        src="/assets/images/infographics/how-ai-helps-in-risk-management.png"
+                        src="/assets/images/infographics/how-i-helps-in-risk-management.png"
                         alt="noImage"
                         style={{ marginBottom: "20px" }}
                       />

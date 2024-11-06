@@ -183,7 +183,7 @@ export default function Footer2() {
                               className="font-16 lineh-24 color-21 weight-400 font-outfit "
                               style={{ marginLeft: "9px" }}
                             >
-                              +1 (302) 956-4566
+                              +1 (302) 353-1211
                             </div>
                           </div>
                         </li>

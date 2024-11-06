@@ -2138,7 +2138,7 @@ export default function Home() {
                               Call or text
                             </h2>
                             <p className="font-ks font-16 lineh-26 color weight-400 ">
-                              <p className="color">+1 (302) 956-4566</p>
+                              <p className="color">+1 (302) 353-1211</p>
                             </p>
                           </div>
                         </div>

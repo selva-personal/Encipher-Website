@@ -299,7 +299,7 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                   </div>
                   <div className="contact-info-text">
                     <div className="font-ks font-16 lineh-26 weight-500 color-21">
-                      +1 (302) 956-4566
+                      +1 (302) 353-1211
                     </div>
                   </div>
                 </div>

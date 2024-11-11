@@ -16057,3 +16057,9 @@ pre {
 .raftextareahovereffect:hover b {
   color: #ffffff;
 }
+.react-tel-input .flag-dropdown {
+  z-index: 1000;
+}
+.custom-phone-input .flag-dropdown {
+  z-index: 1000 !important;
+}

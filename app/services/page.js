@@ -2036,6 +2036,7 @@ export default function Home() {
                                   >
                                     <Input.TextArea
                                       placeholder="Message"
+                                      autoSize={{ minRows: 4, maxRows: 5 }}
                                       rows={4}
                                       suffix={
                                         <FontAwesomeIcon

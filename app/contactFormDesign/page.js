@@ -207,6 +207,7 @@ export default function ContactFormDesign() {
                                   onChange={handleChange}
                                   enableSearch={true}
                                   placeholder="Enter your phone number"
+                                  containerClass="custom-phone-input"
                                 />
                               </Form.Item>
                             </div>
@@ -311,7 +312,7 @@ export default function ContactFormDesign() {
                                 },
                               ]}
                             >
-                              <Input.TextArea placeholder="Message" rows={4} />
+                              <Input.TextArea placeholder="Message" rows={4}  autoSize={{ minRows: 4, maxRows: 5 }} />
                             </Form.Item>
                           </div>
                           {/* <FontAwesomeIcon

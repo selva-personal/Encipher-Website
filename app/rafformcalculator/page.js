@@ -57,6 +57,7 @@ const RafScoreCalculator = () => {
   const [isEditable, setIsEditable] = useState(false);
   const [showModals, setShowModal] = useState(false);
   const [countAPI, setCountAPI] = useState("");
+  const [baseRate1, setBaseRate1] = useState(8000);
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -87,7 +88,7 @@ const RafScoreCalculator = () => {
   const generateRAf = async (data) => {
     try {
       const response = await fetch(
-        "http://192.168.0.4/raf_calculator",
+        "https://www.encipherhealth.com/api/raf_calculator",
         {
           method: "POST",
           headers: {
@@ -96,9 +97,7 @@ const RafScoreCalculator = () => {
           body: JSON.stringify(data),
         }
       );
-
       const result = await response.json();
-
       return result;
     } catch (error) {
       console.error("Error fetching RAF score:", error);
@@ -108,7 +107,7 @@ const RafScoreCalculator = () => {
   const fetchRAFCount = async () => {
     try {
       const response = await fetch(
-        "https://encipherhealth.com/api/get/raf_calculator/ip/Count",
+        "https://www.encipherhealth.com/api/get/raf_calculator/ip/Count",
         {
           method: "GET",
           headers: {
@@ -131,7 +130,7 @@ const RafScoreCalculator = () => {
     }
   };
 
-  const [baseRate1, setBaseRate1] = useState(8000);
+
 
   const onChange = (checked) => {
     setIsEditable(checked);
@@ -180,7 +179,6 @@ const RafScoreCalculator = () => {
       medicAid: true,
       orec: "0",
     };
-
     try {
       setLoad(true);
       setError(false);
@@ -368,16 +366,6 @@ const RafScoreCalculator = () => {
     <div style={{ paddingBottom: "50px" }}>
       <div className={`container ${Style.containerAligned}`}>
         <div className={`py-5`}>
-          {/* <div className="d-flex justify-content-between"\
-            <div></div>
-            <div
-              className="border rounded p-2 px-4"
-              style={{ background: "#9DAAEC", color: "#FFFF" }}
-            >
-              Remaining hits for this user: {baseRate}
-            </div>
-          </div> */}
-
           <div
             className="case-study-header text-center "
             style={{ marginBottom: "23px" }}
@@ -413,6 +401,7 @@ const RafScoreCalculator = () => {
                     <div
                       // className="col-12 d-flex align-items-center mb-3 hoverSelect"
                       className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
+
                       style={{
                         height: "60px",
                         marginTop: "60px",
@@ -509,7 +498,6 @@ const RafScoreCalculator = () => {
                               required: ageValidationMessage ? false : true,
                               message: "Please enter age",
                             },
-                            // { required: { maxLength: 3, message: "max " } },
                           ]}
                           className="flex-grow-1"
                         >
@@ -600,8 +588,7 @@ const RafScoreCalculator = () => {
                         />
                       </Form.Item>
                     </div>
-
-                    <div
+                  <div
                       className="col-12  "
                       style={{
                         display: "flex",
@@ -619,6 +606,7 @@ const RafScoreCalculator = () => {
                           loading={load}
                         />
                       </div>
+
                     </div>
 
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3">

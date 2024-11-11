@@ -187,7 +187,7 @@ export default function Home() {
           <FeatureImgContentTwo />
           <CtaSubscribe codeRootBacground defaultValueConradAI />
           <ConradAIBlogs />
-          <TestimonialTwo />
+          {/* <TestimonialTwo /> */}
           <ContactFormDesign />
           <Cta3 />
         </div>

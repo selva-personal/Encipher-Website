@@ -193,7 +193,7 @@ export default function Home() {
           <CtaSubscribe codeRootBacground defaultValueCodeRoot />
           <FeatureImgTwo />
           <Blog7 />
-          <TestimonialTwo />
+          {/* <TestimonialTwo /> */}
           <div id="scroll-div">
             <ContactFormDesign />
           </div>

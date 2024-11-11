@@ -137,7 +137,7 @@ export default function Header2({ scroll }) {
                                   accuracy and efficiency.
                                 </p>
                               </li>
-                              {/* <li>
+                              <li>
                                 <Link
                                   href="/raf-totalizer"
                                   className="font-ks font-16 weight-500 color"
@@ -174,7 +174,7 @@ export default function Header2({ scroll }) {
                                   ICD-10 Navigator: AI-Powered Guidance for
                                   Accurate Code Selection.
                                 </p>
-                              </li> */}
+                              </li>
                             </ul>
                           </li>
 
@@ -211,7 +211,7 @@ export default function Header2({ scroll }) {
                                   extraction.
                                 </p>
                               </li>
-                              {/* <li>
+                              <li>
                                 <Link
                                   href="/conradai"
                                   className="font-ks font-16 weight-500 color"
@@ -228,7 +228,7 @@ export default function Header2({ scroll }) {
                                   Transforming Radiology Coding: AI-Driven
                                   Accuracy, Speed, and Compliance.
                                 </p>
-                              </li> */}
+                              </li>
                             </ul>
                           </li>
                         </ul>
@@ -333,7 +333,7 @@ export default function Header2({ scroll }) {
                           Contact{" "}
                         </Link>
                       </li>
-                      <li>
+                      {/* <li>
                         <Link
                           href="https://encipherhealth.com/rafscore"
                           className={`font-outfit font-18 weight-500 color-1 hov ${
@@ -343,7 +343,7 @@ export default function Header2({ scroll }) {
                         >
                           RAF Calculation{" "}
                         </Link>
-                      </li>
+                      </li> */}
                     </ul>
                   </div>
                   <div

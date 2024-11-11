@@ -689,38 +689,4 @@ const RafScoreCalculator = () => {
 
 export default RafScoreCalculator;
 
-{
-  /* <div
-className="col-12 d-flex align-items-center "
-style={{ height: "80px" }}
->
-<label className={Style.labelStyle}>
-  <b> Base Rate</b>
-  <span style={{ color: "red" }}>*</span>
-</label>
-<span className="customSelect" style={{ width: "70%" }}>
-  <Form.Item
-    name="baseRate"
-   
-    className="flex-grow-1"
-  >
-   
-    <Input
-      className={`${Style.custom} ${Style.age}`}
-      name="baseRate"
-      type="number"
-      disabled={!isEditable}
-      value={baseRate}
-      onChange={(e) => setBaseRate(e.target.value)}
-      defaultValue={800}
-    />
-  </Form.Item>
-</span>
-</div>
-<div className="d-flex ">
-                      <Switch defaultChecked={false} onChange={onChange} />
-                      <p style={{ marginLeft: "10px", marginTop: "3px" }}>
-                        Enable to edit base rate
-                      </p>
-                    </div> */
-}
+

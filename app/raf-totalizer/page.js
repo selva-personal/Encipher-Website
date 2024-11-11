@@ -206,7 +206,7 @@ export default function Home() {
           <RAFFourth />
           <CtaSubscribe rafBackGround defaultValueRAF/>
           <RAFBlogs />
-          <TestimonialTwo />
+          {/* <TestimonialTwo /> */}
 
           <div id="scroll-form">
             <ContactFormDesign />

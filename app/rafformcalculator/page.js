@@ -412,7 +412,7 @@ const RafScoreCalculator = () => {
                   >
                     <div
                       // className="col-12 d-flex align-items-center mb-3 hoverSelect"
-                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
                       style={{
                         height: "60px",
                         marginTop: "60px",
@@ -495,7 +495,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>

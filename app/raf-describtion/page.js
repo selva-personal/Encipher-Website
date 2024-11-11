@@ -352,12 +352,12 @@ const RAFContent = () => {
                     <div className="about3-listarea">
                       <div className="row">
                         <div
-                          className="col-lg-6"
+                          className="col-lg-7"
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
                           <div className="about3-author-list margin-t32 margin-b12">
-                            <ul style={{ paddingLeft: "0px" }}>
+                            <ul>
                               <li>
                                 <div className="d-flex">
                                   <FontAwesomeIcon
@@ -368,7 +368,10 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600 ">
+                                  <span
+                                    className="freedom font-nunito font-16 lineh-16 color-ni weight-600 "
+                                    style={{ marginBottom: "10px" }}
+                                  >
                                     Financial Reimbursement
                                   </span>
                                 </div>
@@ -393,13 +396,13 @@ const RAFContent = () => {
                           </div>
                         </div>
                         <div
-                          className="col-lg-6"
+                          className="col-lg-5"
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
                           <div className="about3-author-list  subtypechhange margin-t32 margin-b12">
-                            <ul style={{ paddingLeft: "0px" }}>
-                              <li>
+                            <ul>
+                              <li style={{ marginBottom: "10px" }}>
                                 <div className="d-flex">
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
@@ -416,9 +419,6 @@ const RAFContent = () => {
                               </li>
                               <li className="">
                                 <div className="d-flex">
-                                  {/* <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span> */}
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
                                     style={{
@@ -444,40 +444,8 @@ const RAFContent = () => {
           </div>
         </div>
       </div>
-      {/* <div
-        className=" position-absolute bottom-0  bottom-0 left-0 right-0 z--1 py-5"
-        style={{ height: "15%", background: "#002147" }}
-      ></div> */}
     </section>
   );
 };
 
 export default RAFContent;
-
-{
-  /* <div className="col-lg-12">
-<div className="position-relative">
-  <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
-    <li className="layer" data-depth="0.04">
-      <img
-        src="/assets/images/raf-totalizer/widget-3.png"
-        alt="widget-img"
-        className="img-fluid widget-img-1 position-absolute shadow-lg rounded-custom"
-      />
-    </li>
-    <li className="layer" data-depth="0.02">
-      <img
-        src="/assets/images/raf-totalizer/widget-4.png"
-        alt="widget-img"
-        className="img-fluid widget-img-3 position-absolute shadow-lg rounded-custom"
-      />
-    </li>
-  </ul>
-  <img
-    src="/assets/images/raf-totalizer/dashboard-img.png"
-    alt="dashboard-img"
-    className="img-fluid position-relative rounded-custom mt-5"
-  />
-</div>
-</div> */
-}

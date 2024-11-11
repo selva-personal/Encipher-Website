@@ -376,8 +376,7 @@ const RAFContent = () => {
                                   </span>
                                 </div>
                               </li>
-
-                              <li>
+                              <li className="">
                                 <div className="d-flex">
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
@@ -388,7 +387,7 @@ const RAFContent = () => {
                                     }}
                                   />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    MEAT Validation
+                                    Accurate Risk Scoring
                                   </span>
                                 </div>
                               </li>
@@ -417,7 +416,7 @@ const RAFContent = () => {
                                   </span>
                                 </div>
                               </li>
-                              <li className="">
+                              <li>
                                 <div className="d-flex">
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
@@ -428,7 +427,7 @@ const RAFContent = () => {
                                     }}
                                   />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Accurate Risk Scoring
+                                    MEAT Validation
                                   </span>
                                 </div>
                               </li>

@@ -53,13 +53,13 @@
 }
 
 .hoverSelect:hover .labelStyle {
-  background: blue !important;
+  background: #0050ad !important;
   color: white;
-  border: 0.5px solid blue;
+  border: 0.5px solid #0050ad;
 }
 
 .hoverSelect:hover .custom {
-  border: 0.5px solid blue !important;
+  border: 0.5px solid #0050ad !important;
 }
 .labelStyles {
   margin-top: 1px;

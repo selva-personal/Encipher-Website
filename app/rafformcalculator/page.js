@@ -183,7 +183,6 @@ const RafScoreCalculator = () => {
       setLoad(true);
       setError(false);
       const response = await generateRAf(data);
-
       if (response.status === "SUCCESS") {
         console.log(response, "response.response");
         setApiData(response.response.response);
@@ -258,7 +257,6 @@ const RafScoreCalculator = () => {
       validateAge(changedValues.age);
     }
   };
-  console.log(apiData, "apiDataapiData");
   const validateAge = (value) => {
     if (
       (selectedRiskModel === "CNA" ||
@@ -401,7 +399,9 @@ const RafScoreCalculator = () => {
                     }}
                   >
                     <div
-                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
+                      // className="col-12 d-flex align-items-center mb-3 hoverSelect"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
+
                       style={{
                         height: "60px",
                         marginTop: "60px",
@@ -484,7 +484,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -588,16 +588,25 @@ const RafScoreCalculator = () => {
                         />
                       </Form.Item>
                     </div>
+                  <div
+                      className="col-12  "
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                      }}
+                    >
+                      <div>
+                        <CustomButton
+                          name="Get RAF"
+                          width={"100%"}
+                          height={"50px"}
+                          fontSize={"16px"}
+                          disabled={load}
+                          loading={load}
+                        />
+                      </div>
 
-                    <div className="col-12 d-flex align-items-center justify-content-center mt-3 w-100">
-                      <CustomButton
-                        name="Get RAF"
-                        width={"100%"}
-                        height={"50px"}
-                        fontSize={"16px"}
-                        disabled={load}
-                        loading={load}
-                      />
                     </div>
 
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3">

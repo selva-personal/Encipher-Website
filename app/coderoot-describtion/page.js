@@ -50,7 +50,7 @@ const HeroSectionFourth = ({ bgDark }) => {
                     data-aos-duration={1000}
                   >
                     <div className="about3-author-list margin-t32 margin-b12">
-                      <ul>
+                      <ul style={{ paddingLeft: "0px" }}>
                         <li className="">
                           <div className="d-flex">
                             <FontAwesomeIcon
@@ -90,7 +90,7 @@ const HeroSectionFourth = ({ bgDark }) => {
                     data-aos-duration={1000}
                   >
                     <div className="about3-author-list  subtypechhange margin-t32 margin-b12">
-                      <ul>
+                      <ul  style={{ paddingLeft: "0px" }}>
                         <li>
                           <div className="d-flex">
                             <FontAwesomeIcon

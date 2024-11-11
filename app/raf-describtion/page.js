@@ -358,11 +358,8 @@ const RAFContent = () => {
                         >
                           <div className="about3-author-list margin-t32 margin-b12">
                             <ul>
-                              <li className="">
+                              <li>
                                 <div className="d-flex">
-                                  {/* <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span> */}
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
                                     style={{
@@ -371,11 +368,12 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Accurate Risk Scoring
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600 ">
+                                    Financial Reimbursement
                                   </span>
                                 </div>
                               </li>
+
                               <li>
                                 <div className="d-flex">
                                   <FontAwesomeIcon
@@ -416,8 +414,11 @@ const RAFContent = () => {
                                   </span>
                                 </div>
                               </li>
-                              <li>
+                              <li className="">
                                 <div className="d-flex">
+                                  {/* <span className="check3-icon margin-b">
+                                    <i className="fa-solid fa-check" />
+                                  </span> */}
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
                                     style={{
@@ -426,8 +427,8 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600 ">
-                                    Financial Reimbursement
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Accurate Risk Scoring
                                   </span>
                                 </div>
                               </li>

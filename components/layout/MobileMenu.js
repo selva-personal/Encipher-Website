@@ -137,15 +137,15 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     href="/conradai"
                     className="font-ks font-16 weight-500 color"
                   >
-                    CodeRoot
+                    Conrad AI
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/sedateai"
+                    href="/coderoot"
                     className="font-ks font-16 weight-500 color"
                   >
-                    Conrad AI
+                    CodeRoot
                   </Link>
                 </li>
               </ul>

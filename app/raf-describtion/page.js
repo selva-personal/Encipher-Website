@@ -196,6 +196,16 @@ const RAFContent = () => {
                         </div>
                       </div>
                     </div>
+                    <img
+                      src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
+                      alt="widget-img"
+                      // className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom slide-animation"
+                      style={{
+                        borderRadius: "20px",
+                        boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        marginTop: "40px",
+                      }}
+                    />
                   </div>
                 </div>
               </div>

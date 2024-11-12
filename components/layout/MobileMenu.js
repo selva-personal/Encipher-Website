@@ -124,6 +124,30 @@ export default function MobileMenu({ isMobileMenu, handleMobileMenu }) {
                     Sedate AI
                   </Link>
                 </li>
+                <li>
+                  <Link
+                    href="/raf-totalizer"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    RAF Totalizer
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/conradai"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    Conrad AI
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/coderoot"
+                    className="font-ks font-16 weight-500 color"
+                  >
+                    CodeRoot
+                  </Link>
+                </li>
               </ul>
             </li>
             <li className="has-sub hash-has-sub"></li>

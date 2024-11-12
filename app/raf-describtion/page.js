@@ -401,21 +401,6 @@ const RAFContent = () => {
                         >
                           <div className="about3-author-list  subtypechhange margin-t32 margin-b12">
                             <ul>
-                              <li style={{ marginBottom: "10px" }}>
-                                <div className="d-flex">
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "3px",
-                                      color: "rgb(39, 54, 255)",
-                                      marginBottom: "16px",
-                                    }}
-                                  />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Data-Driven Insights
-                                  </span>
-                                </div>
-                              </li>
                               <li>
                                 <div className="d-flex">
                                   <FontAwesomeIcon
@@ -428,6 +413,21 @@ const RAFContent = () => {
                                   />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
                                     MEAT Validation
+                                  </span>
+                                </div>
+                              </li>
+                              <li style={{ marginBottom: "10px" }}>
+                                <div className="d-flex">
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(39, 54, 255)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
+                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                    Data-Driven Insights
                                   </span>
                                 </div>
                               </li>

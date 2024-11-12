@@ -7,8 +7,8 @@ const SecondRAF = () => {
       <div className="container">
         <div className="row">
           <div
-            className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2 "
-            style={{ margin: "60px" }}
+            className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2 w-100"
+            style={{ marginTop: "40px" }}
           >
             <h2 className="fw-medium  font-outfit font-44 weight-600 lineh-52 ">
               Why Choose{" "}

@@ -1,26 +1,26 @@
 "use client";
-
+import { useEffect } from "react";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
+import { metadata } from "./metadata";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
+
+
 export default function Home() {
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
   return (
     <>
       <Head>
-        <title>
-          Maximize Risk Management Efficiency with AI and Predictive Analytics |
-          Encipher Health
-        </title>
-        <meta
-          name="description"
-          content="Embrace AI and predictive analytics to fortify risk management strategies. Utilize real-time insights for proactive threat detection, agile adaptation, and enhanced efficiency in tackling emerging challenges."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/infographics" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">

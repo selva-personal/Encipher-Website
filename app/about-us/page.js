@@ -6,6 +6,10 @@ import dynamic from "next/dynamic";
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
+export const metadata = {
+  title: "About Us | Encipher Health - AI Transforming Healthcare Reimbursements",
+  description: "We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions.",
+};
 export default function Home() {
   const ourmissionimage = "/assets/images/about-us/our-mission-image.png";
   const elementor17 = "/assets/images/elementor/elementor17.png";
@@ -14,13 +18,8 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>
-          About Us | Encipher Health - AI Transforming Healthcare Reimbursements
-        </title>
-        <meta
-          name="description"
-          content="We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/about-us" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -42,7 +41,13 @@ export default function Home() {
         </Script>
       </Head>
 
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="About Us">
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle="About Us"
+        title="about"
+        description="desc"
+      >
         <div>
           <div className="mission-area-starts section-padding5 margin-b30">
             <div className="container">

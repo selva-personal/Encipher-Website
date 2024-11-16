@@ -1,4 +1,5 @@
 "use client";
+import { useEffect } from "react";
 import data from "./8-ai-revolution.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
@@ -8,21 +9,23 @@ import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
 import BlogDetailsComments from "../../blogComments/page";
+import { metadata } from "./metadata";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
 // });
 
 export default function BlogDetails() {
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
   return (
     <>
       <>
         <Head>
-          <title>AI Revolution in Risk Adjustment: 8 Strategies</title>
-          <meta
-            name="description"
-            content="Discover how AI is transforming prospective risk adjustment in healthcare, from predictive analytics to real-time monitoring and automated documentation."
-          />
+          <title>{metadata.title}</title>
+          <meta name="description" content={`${metadata.description}`} />
           <link
             rel="canonical"
             href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"

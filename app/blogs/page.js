@@ -11,17 +11,17 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
 const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
   ssr: false,
 });
-
+export const metadata = {
+  title: "AI Advancements in Revenue Cycle Management",
+  description: "Explore AI's impact on healthcare revenue cycles: accurate coding, predictive analytics, automated claims, personalized patient finances, fraud detection.",
+};
 export default function Home({ item }) {
   return (
     <>
       <Head>
         <link rel="canonical" href="https://encipherhealth.com/blogs" />
-        <title>Blogs Covering Healthcare Technology and Industry</title>
-        <meta
-          name="description"
-          content="Explore the transformative influence of AI on healthcare revenue cycles, examining its role in guaranteeing coding accuracy, utilizing predictive analytics, automating claims processing, tailoring patient financial solutions, and detecting fraud, leading to a redefined landscape of revenue cycle management."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`

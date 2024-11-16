@@ -1,4 +1,5 @@
 "use client";
+import { useEffect } from "react";
 import data from "./icd-10.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
@@ -8,21 +9,24 @@ import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
 import BlogDetailsComments from "../../blogComments/page";
+import { metadata } from "./metadata";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
 // });
 
 export default function BlogDetails() {
+  
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
   return (
     <>
       <>
         <Head>
-          <title>ICD-10: Essential Guide for Medical Coders</title>
-          <meta
-            name="description"
-            content="Learn about the transition to ICD-10 and its impact on medical coding. Discover key features, challenges, training needs, and future developments."
-          />
+          <title>{metadata.title}</title>
+          <meta name="description" content={`${metadata.description}`} />
           <link
             rel="canonical"
             href="https://encipherhealth.com/blog/icd-10-what-medical-coders-need-to-know"

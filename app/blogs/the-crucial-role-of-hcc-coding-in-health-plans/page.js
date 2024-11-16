@@ -1,4 +1,5 @@
 "use client";
+import { useEffect } from "react";
 import data from "./decoding-reimbursement.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
@@ -8,21 +9,23 @@ import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
 import BlogDetailsComments from "../../blogComments/page";
+import { metadata } from "./metadata";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
 // });
 
 export default function BlogDetails() {
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
   return (
     <>
       <>
         <Head>
-          <title>Decoding HCC Coding: Vital Role in Health Plans</title>
-          <meta
-            name="description"
-            content="Discover how HCC coding contributes to precise payments, facilitates risk adjustment, and improves patient care coordination within health plans."
-          />
+          <title>{metadata.title}</title>
+          <meta name="description" content={`${metadata.description}`} />
           <link
             rel="canonical"
             href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"

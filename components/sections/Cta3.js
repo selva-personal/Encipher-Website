@@ -63,14 +63,14 @@ export default function Cta3() {
               data-aos-duration={1000}
             >
               <div className="cta2-textarea">
-                <h1
+                <h2
                   className="font-outfit font-26  color weight-600 margin-b"
                   style={{ lineHeight: "36px" }}
                 >
                   Don't Miss Out on Important News and Insights
-                </h1>
+                </h2>
                 <p
-                  className="font-outfit font-16 lineh-26 weight-400 color"
+                  className="font-outfit font-16 lineh-26 weight-400 color text-justify"
                   // style={{ textAlign: "center" }}
                 >
                   Unlock the future of healthcare coding with our AI-Driven Risk
@@ -114,7 +114,6 @@ export default function Cta3() {
             </div>
           </div>
         </div>
-     
       </div>
     </div>
   );

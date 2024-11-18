@@ -6,6 +6,7 @@ import Head from "next/head";
 import Script from "next/script";
 import dynamic from "next/dynamic";
 import ContactFormDesign from "../contactFormDesign/page";
+import { metadata } from "./metadata";
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -129,14 +130,16 @@ export default function Home() {
 
   useEffect(() => {}, []);
 
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
+
   return (
     <>
       <Head>
-        <title>Contact Us | Encipher Health</title>
-        <meta
-          name="description"
-          content="Eager to discover more about our company, healthcare technology, or risk adjustment coding & auditing solutions? Reach out to us now."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/contact" />
 
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
@@ -340,7 +343,7 @@ export default function Home() {
                                 Call or text
                               </h3>
                               <p className="font-ks font-16 lineh-26 color weight-400 ">
-                                <p className="color">+1 (302) 956-4566</p>
+                                <p className="color">+1 (302) 353-1211</p>
                               </p>
                             </div>
                           </div>

@@ -61,7 +61,7 @@ const EventTwo = ({ bgDark }) => {
                       data-aos-duration={1000}
                     >
                       <div className="about3-author-list margin-t32 margin-b12">
-                        <ul>
+                        <ul style={{ paddingLeft: "0px" }}>
                           <li className="">
                             <div className="d-flex">
                               <FontAwesomeIcon
@@ -101,7 +101,7 @@ const EventTwo = ({ bgDark }) => {
                       data-aos-duration={1000}
                     >
                       <div className="about3-author-list  subtypechhange margin-t32 margin-b12">
-                        <ul>
+                        <ul style={{ paddingLeft: "0px" }}>
                           <li>
                             <div className="d-flex">
                               <FontAwesomeIcon
@@ -159,7 +159,11 @@ const EventTwo = ({ bgDark }) => {
                   />
                 </div>
                 <div
-                  style={{ display: "flex", justifyContent: "center" }}
+                  style={{
+                    display: "flex",
+                    justifyContent: "center",
+                    marginTop: "50px",
+                  }}
                   className="about2-img"
                   data-aos="fade-up"
                   data-aos-duration={1200}

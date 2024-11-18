@@ -3,7 +3,7 @@ import Swal from "sweetalert2";
 
 axios.defaults.headers.post["Access-Control-Allow-Origin"] = "*";
 
-const API_ENDPOINT = "https://encipherhealth.com/api";
+const API_ENDPOINT = "https://www.encipherhealth.com/api";
 
 export const eventSchedulePost = async (data) => {
   try {
@@ -49,7 +49,7 @@ export const sendMessagePost = async (data) => {
       text: errorMessage,
     });
 
-    throw err; // Uncomment this line if you want to propagate the error further
+    throw err;
   }
 };
 

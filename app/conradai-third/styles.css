@@ -95,3 +95,14 @@ h4 {
 .fourthCardColor4 {
   background: rgb(54, 1, 130);
 }
+li:hover .zoom-image {
+  transform: scale(1.1);
+}
+
+.zoom-image {
+  transition: transform 0.3s ease-in-out;
+}
+
+li .zoom-image {
+  transform: scale(1);
+}

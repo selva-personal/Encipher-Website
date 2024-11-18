@@ -9,9 +9,9 @@ export default function HomeBlogs() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="blog-7-header text-center margin-b60">
-                <h1 className="font-lora font-44 lineh-52 weight-500  margin-b20">
+                <h2 className="font-lora font-44 lineh-52 weight-500  margin-b20">
                   Our Latest Blog News
-                </h1>
+                </h2>
               </div>
             </div>
           </div>
@@ -34,18 +34,21 @@ export default function HomeBlogs() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/ai-advancements-in-revenue-cycle-management"
+                    href="blogs/ai-advancements-in-revenue-cycle-management"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     AI Advancements in Revenue Cycle Management
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p
+                    className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts text-justify"
+                    style={{ textAlign: "justify" }}
+                  >
                     AI integration transforms healthcare, driving efficiency and
                     precision. AI is significantly improving the accuracy and
                     efficiency of this process.
                   </p>
                   <Link
-                    href="/blog/ai-advancements-in-revenue-cycle-management"
+                    href="blogs/ai-advancements-in-revenue-cycle-management"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -78,18 +81,22 @@ export default function HomeBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="blogs/icd-10-what-medical-coders-need-to-know"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     ICD-10: What Medical Coders Need to Know
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+
+                  <p
+                    className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts"
+                    style={{ textAlign: "justify" }}
+                  >
                     WHO introduced ICD-10, replacing ICD-9 for classification
                     needs. Alphanumeric coding enhances specificity in medical
                     classification.
                   </p>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="blogs/icd-10-what-medical-coders-need-to-know"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -122,18 +129,21 @@ export default function HomeBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/how-encipher-ai-ensures-healthcare-law-compliance"
+                    href="blogs/how-encipher-ai-ensures-healthcare-law-compliance"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     How ENCIPHER AI Ensures Healthcare Law Compliance
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p
+                    className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts"
+                    style={{ textAlign: "justify" }}
+                  >
                     Tech transfer, compliance vital for modern healthcare's
                     integrity. At the heart of this transition is the location
                     of the health index.
                   </p>
                   <Link
-                    href="/blog/how-encipher-ai-ensures-healthcare-law-compliance"
+                    href="blogs/how-encipher-ai-ensures-healthcare-law-compliance"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >

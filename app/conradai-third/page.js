@@ -17,7 +17,6 @@ const FeatureImgContentTwo = () => {
         <div className="row align-items-center justify-content-center">
           <div className="col-lg-6 col-md-12">
             <div className="section-heading">
-              <h4 className="h5 text-primary">Our Benifits</h4>
               <h2>
                 How does{" "}
                 <span style={{ color: "rgb(255, 57, 81)" }}>Conrad AI</span>{" "}
@@ -31,7 +30,7 @@ const FeatureImgContentTwo = () => {
               </p>
               <ul className="list-unstyled mt-5">
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box rounded me-4 firstCardColor1">
+                  <div className="icon-box rounded me-4 firstCardColor1 zoom-image">
                     <span className="fas text-white ">
                       <img
                         src="/assets/images/conrodAI/advanced-data-processing.png"
@@ -48,7 +47,7 @@ const FeatureImgContentTwo = () => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box  rounded me-4 secondCardColor2">
+                  <div className="icon-box  rounded me-4 secondCardColor2 zoom-image">
                     <span className="fas text-white">
                       <img
                         src="/assets/images/conrodAI/streamlined-workflow -integration.png"
@@ -65,7 +64,7 @@ const FeatureImgContentTwo = () => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box  rounded me-4 thirdCardColor3">
+                  <div className="icon-box  rounded me-4 thirdCardColor3 zoom-image">
                     <span className="fas text-white">
                       <img
                         src="/assets/images/conrodAI/enhanced-diagnostic-support.png"
@@ -82,7 +81,7 @@ const FeatureImgContentTwo = () => {
                   </div>
                 </li>
                 <li className="d-flex align-items-start mb-4">
-                  <div className="icon-box  rounded me-4 fourthCardColor4">
+                  <div className="icon-box  rounded me-4 fourthCardColor4 zoom-image">
                     <span className="fas text-white">
                       <img
                         src="/assets/images/conrodAI/enhanced-performance-monitoring.png"

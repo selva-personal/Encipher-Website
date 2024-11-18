@@ -9,7 +9,8 @@ import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 const RAFContent = () => {
   return (
     <section
-      className="hero-section ptb-120 position-relative overflow-hidden"
+      className="hero-section  position-relative overflow-hidden"
+      style={{ padding: "80px 0px 120px 0px" }}
       //   style={{
       //     background: "url('/shape/color-particles-2.svg') no-repeat center top",
       //   }}
@@ -109,8 +110,11 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Accurate Risk Scoring
+                                  <span
+                                    className="freedom font-nunito font-16 lineh-16 color-ni weight-600"
+                                    style={{ textAlign: "start" }}
+                                  >
+                                    Financial Reimbursement
                                   </span>
                                 </div>
                               </li>
@@ -127,7 +131,10 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                  <span
+                                    className="freedom font-nunito font-16 lineh-16 color-ni weight-600"
+                                    style={{ textAlign: "start" }}
+                                  >
                                     MEAT Validation
                                   </span>
                                 </div>
@@ -155,7 +162,10 @@ const RAFContent = () => {
                                       marginBottom: "16px",
                                     }}
                                   />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
+                                  <span
+                                    className="freedom font-nunito font-16 lineh-16 color-ni weight-600"
+                                    style={{ textAlign: "start" }}
+                                  >
                                     Data-Driven Insights
                                   </span>
                                 </div>
@@ -177,7 +187,7 @@ const RAFContent = () => {
                                     className="freedom font-nunito font-16 lineh-16 color-ni weight-600"
                                     style={{ textAlign: "left" }}
                                   >
-                                    Financial Reimbursement
+                                    Accurate Risk Scoring
                                   </span>
                                 </div>
                               </li>
@@ -186,6 +196,16 @@ const RAFContent = () => {
                         </div>
                       </div>
                     </div>
+                    <img
+                      src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
+                      alt="widget-img"
+                      // className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom slide-animation"
+                      style={{
+                        borderRadius: "20px",
+                        boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                        marginTop: "40px",
+                      }}
+                    />
                   </div>
                 </div>
               </div>
@@ -205,7 +225,7 @@ const RAFContent = () => {
                       <div>
                         {" "}
                         <img
-                          src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
+                          src="/assets/images/raf-totalizer/cms-hcc.png"
                           alt="widget-img"
                           className="img-fluid2 widget-img-1 position-absolute shadow-lg rounded-custom slide-animation"
                           style={{
@@ -217,7 +237,7 @@ const RAFContent = () => {
                     </li>
                     <li className="layer" data-depth="0.02">
                       <img
-                        src="/assets/images/raf-totalizer/cms-hcc.png"
+                        src="/assets/images/raf-totalizer/RAFTOTALIZER_LOGO_WEBSITE.png"
                         alt="widget-img"
                         className="img-fluid1 widget-img-3 position-absolute shadow-lg rounded-custom slide-animation"
                         style={{
@@ -228,7 +248,7 @@ const RAFContent = () => {
                     </li>
                   </ul>
                   <img
-                    src="/assets/images/raf-totalizer/raf-dashboard.jpg"
+                    src="/assets/images/raf-totalizer/raf-totalizer-landing-page.png"
                     alt="dashboard-img"
                     className="img-fluid position-relative rounded-custom mt-5"
                     style={{
@@ -342,17 +362,32 @@ const RAFContent = () => {
                     <div className="about3-listarea">
                       <div className="row">
                         <div
-                          className="col-lg-6"
+                          className="col-lg-7"
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
                           <div className="about3-author-list margin-t32 margin-b12">
                             <ul>
+                              <li>
+                                <div className="d-flex">
+                                  <FontAwesomeIcon
+                                    icon={faCircleCheck}
+                                    style={{
+                                      marginRight: "3px",
+                                      color: "rgb(39, 54, 255)",
+                                      marginBottom: "16px",
+                                    }}
+                                  />
+                                  <span
+                                    className="freedom font-nunito font-16 lineh-16 color-ni weight-600 "
+                                    style={{ marginBottom: "10px" }}
+                                  >
+                                    Financial Reimbursement
+                                  </span>
+                                </div>
+                              </li>
                               <li className="">
                                 <div className="d-flex">
-                                  {/* <span className="check3-icon margin-b">
-                                    <i className="fa-solid fa-check" />
-                                  </span> */}
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
                                     style={{
@@ -366,26 +401,11 @@ const RAFContent = () => {
                                   </span>
                                 </div>
                               </li>
-                              <li>
-                                <div className="d-flex">
-                                  <FontAwesomeIcon
-                                    icon={faCircleCheck}
-                                    style={{
-                                      marginRight: "3px",
-                                      color: "rgb(39, 54, 255)",
-                                      marginBottom: "16px",
-                                    }}
-                                  />
-                                  <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    MEAT Validation
-                                  </span>
-                                </div>
-                              </li>
                             </ul>
                           </div>
                         </div>
                         <div
-                          className="col-lg-6"
+                          className="col-lg-5"
                           data-aos="fade-left"
                           data-aos-duration={1000}
                         >
@@ -402,11 +422,11 @@ const RAFContent = () => {
                                     }}
                                   />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Data-Driven Insights
+                                    MEAT Validation
                                   </span>
                                 </div>
                               </li>
-                              <li>
+                              <li style={{ marginBottom: "10px" }}>
                                 <div className="d-flex">
                                   <FontAwesomeIcon
                                     icon={faCircleCheck}
@@ -417,7 +437,7 @@ const RAFContent = () => {
                                     }}
                                   />
                                   <span className="freedom font-nunito font-16 lineh-16 color-ni weight-600">
-                                    Financial Reimbursement
+                                    Data-Driven Insights
                                   </span>
                                 </div>
                               </li>
@@ -433,40 +453,8 @@ const RAFContent = () => {
           </div>
         </div>
       </div>
-      <div
-        className=" position-absolute bottom-0  bottom-0 left-0 right-0 z--1 py-5"
-        style={{ height: "15%", background: "#002147" }}
-      ></div>
     </section>
   );
 };
 
 export default RAFContent;
-
-{
-  /* <div className="col-lg-12">
-<div className="position-relative">
-  <ul className="position-absolute animate-element parallax-element widget-img-wrap z-2">
-    <li className="layer" data-depth="0.04">
-      <img
-        src="/assets/images/raf-totalizer/widget-3.png"
-        alt="widget-img"
-        className="img-fluid widget-img-1 position-absolute shadow-lg rounded-custom"
-      />
-    </li>
-    <li className="layer" data-depth="0.02">
-      <img
-        src="/assets/images/raf-totalizer/widget-4.png"
-        alt="widget-img"
-        className="img-fluid widget-img-3 position-absolute shadow-lg rounded-custom"
-      />
-    </li>
-  </ul>
-  <img
-    src="/assets/images/raf-totalizer/dashboard-img.png"
-    alt="dashboard-img"
-    className="img-fluid position-relative rounded-custom mt-5"
-  />
-</div>
-</div> */
-}

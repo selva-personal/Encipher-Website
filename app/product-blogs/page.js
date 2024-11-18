@@ -9,9 +9,9 @@ export default function Blog7() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="blog-7-header text-center margin-b60">
-                <h1 className="font-lora font-44 lineh-52 weight-500  margin-b20">
+                <h2 className="font-lora font-44 lineh-52 weight-500  margin-b20">
                   Our Latest Blog News
-                </h1>
+                </h2>
               </div>
             </div>
           </div>
@@ -37,7 +37,7 @@ export default function Blog7() {
                   >
                     The Modern Approach to Medical Coding and Billing
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Rapid healthcare evolution sees AI transforming medical
                     coding and billing.
                   </p>
@@ -78,7 +78,7 @@ export default function Blog7() {
                   >
                     The 5 Essential Features of AI Medical Coding Solutions
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Artificial intelligence reshapes medical coding amidst
                     evolving healthcare landscapes.
                   </p>
@@ -119,7 +119,7 @@ export default function Blog7() {
                   >
                     Risk Adjustment Programs for Providers in Value-Based Care
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Expanding value-based contracts with payers burdens clinical
                     teams administratively.
                   </p>

@@ -37,14 +37,14 @@ export default function WhoWeServe() {
           style={{ width: "100%", height: "auto", backgroundColor: "#F5F6FE" }}
         >
           <div className="about-2-textarea" style={{ textAlign: "center" }}>
-            <h1
+            <h2
               className="font-outfit font-44 weight-600 lineh-52 color-17 whomweservebottom"
               // data-aos="fade-left"
               // data-aos-duration={1000}
               style={{ paddingTop: "50px" }}
             >
               Whom We Serve
-            </h1>
+            </h2>
           </div>
         </div>
         <div
@@ -85,7 +85,6 @@ export default function WhoWeServe() {
                 </button>
               </div>
               <div data-aos="fade-up" data-aos-duration={1400}>
-                
                 <button
                   className={`font-ks font-16 weight-700 color lineh-16 shedulebtn3 servethreebutton margin-t32 ${
                     value === "two" ? "active" : ""
@@ -139,13 +138,13 @@ export default function WhoWeServe() {
                       // data-aos-duration={1400}
                     >
                       <div className="about-7textarea">
-                        <h2 style={{ marginBottom: "10px" }}>Health plan</h2>
+                        <h3 style={{ marginBottom: "10px" }}>Health plan</h3>
                         <div>
                           <h4
                             className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                             // data-aos="fade-left"
                             // data-aos-duration={1200}
-                            // style={{ textAlign: "justify" }}
+                            style={{ textAlign: "justify" }}
                           >
                             Enhance Operational Precision and Efficiency through
                             AI
@@ -217,7 +216,7 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                  <FontAwesomeIcon
+                                    <FontAwesomeIcon
                                       icon={faCircleCheck}
                                       style={{
                                         marginRight: "8px",
@@ -278,7 +277,7 @@ export default function WhoWeServe() {
                       // data-aos-duration={1400}
                     >
                       <div className="about-7textarea">
-                        <h2 style={{ marginBottom: "10px" }}>Providers</h2>
+                        <h3 style={{ marginBottom: "10px" }}>Providers</h3>
                         <h4
                           className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                           // style={{ textAlign: "justify" }}
@@ -289,7 +288,7 @@ export default function WhoWeServe() {
                         </h4>
                         <p
                           className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24"
-                          // style={{ textAlign: "justify" }}
+                          style={{ textAlign: "justify" }}
                         >
                           Healthcare providers can utilize technology to enhance
                           documentation, bridge diagnosis discrepancies, and
@@ -413,7 +412,7 @@ export default function WhoWeServe() {
                       // data-aos-duration={1400}
                     >
                       <div className="about-7textarea">
-                        <h2 style={{ marginBottom: "10px" }}>ACO's</h2>
+                        <h3 style={{ marginBottom: "10px" }}>ACO's</h3>
                         <h4
                           className="font-lora font-25 lineh-30 weight-500 color-h7 margin-b20"
                           // style={{ textAlign: "justify" }}
@@ -424,7 +423,7 @@ export default function WhoWeServe() {
                         </h4>
                         <p
                           className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24"
-                          // style={{ textAlign: "justify" }}
+                          style={{ textAlign: "justify" }}
                         >
                           Successful ACOs require efficient risk capture during
                           patient care. Encipher Health's AI-driven prospective
@@ -438,7 +437,7 @@ export default function WhoWeServe() {
                               <div className="listarea1">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                  <FontAwesomeIcon
+                                    <FontAwesomeIcon
                                       icon={faCircleCheck}
                                       style={{
                                         marginRight: "8px",
@@ -461,7 +460,7 @@ export default function WhoWeServe() {
                               <div className="listarea2">
                                 <div style={{ display: "flex" }}>
                                   <div>
-                                  <FontAwesomeIcon
+                                    <FontAwesomeIcon
                                       icon={faCircleCheck}
                                       style={{
                                         marginRight: "8px",

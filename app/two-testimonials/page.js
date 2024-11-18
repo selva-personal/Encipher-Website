@@ -62,7 +62,7 @@ const TestimonialTwo = () => {
       id: 3,
       authorImg: "/assets/images/code-root/1.jpg",
       authorName: "Logesh Ramesh",
-      authorTitle: "Technical Manger @ 3470",
+      authorTitle: "Technical Manger @ 3470 Health",
       // quoteTitle: "The Best Template You Got to Have it!",
       authorQuote:
         "Encipher Health's automation of risk adjustment coding and anesthesia coding has been a transformative and game-changing addition for Alpine Pro Health. Their cutting-edge solutions not only enhance accuracy but also significantly boost efficiency, making our coding processes more streamlined, reliable, and highly effective. A crucial and invaluable partner in advancing healthcare operations.",
@@ -92,9 +92,12 @@ const TestimonialTwo = () => {
                 <h2 className="font-nunito text-white mb-3">
                   Our Customers Say it Best!
                 </h2>
-                <p className="font-nunito text-white">
+                <p
+                  className="font-nunito text-white text-justify"
+                  // style={{ textAlign: "justify" }}
+                >
                   Your journey to Encipher Health starts now. Schedule a
-                  consultation to begin the process of Empowering Revenue Growth
+                  consultation to begin the process of empowering revenue growth
                   With AI.
                 </p>
               </div>

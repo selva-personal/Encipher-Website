@@ -38,7 +38,6 @@
 
 .labelStyle {
   margin-top: 1px;
-  background-color: lightgray;
   padding: 9px;
   background: #e5f1ff;
   color: black;
@@ -49,14 +48,18 @@
   font-size: 16px;
   border-radius: 10px 0px 0px 10px;
 }
+.agehovereffect:hover .labelStyle {
+  background: red !important;
+}
 
 .hoverSelect:hover .labelStyle {
-  background: blue;
+  background: #0050ad !important;
   color: white;
+  border: 0.5px solid #0050ad;
 }
 
 .hoverSelect:hover .custom {
-  border: 0.5px solid blue !important;
+  border: 0.5px solid #0050ad !important;
 }
 .labelStyles {
   margin-top: 1px;

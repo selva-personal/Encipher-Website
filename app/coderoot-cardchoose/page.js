@@ -13,10 +13,7 @@ export default function DigiSerives() {
         <div className="row justify-content-center">
           <div className="col-lg-12">
             <div className="text-center mb-5">
-              <div className="mb-3 mt-3">
-                <span className="span-arrow ">Automated Coding Mangement</span>
-              </div>
-              <h2 className="mb-3">
+              <h2 className="mb-3" style={{ marginTop: "50px" }}>
                 Why Choose <span style={{ color: "#ff3951" }}>CodeRoot</span>{" "}
               </h2>
               <p>
@@ -36,7 +33,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  firstCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  firstCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",
@@ -63,7 +60,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  secondCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  secondCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",
@@ -90,7 +87,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  thirdCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  thirdCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",
@@ -117,7 +114,7 @@ export default function DigiSerives() {
               style={{ boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px" }}
             >
               <div
-                className="mb-4  fourthCardColor d-flex justify-content-center align-items-center"
+                className="mb-4  fourthCardColor d-flex justify-content-center align-items-center zoomDiv"
                 style={{
                   borderRadius: "10px",
                   width: "70px",

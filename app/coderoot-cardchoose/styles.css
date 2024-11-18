@@ -136,3 +136,18 @@
   background-color: #175cff;
   color: #ffffff;
 }
+.digi-service-single:hover .zoomDiv {
+  transform: scale(1.2); /* Zoom in */
+}
+
+.zoomDiv {
+  transition: transform 0.3s ease-in-out; /* Smooth transition */
+}
+
+.digi-service-single:hover .zoomDiv {
+  transform: scale(1.2); /* Scale up */
+}
+
+.digi-service-single .zoomDiv {
+  transform: scale(1); /* Reset scale when not hovered */
+}

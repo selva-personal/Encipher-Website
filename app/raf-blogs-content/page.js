@@ -9,9 +9,9 @@ export default function RAFBlogs() {
           <div className="row">
             <div className="col-lg-6 m-auto">
               <div className="blog-7-header text-center margin-b60">
-                <h1 className="font-lora font-44 lineh-52 weight-500  margin-b20">
+                <h2 className="font-lora font-44 lineh-52 weight-500  margin-b20">
                   Our Latest Blog News
-                </h1>
+                </h2>
               </div>
             </div>
           </div>
@@ -34,17 +34,17 @@ export default function RAFBlogs() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                    href="blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Risk Adjustment Programs for Providers in Value-Based Care
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Expanding value-based contracts with payers burdens clinical
                     teams administratively.
                   </p>
                   <Link
-                    href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                    href="blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -77,17 +77,17 @@ export default function RAFBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
+                    href="blogs/importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Importance of Penetration Testing in HCC Coding and RAF
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Healthcare relies on electronic systems; cybersecurity
                     safeguards patient data.
                   </p>
                   <Link
-                    href="/blog/strengthening-healthcare-security-the-vital-importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
+                    href="blogs/importance-of-penetration-testing-in-hcc-coding-and-risk-adjustment"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >
@@ -120,18 +120,18 @@ export default function RAFBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
+                    href="blogs/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Beyond Boundaries: The Uncharted Potential of AI in Health
                     Plans
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts">
+                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
                     Health plans adapt, integrating AI, drastically altering
                     operational approaches and strategies.
                   </p>
                   <Link
-                    href="/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
+                    href="blogs/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0a58ca" }}
                   >

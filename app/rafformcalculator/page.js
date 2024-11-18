@@ -57,6 +57,7 @@ const RafScoreCalculator = () => {
   const [isEditable, setIsEditable] = useState(false);
   const [showModals, setShowModal] = useState(false);
   const [countAPI, setCountAPI] = useState("");
+  const [baseRate1, setBaseRate1] = useState(8000);
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -87,7 +88,7 @@ const RafScoreCalculator = () => {
   const generateRAf = async (data) => {
     try {
       const response = await fetch(
-        "https://encipherhealth.com/api/raf_calculator",
+        "https://www.encipherhealth.com/api/raf_calculator",
         {
           method: "POST",
           headers: {
@@ -96,9 +97,7 @@ const RafScoreCalculator = () => {
           body: JSON.stringify(data),
         }
       );
-
       const result = await response.json();
-
       return result;
     } catch (error) {
       console.error("Error fetching RAF score:", error);
@@ -108,7 +107,7 @@ const RafScoreCalculator = () => {
   const fetchRAFCount = async () => {
     try {
       const response = await fetch(
-        "https://encipherhealth.com/api/get/raf_calculator/ip/Count",
+        "https://www.encipherhealth.com/api/get/raf_calculator/ip/Count",
         {
           method: "GET",
           headers: {
@@ -131,7 +130,7 @@ const RafScoreCalculator = () => {
     }
   };
 
-  const [baseRate1, setBaseRate1] = useState(8000);
+
 
   const onChange = (checked) => {
     setIsEditable(checked);
@@ -180,12 +179,10 @@ const RafScoreCalculator = () => {
       medicAid: true,
       orec: "0",
     };
-
     try {
       setLoad(true);
       setError(false);
       const response = await generateRAf(data);
-
       if (response.status === "SUCCESS") {
         console.log(response, "response.response");
         setApiData(response.response.response);
@@ -204,7 +201,7 @@ const RafScoreCalculator = () => {
         Swal.fire({
           icon: "error",
           title: "Error!",
-          text: response.message, // Show the specific error message from the response
+          text: response.message, 
           showConfirmButton: true,
         });
       } else {
@@ -233,85 +230,6 @@ const RafScoreCalculator = () => {
     }
   };
 
-  // const handleSave = async (values) => {
-  //   const { age, Gender, RiskModel, RiskFactor, diagnosiCode } = values;
-
-  //   const isAgeValid =
-  //     (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") &&
-  //     age > 75;
-
-  //   if (RiskModel === "CNA" || RiskModel === "CPA" || RiskModel === "CFA") {
-  //     if (!isAgeValid) {
-  //       setAgeValidationMessage(
-  //         "Age must be greater than 75 for the selected risk model**"
-  //       );
-  //       return;
-  //     } else {
-  //       setAgeValidationMessage("");
-  //     }
-  //   }
-  //   console.log(RiskModel, "RiskModel");
-  //   const conditionList = diagnosiCode
-  //     .split(",")
-  //     .map((code) => code.trim().toUpperCase())
-  //     .filter((code) => code !== "");
-
-  //   if (conditionList.length > 0) {
-  //     const lastItem = conditionList[conditionList.length - 1];
-  //     if (lastItem.endsWith(",")) {
-  //       conditionList[conditionList.length - 1] = lastItem.slice(0, -1);
-  //     }
-  //   }
-
-  //   const data = {
-  //     conditionList,
-  //     calculationYear: 2024,
-  //     age: parseInt(age, 10),
-  //     model: RiskModel,
-  //     version: RiskFactor,
-  //     sex: Gender,
-  //     medicAid: true,
-  //     orec: "0",
-  //     // baseRate: "800",
-  //   };
-
-  //   try {
-  //     setLoad(true);
-  //     setError(false);
-  //     const response = await generateRAf(data);
-
-  //     if (response.status === "success") {
-  //       setApiData(response.response);
-  //       setBaseRate(baseRate - 1);
-  //       notification.success({
-  //         description: "Generated successfully!",
-  //         duration: 2,
-  //       });
-  //     } else if (response.status === "USER_DEFINED_ERROR") {
-  //       // Display custom backend error message
-  //       notification.error({
-  //         description: response.message || "An error occurred.",
-  //         duration: 3,
-  //       });
-  //     } else {
-  //       setError(true);
-  //       notification.error({
-  //         description: "Please check the code!",
-  //         duration: 1,
-  //       });
-  //     }
-  //   } catch (error) {
-  //     setError(true);
-  //     console.error("There was an error making the API request", error);
-  //     notification.error({
-  //       description: "An unexpected error occurred. Please try again later.",
-  //       duration: 3,
-  //     });
-  //   } finally {
-  //     setLoad(false);
-  //   }
-  // };
-
   const handleFormChange = (changedValues, allValues) => {
     if (changedValues.RiskFactor) {
       setSelectedVersion(changedValues.RiskFactor);
@@ -339,7 +257,6 @@ const RafScoreCalculator = () => {
       validateAge(changedValues.age);
     }
   };
-  console.log(apiData, "apiDataapiData");
   const validateAge = (value) => {
     if (
       (selectedRiskModel === "CNA" ||
@@ -449,16 +366,6 @@ const RafScoreCalculator = () => {
     <div style={{ paddingBottom: "50px" }}>
       <div className={`container ${Style.containerAligned}`}>
         <div className={`py-5`}>
-          {/* <div className="d-flex justify-content-between"\
-            <div></div>
-            <div
-              className="border rounded p-2 px-4"
-              style={{ background: "#9DAAEC", color: "#FFFF" }}
-            >
-              Remaining hits for this user: {baseRate}
-            </div>
-          </div> */}
-
           <div
             className="case-study-header text-center "
             style={{ marginBottom: "23px" }}
@@ -492,8 +399,13 @@ const RafScoreCalculator = () => {
                     }}
                   >
                     <div
-                      className="col-12 d-flex align-items-center mb-3 hoverSelect"
-                      style={{ height: "60px", marginTop: "60px" }}
+                      // className="col-12 d-flex align-items-center mb-3 hoverSelect"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
+
+                      style={{
+                        height: "60px",
+                        marginTop: "60px",
+                      }}
                     >
                       <label className={Style.labelStyle}>
                         <b>Risk Model</b>{" "}
@@ -521,7 +433,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center mb-3"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -548,7 +460,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center mb-3"
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3`}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -572,7 +484,7 @@ const RafScoreCalculator = () => {
                       </span>
                     </div>
                     <div
-                      className="col-12 d-flex align-items-center "
+                      className={`${Style.hoverSelect} col-12 d-flex align-items-center mb-3 `}
                       style={{ height: "60px" }}
                     >
                       <label className={Style.labelStyle}>
@@ -586,7 +498,6 @@ const RafScoreCalculator = () => {
                               required: ageValidationMessage ? false : true,
                               message: "Please enter age",
                             },
-                            // { required: { maxLength: 3, message: "max " } },
                           ]}
                           className="flex-grow-1"
                         >
@@ -634,15 +545,7 @@ const RafScoreCalculator = () => {
                         </label>
                       </div>
                     </div>
-                    <div
-                      className="col-11 align-items-center mb-3"
-                      style={{
-                        marginTop: "14px",
-                        background: "#E5F1FF",
-                        borderRadius: "10px",
-                        marginLeft: "25px",
-                      }}
-                    >
+                    <div className="col-11 align-items-center mb-3 raftextareahovereffect">
                       <div
                         style={{
                           marginBottom: "10px",
@@ -685,26 +588,25 @@ const RafScoreCalculator = () => {
                         />
                       </Form.Item>
                     </div>
+                  <div
+                      className="col-12  "
+                      style={{
+                        display: "flex",
+                        justifyContent: "center",
+                        alignItems: "center",
+                      }}
+                    >
+                      <div>
+                        <CustomButton
+                          name="Get RAF"
+                          width={"100%"}
+                          height={"50px"}
+                          fontSize={"16px"}
+                          disabled={load}
+                          loading={load}
+                        />
+                      </div>
 
-                    {/* <div className="col-12 d-flex align-items-center justify-content-center mt-3 ">
-                      <RegularButton
-                        name="Get RAF"
-                        disabled={load}
-                        loading={load}
-                        width={"100%"}
-                        height={"50px"}
-                        fontSize={"20px"}
-                      />
-                    </div> */}
-                    <div className="col-12 d-flex align-items-center justify-content-center mt-3 w-100">
-                      <CustomButton
-                        name="Get Start"
-                        width={"100%"}
-                        height={"50px"}
-                        fontSize={"20px"}
-                        disabled={load}
-                        loading={load}
-                      />
                     </div>
 
                     <div className="col-12 d-flex align-items-center justify-content-center mt-3">
@@ -787,38 +689,4 @@ const RafScoreCalculator = () => {
 
 export default RafScoreCalculator;
 
-{
-  /* <div
-className="col-12 d-flex align-items-center "
-style={{ height: "80px" }}
->
-<label className={Style.labelStyle}>
-  <b> Base Rate</b>
-  <span style={{ color: "red" }}>*</span>
-</label>
-<span className="customSelect" style={{ width: "70%" }}>
-  <Form.Item
-    name="baseRate"
-   
-    className="flex-grow-1"
-  >
-   
-    <Input
-      className={`${Style.custom} ${Style.age}`}
-      name="baseRate"
-      type="number"
-      disabled={!isEditable}
-      value={baseRate}
-      onChange={(e) => setBaseRate(e.target.value)}
-      defaultValue={800}
-    />
-  </Form.Item>
-</span>
-</div>
-<div className="d-flex ">
-                      <Switch defaultChecked={false} onChange={onChange} />
-                      <p style={{ marginLeft: "10px", marginTop: "3px" }}>
-                        Enable to edit base rate
-                      </p>
-                    </div> */
-}
+

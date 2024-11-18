@@ -45,8 +45,8 @@ export default function ContactFormDesign() {
     "/cogentai",
     "/sedateai",
     "/raf-totalizer",
-    "/codeRoot",
-    "/conradAI",
+    "/coderoot",
+    "/conradai",
   ];
 
   const [form] = Form.useForm();
@@ -81,9 +81,9 @@ export default function ContactFormDesign() {
                 <div className="row align-items-center">
                   <div className="col-lg-6">
                     <div className="contact2-maincontact">
-                      <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
+                      <h2 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
                         Send Us A Message
-                      </h1>
+                      </h2>
                       <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
                         Our response time is within 30 minutes during business
                         hours
@@ -93,10 +93,17 @@ export default function ContactFormDesign() {
                         onFinish={onFinish}
                         className="contact-form-area"
                       >
-                        <div className="row">
+                        <div
+                          className="row"
+                          style={{
+                            boxShadow: "rgba(0, 0, 0, 0.35) 0px 5px 15px",
+                            padding: "20px",
+                            borderRadius: "20px",
+                          }}
+                        >
                           <div className="col-lg-6">
                             <div className="first-input">
-                              <label style={{ marginBottom: "5px" }}>
+                              <label style={{ marginBottom: "10px" }}>
                                 First Name
                                 <span style={{ color: "red" }}>*</span>
                               </label>
@@ -200,6 +207,7 @@ export default function ContactFormDesign() {
                                   onChange={handleChange}
                                   enableSearch={true}
                                   placeholder="Enter your phone number"
+                                  containerClass="custom-phone-input"
                                 />
                               </Form.Item>
                             </div>
@@ -304,7 +312,7 @@ export default function ContactFormDesign() {
                                 },
                               ]}
                             >
-                              <Input.TextArea placeholder="Message" rows={4} />
+                              <Input.TextArea placeholder="Message" rows={4}  autoSize={{ minRows: 4, maxRows: 5 }} />
                             </Form.Item>
                           </div>
                           {/* <FontAwesomeIcon
@@ -320,7 +328,7 @@ export default function ContactFormDesign() {
                           <div className="col-lg-12">
                             <Form.Item>
                               <div
-                                className="theme-btn4 margin-t32 d-inline-block margn-left sidehover"
+                                className="theme-btn4  d-inline-block margn-left sidehover"
                                 data-aos="fade-up"
                                 data-aos-duration={800}
                               >
@@ -344,7 +352,10 @@ export default function ContactFormDesign() {
                     </div>
                   </div>
                   <div className="col-lg-6">
-                    <div className="contact-padding">
+                    <div
+                      className="contact-padding"
+                      style={{ marginTop: "97px" }}
+                    >
                       <div className="contact2-auhtor-section contacrtblogbg">
                         <div className="clock-area">
                           <img
@@ -354,9 +365,9 @@ export default function ContactFormDesign() {
                         </div>
 
                         <div className="contact-location">
-                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                          <h2 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                             Contact us
-                          </h1>
+                          </h2>
                           <p>USA Address</p>
                           <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
                             1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
@@ -380,11 +391,11 @@ export default function ContactFormDesign() {
                           />
                         </div>
                         <div className="contact-location">
-                          <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                          <h2 className="font-20 font-lora lineh-24 color weight-600 margin-b">
                             Call or text
-                          </h1>
+                          </h2>
                           <p className="font-ks font-16 lineh-26 color weight-400 ">
-                            <p className="color">+1 (302) 956-4566</p>
+                            <p className="color">+1 (302) 353-1211</p>
                           </p>
                         </div>
                       </div>
@@ -398,9 +409,9 @@ export default function ContactFormDesign() {
                           />
                         </div>
                         <div className="contact-location">
-                          <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                          <h2 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                             Email us today
-                          </h1>
+                          </h2>
                           <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
                             <p className="color-17">
                               contact@encipherhealth.com

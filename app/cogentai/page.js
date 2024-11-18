@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
@@ -12,6 +12,8 @@ import Head from "next/head";
 import Script from "next/script";
 import ContactFormDesign from "../contactFormDesign/page";
 import CogentAIBlogs from "../cogentai-blogs/page";
+import { metadata } from "./metadata";
+
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -129,17 +131,16 @@ export default function Home() {
     setErrors(newErrors);
   };
 
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
   return (
     <>
       <Head>
         <link rel="canonical" href="https://encipherhealth.com/cogentai" />
-        <title>
-          Efficient Healthcare Coding Enabled by Real-Time Documentation
-        </title>
-        <meta
-          name="description"
-          content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`
@@ -223,9 +224,9 @@ export default function Home() {
                         data-aos-duration={1200}
                       >
                         <div style={{ width: "100%" }}>
-                          <h1 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
+                          <h2 className="font-16 weight-700 lineh-26 color font-ks theme-get-tex">
                             Cogent AI
-                          </h1>
+                          </h2>
                         </div>
                       </div>
                       <h2
@@ -236,7 +237,7 @@ export default function Home() {
                         Real-Time Clinical Documentation Assessment for Enhanced
                         Healthcare Coding
                       </h2>
-                      <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp">
+                      <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp textalignjustify">
                         Cogent AI, a Provider Assistant tool, conducts real-time
                         concurrent assessment of clinical documentation within
                         EHR systems, swiftly identifying coding and
@@ -246,7 +247,7 @@ export default function Home() {
                         HCC codes, and enhances efficiency and compliance in
                         healthcare coding workflows.
                       </p>
-                      <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp">
+                      <p className="about-pera2 font-ks font-16 lineh-26 weight-500 colorp textalignjustify">
                         By ensuring accuracy in documentation, Cogent AI
                         significantly enhances efficiency and compliance in
                         healthcare coding workflows, reducing the likelihood of
@@ -280,12 +281,12 @@ export default function Home() {
                     className="case-study-header text-center margin-b60"
                     style={{ marginBottom: "23px" }}
                   >
-                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                    <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       Why Choose{" "}
                       <span style={{ color: "rgb(255, 57, 81)" }}>
                         Cogent AI
                       </span>
-                    </h1>
+                    </h2>
                   </div>
                 </div>
               </div>
@@ -347,9 +348,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         1
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
@@ -388,9 +389,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         2
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
@@ -430,9 +431,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         3
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
@@ -477,9 +478,9 @@ export default function Home() {
                     </div>
 
                     <div className="points">
-                      <h1 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
+                      <h2 className="point font-20 lineh-18 weight-600 color-h12 font-outfit">
                         4
-                      </h1>
+                      </h2>
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
@@ -518,13 +519,13 @@ export default function Home() {
                     className="case-study-header text-center "
                     style={{ marginBottom: "23px" }}
                   >
-                    <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                    <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                       How does{" "}
                       <span style={{ color: "rgb(255, 57, 81)" }}>
                         Cogent AI
                       </span>{" "}
                       functions
-                    </h1>
+                    </h2>
                   </div>
                 </div>
               </div>
@@ -545,7 +546,7 @@ export default function Home() {
                         fontSize: "20px",
                       }}
                     >
-                      <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts">
+                      <p className="font-outfit font-16 lineh-26 weight-400 colorhp12 ts ">
                         {" "}
                         Pioneering healthcare services through the
                         implementation of advanced data collection methodologies
@@ -708,8 +709,7 @@ export default function Home() {
             /> */}
           </div>
 
-         
-          <CogentAIBlogs/>
+          <CogentAIBlogs />
           <ContactFormDesign />
 
           <Cta3 />

@@ -6,8 +6,11 @@ const SecondRAF = () => {
     <section className="customer-review  " style={{ background: "#002147" }}>
       <div className="container">
         <div className="row">
-          <div className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2">
-            <h2 className="fw-medium h4 font-outfit font-44 weight-600 lineh-52 ">
+          <div
+            className="font-outfit text-center textcolor d-flex justify-content-center align-item-center mb-2 w-100"
+            style={{ marginTop: "40px" }}
+          >
+            <h2 className="fw-medium  font-outfit font-44 weight-600 lineh-52 ">
               Why Choose{" "}
               <span style={{ color: "rgb(255, 57, 81)" }}>RAF Totalizer</span>
             </h2>
@@ -20,10 +23,10 @@ const SecondRAF = () => {
             competitive landscape.
           </p>
         </div>
-        <div className="row ">
+        <div className="row " style={{ paddingBottom: "40px" }}>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 firstCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 firstCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Accurate-Risk-Assessment.png"
                   width="130"
@@ -46,7 +49,7 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 secondCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 secondCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Optimized-Reimbursement.png"
                   width="130"
@@ -69,7 +72,7 @@ const SecondRAF = () => {
           </div>
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 thirdCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 thirdCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Resource-Allocation.png"
                   width="130"
@@ -93,7 +96,7 @@ const SecondRAF = () => {
 
           <div className="col-lg-3 col-md-3">
             <div className="review-info-wrap  text-center rounded-custom d-flex flex-column h-100 p-lg-4 p-4">
-              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 fourthCardColor">
+              <div class="process-icon border border-light bg-custom-light rounded-custom p-3 fourthCardColor zoomDiv">
                 <img
                   src="/assets/images/raf-totalizer/Compliance-and-Reporting.png"
                   width="130"

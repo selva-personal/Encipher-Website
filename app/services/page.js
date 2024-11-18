@@ -28,6 +28,8 @@ import FaQuestion from "@/components/sections/faq";
 import Testimonial6 from "@/components/sections/Testimonial6";
 import ContactFormDesign from "../contactFormDesign/page";
 import PhoneInput from "react-phone-input-2";
+import { metadata } from "./metadata";
+
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -245,16 +247,17 @@ export default function Home() {
   const handleChange2 = (value) => {
     setPhone(value);
   };
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
 
   return (
     <>
       <Head>
-        <title>Healthcare Risk Adjustment Coding Services</title>
+      <title>{metadata.title}</title>
+      <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/services" />
-        <meta
-          name="description"
-          content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
-        />
 
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -290,9 +293,9 @@ export default function Home() {
                   className="case-study-header text-center margin-b60"
                   style={{ marginBottom: "23px" }}
                 >
-                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
                     Healthcare Optimization Services
-                  </h1>
+                  </h2>
                 </div>
               </div>
             </div>
@@ -964,7 +967,7 @@ export default function Home() {
                               </h2>
                               <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                                 <a
-                                  href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                                  href="blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
                                   style={{ color: "rgb(39, 54, 255)" }}
                                 >
                                   Risk Adjustment Coding
@@ -1824,9 +1827,9 @@ export default function Home() {
                   <div className="row align-items-center">
                     <div className="col-lg-6">
                       <div className="contact2-maincontact">
-                        <h1 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
+                        <h2 className="font-24 font-lora lineh-24 color-29 weight-600 margin-b">
                           Send Us A Message
-                        </h1>
+                        </h2>
                         <p className="font-16 font-ks lineh-26 weight-500 color-30 margin-b24">
                           Our response time is within 30 minutes during business
                           hours
@@ -2036,6 +2039,7 @@ export default function Home() {
                                   >
                                     <Input.TextArea
                                       placeholder="Message"
+                                      autoSize={{ minRows: 4, maxRows: 5 }}
                                       rows={4}
                                       suffix={
                                         <FontAwesomeIcon
@@ -2108,9 +2112,9 @@ export default function Home() {
                           </div>
 
                           <div className="contact-location">
-                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                            <h2 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                               Contact us
-                            </h1>
+                            </h2>
                             <p>USA Address</p>
                             <p className="font-ks font-16 lineh-26 color-30 weight-500 margin-b20 ">
                               1007 N Orange St. 4th Floor Ste. 1382 Wilmington,
@@ -2134,11 +2138,11 @@ export default function Home() {
                             />
                           </div>
                           <div className="contact-location">
-                            <h1 className="font-20 font-lora lineh-24 color weight-600 margin-b">
+                            <h2 className="font-20 font-lora lineh-24 color weight-600 margin-b">
                               Call or text
-                            </h1>
+                            </h2>
                             <p className="font-ks font-16 lineh-26 color weight-400 ">
-                              <p className="color">+1 (302) 956-4566</p>
+                              <p className="color">+1 (302) 353-1211</p>
                             </p>
                           </div>
                         </div>
@@ -2152,9 +2156,9 @@ export default function Home() {
                             />
                           </div>
                           <div className="contact-location">
-                            <h1 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
+                            <h2 className="font-20 font-lora lineh-24 color-29 weight-600 margin-b">
                               Email us today
-                            </h1>
+                            </h2>
                             <p className="font-ks font-16 lineh-26 color-30 weight-400 ">
                               <p className="color-17">
                                 contact@encipherhealth.com

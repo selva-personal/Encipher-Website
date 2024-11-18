@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 
@@ -13,6 +13,8 @@ import Head from "next/head";
 import Script from "next/script";
 import ContactFormDesign from "../contactFormDesign/page";
 import SedateAIBlogs from "../sedateai-blogs/page";
+import { metadata } from "./metadata";
+
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -129,15 +131,16 @@ export default function Home() {
     setErrors(newErrors);
   };
 
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
   return (
     <>
       <Head>
         <link rel="canonical" href="https://encipherhealth.com/sedateai" />
-        <title>Sedate AI | Encipher Health</title>
-        <meta
-          name="description"
-          content="Ensuring accurate ASA code determination for precise billing and compliance in anesthesia coding workflows, it boosts efficiency and accuracy for improved patient care."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`

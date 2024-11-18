@@ -14,15 +14,16 @@ import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
+export const metadata = {
+  title: "Case Study Precision Coding Challenge",
+  description: "Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization.",
+};
 export default function Home() {
   return (
     <>
       <Head>
-        <title>Case Study Precision Coding Challenge</title>
-        <meta
-          name="description"
-          content="Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization."
-        />
+      <title>{metadata.title}</title>
+      <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/casestudy" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">

@@ -3,15 +3,20 @@ import { HomeOutlined, UserAddOutlined } from "@ant-design/icons";
 import { Breadcrumb } from "antd";
 import Head from "next/head";
 import Script from "next/script";
+
+export const metadata = {
+  title:
+    "Key Features of HCC Coding",
+  description:
+    "Unlock the potential of HCC coding for precise risk stratification, enhanced reimbursement, and compliance. Transform your coding strategy with AI efficiency!",
+};
 export default function Home() {
+
   return (
     <>
       <Head>
-        <title>Elevate Coding Strategy: HCC Methodologies</title>
-        <meta
-          name="description"
-          content="Unlock new avenues for optimizing patient care and financial stability with HCC coding. Achieve accuracy, efficiency, and compliance for improved outcomes."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <link
           rel="canonical"
           href="https://encipherhealth.com/key-features-of-hcc-coding"

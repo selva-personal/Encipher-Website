@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Layout from "@/components/layout/Layout";
 import Certificate from "@/components/sections/Certificate";
 import Cta3 from "@/components/sections/Cta3";
@@ -18,6 +18,8 @@ import ContactFormDesign from "../contactFormDesign/page";
 import ConradAIBlogs from "../conradai-blogs/page";
 import TestimonialTwo from "../two-testimonials/page";
 import CtaSubscribe from "../pop-up-contact/page";
+import { metadata } from "./metadata";
+
 export default function Home() {
   const [inputValue, setInputValue] = useState({
     first_name: "",
@@ -134,18 +136,17 @@ export default function Home() {
     setBtnTitle("Submit");
     setErrors(newErrors);
   };
+  
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
 
   return (
     <>
       <Head>
         <link rel="canonical" href="https://encipherhealth.com/cogentai" />
-        <title>
-          Efficient Healthcare Coding Enabled by Real-Time Documentation
-        </title>
-        <meta
-          name="description"
-          content="Cogent AI conducts real-time clinical documentation assessment, ensuring accuracy in coding, compliance, and efficiency in healthcare workflows."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <meta
           property="og:title"
           content="Efficient Healthcare Coding Enabled by Real-Time Documentation"

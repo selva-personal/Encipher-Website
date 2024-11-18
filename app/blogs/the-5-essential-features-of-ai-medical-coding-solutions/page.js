@@ -1,4 +1,5 @@
 "use client";
+import { useEffect } from "react";
 import data from "./healthcare-efficiency.json";
 import Link from "next/link";
 import { HomeOutlined, UserOutlined } from "@ant-design/icons";
@@ -8,21 +9,24 @@ import { Breadcrumb } from "antd";
 import ContactFormDesignBlogs from "@/app/blogs-contact-form/page";
 import Layout from "@/components/layout/Layout";
 import BlogDetailsComments from "../../blogComments/page";
+import { metadata } from "./metadata";
 
 // const Layout = dynamic(() => import("@/components/layout/Layout"), {
 //   ssr: false,
 // });
 
 export default function BlogDetails() {
+  
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
   return (
     <>
       <>
         <Head>
-          <title>Essential Features of AI Medical Coding</title>
-          <meta
-            name="description"
-            content="Discover the key components of AI medical coding, including NLP, machine learning, EHR integration, real-time feedback, and strong security."
-          />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
           <link
             rel="canonical"
             href="https://encipherhealth.com/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"

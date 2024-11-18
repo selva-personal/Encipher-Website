@@ -28,6 +28,8 @@ import FaQuestion from "@/components/sections/faq";
 import Testimonial6 from "@/components/sections/Testimonial6";
 import ContactFormDesign from "../contactFormDesign/page";
 import PhoneInput from "react-phone-input-2";
+import { metadata } from "./metadata";
+
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
@@ -245,16 +247,17 @@ export default function Home() {
   const handleChange2 = (value) => {
     setPhone(value);
   };
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
+
 
   return (
     <>
       <Head>
-        <title>Healthcare Risk Adjustment Coding Services</title>
+      <title>{metadata.title}</title>
+      <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/services" />
-        <meta
-          name="description"
-          content="Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation."
-        />
 
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">

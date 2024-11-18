@@ -1,10 +1,11 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Layout from "@/components/layout/Layout";
 import Cta3 from "@/components/sections/Cta3";
 import Link from "next/link";
 import Head from "next/head";
 import Script from "next/script";
+import { metadata } from "./metadata";
 
 export default function Home() {
   const [isActive, setIsActive] = useState({
@@ -32,17 +33,15 @@ export default function Home() {
       });
     }
   };
+  useEffect(() => {
+    document.title = metadata.title;
+  }, []);
 
   return (
     <>
       <Head>
-        <title>
-          Explore Our Healthcare Data Integration & Analytics Solutions
-        </title>
-        <meta
-          name="description"
-          content="Integrate data from various healthcare systems, ensure coding accuracy with AI, and utilize predictive analytics for proactive interventions and compliance."
-        />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/solutions" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">

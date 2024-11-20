@@ -24,13 +24,13 @@ const ServiceOneRAF = ({ bgDark, onScrollToContact }) => {
                   className="case-study-header text-center "
                   style={{ marginBottom: "23px" }}
                 >
-                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  <h3 className="font-outfit font-44 weight-600 lineh-52 color-17">
                     How does{" "}
                     <span style={{ color: "rgb(255, 57, 81)" }}>
                       RAF Totalizer
                     </span>{" "}
                     functions
-                  </h1>
+                  </h3>
                 </div>
               </div>
             </div>

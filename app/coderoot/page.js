@@ -23,10 +23,14 @@ import CtaSubscribe from "../pop-up-contact/page";
 import TestimonialTwo from "../two-testimonials/page";
 import DigiSerives from "../coderoot-cardchoose/page";
 // import TestimonialTwo from "../two-testimonials/page";
-import { metadata } from "./metadata";
+// import { metadata } from "./metadata";
 
 
 export default function Home() {
+   const metadata = {
+    title: "CODE ROOT",
+    description: "CODE ROOT DESC.",
+  };
   const [inputValue, setInputValue] = useState({
     first_name: "",
     last_name: "",

@@ -28,7 +28,7 @@ import FaQuestion from "@/components/sections/faq";
 import Testimonial6 from "@/components/sections/Testimonial6";
 import ContactFormDesign from "../contactFormDesign/page";
 import PhoneInput from "react-phone-input-2";
-import { metadata } from "./metadata";
+// import { metadata } from "./metadata";
 
 
 const Layout = dynamic(() => import("@/components/layout/Layout"), {
@@ -60,6 +60,10 @@ const contentStyle = {
 };
 
 export default function Home() {
+  const metadata = {
+    title: "SERVICES TITLE ",
+    description: "SERVICES DESC.",
+  };
   const [selectedItems, setSelectedItems] = useState([]);
   const [value, setValue] = useState(1);
 

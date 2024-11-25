@@ -2,8 +2,8 @@ import React from "react";
 import Head from "next/head";
 import ServiceCamp from "./serviceComp";
 export const metadata = {
-  title: "SERVICE2",
-  description: "DESC SERV.",
+  title: "Healthcare Risk Adjustment Coding Services",
+  description: "Encipher Health provides vital Risk Adjustment Coding and RADV Audit services for accurate patient documentation, revenue optimization, and compliance risk mitigation.",
 };
 function page() {
   return (

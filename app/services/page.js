@@ -59,11 +59,11 @@ const contentStyle = {
   background: "#364d79",
 };
 
+export const metadata2 = {
+  title: "SERVICES TITLE ",
+  description: "SERVICES DESC.",
+};
 export default function Home() {
-  const metadata = {
-    title: "SERVICES TITLE ",
-    description: "SERVICES DESC.",
-  };
   const [selectedItems, setSelectedItems] = useState([]);
   const [value, setValue] = useState(1);
 
@@ -252,15 +252,15 @@ export default function Home() {
     setPhone(value);
   };
   useEffect(() => {
-    document.title = metadata.title;
+    document.title = metadata2.title;
   }, []);
 
 
   return (
     <>
       <Head>
-      <title>{metadata.title}</title>
-      <meta name="description" content={`${metadata.description}`} />
+      <title>{metadata2.title}</title>
+      <meta name="description" content={`${metadata2.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/services" />
 
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />

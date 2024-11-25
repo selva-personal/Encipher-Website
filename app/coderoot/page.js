@@ -25,12 +25,11 @@ import DigiSerives from "../coderoot-cardchoose/page";
 // import TestimonialTwo from "../two-testimonials/page";
 // import { metadata } from "./metadata";
 
-
+export const metadata2 = {
+  title: "CODE ROOT TITLE ",
+  description: "CODE ROOT DESC.",
+};
 export default function Home() {
-   const metadata = {
-    title: "CODE ROOT",
-    description: "CODE ROOT DESC.",
-  };
   const [inputValue, setInputValue] = useState({
     first_name: "",
     last_name: "",
@@ -148,15 +147,15 @@ export default function Home() {
   };
 
   useEffect(() => {
-    document.title = metadata.title;
+    document.title = metadata2.title;
   }, []);
 
   return (
     <>
       <Head>
         <link rel="canonical" href="https://encipherhealth.com/cogentai" />
-        <title>{metadata.title}</title>
-        <meta name="description" content={`${metadata.description}`} />
+        <title>{metadata2.title}</title>
+        <meta name="description" content={`${metadata2.description}`} />
         <meta
           property="og:title"
           content="Efficient Healthcare Coding Enabled by Real-Time Documentation"

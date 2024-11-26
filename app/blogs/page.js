@@ -12,8 +12,8 @@ const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
   ssr: false,
 });
 export const metadata = {
-  title: "AI-Powered Risk Adjustment Solutions for Healthcare",
-  description: "Transform healthcare coding with AI-driven insights. Enhance accuracy, boost efficiency, and empower revenue growth with Encipher Health.",
+  title: "Blogs Title",
+  description: "Blogs Desc.",
 };
 export default function Home({ item }) {
   return (

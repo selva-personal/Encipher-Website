@@ -12,8 +12,8 @@ const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
   ssr: false,
 });
 export const metadata = {
-  title: "AI Advancements in Revenue Cycle Management",
-  description: "Explore AI's impact on healthcare revenue cycles: accurate coding, predictive analytics, automated claims, personalized patient finances, fraud detection.",
+  title: "AI-Powered Risk Adjustment Solutions for Healthcare",
+  description: "Transform healthcare coding with AI-driven insights. Enhance accuracy, boost efficiency, and empower revenue growth with Encipher Health.",
 };
 export default function Home({ item }) {
   return (

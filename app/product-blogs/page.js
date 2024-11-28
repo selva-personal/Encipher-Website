@@ -73,7 +73,7 @@ export default function Blog7() {
                     </div>
                   </div>
                   <Link
-                    href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
+                    href="/blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     The 5 Essential Features of AI Medical Coding Solutions
@@ -83,7 +83,7 @@ export default function Blog7() {
                     evolving healthcare landscapes.
                   </p>
                   <Link
-                    href="/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
+                    href="/blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700  d-inline-block  ts"
                     style={{ color: "#0d6efd" }}
                   >

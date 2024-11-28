@@ -25,10 +25,10 @@ export default function BlogDetails() {
             name="description"
             content="How to Avoid Pain Points in Radiology Coding: Strategies for Success"
           />
-          <link
+          {/* <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/healthcare-efficiency-the-5-essential-features-of-ai-medical-coding-solutions"
-          ></link>
+            href="https://encipherhealth.com/blogs/risk-adjustment-programs-for-providers-in-value-based-care"
+          ></link> */}
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
             {`

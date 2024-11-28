@@ -27,7 +27,7 @@ export default function BlogDetails() {
           />
           {/* <link
             rel="canonical"
-            href="https://encipherhealth.com/blogs/risk-adjustment-programs-for-providers-in-value-based-care"
+            href="https://encipherhealth.com/blogs/the-5-essential-features-of-ai-medical-coding-solutions"
           ></link> */}
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">

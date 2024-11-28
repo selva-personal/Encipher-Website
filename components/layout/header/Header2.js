@@ -259,7 +259,7 @@ export default function Header2({ scroll }) {
                             pathname ===
                               "/blog/how-encipher-ai-ensures-healthcare-law-compliance" ||
                             pathname ===
-                              "/blogs/risk-adjustment-programs-for-providers-in-value-based-care" ||
+                              "/blogs/the-5-essential-features-of-ai-medical-coding-solutions" ||
                             pathname ===
                               "/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans" ||
                             pathname ===

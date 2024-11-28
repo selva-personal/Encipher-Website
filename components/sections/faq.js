@@ -179,7 +179,7 @@ export default function FaQuestion() {
                   </div>
                   <p className="font-16 font-outfit lineh-26 color-26">
                     Encipher Health provides crucial
-                    <a href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare">
+                    <a href="/blogs/risk-adjustment-programs-for-providers-in-value-based-care">
                       {" "}
                       Risk Adjustment Coding{" "}
                     </a>{" "}

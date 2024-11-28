@@ -77,7 +77,7 @@ export default function ConradAIBlogs() {
                     </div>
                   </div>
                   <Link
-                    href="blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans"
+                    href="blogs/the-crucial-role-of-hcc-coding-in-health-plans"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     The Crucial Role of HCC Coding in

@@ -263,7 +263,7 @@ export default function Header2({ scroll }) {
                             pathname ===
                               "/blog/beyond-boundaries-the-uncharted-potential-of-ai-in-health-plans" ||
                             pathname ===
-                              "/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing" ||
+                              "/blogs/the-modern-approach-to-medical-coding-and-billing" ||
                             pathname ===
                               "/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare" ||
                             pathname ===

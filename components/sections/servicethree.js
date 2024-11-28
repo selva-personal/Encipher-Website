@@ -50,7 +50,7 @@ export default function ServiceThree() {
                 </h1>
                 <p className="font-ks font-16 weight-500 color-hp lineh-26 margin-b24">
                   <a
-                    href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                    href="/blogs/the-modern-approach-to-medical-coding-and-billing"
                     style={{ color: "rgb(39, 54, 255)" }}
                   >
                     Predictive Risk Analysis

@@ -267,7 +267,7 @@ export default function Header2({ scroll }) {
                             pathname ===
                               "/blogs/risk-adjustment-programs-for-providers-in-value-based-care" ||
                             pathname ===
-                              "/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans" ||
+                              "/blogs/the-crucial-role-of-hcc-coding-in-health-plans" ||
                             pathname ===
                               "/blog/elevating-healthcare-8-ai-revolution-in-prospective-risk-adjustment-strategies"
                               ? " havlink"

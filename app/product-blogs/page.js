@@ -32,7 +32,7 @@ export default function Blog7() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                    href="/blogs/the-modern-approach-to-medical-coding-and-billing"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     The Modern Approach to Medical Coding and Billing
@@ -42,7 +42,7 @@ export default function Blog7() {
                     coding and billing.
                   </p>
                   <Link
-                    href="/blog/ai-powered-precision-the-modern-approach-to-medical-coding-and-billing"
+                    href="/blogs/the-modern-approach-to-medical-coding-and-billing"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0d6efd" }}
                   >

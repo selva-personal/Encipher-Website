@@ -34,7 +34,7 @@ export default function ConradAIBlogs() {
                     </span>
                   </div>
                   <Link
-                    href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                    href="/blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="font-lora font-24 lineh-30 weight-500 color-h7 margin-b d-inline-block link-hover ts"
                   >
                     Risk Adjustment Programs for Providers in Value-Based Care
@@ -44,7 +44,7 @@ export default function ConradAIBlogs() {
                     teams administratively.
                   </p>
                   <Link
-                    href="/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare"
+                    href="/blogs/risk-adjustment-programs-for-providers-in-value-based-care"
                     className="read-more-link1 font-ks font-16 lineh-16 color-h7 weight-700 d-inline-block ts"
                     style={{ color: "#0a58ca" }}
                   >

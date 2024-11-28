@@ -12,8 +12,8 @@ const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
   ssr: false,
 });
 export const metadata = {
-  title: "Blogs Title",
-  description: "Blogs Desc.",
+  title: "Blogs on Healthcare Technology & Industry ",
+  description: "Explore the latest technology advancements transforming the healthcare risk adjustment landscape with Encipher Health's specialized blog. Stay ahead of the curve with insightful updates and industry news.",
 };
 export default function Home({ item }) {
   return (

@@ -9,7 +9,7 @@ const blogFeatureData = [
     profilePic: "/assets/images/cogentai/Elevating-Healthcare.png",
     author: "Jane Martin",
     data: "April 24, 2021",
-    class: "/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare",
+    class: "/blogs/risk-adjustment-programs-for-providers-in-value-based-care",
     
   },
   {

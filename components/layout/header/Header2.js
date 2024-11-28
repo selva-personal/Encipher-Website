@@ -265,7 +265,7 @@ export default function Header2({ scroll }) {
                             pathname ===
                               "/blogs/the-modern-approach-to-medical-coding-and-billing" ||
                             pathname ===
-                              "/blog/risk-adjustment-programs-for-providers-in-value-based-healthcare" ||
+                              "/blogs/risk-adjustment-programs-for-providers-in-value-based-care" ||
                             pathname ===
                               "/blog/decoding-reimbursement-the-crucial-role-of-hcc-coding-in-health-plans" ||
                             pathname ===

@@ -255,7 +255,7 @@ export default function Header2({ scroll }) {
                             pathname ===
                               "/blog/ai-advancements-in-revenue-cycle-management" ||
                             pathname ===
-                              "/blog/icd-10-what-medical-coders-need-to-know" ||
+                              "/blogs/icd-10-what-medical-coders-need-to-know" ||
                             pathname ===
                               "/blog/how-encipher-ai-ensures-healthcare-law-compliance" ||
                             pathname ===

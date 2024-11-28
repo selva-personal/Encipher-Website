@@ -71,7 +71,7 @@ export default function Casestudy1() {
               <div className="portfolio-images singleportfolio">
                 <img
                   loading="lazy"
-                  src="/assets/images/home-blog/icd-10-what-medical-coders-need-to-know.png"
+                  src="/assets/images/home-blogs/icd-10-what-medical-coders-need-to-know.png"
                   alt="noImage"
                 />
               </div>
@@ -91,7 +91,7 @@ export default function Casestudy1() {
                     classification.
                   </p>
                   <Link
-                    href="/blog/icd-10-what-medical-coders-need-to-know"
+                    href="/blogs/icd-10-what-medical-coders-need-to-know"
                     className="font-16 font-outfit weight-700 color lineh-26 ts text-uppercase margin-t30 d-inline-block learn-more1 learn-more"
                   >
                     LEARN MORE{" "}

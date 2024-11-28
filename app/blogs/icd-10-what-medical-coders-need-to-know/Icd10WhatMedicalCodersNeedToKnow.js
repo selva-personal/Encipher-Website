@@ -21,7 +21,7 @@ export default function Icd10WhatMedicalCodersNeedToKnow() {
         <Head>
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/icd-10-what-medical-coders-need-to-know"
+            href="https://encipherhealth.com/blogs/icd-10-what-medical-coders-need-to-know"
           ></link>
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">

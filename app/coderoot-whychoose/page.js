@@ -10,12 +10,12 @@ const FeatureImgTwo = () => {
 
   const handleLeftClick = () => {
     setShowFirstList(true);
-    setIsRightDisabled(false); 
+    setIsRightDisabled(false);
   };
 
   const handleRightClick = () => {
     setShowFirstList(false);
-    setIsRightDisabled(true); 
+    setIsRightDisabled(true);
   };
 
   return (
@@ -32,8 +32,8 @@ const FeatureImgTwo = () => {
                   width={120}
                   height={100}
                   layout="responsive"
-                  src="/assets/images/code-root/Frame123.png"
-                  alt="feature img"
+                  src="/assets/images/code-root/code-root-frame.png"
+                  alt="code-root-frame"
                   className="img-fluid shadow rounded-custom"
                   style={{ borderRadius: "20px" }}
                 />

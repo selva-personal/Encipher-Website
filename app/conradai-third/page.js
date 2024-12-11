@@ -50,8 +50,8 @@ const FeatureImgContentTwo = () => {
                   <div className="icon-box  rounded me-4 secondCardColor2 zoom-image">
                     <span className="fas text-white">
                       <img
-                        src="/assets/images/conrodAI/streamlined-workflow -integration.png"
-                        alt="advanced-data-processing"
+                        src="/assets/images/conrodAI/streamlined-workflow-integration.png"
+                        alt="streamlined-workflow-integration"
                       />
                     </span>
                   </div>

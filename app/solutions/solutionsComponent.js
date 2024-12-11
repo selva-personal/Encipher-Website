@@ -33,11 +33,9 @@ export default function SolutionsComponent() {
     }
   };
 
-
   return (
     <>
       <Head>
-        
         <link rel="canonical" href="https://encipherhealth.com/solutions" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -409,8 +407,8 @@ export default function SolutionsComponent() {
               >
                 <div className="client4-img1" style={{ height: "100%" }}>
                   <img
-                    src="/assets/images/solutions/Integrated-Digital-Health-Data-Acquisition-solutions.png"
-                    alt="noImage"
+                    src="/assets/images/solutions/integrated-digital-health-data-acquisition-solutions.png"
+                    alt="integrated-digital-health-data-acquisition-solutions"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -432,8 +430,8 @@ export default function SolutionsComponent() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/solutions/Risk-Adjustment-solutions.png"
-                    alt="noImage"
+                    src="/assets/images/solutions/risk-adjustment-solutions.png"
+                    alt="risk-adjustment-solutions"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -934,8 +932,8 @@ export default function SolutionsComponent() {
                                   <button className="btn" onClick={toggleVideo}>
                                     <img
                                       loading="lazy"
-                                      src="/assets/images/video/buttonPause.png"
-                                      alt="noImage"
+                                      src="/assets/images/video/button-pause.png"
+                                      alt="button-pause"
                                       style={{ height: "60px" }}
                                     ></img>
                                   </button>

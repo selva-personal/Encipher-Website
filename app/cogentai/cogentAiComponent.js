@@ -176,13 +176,13 @@ export default function CogentAiComponent() {
                   <div className="about-author-imges">
                     <div className="about1-img">
                       <img
-                        src="/assets/images/cogentai/Cogentai-Dashboard.png"
-                        alt="noImage"
+                        src="/assets/images/cogentai/cogentai-dashboard.png"
+                        alt="cogentai-dashboard"
                         className="about-img"
                       />
                       <img
-                        src="/assets/images/cogentai/elementor4.png"
-                        alt="noImage"
+                        src="/assets/images/cogentai/elementor-4.png"
+                        alt="elementor-4"
                         className="elementor-4"
                       />
                     </div>
@@ -193,9 +193,9 @@ export default function CogentAiComponent() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/raf-totalizer/1.png"
-                        alt="noImage"
-                        className="about-img2 aniamtion-key-2 "
+                        src="/assets/images/raf-totalizer/cogent-ai-logo.png"
+                        alt="cogent-ai-logo"
+                        className="about-img2 aniamtion-key-2"
                         style={{
                           width: "250px",
                           borderRadius: "20px",
@@ -348,8 +348,8 @@ export default function CogentAiComponent() {
                     </div>
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/cogentai/Polygon25.png"
-                        alt="noImage"
+                        src="/assets/images/cogentai/polygon-25.png"
+                        alt="polygon-25"
                         className="plygon1 ts"
                       />
 
@@ -390,8 +390,8 @@ export default function CogentAiComponent() {
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
                         loading="lazy"
-                        src="/assets/images/cogentai/Polygon24.png"
-                        alt="noImage"
+                        src="/assets/images/cogentai/polygon-24.png"
+                        alt="polygon-24"
                         className="plygon1 ts"
                       />
 
@@ -432,8 +432,8 @@ export default function CogentAiComponent() {
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
                         loading="lazy"
-                        src="/assets/images/cogentai/Polygon21.png"
-                        alt="noImage"
+                        src="/assets/images/cogentai/polygon-21.png"
+                        alt="polygon-21"
                         className="plygon1 ts"
                       />
 
@@ -479,8 +479,8 @@ export default function CogentAiComponent() {
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
                         loading="lazy"
-                        src="/assets/images/cogentai/Polygon22.png"
-                        alt="noImage"
+                        src="/assets/images/cogentai/polygon-22.png"
+                        alt="polygon-22"
                         className="plygon1 ts"
                       />
 

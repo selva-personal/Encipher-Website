@@ -130,8 +130,6 @@ export default function SedateAiComponent() {
     setErrors(newErrors);
   };
 
- 
-
   return (
     <>
       <Head>
@@ -182,8 +180,8 @@ export default function SedateAiComponent() {
                         className="about-img"
                       />
                       <img
-                        src="/assets/images/sedateai/elementor4.png"
-                        alt="noImage"
+                        src="/assets/images/sedateai/elementor-4.png"
+                        alt="elementor-4"
                         className="elementor-4"
                       />
                     </div>
@@ -194,8 +192,8 @@ export default function SedateAiComponent() {
                       data-aos-duration={1200}
                     >
                       <img
-                        src="/assets/images/sedateai/sedateAI-logo.png"
-                        alt="noImage"
+                        src="/assets/images/sedateai/sedate-ai-logo.png"
+                        alt="sedate-ai-logo"
                         className="about-img2 aniamtion-key-2"
                         style={{
                           borderRadius: "20px",
@@ -348,8 +346,8 @@ export default function SedateAiComponent() {
                     </div>
                     <div className="work-textarea " style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/sedateai/Polygon25.png"
-                        alt="noImage"
+                        src="/assets/images/sedateai/polygon-25.png"
+                        alt="polygon-25"
                         className="plygon1 ts"
                       />
 
@@ -388,8 +386,8 @@ export default function SedateAiComponent() {
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/sedateai/Polygon24.png"
-                        alt="noImage"
+                        src="/assets/images/sedateai/polygon-24.png"
+                        alt="polygon-24"
                         className="plygon1 ts"
                       />
 
@@ -426,8 +424,8 @@ export default function SedateAiComponent() {
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/sedateai/Polygon21.png"
-                        alt="noImage"
+                        src="/assets/images/sedateai/polygon-21.png"
+                        alt="polygon-21"
                         className="plygon1 ts"
                       />
 
@@ -466,8 +464,8 @@ export default function SedateAiComponent() {
                     </div>
                     <div className="work-textarea" style={{ height: "143px" }}>
                       <img
-                        src="/assets/images/sedateai/Polygon22.png"
-                        alt="noImage"
+                        src="/assets/images/sedateai/polygon-22.png"
+                        alt="polygon-22"
                         className="plygon1 ts"
                       />
 

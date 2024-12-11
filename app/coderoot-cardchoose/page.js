@@ -43,8 +43,8 @@ export default function DigiSerives() {
                 <img
                   loading="lazy"
                   width={40}
-                  src="/assets/images/code-root/Advanced-Coding-Automation.png"
-                  alt="noImage"
+                  src="/assets/images/code-root/advanced-coding-automation.png"
+                  alt="advanced-coding-automation"
                 />
               </div>
               <h3 className="h5">Advanced Coding Automation</h3>
@@ -70,8 +70,8 @@ export default function DigiSerives() {
                 <img
                   loading="lazy"
                   width={40}
-                  src="/assets/images/code-root/Improve-Operational-Performance-white.png"
-                  alt="noImage"
+                  src="/assets/images/code-root/improve-operational-performance-white.png"
+                  alt="improve-operational-performance-white"
                 />
               </div>
               <h3 className="h5">Improve Operational Performance</h3>
@@ -124,8 +124,8 @@ export default function DigiSerives() {
                 <img
                   loading="lazy"
                   width={40}
-                  src="/assets/images/code-root/Simplify-Administrative-Tasks.png"
-                  alt="noImage"
+                  src="/assets/images/code-root/simplify-administrative-tasks.png"
+                  alt="simplify-administrative-tasks"
                 />
               </div>
               <h3 className="h5">Simplify Administrative Tasks</h3>

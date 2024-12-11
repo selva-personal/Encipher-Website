@@ -43,8 +43,8 @@ export default function WorkProcessFive() {
                 className="d-flex justify-content-center align-items-center firstCardColor1 zoom-image"
               >
                 <img
-                  src="/assets/images/conrodAI/Optimize-Workflow-Efficienct.png"
-                  alt="icon"
+                  src="/assets/images/conrodAI/optimize-workflow-efficienct.png"
+                  alt="optimize-workflow-efficienct"
                   style={{
                     transition: "transform 0.3s ease",
                   }}
@@ -72,8 +72,8 @@ export default function WorkProcessFive() {
                 className="d-flex justify-content-center align-items-center secondCardColor2 zoom-image"
               >
                 <img
-                  src="/assets/images/conrodAI/Enhance-Diagnostic-Accuracy-white.png"
-                  alt="icon"
+                  src="/assets/images/conrodAI/enhance-diagnostic-accuracy-white.png"
+                  alt="enhance-diagnostic-accuracy-white"
                 />
               </div>
 
@@ -98,8 +98,8 @@ export default function WorkProcessFive() {
                 className="d-flex justify-content-center align-items-center thirdCardColor3 zoom-image"
               >
                 <img
-                  src="/assets/images/conrodAI/Radiologist-Burnout.png"
-                  alt="icon"
+                  src="/assets/images/conrodAI/radiologist-burnout.png"
+                  alt="radiologist-burnout"
                 />
               </div>
               <h6 className="mt-3">Reduce Radiologist Burnout</h6>
@@ -123,8 +123,8 @@ export default function WorkProcessFive() {
                 className="d-flex justify-content-center align-items-center fourthCardColor4 zoom-image"
               >
                 <img
-                  src="/assets/images/conrodAI/Complete-Performance-Review.png"
-                  alt="icon"
+                  src="/assets/images/conrodAI/complete-performance-review.png"
+                  alt="complete-performance-review"
                 />
               </div>
               <h6 className="mt-3">Complete Performance Review</h6>

@@ -178,8 +178,8 @@ const HeroSectionFourth = ({ bgDark }) => {
                   }}
                 />
                 <img
-                  src="/assets/images/cogentai/elementor4.png"
-                  alt="noImage"
+                  src="/assets/images/cogentai/elementor-4.png"
+                  alt="elementor-4"
                   className="elementor-4"
                 />
               </div>

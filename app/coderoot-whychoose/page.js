@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import Image from "next/image";
+// import Image from "next/image";
 import "./styles.css";
 import { LeftOutlined, RightOutlined } from "@ant-design/icons";
 
@@ -28,9 +28,8 @@ const FeatureImgTwo = () => {
           <div className="row align-items-center justify-content-between">
             <div className="col-lg-6 col-md-6">
               <div className="image-wrap mb-5 mb-md-0">
-                <Image
-                  width={120}
-                  height={100}
+                {/* ImageUrl corruption check */}
+                <img
                   layout="responsive"
                   src="/assets/images/code-root/code-root-frame.png"
                   alt="code-root-frame"

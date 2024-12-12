@@ -23,7 +23,7 @@ export default function Blog7() {
             >
               <div className=" blog7boxarea">
                 <div className="blog1-img">
-                  <img src="/assets/images/sectionimg/blog4.png" alt="" />
+                  <img src="/assets/images/sectioning/blog4.png" alt="blog4" />
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
@@ -62,7 +62,7 @@ export default function Blog7() {
             >
               <div className=" blog7boxarea">
                 <div className="blog1-img">
-                  <img src="/assets/images/sectionimg/blog5.png" alt="" />
+                  <img src="/assets/images/sectioning/blog5.png" alt="blog5" />
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
@@ -103,7 +103,7 @@ export default function Blog7() {
             >
               <div className=" blog7boxarea">
                 <div className="blog1-img">
-                  <img src="/assets/images/sectionimg/blog6.png" alt="" />
+                  <img src="/assets/images/sectioning/blog6.png" alt="blog6" />
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">

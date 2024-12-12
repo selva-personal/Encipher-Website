@@ -33,7 +33,7 @@ const FeatureImgContentTwo = () => {
                   <div className="icon-box rounded me-4 firstCardColor1 zoom-image">
                     <span className="fas text-white ">
                       <img
-                        src="/assets/images/conrodAI/advanced-data-processing.png"
+                        src="/assets/images/conrodai/advanced-data-processing.png"
                         alt="advanced-data-processing"
                       />
                     </span>
@@ -50,7 +50,7 @@ const FeatureImgContentTwo = () => {
                   <div className="icon-box  rounded me-4 secondCardColor2 zoom-image">
                     <span className="fas text-white">
                       <img
-                        src="/assets/images/conrodAI/streamlined-workflow-integration.png"
+                        src="/assets/images/conrodai/streamlined-workflow-integration.png"
                         alt="streamlined-workflow-integration"
                       />
                     </span>
@@ -67,7 +67,7 @@ const FeatureImgContentTwo = () => {
                   <div className="icon-box  rounded me-4 thirdCardColor3 zoom-image">
                     <span className="fas text-white">
                       <img
-                        src="/assets/images/conrodAI/enhanced-diagnostic-support.png"
+                        src="/assets/images/conrodai/enhanced-diagnostic-support.png"
                         alt="advanced-data-processing"
                       />
                     </span>
@@ -84,7 +84,7 @@ const FeatureImgContentTwo = () => {
                   <div className="icon-box  rounded me-4 fourthCardColor4 zoom-image">
                     <span className="fas text-white">
                       <img
-                        src="/assets/images/conrodAI/enhanced-performance-monitoring.png"
+                        src="/assets/images/conrodai/enhanced-performance-monitoring.png"
                         alt="advanced-data-processing"
                         style={{ width: "80%" }}
                       />

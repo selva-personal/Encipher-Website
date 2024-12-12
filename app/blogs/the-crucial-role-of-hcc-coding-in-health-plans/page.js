@@ -89,8 +89,7 @@ export default function BlogDetails() {
                         </div>
                         <img
                           loading="lazy"
-                          //
-                          src={`/assets/images/sectionimg/${blogPost.img}`}
+                          src={`/assets/images/sectioning/${blogPost.img}`}
                           alt="noImage"
                           className="w-100 innerimg"
                         />

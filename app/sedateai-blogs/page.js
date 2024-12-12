@@ -23,7 +23,7 @@ export default function SedateAIBlogs() {
             >
               <div className=" blog7boxarea">
                 <div className="blog1-img">
-                  <img src="/assets/images/sectionimg/blog4.png" alt="" />
+                  <img src="/assets/images/sectioning/blog4.png" alt="blog4" />
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
@@ -39,7 +39,10 @@ export default function SedateAIBlogs() {
                   >
                     The 5 Essential Features of AI Medical Coding Solutions
                   </Link>
-                  <p className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts" style={{textAlign:"justify"}}>
+                  <p
+                    className="font-16 font-ks lineh-26 weight-500 color-hp margin-b ts"
+                    style={{ textAlign: "justify" }}
+                  >
                     Artificial intelligence reshapes medical coding amidst
                     evolving healthcare landscapes.
                   </p>
@@ -64,7 +67,7 @@ export default function SedateAIBlogs() {
             >
               <div className=" blog7boxarea">
                 <div className="blog1-img">
-                  <img src="/assets/images/sectionimg/blog5.png" alt="" />
+                  <img src="/assets/images/sectioning/blog5.png" alt="blog5" />
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">
@@ -107,7 +110,7 @@ export default function SedateAIBlogs() {
             >
               <div className=" blog7boxarea">
                 <div className="blog1-img">
-                  <img src="/assets/images/sectionimg/blog6.png" alt="" />
+                  <img src="/assets/images/sectioning/blog6.png" alt="blog6" />
                 </div>
                 <div className=" blog-pdding2">
                   <div className="blog1-text">

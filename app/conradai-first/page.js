@@ -147,7 +147,7 @@ const EventTwo = ({ bgDark }) => {
               <div className="about-author-imges">
                 <div className="about1-img">
                   <img
-                    src="/assets/images/conrodAI/conrad-description-image.png"
+                    src="/assets/images/conrodai/conrad-description-image.png"
                     alt="conrad-description-image"
                     className="about-img"
                     style={{ borderRadius: "20px" }}
@@ -169,7 +169,7 @@ const EventTwo = ({ bgDark }) => {
                   data-aos-duration={1200}
                 >
                   <img
-                    src="/assets/images/conrodAI/conrad-ai-logo.png"
+                    src="/assets/images/conrodai/conradai-logo.png"
                     alt="conrad-ai-logo"
                     className="about-img2 aniamtion-key-2 "
                     style={{ width: "250px" }}

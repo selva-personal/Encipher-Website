@@ -138,10 +138,10 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         alignItems: "center",
                       }}
                     >
-                      <h3 className="top-head font-outfit">
+                      <h1 className="top-head font-outfit">
                         Transform Patient Care Delivery with Accurate RAF
                         Totalizer
-                      </h3>
+                      </h1>
                       <p className="second-head font-outfit">
                         Optimize patient care and secure reimbursements with
                         precise RAF scoring. Enhance compliance and streamline

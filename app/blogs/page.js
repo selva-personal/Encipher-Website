@@ -13,7 +13,8 @@ const Cta3 = dynamic(() => import("@/components/sections/Cta3"), {
 });
 export const metadata = {
   title: "Blogs on Healthcare Technology & Industry ",
-  description: "Explore the latest technology advancements transforming the healthcare risk adjustment landscape with Encipher Health's specialized blog. Stay ahead of the curve with insightful updates and industry news.",
+  description:
+    "Explore the latest technology advancements transforming the healthcare risk adjustment landscape with Encipher Health's specialized blog. Stay ahead of the curve with insightful updates and industry news.",
 };
 export default function Home({ item }) {
   return (
@@ -42,7 +43,15 @@ export default function Home({ item }) {
         </Script>
       </Head>
 
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Our Blogs">
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle={
+          <>
+            <h1>Our Blogs</h1>
+          </>
+        }
+      >
         <div>
           <div className="cloginner-3-sevtion-area  ">
             <div

@@ -157,7 +157,11 @@ export default function ContactComponent() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="Get in touch with us! "
+        breadcrumbTitle={
+          <>
+            <h1>Get in touch with us! </h1>
+          </>
+        }
       >
         <div>
           <ContactFormDesign />

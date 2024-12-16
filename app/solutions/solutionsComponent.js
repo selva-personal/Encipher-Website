@@ -683,8 +683,8 @@ export default function SolutionsComponent() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/solutions/Interoperability-solutions.jpg"
-                    alt="noImage"
+                    src="/assets/images/solutions/interoperability-solutions.jpg"
+                    alt="interoperability-solutions"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />

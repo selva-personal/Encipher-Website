@@ -35,7 +35,15 @@ export default function InfographicsComponent() {
         </Script>
       </Head>
 
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Infographics">
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle={
+          <>
+            <h1>Infographics</h1>
+          </>
+        }
+      >
         <div className=" section-padding8" style={{ padding: "34px 0 33px" }}>
           <div className="container " style={{ marginBottom: "36px" }}>
             <div className="row" style={{ width: "100%" }}>

@@ -285,9 +285,9 @@ export default function ServiceCamp() {
                   className="case-study-header text-center margin-b60"
                   style={{ marginBottom: "23px" }}
                 >
-                  <h2 className="font-outfit font-44 weight-600 lineh-52 color-17">
+                  <h1 className="font-outfit font-44 weight-600 lineh-52 color-17">
                     Healthcare Optimization Services
-                  </h2>
+                  </h1>
                 </div>
               </div>
             </div>

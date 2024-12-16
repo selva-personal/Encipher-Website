@@ -7,8 +7,10 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
   ssr: false,
 });
 export const metadata = {
-  title: "About Us | Encipher Health - AI Transforming Healthcare Reimbursements",
-  description: "We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions.",
+  title:
+    "About Us | Encipher Health - AI Transforming Healthcare Reimbursements",
+  description:
+    "We are revolutionizing the healthcare risk adjustment arena for payers, providers, and medical coders through our AI-powered solutions.",
 };
 export default function Home() {
   const ourmissionimage = "/assets/images/about-us/our-mission-image.png";
@@ -44,7 +46,11 @@ export default function Home() {
       <Layout
         headerStyle={2}
         footerStyle={2}
-        breadcrumbTitle="About Us"
+        breadcrumbTitle={
+          <>
+            <h1>About Us</h1>
+          </>
+        }
         title="about"
         description="desc"
       >

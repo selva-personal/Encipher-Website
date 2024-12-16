@@ -16,14 +16,15 @@ const Layout = dynamic(() => import("@/components/layout/Layout"), {
 });
 export const metadata = {
   title: "Case Study Precision Coding Challenge",
-  description: "Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization.",
+  description:
+    "Discover how Encipher Health's automated coding solution transformed a healthcare provider's manual coding challenges, leading to accurate RAF scores and revenue optimization.",
 };
 export default function Home() {
   return (
     <>
       <Head>
-      <title>{metadata.title}</title>
-      <meta name="description" content={`${metadata.description}`} />
+        <title>{metadata.title}</title>
+        <meta name="description" content={`${metadata.description}`} />
         <link rel="canonical" href="https://encipherhealth.com/casestudy" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
@@ -45,7 +46,15 @@ export default function Home() {
         </Script>
       </Head>
 
-      <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Case Study">
+      <Layout
+        headerStyle={2}
+        footerStyle={2}
+        breadcrumbTitle={
+          <>
+            <h1>Case Study</h1>
+          </>
+        }
+      >
         <div>
           <div className="blogleft-section-area section-padding5">
             <div className="container">

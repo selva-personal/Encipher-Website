@@ -83,14 +83,18 @@ export default function Home() {
           src="/_next/static/chunks/app/layout.js"
           defer={true}
         ></Script>
-        <Script type="application/ld+json">
-          {`
-         "@context": "http://www.schema.org",
-         "@type": "WebSite",
-         "name": "Encipher Health",
-         "alternateName": "Encipher Health Inc.",
-          "url": "https://encipherhealth.com/"
-         `}
+        <Script type="application/ld+json" id="structured-data">
+          {JSON.stringify({
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            name: "Encipher Health",
+            url: "https://encipherhealth.com/",
+            potentialAction: {
+              "@type": "SearchAction",
+              target: "https://encipherhealth.com/{search_term_string}",
+              "query-input": "required name=search_term_string",
+            },
+          })}
         </Script>
       </Head>
 

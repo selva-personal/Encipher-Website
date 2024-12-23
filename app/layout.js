@@ -1,5 +1,5 @@
 import Head from "next/head";
-import { Outfit, } from 'next/font/google'
+import { Outfit } from "next/font/google";
 import "../public/assets/css/plugins/bootstrap.min.css";
 import "../public/assets/css/plugins/font-awesome-pro.css";
 import "../public/assets/css/plugins/nice-select.css";
@@ -14,13 +14,12 @@ import "../public/assets/css/master.css";
 import "../public/assets/css/plugins/responsive.css";
 import Script from "next/script";
 
-
 const outfit = Outfit({
-  weight: ['400', '500', '600', '700', '800', '900'],
-  subsets: ['latin'],
+  weight: ["400", "500", "600", "700", "800", "900"],
+  subsets: ["latin"],
   variable: "--outfit-font-family",
-  display: 'swap',
-})
+  display: "swap",
+});
 
 export const metadata = {
   title: "AI-Powered Risk Adjustment Solutions for Healthcare",
@@ -42,7 +41,30 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
           type="text/css"
         /> */}
-
+        <script type="application/ld+json">
+          {`{
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "name": "Encipher Health",
+            "url": "https://encipherhealth.com/",
+            "description": "Explore the impact of AI on healthcare reimbursements, streamlining processes and improving accuracy to ensure timely payments and better patient care.",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Encipher Health",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://encipherhealth.com/logo.png",
+                "width": 600,
+                "height": 60
+              }
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://encipherhealth.com/search?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }`}
+        </script>
         <link rel="stylesheet" href="../public/assets/css/master.css"></link>
         <link
           rel="import"
@@ -99,13 +121,12 @@ export default function RootLayout({ children }) {
       </Head>
 
       <body
-      className={`${outfit.variable}`}
+        className={`${outfit.variable}`}
         style={{
           background: "white",
           margin: 0,
           padding: 0,
           width: "100%",
-        
         }}
       >
         <noscript>

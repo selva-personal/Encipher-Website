@@ -60,6 +60,30 @@ export default function Layout({
           "url": "https://encipherhealth.com/"
          `}
         </Script>
+        <script type="application/ld+json">
+          {`{
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "name": "Encipher Health",
+            "url": "https://encipherhealth.com/",
+            "description": "Explore the impact of AI on healthcare reimbursements, streamlining processes and improving accuracy to ensure timely payments and better patient care.",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Encipher Health",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://encipherhealth.com/logo.png",
+                "width": 600,
+                "height": 60
+              }
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://encipherhealth.com/search?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }`}
+        </script>
       </Head>
 
       {headerStyle == 2 ? (

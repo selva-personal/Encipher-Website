@@ -205,7 +205,8 @@ export default function Footer2() {
                 {" "}
                 <div className="font-outfit font-16 lineh-26 weight-400 ">
                   {" "}
-                  © 2024 Encipher Health Inc. All rights reserved.
+                  © {new Date().getFullYear()} Encipher Health Inc. All rights
+                  reserved.
                 </div>
               </p>
             </div>

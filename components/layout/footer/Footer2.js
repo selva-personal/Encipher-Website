@@ -61,9 +61,9 @@ export default function Footer2() {
                   style={{ width: "29%" }}
                 >
                   <div className="our-service-area">
-                    <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
+                    <h2 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                       Useful Links
-                    </h1>
+                    </h2>
                     <div className="servicefooter-list">
                       <ul>
                         <li>
@@ -112,9 +112,9 @@ export default function Footer2() {
                 </div>
                 <div className="col-lg-2 col-md-6">
                   <div className="our-service-area" style={{ width: "266px" }}>
-                    <h1 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
+                    <h2 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                       Contact Us
-                    </h1>
+                    </h2>
                     <div className="servicefooter-list">
                       <ul>
                         <li>

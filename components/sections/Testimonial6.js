@@ -147,12 +147,12 @@ export default function Testimonial6() {
                     {/* <img src="/assets/images/sectionimg/Untitled design 7.png" alt="noImage" /> */}
                   </div>
                   <div className="names-text">
-                    <h1
+                    <h3
                       className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11"
                       style={{ textAlign: "left" }}
                     >
                       Vignesh Kumar Ezhilarasan{" "}
-                    </h1>
+                    </h3>
                     <p className="font-14 weight-500 color-26 font-nunito ">
                       Founder | Director @ ALPINE PRO HEALTH LLP
                     </p>
@@ -210,12 +210,12 @@ export default function Testimonial6() {
                     {/* <img src="/assets/images/sectionimg/Untitled design 7.png" alt="noImage" /> */}
                   </div>
                   <div className="names-text">
-                    <h1
+                    <h3
                       className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11"
                       style={{ textAlign: "left" }}
                     >
                       Priyadharshini
-                    </h1>
+                    </h3>
                     <p className="font-14 weight-500 color-26 font-nunito ">
                       Coding Manager @ 247 HealthMedPro
                     </p>
@@ -273,12 +273,12 @@ export default function Testimonial6() {
                     {/* <img src="/assets/images/sectionimg/Untitled design 7.png" alt="noImage" /> */}
                   </div>
                   <div className="names-text">
-                    <h1
+                    <h3
                       className="font-16 font-nunito lineh-16 color37 weight-600 margin-b11"
                       style={{ textAlign: "left" }}
                     >
                       Logesh Ramesh
-                    </h1>
+                    </h3>
                     <p className="font-14 weight-500 color-26 font-nunito ">
                       Technical Manger @ 3470
                     </p>

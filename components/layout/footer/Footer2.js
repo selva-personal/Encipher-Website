@@ -118,20 +118,26 @@ export default function Footer2() {
                     <div className="servicefooter-list">
                       <ul>
                         <li>
-                          <div className="email4">
-                            <img
-                              loading="lazy"
-                              style={{ width: "7%" }}
-                              // src="/assets/images/icons/email4.svg"
-                              src="/assets/images/icons/email4.webp"
-                              alt="noImage"
-                            />
-                            <div
-                              className="font-16 lineh-24 color-21 weight-400 font-outfit"
-                              style={{ marginLeft: "13px" }}
+                          <div className="email4 row align-items-center">
+                            <a
+                              href="mailto:contact@encipherhealth.com"
+                              className="d-flex align-items-center text-decoration-none w-100"
                             >
-                              contact@encipherhealth.com
-                            </div>
+                              <div className="col-auto">
+                                <img
+                                  loading="lazy"
+                                  className="img-fluid"
+                                  style={{ width: "20px" }}
+                                  src="/assets/images/icons/email4.webp"
+                                  alt="Email"
+                                />
+                              </div>
+                              <div className="col">
+                                <div className="font-16 lineh-24 color-21 weight-400 font-outfit">
+                                  <span style={{marginLeft:"12px"}}>contact@encipherhealth.com</span>
+                                </div>
+                              </div>
+                            </a>
                           </div>
                         </li>
                         <li style={{ marginBottom: "36px" }}>

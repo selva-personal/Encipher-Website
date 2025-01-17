@@ -12,6 +12,10 @@ function page() {
       <Head>
         <title>{metadata.title}</title>
         <meta name="description" content={`${metadata.description}`} />
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/blogs/the-crucial-role-of-hcc-coding-in-health-plans"
+        />
       </Head>
       <TheModernApproachToMedicalCodingAndBilling />
     </div>

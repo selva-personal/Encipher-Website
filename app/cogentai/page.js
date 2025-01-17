@@ -1,5 +1,5 @@
-import React from 'react'
-import CogentAiComponent from './cogentAiComponent'
+import React from "react";
+import CogentAiComponent from "./cogentAiComponent";
 import Head from "next/head";
 export const metadata = {
   title: "Healthcare Specialized Multi speciality Coding Solutions",
@@ -9,13 +9,14 @@ export const metadata = {
 function page() {
   return (
     <div>
-       <Head>
+      <Head>
         <title>{metadata.title}</title>
         <meta name="description" content={`${metadata.description}`} />
+        <link rel="canonical" href="https://encipherhealth.com/blogs" />
       </Head>
       <CogentAiComponent />
-      </div>
-  )
+    </div>
+  );
 }
 
-export default page
+export default page;

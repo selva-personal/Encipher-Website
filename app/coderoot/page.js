@@ -13,6 +13,7 @@ function page() {
       <Head>
         <title>{metadata.title}</title>
         <meta name="description" content={`${metadata.description}`} />
+        <link rel="canonical" href="https://encipherhealth.com/blogs" />
       </Head>
       <CoderootComponent />
     </div>

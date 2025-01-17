@@ -12,6 +12,11 @@ function page() {
       <Head>
         <title>{metadata.title}</title>
         <meta name="description" content={`${metadata.description}`} />
+        ICD-10: What Medical Coders Need to Know
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/blogs/icd-10-what-medical-coders-need-to-know"
+        />
       </Head>
       <The5EssentialFeaturesOfAiMedicalCodingSolutions />
     </div>

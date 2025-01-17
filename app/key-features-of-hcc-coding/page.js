@@ -5,22 +5,17 @@ import Head from "next/head";
 import Script from "next/script";
 
 export const metadata = {
-  title:
-    "Key Features of HCC Coding",
+  title: "Key Features of HCC Coding",
   description:
     "Unlock the potential of HCC coding for precise risk stratification, enhanced reimbursement, and compliance. Transform your coding strategy with AI efficiency!",
 };
 export default function Home() {
-
   return (
     <>
       <Head>
         <title>{metadata.title}</title>
         <meta name="description" content={`${metadata.description}`} />
-        <link
-          rel="canonical"
-          href="https://encipherhealth.com/key-features-of-hcc-coding"
-        />
+        <link rel="canonical" href="https://encipherhealth.com" />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
         <Script id="google-analytics" strategy="lazyOnload">
           {`

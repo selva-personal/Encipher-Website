@@ -1,5 +1,5 @@
-import React from 'react'
-import Icd10WhatMedicalCodersNeedToKnow from './Icd10WhatMedicalCodersNeedToKnow'
+import React from "react";
+import Icd10WhatMedicalCodersNeedToKnow from "./Icd10WhatMedicalCodersNeedToKnow";
 import Head from "next/head";
 export const metadata = {
   title: "ICD-10: Essential Guide for Medical Coders.",
@@ -12,10 +12,14 @@ function page() {
       <Head>
         <title>{metadata.title}</title>
         <meta name="description" content={`${metadata.description}`} />
+        <link
+          rel="canonical"
+          href="https://encipherhealth.com/blogs/the-5-essential-features-of-ai-medical-coding-solutions"
+        />
       </Head>
       <Icd10WhatMedicalCodersNeedToKnow />
     </div>
-  )
+  );
 }
 
-export default page
+export default page;

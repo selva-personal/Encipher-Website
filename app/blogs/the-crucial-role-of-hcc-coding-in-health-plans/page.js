@@ -28,8 +28,8 @@ export default function BlogDetails() {
           <meta name="description" content={`${metadata.description}`} />
           <link
             rel="canonical"
-            href="https://encipherhealth.com/blog/how-encipher-ai-ensures-healthcare-law-compliance"
-          ></link>
+            href="https://encipherhealth.com/blogs/the-modern-approach-to-medical-coding-and-billing"
+          />
           <Script src="https://www.googletagmanager.com/gtag/js?id=G-GJHSNQ0VR0" />
           <Script id="google-analytics" strategy="lazyOnload">
             {`

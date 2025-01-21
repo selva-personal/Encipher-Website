@@ -20,7 +20,7 @@ const HeroSectionFourth = ({ bgDark }) => {
         <div className="row align-items-center justify-content-lg-between">
           <div className="col-xl-5 col-lg-5">
             <div className="welcome2-textarea">
-              <h2 className="font-outfit font-ELogo256 weight-600 lineh-64 color-1  text-danger ">
+              <h2 className="font-outfit font-ELogo256 weight-600 lineh-64 color-1 fs-1 text-danger">
                 CodeRoot
               </h2>
 

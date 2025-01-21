@@ -28,16 +28,16 @@ const EventTwo = ({ bgDark }) => {
           <div className="row align-items-center justify-content-lg-between">
             <div className="col-xl-5 col-lg-5">
               <div className="welcome2-textarea">
-                <h2
-                  className="font-outfit font-ELogo256 weight-600 lineh-64 color-1 "
+                <h1
+                  className="font-outfit font-ELogo256 weight-600 lineh-64 fs-1 color-1 "
                   style={{ color: "#ff3951" }}
                 >
                   Conrad AI
-                </h2>
+                </h1>
 
-                <h3 className="font-outfit font-ELogo256 weight-600 lineh-35 color-17 mb-2">
+                <h2 className="font-outfit font-ELogo256 weight-600 lineh-35 fs-2 color-17 mb-2">
                   Transforming Radiology with Advanced Automation and AI
-                </h3>
+                </h2>
                 <p className="font-16 lineh-26 color-17 weight-400 font-outfit mb-2">
                   Conrad AI is a cutting-edge radiology automation tool designed
                   to elevate diagnostic accuracy and streamline radiology

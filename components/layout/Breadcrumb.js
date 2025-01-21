@@ -52,10 +52,10 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         alignItems: "center",
                       }}
                     >
-                      <h3 className="top-head font-outfit">
+                      <h1 className="top-head font-outfit">
                         Optimize Efficiency and Reduce Costs with AI-Driven
                         Coding and Auditing Solutions
-                      </h3>
+                      </h1>
                       <p className="second-head font-outfit">
                         Elevate your retrospective, prospective, and concurrent
                         risk adjustment accuracy, efficiency, and significance
@@ -100,9 +100,9 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         alignItems: "center",
                       }}
                     >
-                      <h3 className="top-head font-outfit">
+                      <h1 className="top-head font-outfit">
                         Seamless Electronic Medical Data Aggregation
-                      </h3>
+                      </h1>
                       <p className="second-head font-outfit">
                         Efficiently gather the data your organization needs with
                         flexible data acquisition services from EHRs, designed
@@ -177,10 +177,10 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         alignItems: "center",
                       }}
                     >
-                      <h3 className="top-head font-outfit">
+                      <h1 className="top-head font-outfit">
                         Revolutionizing Healthcare with AI Powered Radiology
                         Automation Solutions
-                      </h3>
+                      </h1>
                       <p className="second-head font-outfit">
                         Streamline your radiology operations with Conrad AI,
                         ensuring precision and efficiency while managing
@@ -216,10 +216,10 @@ export default function Breadcrumb({ breadcrumbTitle, img }) {
                         alignItems: "center",
                       }}
                     >
-                      <h3 className="top-head font-outfit">
+                      <h1 className="top-head font-outfit">
                         Streamline Healthcare Coding Processes for Better
                         Outcomes
-                      </h3>
+                      </h1>
                       <p className="second-head font-outfit">
                         Boost coding efficiency and accuracy through Coderoot's
                         automation, which reduces manual effort and

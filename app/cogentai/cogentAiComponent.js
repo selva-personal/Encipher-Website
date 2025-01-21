@@ -130,7 +130,6 @@ export default function CogentAiComponent() {
     setErrors(newErrors);
   };
 
-
   return (
     <>
       <Head>
@@ -223,14 +222,14 @@ export default function CogentAiComponent() {
                           </h2>
                         </div>
                       </div>
-                      <h2
+                      <h3
                         className="font-lora font-22 lineh-17 weight-500 margin-b24 color-17"
                         data-aos="fade-left"
                         data-aos-duration={1000}
                       >
                         Real-Time Clinical Documentation Assessment for Enhanced
                         Healthcare Coding
-                      </h2>
+                      </h3>
                       <p className="about-pera1 font-ks font-16 lineh-26 weight-500 margin-b24 colorp textalignjustify">
                         Cogent AI, a Provider Assistant tool, conducts real-time
                         concurrent assessment of clinical documentation within

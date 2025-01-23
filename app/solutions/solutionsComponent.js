@@ -58,7 +58,7 @@ export default function SolutionsComponent() {
       </Head>
 
       <Layout headerStyle={2} footerStyle={2} breadcrumbTitle="Solutions">
-        <div className="client3-section-area section-padding5  section-padding55 margin-b30">
+        <div className="client3-section-area section-padding5  section-padding55 margin-b10">
           <div className="container">
             <div className="row ">
               <div
@@ -419,10 +419,7 @@ export default function SolutionsComponent() {
         </div>
         <div className="client3-section-area section-padding5 ">
           <div className="container">
-            <div
-              className="row align-items-center"
-              style={{ marginBottom: "86px" }}
-            >
+            <div className="row align-items-center">
               <div
                 className="col-lg-6"
                 data-aos="fade-left"
@@ -681,7 +678,7 @@ export default function SolutionsComponent() {
                 data-aos="fade-left"
                 data-aos-duration={1000}
               >
-                <div className="client4-img1">
+                <div className="client4-img1 margin-b60">
                   <img
                     src="/assets/images/solutions/interoperability.png"
                     alt="interoperability"

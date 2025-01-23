@@ -407,8 +407,8 @@ export default function SolutionsComponent() {
               >
                 <div className="client4-img1" style={{ height: "100%" }}>
                   <img
-                    src="/assets/images/solutions/integrated-digital-health-data-acquisition-solutions.png"
-                    alt="integrated-digital-health-data-acquisition-solutions"
+                    src="/assets/images/solutions/data-acquisition.png"
+                    alt="data-acquisition"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -430,8 +430,8 @@ export default function SolutionsComponent() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/solutions/risk-adjustment-solutions.png"
-                    alt="risk-adjustment-solutions"
+                    src="/assets/images/solutions/risk-adjustment.png"
+                    alt="risk-adjustment"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />
@@ -683,8 +683,8 @@ export default function SolutionsComponent() {
               >
                 <div className="client4-img1">
                   <img
-                    src="/assets/images/solutions/interoperability-solutions.jpg"
-                    alt="interoperability-solutions"
+                    src="/assets/images/solutions/interoperability.png"
+                    alt="interoperability"
                     data-aos="zoom-in"
                     data-aos-duration={1200}
                   />

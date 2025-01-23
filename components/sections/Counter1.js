@@ -108,7 +108,7 @@ export default function Counter1() {
               <div className="counter-box">
                 <h2 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={95} />  */}
-                  <span>{count}%</span>
+                  <p>{count}%</p>
                 </h2>
                 <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Accuracy
@@ -132,7 +132,7 @@ export default function Counter1() {
               <div className="counter-box">
                 <h2 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={10} /> */}
-                  <span>{count1}X</span>
+                  <p>{count1}X</p>
                 </h2>
                 <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Faster
@@ -156,7 +156,7 @@ export default function Counter1() {
               <div className="counter-box">
                 <h2 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={300} /> */}
-                  <span>{count2}%</span>
+                  <p>{count2}%</p>
                 </h2>
                 <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Increase in the productivity
@@ -180,7 +180,7 @@ export default function Counter1() {
               <div className="counter-box">
                 <h2 className="font-outfit font-44 lineh-52 color-17 weight-600">
                   {/* <CounterUp count={70} /> */}
-                  <span>{count3}%</span>
+                  <p>{count3}%</p>
                 </h2>
                 <p className="font-outfit font-20 lineh-16 color-15 weight-400 margin-t">
                   Gaps and Care Revealed

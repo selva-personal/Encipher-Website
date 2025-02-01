@@ -1,6 +1,20 @@
+import { useState } from "react";
 import Link from "next/link";
+import { CaretDownOutlined } from "@ant-design/icons";
 
 export default function Footer2() {
+  const [isRiskAdjustmentClicked, setIsRiskAdjustmentClicked] = useState(false);
+  const [isDataExtraction, setIsDataExtraction] = useState(false);
+
+  const handleRiskAdjustmentClicked = () => {
+    setIsRiskAdjustmentClicked((prev) => !prev);
+    if (!isRiskAdjustmentClicked) setIsDataExtraction(false);
+  };
+
+  const handleDataExtractionClicked = () => {
+    setIsDataExtraction((prev) => !prev);
+    if (!isDataExtraction) setIsRiskAdjustmentClicked(false);
+  };
   return (
     <div className="footer2-section-area">
       <div className="col-11 m-auto">
@@ -8,12 +22,11 @@ export default function Footer2() {
           <div className="col-lg-12" style={{ marginTop: "27px" }}>
             <div className="footer-all-padding section-padding5 container">
               <div className="row">
-                <div className=" col-md-6" style={{ width: "48p%" }}>
+                <div className=" col-md-6" style={{ width: "48%" }}>
                   <div className="footer-logo2">
                     <div style={{ width: "163px" }}>
                       <img
                         loading="lazy"
-                        // src="/assets/images/footer/footer-logo.png"
                         src="/assets/images/footer/footer-logo.webp"
                         alt="noImage"
                       />
@@ -64,49 +77,102 @@ export default function Footer2() {
                     <h2 className="font-20 color-21 lineh-20 font-outfit margin-b24 weight-600">
                       Useful Links
                     </h2>
+                    <h3 className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer margin-b">
+                      <Link
+                        className="font-20 color-21 lineh-20 font-outfit weight-600 cursor-pointer"
+                        href="/solutions"
+                      >
+                        Solutions
+                      </Link>
+                    </h3>
                     <div className="servicefooter-list">
                       <ul>
-                        <li>
-                          <Link
-                            href="/solutions"
-                            className="font-outfit font-16 color-21 lineh-16 weight-400"
+                        <div className="relative">
+                          <h3
+                            className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer"
+                            onClick={handleRiskAdjustmentClicked}
                           >
-                            Solutions
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
-                            href="/cogentai"
-                            className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                          >
-                            Cogent AI
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
-                            href="/sedateai"
-                            className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                          >
-                            Sedate AI
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
-                            href="/services"
-                            className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                          >
-                            Services
-                          </Link>
-                        </li>
-                        <li>
-                          <Link
-                            href="/about-us"
-                            className="font-outfit font-16 color-21 lineh-16 weight-400 margin-t d-inline-block"
-                          >
-                            Our Vision
-                          </Link>
-                        </li>
+                            Risk Adjustment{" "}
+                            <CaretDownOutlined style={{ fontSize: "18px" }} />
+                          </h3>
+
+                          {isRiskAdjustmentClicked && (
+                            <ul className="absolute left-0 bg-red-500 text-white shadow-lg rounded-md">
+                              <li>
+                                <Link
+                                  href="/cogentai"
+                                  className="font-outfit mt-3 font-16 color-21 lineh-16 weight-400 d-inline-block"
+                                >
+                                  Cogent AI
+                                </Link>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/raf-totalizer"
+                                  className="font-outfit font-16 color-21 lineh-16 weight-400 mt-3 d-inline-block"
+                                >
+                                  Raf Totalizer
+                                </Link>
+                              </li>
+                              <li>
+                                <Link
+                                  href="/coderoot"
+                                  className="font-outfit font-16 color-21 lineh-16 weight-400 mt-3 d-inline-block"
+                                >
+                                  Coderoot
+                                </Link>
+                              </li>
+                            </ul>
+                          )}
+                        </div>
                       </ul>
+                      <div className="mt-3"></div>
+                      <div className="relative">
+                        <h3
+                          className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer"
+                          onClick={handleDataExtractionClicked}
+                        >
+                          Data Extraction{" "}
+                          <CaretDownOutlined style={{ fontSize: "18px" }} />
+                        </h3>
+
+                        {isDataExtraction && (
+                          <ul className="absolute left-0 bg-red-500 text-white shadow-lg rounded-md">
+                            <li>
+                              <Link
+                                href="/sedateai"
+                                className="font-outfit font-16 color-21 lineh-16 weight-400 mt-3 d-inline-block"
+                              >
+                                Sedate AI
+                              </Link>
+                            </li>
+                            <li>
+                              <Link
+                                href="/conradai"
+                                className="font-outfit font-16 color-21 lineh-16 weight-400 mt-3 d-inline-block"
+                              >
+                                Conrad AI
+                              </Link>
+                            </li>
+                          </ul>
+                        )}
+                      </div>
+                      <h3 className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer mt-3">
+                        <Link
+                          className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer"
+                          href="/services"
+                        >
+                          Services
+                        </Link>
+                      </h3>
+                      <h3 className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer mt-3">
+                        <Link
+                          className="font-18 color-21 lineh-20 font-outfit weight-600 cursor-pointer"
+                          href="/about-us"
+                        >
+                          Our Vision
+                        </Link>
+                      </h3>
                     </div>
                   </div>
                 </div>
@@ -134,7 +200,9 @@ export default function Footer2() {
                               </div>
                               <div className="col">
                                 <div className="font-16 lineh-24 color-21 weight-400 font-outfit">
-                                  <span style={{marginLeft:"12px"}}>contact@encipherhealth.com</span>
+                                  <span style={{ marginLeft: "12px" }}>
+                                    contact@encipherhealth.com
+                                  </span>
                                 </div>
                               </div>
                             </a>

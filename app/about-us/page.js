@@ -335,7 +335,7 @@ export default function Home() {
                       data-aos-duration={1000}
                       style={{}}
                     >
-                      Our Dedication to Protecting Patient Data
+                      {/* Our Dedication to Protecting Patient Data */}
                     </h2>
 
                     <p className="font-outfit font-16 lineh-26 color-17 weight-500">

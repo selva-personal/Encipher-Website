@@ -31,7 +31,10 @@ export default function Video() {
               <h2 className="font-lora font-44 weight-600 color-ni lineh-54 margin-b">
                 AI-Enhanced Touchless Transparency{" "}
               </h2>
-              <p className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b text-justify"  style={{ textAlign: "justify" }}>
+              <p
+                className="font-outfit font-16 lineh-26 color-26 weight-500 margin-b text-justify"
+                style={{ textAlign: "justify" }}
+              >
                 Touchless automation, empowered by the latest AI progress,
                 ensures that every step of the process is visible and
                 accountable, thanks to its ability to operate without physical
@@ -71,7 +74,7 @@ export default function Video() {
                     <button className="btn" onClick={toggleVideo}>
                       <img
                         loading="lazy"
-                        src="/assets/images/video/buttonPause.png"
+                        src="/assets/images/video/button-pause.png"
                         alt="noImage"
                         style={{ height: "60px" }}
                       ></img>

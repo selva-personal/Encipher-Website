@@ -6,7 +6,7 @@
     "img": "Navigating-the-Transition-from-V24-to-V28-Risk-Adjustment-Model1.png",
     "img2": "v24-vs-v28.gif",
     "category": "WHO introduced ICD-10, replacing ICD-9 for classification needs.",
-    "author": "Rasiga Elagovan",
+    "author": "Rasiga Elangovan",
     "date": "09 January 2024",
     "question1": "Understanding Risk Adjustment and RAF Scores ",
     "answer1": "Risk adjustment is a statistical process used to assess the health status and associated costs of patients, accounting for various factors such as age, gender, and diagnoses. The Risk Adjustment Factor (RAF) score is a crucial component of risk adjustment, quantifying the relative health status of patients based on their diagnoses and demographics. The RAF score determines the appropriate level of reimbursement for a patient, helping healthcare organizations and payers allocate resources effectively while incentivizing quality care.",

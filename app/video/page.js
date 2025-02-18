@@ -124,7 +124,7 @@ export default function Home() {
                                   >
                                     <img
                                       loading="lazy"
-                                      src="/assets/images/video/buttonPause.png"
+                                      src="/assets/images/video/button-pause.png"
                                       style={{ height: "60px" }}
                                       alt="noImage"
                                     ></img>
